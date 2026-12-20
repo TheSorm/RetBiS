@@ -72,8 +72,8 @@ build's class, race and faction. Each pool is a set of source rules.
 Rank 14 PvP rewards (`rank14Prefixes`) are in no pool.
 
 Patch 1.60.1 items the database and Wowhead both list no source for (first seen on or after `raidPatchFirstSeen`) are
-"source unconfirmed". The search never takes them; `-swap` ranks them beside the rest so a reader sees what they would
-be worth. Many look like Barrow Deeps loot from bosses whose loot Wowhead did not list yet (on 2026-12-16 Darlissa,
+"source unconfirmed". The search takes them only with `-search-unconfirmed`, which counts them as raid items (the tier 1
+runs use it since 2026-12-20); without it `-swap` ranks them beside the rest so a reader sees what they would be worth. Many look like Barrow Deeps loot from bosses whose loot Wowhead did not list yet (on 2026-12-16 Darlissa,
 Del'lyn and Ravus). Check Wowhead's loot guides again before rerunning, and move any item that has a source by then.
 
 Items with an equip limit category (the Watchers rings, Don Julio's and Don Rodrigo's Band, the crafted "Artisan's

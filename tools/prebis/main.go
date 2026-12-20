@@ -70,6 +70,7 @@ var (
 	setRowsFlag  = flag.Bool("set-rows", false, "in the -swap ranking, give each set piece a row per set bonus, the bonus switched on by marking other worn pieces as the set's")
 	setValsFlag  = flag.Bool("set-values", true, "in the -swap ranking, measure what each bonus of every ranked set is worth in the best gear")
 	ownBonusFlag = flag.Bool("own-bonus", true, "in the -swap ranking, measure a set piece whose own piece switches a bonus on without that bonus, worn or not")
+	searchUnconf = flag.Bool("search-unconfirmed", false, "let the raid pool's search hold the source-unconfirmed items, as raid items still labelled unconfirmed")
 	setValsOnly  = flag.Bool("set-values-only", false, "with -swap-from, measure only the set bonus values (<pool>.setvalues.json) and skip the swaps")
 )
 
@@ -133,7 +134,7 @@ type source struct {
 	open        bool   // obtainable with no reputation, PvP or profession lock
 	all         bool   // obtainable outside raids at all
 	raid        bool   // a reward of the phase's raids
-	unconfirmed bool   // new with the raids, but neither the database nor Wowhead lists a source: ranked, never searched
+	unconfirmed bool   // new with the raids, but neither the database nor Wowhead lists a source: ranked, searched only with -search-unconfirmed
 	rank14      bool   // a rank-14 PvP reward, ranked with -rank14, never searched
 	label       string // where it comes from, for the report
 	reason      string // why the open pool leaves it out
@@ -243,7 +244,7 @@ func main() {
 			log.Fatalf("unknown pool %q", name)
 		}
 		for _, c := range cands {
-			if c.src.unconfirmed || c.src.rank14 || rankOnly[c.id] {
+			if c.src.unconfirmed && !*searchUnconf || c.src.rank14 || rankOnly[c.id] {
 				run.unconfirmed = append(run.unconfirmed, c)
 				continue
 			}
@@ -430,7 +431,7 @@ func classify(it *proto.UIItem, db *proto.UIDatabase, player *proto.Player, npcZ
 		case raidRewards[it.Id] != "":
 			return source{raid: true, label: raidRewards[it.Id]}, true
 		case firstSeen[it.Id] >= raidPatchFirstSeen:
-			return source{unconfirmed: true, label: "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"}, true
+			return source{unconfirmed: true, raid: *searchUnconf, label: "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"}, true
 		}
 	}
 	raid := false

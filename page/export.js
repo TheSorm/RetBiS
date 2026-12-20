@@ -18,7 +18,7 @@ const strip = s => (s || "").replace(/<[^>]+>/g, "");
 const setName = st => st == null || !d.sets[st] ? null : d.sets[st].n;
 
 const item = r => ({ item: r.n, id: r.id, wowhead: `https://www.wowhead.com/forever/item=${r.id}`, quality: QUALITY[r.q] ?? r.q,
-  item_level: r.i, hit_rating: r.h || 0 });
+  item_level: r.i, hit_rating: r.h || 0, source_category: d.srcc[r.id]?.[0], source_link: d.srcc[r.id]?.[1] });
 const row = r => {
   const o = { ...item(r), dps_change: change(r.l) };
   if (r.f != null) o.full_impact_change = change(r.f);

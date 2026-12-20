@@ -30,7 +30,7 @@ command -v cygpath > /dev/null && FOREVER=$(cygpath -m "$FOREVER")
 export FOREVER
 P="$ROOT/bin/prebis.exe"
 R="$ROOT/runs"
-C="-final-iterations 6000 -keep 12 -screen 40"
+C="-final-iterations 6000 -keep 12 -screen 40 -search-unconfirmed"
 # Left out of every pool: Band of the Better Half, and the items in inputs/unobtainable.txt.
 UNOBT=$(tr -s ', \n' ',' < "$ROOT/inputs/unobtainable.txt" | sed 's/^,//; s/,$//')
 X="284716,$UNOBT"

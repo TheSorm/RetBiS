@@ -100,16 +100,15 @@ const ORDER = ["head","neck","shoulder","back","chest","wrist","hands","waist","
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const f1 = x => (Math.round(x*10)/10).toFixed(1);
 const ICONS = /*ICONS*/null, ICON_OF = /*IMAP*/null;
-// A source with its bosses, zones, quests, vendors and crafts linked to Wowhead (D.srcx, per item). Short, for a card:
-// without bracketed notes.
-const shortSrc = s => (s || "").replace(/^Source unconfirmed: .*/, "").replace(/\s*\([^)]*\)/g, "").replace(/, likely /, ", ");
-// A dropped item that binds on equip can be bought too.
-const BOE = '<span class="stag boe" title="Binds when equipped: tradeable, so it can be bought">BoE</span>';
-function srcRuns(r, short) {
-  const x = D.srcx[r.id];
-  if (!x) return esc(short ? shortSrc(r.s) : (r.s || "").replace(/^Source unconfirmed: /, ""));
-  const tidy = t => short ? t.replace(/\s*\([^)]*\)/g, "").replace(/, likely /, ", ") : t;
-  return x.map(([t, u]) => u ? `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(tidy(t))).join("");
+// An item's source as its category (Raid, Quest, Reputation, Vendor, BoE, …; D.srcc, per item), linked to the boss,
+// token, quest, faction, vendor or craft it names. The hover text is the full source. Wowhead's own tooltip stays off
+// the link, since an NPC's says less than the source does. An item with no known source shows none.
+function srcCat(r) {
+  const [c, u] = D.srcc[r.id] || ["Other"];
+  if (c === "Unknown") return "";
+  const tip = [r.s || "", c === "BoE" ? "Binds when equipped: tradeable, so it can be bought" : ""].filter(Boolean).join("\n");
+  return u ? `<a class="scat" href="${u}" target="_blank" rel="noopener" data-disable-wowhead-tooltip="true" title="${esc(tip)}">${c}</a>`
+    : `<span class="scat" title="${esc(tip)}">${c}</span>`;
 }
 function setShort(t) {
   if (!t) return "";
@@ -134,7 +133,7 @@ function setWorth(st) {
   const brk = v.b.find(b => b.p === v.w && b.v != null);
   return `<span class="sub">Bonuses: ${parts.join(" · ")}${brk ? ` · breaking ${brk.p}-pc costs ${f1(brk.v)}` : ""}</span>`;
 }
-const TIP_CHANGE = `DPS against BiS with hit held at the cap. ~0.0: within the 95% confidence interval of ±${f1(EB)} DPS.`;
+// The top number of a hit item in a slot window, which the window header does not describe.
 const TIP_FULL = "For items with hit: the rest of the gear 5% under the cap, the item's own hit on top.";
 
 document.getElementById("foot").textContent = `95% confidence interval ±${D.target}% of DPS (±${f1(EB)}), seed ${D.seed}`;
@@ -164,7 +163,7 @@ function gslot(slot, g, side) {
   const icon = `<a class="gicon q${g.q}" href="${href}"${pcs} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${src ? `<img src="${src}" alt="" width="40" height="40">` : ""}</a>`;
   const ench = g.e ? (g.ee ? `<a class="gench" href="https://www.wowhead.com/forever/${g.ee.it ? "item=" + g.ee.it : "spell=" + g.ee.sp}" target="_blank" rel="noopener">` +
     `<img src="https://wow.zamimg.com/images/wow/icons/small/${g.ee.ic}.jpg" alt="" width="15" height="15">${esc(g.e)}</a>` : `<span class="gench">${esc(g.e)}</span>`) : "";
-  const source = `${g.boe ? BOE + " " : ""}<span class="gsrc" title="${esc(g.s || "")}">${srcRuns(g, true)}</span>`;
+  const source = srcCat(g);
   // The slot and its enchant share the first line; the source has the third to itself.
   return `<div class="gslot ${side}">${icon}<div class="ginfo"><span class="glabel"><span class="gslotname">${SHEET_LABEL[slot]}</span>${ench}</span>` +
     `<a class="gname q${g.q}" href="${href}"${pcs} target="_blank" rel="noopener">${esc(g.n)}</a>` +
@@ -205,12 +204,12 @@ const rowCls = r => [r.w ? "worn" : "", r.u ? "unc" : "", r.k ? "r14" : ""].join
 const plain = h => String(h).replace(/<[^>]+>/g, "");
 const num = (v, title, extra = "") => `<span class="schg num${extra}${v < -EB ? " gain" : ""}"${title ? ` title="${title}"` : ""}>${sg(v)}</span>`;
 // An effect the sim lacks makes an item's number low.
-const tagsOf = r => [r.boe ? BOE : "", r.nm ? '<span class="stag">bonus not in sim</span>' : ""].filter(Boolean);
+const tagsOf = r => [r.nm ? '<span class="stag">bonus not in sim</span>' : ""].filter(Boolean);
 // One two-line row of a window: the icon, the name and a number on the right, then small text with a second number.
 function listRow(r, { top, below = "", meta = [], tip = "", src = true }) {
   const icon = ICONS[ICON_OF[r.id]];
   const href = `https://www.wowhead.com/forever/item=${r.id}`;
-  const small = [...meta, src && !r.u ? `<span class="gsrc">${srcRuns(r, true)}</span>` : ""].filter(Boolean).join(" · ");
+  const small = [...meta, src ? srcCat(r) : ""].filter(Boolean).join(" · ");
   return `<li class="srow ${rowCls(r)}"${tip ? ` title="${esc(tip)}"` : ""}>` +
     `<a class="gicon q${r.q}" href="${href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${icon ? `<img src="${icon}" alt="" width="30" height="30" loading="lazy">` : ""}</a>` +
     `<div class="sbody"><div class="sline1"><a class="sname q${r.q}" href="${href}" target="_blank" rel="noopener">${esc(r.n)}</a>${top}</div>` +
@@ -219,16 +218,16 @@ function listRow(r, { top, below = "", meta = [], tip = "", src = true }) {
 // A window: a header and a list of rows, a fixed number of rows tall and scrolled for the rest.
 const win = (id, title, rows, cls = "", head = "") =>
   `<section class="swin ${cls}" id="${id}"><div class="swin-head"><h3>${title}</h3>${head}</div><ul class="slist">${rows}</ul></section>`;
-// What a slot window's numbers are, beside its title: against BiS, hit held at the cap and the item's own set bonus out.
-const SLOT_HEAD = `<span class="shead">DPS vs. BiS<small>without hit and set bonus</small></span>`;
-// The DPS change, and for an item with hit its full impact ("hit") on top with the hit-ignored change below it.
-// An item's hit sits on the first line, before its number: "2.0% hit +6.8".
+// What a slot window's numbers are, beside its title: against BiS with the item's own set bonus out, and for an item
+// with hit, the change with the gear under the hit cap (its hit counts), then with hit held at the cap.
+const SLOT_HEAD = `<span class="shead">DPS vs. BiS<small>no set bonus</small><small>non hit capped | hit capped</small></span>`;
+// The DPS change. An item with hit shows its full impact, then the hit-ignored change, on one line: "+6.8 | −2.1".
 function changeNums(r) {
-  const hit = r.h ? `<span class="shit">${pct(r.h)} hit</span>` : "";
-  if (r.w) return { top: `<span class="schg bis">${hit}BiS</span>` };
-  const chg = num(r.l, TIP_CHANGE);
-  if (r.h && r.f != null) return { top: `<span class="schg sfull num${r.f < -EB ? " gain" : ""}" title="${TIP_FULL}">${hit}${sg(r.f)}</span>`, below: chg };
-  return { top: hit ? `<span class="schg num${r.l < -EB ? " gain" : ""}" title="${TIP_CHANGE}">${hit}${sg(r.l)}</span>` : chg };
+  if (r.w) return { top: `<span class="schg bis">${r.h ? "BiS hit" : "BiS"}</span>` };
+  const chg = num(r.l);
+  if (r.h && r.f != null) return { top: `<span class="schg spair"><span class="sfull num${r.f < -EB ? " gain" : ""}" title="${TIP_FULL}">${sg(r.f)}</span>` +
+    `<span class="ssep">|</span>${chg}</span>` };
+  return { top: chg };
 }
 const itemTip = r => [r.t ? plain(setShort(r.t)) : "", r.st != null ? plain(setWorth(r.st)) : "", r.os ? `Without its ${r.os}-piece bonus` : "", r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
 
@@ -256,9 +255,9 @@ const twin = (id, title, cols, cls, rows) =>
 // Every item with hit, all slots, by its DPS with its hit counted (the rest of the gear 5% under the cap).
 function hitSection() {
   return twin("hit-items", "Hit items", [ITEM_COL, "Hit", "DPS vs. BiS<small>full hit counted</small>"], "big t-hit", D.hitItems.map(r => {
-    const dps = r.w ? '<span class="schg bis">BiS</span>' : num(r.f, TIP_FULL);
+    const dps = r.w ? '<span class="schg bis">BiS</span>' : num(r.f);
     const tip = [itemTip(r), r.w ? "" : `Hit ignored: ${sg(r.l)}`].filter(Boolean).join("\n");
-    const small = [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r), r.u ? "" : `<span class="gsrc">${srcRuns(r, true)}</span>`].filter(Boolean).join(" · ");
+    const small = [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r), srcCat(r)].filter(Boolean).join(" · ");
     return trow(rowCls(r), tip, [itemCell(r, small), `<div class="tcell tmid num">${pct(r.h)}</div>`, dpsCell(dps)]);
   }).join(""));
 }
@@ -273,7 +272,7 @@ function setSection() {
     const icon = `<a class="gicon q${v.mq ?? 4}" href="https://www.wowhead.com/forever/item=${v.mi}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">` +
       `${ic ? `<img src="${ic}" alt="" width="30" height="30" loading="lazy">` : ""}</a>`;
     const name = `<div class="tcell titem">${icon}<div class="sbody"><span class="sname q${v.mq ?? 4}">${setLink(v)}</span><div class="smeta">${v.w ? `${v.w} worn` : ""}</div></div></div>`;
-    const bonuses = `<div class="tcell tmid tbon">${v.b.map(b => `<b class="num${b.v != null && b.v > EB ? " gain" : ""}" title="${b.p} pieces">${b.v == null ? "n/a" : plus(b.v)}</b>`).join('<span class="tsep">|</span>')}</div>`;
+    const bonuses = `<div class="tcell tmid tbon">${v.b.map(b => `<b class="num${b.v != null && b.v > EB ? " gain" : ""}">${b.v == null ? "n/a" : plus(b.v)}</b>`).join('<span class="tsep">|</span>')}</div>`;
     return trow("", tip, [name, bonuses, dpsCell(`<span class="schg num${total(v) > EB ? " gain" : ""}">${plus(total(v))}</span>`)]);
   }).join(""));
 }
@@ -286,10 +285,10 @@ const ZONES = [
 function zoneSection() {
   const wins = ZONES.map(Z => {
     const rows = D.zone.filter(r => r[Z.z] && Z.areas.test(r.a)).sort((x, y) => x[Z.z].l - y[Z.z].l).map(r => {
-      const top = num(r[Z.z].l, `DPS against BiS in ${Z.name}`);
+      const top = num(r[Z.z].l);
       const below = r.no ? `<span class="schg num" title="With no zone, against BiS with none">${sg(r.no.l)}</span>` : "";
       const tip = [`${r.a}: ${r.e}`, r[Z.z].f != null ? `With hit counted: ${sg(r[Z.z].f)}` : "", r[Z.z].r ? `Replaces ${r[Z.z].r}` : ""].filter(Boolean).join("\n");
-      return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), esc(r.a), ...tagsOf(r)], tip, src: false });
+      return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });
     }).join("");
     const head = `<span class="shead">BiS ${plus(D.zoneGain?.[Z.z] ?? 0)}<small>over no zone</small></span>`;
     return win("zone-" + Z.z, Z.name, rows, "mobwin zonewin", head);
@@ -303,13 +302,13 @@ const EXORCISM = new Set(["Undead", "Demon", "Satyr"]);
 function mobSection() {
   const wins = D.mobGroups.map(g => {
     const kind = g.fam ? "creature family" : "mob type";
-    const head = `<span class="shead" title="${EXORCISM.has(g.mt) ? "Includes Exorcism, which the rotation casts only on Undead and Demons." : ""}">` +
+    const head = `<span class="shead"${EXORCISM.has(g.mt) ? ' title="Includes Exorcism, which the rotation casts only on Undead and Demons."' : ""}>` +
       `BiS ${plus(g.gain)}<small>over no ${kind}</small></span>`;
     const rows = D.mob.filter(r => r.mt === g.mt).map(r => {
-      const top = r.w ? '<span class="schg bis">BiS</span>' : num(r.lt, `DPS against BiS on ${esc(g.mt)}`);
+      const top = r.w ? '<span class="schg bis">BiS</span>' : num(r.lt);
       const below = r.no && !r.w ? `<span class="schg num" title="With no mob type or family, against BiS with none">${sg(r.no.l)}</span>` : "";
       const tip = [r.e, (r.vs || r.no || {}).r ? `Replaces ${(r.vs || r.no).r}` : ""].filter(Boolean).join("\n");
-      return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip, src: false });
+      return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });
     }).join("");
     return win("mob-" + g.mt.replace(/\W+/g, "-").toLowerCase(), esc(g.mt), rows, "mobwin", head);
   }).join("");
@@ -318,4 +317,47 @@ function mobSection() {
 
 document.getElementById("slots").innerHTML = `<div class="slotswrap"><div class="slotgrid">${ORDER.map(renderSlot).join("")}</div></div>` +
   `<div class="slotswrap"><div class="slotgrid two">${hitSection()}${setSection()}${zoneSection()}${mobSection()}</div></div>`;
+
+// Hover texts: each title shows in Wowhead's tooltip frame (its table of corner cells) instead of the browser's own,
+// up and to the right of the pointer as Wowhead places its tooltips. The title moves to data-tip on first hover so
+// the browser's tooltip never shows. Over a link Wowhead draws its own tooltip for, this one stays hidden.
+const tip = document.createElement("div");
+tip.className = "wowhead-tooltip owntip";
+tip.innerHTML = '<table><tbody><tr><td></td><th style="background-position: right top;"></th></tr>' +
+  '<tr><th style="background-position: left bottom;"></th><th style="background-position: right bottom;"></th></tr></tbody></table>';
+document.body.append(tip);
+const tipText = tip.querySelector("td");
+const WH_TIP = /wowhead\.com\/forever\/(item|spell|npc|quest|item-set|object)=/;
+let tipFor = null;
+function placeTip(x, y) {
+  const w = tip.offsetWidth, h = tip.offsetHeight, pad = 8;
+  let left = x + 15, top = y - h - 15;
+  if (left + w > innerWidth - pad) left = Math.max(pad, x - w - 15);
+  if (top < pad) top = Math.min(y + 20, innerHeight - h - pad);
+  tip.style.left = left + "px"; tip.style.top = top + "px";
+}
+function hideTip() { tipFor = null; tip.style.visibility = "hidden"; armed = null; }
+// On touch a source category works as Wowhead's links do: the first tap shows its hover text, the second opens it.
+let armed = null, touch = false;
+document.addEventListener("pointerdown", e => { touch = e.pointerType !== "mouse"; }, true);
+document.addEventListener("click", e => {
+  const a = e.target.closest?.("a.scat");
+  if (!a || !touch || a === armed) return;
+  e.preventDefault();
+  armed = a;
+});
+document.addEventListener("pointerover", e => {
+  const el = e.target.closest?.("[title], [data-tip]");
+  if (el?.hasAttribute("title")) { el.dataset.tip = el.title; el.removeAttribute("title"); }
+  const link = e.target.closest?.("a[href]");
+  if (!el || !el.dataset.tip || (link && WH_TIP.test(link.href) && !link.dataset.disableWowheadTooltip)) return hideTip();
+  if (el !== tipFor) { tipFor = el; tipText.textContent = el.dataset.tip; }
+  tip.style.visibility = "visible";
+  placeTip(e.clientX, e.clientY);
+});
+document.addEventListener("pointermove", e => { if (tipFor && e.pointerType === "mouse") placeTip(e.clientX, e.clientY); });
+// A tap shows the text until the next tap elsewhere or a scroll; a mouse hides it on leaving the element.
+document.addEventListener("pointerout", e => { if (tipFor && e.pointerType === "mouse" && !tipFor.contains(e.relatedTarget)) hideTip(); });
+document.addEventListener("pointerdown", e => { if (tipFor && !tipFor.contains(e.target)) hideTip(); });
+addEventListener("scroll", hideTip, { capture: true, passive: true });
 </script>

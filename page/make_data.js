@@ -239,9 +239,9 @@ if (fs.existsSync(N + "/no_tier1_search/report.md") && fs.existsSync(N + "/no_ti
   }) };
   console.log("no T1", out.noT1.dps, out.noT1.gear.length);
 }
-// Each shown item's source with its names linked to Wowhead Forever: the bosses, zones, quests, vendors and crafts of
-// the item's own sources in the database, else any zone, NPC or reputation faction of that exact name. Bracketed notes
-// stay text. Stored once per item, as [text] and [text, url] runs; an item with no link is left out.
+// An item's source with its names linked to Wowhead Forever: the bosses, zones, quests, vendors and crafts of the
+// item's own sources in the database, else any zone, NPC or reputation faction of that exact name. Bracketed notes
+// stay text. Returned as [text] and [text, url] runs, or nothing when no name has a link.
 const WH = "https://www.wowhead.com/forever/";
 const PROF = { 1: "Alchemy", 2: "Blacksmithing", 3: "Enchanting", 4: "Engineering", 5: "Herbalism", 8: "Leatherworking", 9: "Mining", 10: "Skinning", 11: "Tailoring" };
 const zoneById = new Map(db.zones.map(z => [z.id, z])), npcById = new Map(db.npcs.map(n => [n.id, n]));
@@ -331,11 +331,40 @@ out.zone = out.zone.filter(r => !gone.has(r.id));
 out.mob = out.mob.filter(r => !gone.has(r.id));
 if ([...out.bis, ...(out.noT1 ? out.noT1.gear : [])].some(r => gone.has(r.id))) throw new Error("a best set wears an unobtainable item: rerun it");
 console.log("left out as unobtainable", [...gone].join(","));
-out.srcx = {};
+// Each shown item's source as one category and one link, stored once per item as [category, url]: the page shows the
+// category, links it to the source that names where the item comes from, and keeps the full source for its hover text.
+// A bound-on-equip drop is "BoE" wherever it drops; a reputation or vendor item bought with honor is "PvP".
+const category = r => {
+  const s = r.s || "";
+  if (r.u || /^Source unconfirmed/.test(s)) return "Unknown";
+  if (r.boe) return "BoE";
+  if (/^Raid/.test(s)) return "Raid";
+  if (/^Dungeon/.test(s)) return "Dungeon";
+  if (/(^|; )PvP/.test(s)) return "PvP";
+  if (/^Rep:/.test(s)) return "Reputation";
+  if (/^Quest/.test(s)) return "Quest";
+  if (/^Crafted/.test(s)) return "Crafted";
+  if (/^Vendor/.test(s)) return "Vendor";
+  if (/^(Drop|World [Dd]rop)/.test(s)) return "Drop";
+  return "Other";
+};
+// The link a category opens: the first of the source's links of the kinds that category prefers, else its first link.
+// A tier token comes before its boss, since the token's page names both the boss and the pieces it buys.
+const LINK_ORDER = { Raid: ["item", "npc", "quest", "zone"], Dungeon: ["npc", "zone"], Drop: ["npc", "zone"], BoE: ["npc", "zone"],
+  PvP: ["faction", "npc"], Reputation: ["faction", "npc"], Quest: ["quest", "npc"], Crafted: ["spell"], Vendor: ["npc"] };
+const pickLink = (cat, runs) => {
+  const urls = (runs || []).filter(x => x.length === 2).map(x => x[1]);
+  for (const kind of LINK_ORDER[cat] || []) { const u = urls.find(u => u.startsWith(WH + kind + "=")); if (u) return u; }
+  return urls[0];
+};
+out.srcc = {};
+const cats = {};
 for (const r of [...out.bis, ...(out.noT1 ? out.noT1.gear : []), ...Object.values(out.slots).flat(), ...out.zone, ...out.mob]) {
-  if (r.id in out.srcx) continue;
-  const x = srcLinks(r.id, r.s);
-  if (x) out.srcx[r.id] = x;
+  if (r.id in out.srcc) continue;
+  const c = category(r), u = pickLink(c, srcLinks(r.id, r.s));
+  out.srcc[r.id] = u ? [c, u] : [c];
+  cats[c] = (cats[c] || 0) + 1;
 }
-console.log("linked sources", Object.keys(out.srcx).length);
+console.log("source categories", Object.entries(cats).map(([c, n]) => c + " " + n).join(", "),
+  "· unlinked", Object.values(out.srcc).filter(x => x.length < 2).length);
 fs.writeFileSync(path.join(__dirname, "bisdata.json"), JSON.stringify(out));

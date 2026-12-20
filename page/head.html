@@ -156,8 +156,6 @@ header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; jus
 .gench { color: var(--q2); text-decoration: none; }
 .gench:hover { text-decoration: underline; }
 .gench img { width: 15px; height: 15px; border-radius: 3px; vertical-align: -3px; margin-right: 4px; }
-.gsrc a, .src a { color: inherit; text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
-.gsrc a:hover, .src a:hover { color: var(--fg); text-decoration: underline; }
 .gslot.none { opacity: .5; }
 .gslot.none .gicon { border-color: var(--line); }
 .gslot.none .gname { font-weight: 500; color: var(--muted); }
@@ -233,16 +231,18 @@ header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; jus
 .sname:hover { text-decoration: underline; }
 .sname a { color: inherit; text-decoration: none; }
 .sname a:hover { text-decoration: underline; }
-.schg { flex: none; font-size: 13px; cursor: help; }
+.schg { flex: none; font-size: 13px; }
+.schg[title], .schg[data-tip], .shead[title], .shead[data-tip] { cursor: help; }
 .schg.bis { font: 600 11px/1 var(--body); letter-spacing: .08em; color: var(--accent); cursor: default; }
 .sline2 { display: flex; align-items: baseline; gap: 8px; min-height: 17px; font-size: 11.5px; line-height: 17px; color: var(--muted); }
 .smeta { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sline2 .schg { font-size: 12px; }
 .sfull { font-size: 13px; }
 .sfull:not(.gain) { color: var(--fg); }
-.shit { margin-right: 5px; font: 400 11.5px var(--body); color: var(--muted); letter-spacing: 0; }
+.ssep { margin: 0 6px; color: var(--muted); }
 .stag { color: var(--unc); }
-.stag.boe { color: var(--accent); font-weight: 600; letter-spacing: .04em; }
+/* Source categories: gray, with no underline even when linked. */
+.scat { font-weight: 600; letter-spacing: .02em; color: var(--muted); cursor: help; text-decoration: none; }
 
 /* Slot lists */
 .slothead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
@@ -250,6 +250,9 @@ header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; jus
   border-radius: 6px; padding: 6px 12px; cursor: pointer; }
 .more:hover { border-color: var(--accent); }
 footer { font-size: 13px; color: var(--muted); }
+/* The page's own hover texts, drawn in Wowhead's tooltip frame (its universal.css styles .wowhead-tooltip) */
+.owntip { position: fixed; z-index: 2147483646; pointer-events: none; visibility: hidden; }
+.owntip > table > tbody > tr > td { max-width: 320px; white-space: pre-line; }
 @media (max-width: 640px) {
   body { font-size: 14px; }
   .loss .track { width: 32px; }
