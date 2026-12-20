@@ -1,0 +1,2483 @@
+{
+  "pool": "raid",
+  "best_dps": 1111.4955474792275,
+  "ref_at_cap": 1113.1982935399353,
+  "target_error_pct": 0.1,
+  "gear_hit": 49,
+  "cap": 50,
+  "cutoff": 111.31982935399354,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Locket of Forbidden Love",
+      "id": 279498,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Darlissa",
+      "enchant": "8218"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Hyjal Summit, Kathris",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "hit": 11,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "7646"
+    },
+    {
+      "slot": "waist",
+      "item": "Worldbreaker Belt",
+      "id": 278989,
+      "hit": 0,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Highborne Research Tablet",
+      "id": 260205,
+      "hit": 0,
+      "source": "Quest: Your Final Reward"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World drop / no source data"
+    }
+  ],
+  "slots": {
+    "back": [
+      {
+        "item": "Frightmaw Hide",
+        "id": 22230,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1094.2685710523722,
+        "ref": 1113.1982935399353,
+        "loss": 18.92972248756314,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Brilliant Cloak",
+        "id": 277206,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1090.4065432808457,
+        "ref": 1113.1982935399353,
+        "loss": 22.791750259089667,
+        "source": "Quest: Strahnbrad Mystery"
+      },
+      {
+        "item": "Mourner's Shroud",
+        "id": 260168,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1089.864101914975,
+        "ref": 1113.1982935399353,
+        "loss": 23.33419162496034,
+        "source": "Quest: Potential Panacea"
+      },
+      {
+        "item": "Parachute Cloak",
+        "id": 10518,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1089.7621818612838,
+        "ref": 1113.1982935399353,
+        "loss": 23.436111678651514,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Darktide Cape",
+        "id": 4114,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1088.9972454823942,
+        "ref": 1113.1982935399353,
+        "loss": 24.20104805754113,
+        "source": "Quest: Keep An Eye Out"
+      },
+      {
+        "item": "Twilight Overlord Drape",
+        "id": 275046,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1088.015445289544,
+        "ref": 1113.1982935399353,
+        "loss": 25.182848250391316,
+        "source": "Quest: Bring Me His Head"
+      }
+    ],
+    "chest": [
+      {
+        "item": "Singed Cloth Robe",
+        "id": 270113,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1063.9429708823682,
+        "ref": 1113.1982935399353,
+        "loss": 49.25532265756715,
+        "source": "Quest: WANTED: Overseer Maltorius"
+      },
+      {
+        "item": "Acumen Robes",
+        "id": 17775,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1063.396417679907,
+        "ref": 1113.1982935399353,
+        "loss": 49.801875860028304,
+        "source": "Quest: Twisted Evils"
+      },
+      {
+        "item": "Sentinel's Plate",
+        "id": 260181,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1062.733840232682,
+        "ref": 1113.1982935399353,
+        "loss": 50.46445330725328,
+        "source": "Quest: Murloc Thieves"
+      },
+      {
+        "item": "Everglowing Robe",
+        "id": 19129,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1061.6719643006222,
+        "ref": 1113.1982935399353,
+        "loss": 51.5263292393131,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Bristle Hills Mystic Robe",
+        "id": 274941,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1061.3154597190307,
+        "ref": 1113.1982935399353,
+        "loss": 51.88283382090458,
+        "source": "Quest: Snargl's Snout"
+      },
+      {
+        "item": "Seared Mail Vest",
+        "id": 19128,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1060.9805523166635,
+        "ref": 1113.1982935399353,
+        "loss": 52.21774122327179,
+        "source": "Quest: WANTED: Overseer Maltorius"
+      },
+      {
+        "item": "Relentless Chain",
+        "id": 17777,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1060.803474859019,
+        "ref": 1113.1982935399353,
+        "loss": 52.39481868091639,
+        "source": "Quest: Twisted Evils"
+      },
+      {
+        "item": "Bleached Scale Vest",
+        "id": 281303,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1060.7695942140288,
+        "ref": 1113.1982935399353,
+        "loss": 52.428699325906564,
+        "source": "Quest: Whelps are the Worst!"
+      },
+      {
+        "item": "Rebel Breastplate",
+        "id": 270096,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1060.5469059197817,
+        "ref": 1113.1982935399353,
+        "loss": 52.65138762015363,
+        "source": "Quest: Mai'Zoth"
+      },
+      {
+        "item": "Charred Leather Tunic",
+        "id": 19127,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1060.5271380326596,
+        "ref": 1113.1982935399353,
+        "loss": 52.67115550727567,
+        "source": "Quest: WANTED: Overseer Maltorius"
+      },
+      {
+        "item": "Dawnrider's Chestpiece",
+        "id": 9663,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1059.7510364121317,
+        "ref": 1113.1982935399353,
+        "loss": 53.447257127803596,
+        "source": "Quest: Delivering the Relic"
+      },
+      {
+        "item": "Pratt's Handcrafted Tunic",
+        "id": 19041,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1059.1597928007243,
+        "ref": 1113.1982935399353,
+        "loss": 54.03850073921103,
+        "source": "Quest: Improved Quality"
+      },
+      {
+        "item": "Surveyor's Tunic",
+        "id": 10827,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1058.7847062770034,
+        "ref": 1113.1982935399353,
+        "loss": 54.41358726293197,
+        "source": "Quest: Gahz'ridian"
+      },
+      {
+        "item": "Splintsteel Armor",
+        "id": 12049,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1057.8947493775456,
+        "ref": 1113.1982935399353,
+        "loss": 55.3035441623897,
+        "source": "Quest: Ribbly Screwspigot"
+      },
+      {
+        "item": "Gnollhide Tunic",
+        "id": 274938,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1057.5299925227316,
+        "ref": 1113.1982935399353,
+        "loss": 55.6683010172037,
+        "source": "Quest: Snargl's Snout"
+      },
+      {
+        "item": "Blackwater Tunic",
+        "id": 4138,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1057.0352028306588,
+        "ref": 1113.1982935399353,
+        "loss": 56.1630907092765,
+        "source": "Quest: The Bloodsail Buccaneers"
+      },
+      {
+        "item": "Mage Dragon Robe",
+        "id": 4989,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1057.0085864332343,
+        "ref": 1113.1982935399353,
+        "loss": 56.18970710670101,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Raptor Hunter Tunic",
+        "id": 4119,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1056.407048679048,
+        "ref": 1113.1982935399353,
+        "loss": 56.79124486088722,
+        "source": "Quest: Raptor Mastery"
+      },
+      {
+        "item": "Baroque Apron",
+        "id": 6801,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1056.1336482572776,
+        "ref": 1113.1982935399353,
+        "loss": 57.06464528265769,
+        "source": "Quest: ... and Bugs"
+      },
+      {
+        "item": "Doomsayer's Robe",
+        "id": 4746,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1055.551385704808,
+        "ref": 1113.1982935399353,
+        "loss": 57.64690783512742,
+        "source": "Quest: Solution to Doom"
+      },
+      {
+        "item": "Hakkari Breastplate",
+        "id": 10781,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1054.6006007118135,
+        "ref": 1113.1982935399353,
+        "loss": 58.59769282812181,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      }
+    ],
+    "feet": [
+      {
+        "item": "Shinkicker Boots",
+        "id": 9637,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1075.3560473498524,
+        "ref": 1113.1982935399353,
+        "loss": 37.84224619008296,
+        "source": "Quest: Deliver to MacKinley"
+      },
+      {
+        "item": "Excelsior Boots",
+        "id": 4109,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1073.5735564230972,
+        "ref": 1113.1982935399353,
+        "loss": 39.624737116838105,
+        "source": "Quest: Excelsior"
+      },
+      {
+        "item": "Wanderlust Boots",
+        "id": 10748,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1073.0724520830386,
+        "ref": 1113.1982935399353,
+        "loss": 40.12584145689675,
+        "source": "Quest: Mazen's Behest"
+      },
+      {
+        "item": "Southsea Mojo Boots",
+        "id": 20641,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1072.7294637184189,
+        "ref": 1113.1982935399353,
+        "loss": 40.468829821516465,
+        "source": "Quest: Southsea Shakedown"
+      },
+      {
+        "item": "Rancor Boots",
+        "id": 11865,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1072.4976525093846,
+        "ref": 1113.1982935399353,
+        "loss": 40.70064103055074,
+        "source": "Quest: Ribbly Screwspigot"
+      },
+      {
+        "item": "Shieldplate Sabatons",
+        "id": 12021,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1072.4086563483368,
+        "ref": 1113.1982935399353,
+        "loss": 40.78963719159856,
+        "source": "Quest: Abandoned Hope"
+      },
+      {
+        "item": "Steelsmith Greaves",
+        "id": 10707,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1072.0158411417046,
+        "ref": 1113.1982935399353,
+        "loss": 41.18245239823068,
+        "source": "Quest: Return to Tymor"
+      },
+      {
+        "item": "Ironheel Boots",
+        "id": 4653,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1071.5721441858093,
+        "ref": 1113.1982935399353,
+        "loss": 41.62614935412603,
+        "source": "Quest: Scrounging"
+      },
+      {
+        "item": "Gnomish Floatation Device",
+        "id": 270101,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1071.5721441858093,
+        "ref": 1113.1982935399353,
+        "loss": 41.62614935412603,
+        "source": "Quest: Rescue OOX-09/HL!"
+      },
+      {
+        "item": "Pratt's Handcrafted Boots",
+        "id": 9630,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1070.7821234650842,
+        "ref": 1113.1982935399353,
+        "loss": 42.41617007485115,
+        "source": "Quest: The Mark of Quality"
+      },
+      {
+        "item": "Jungle Boots",
+        "id": 17688,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1069.7973563622293,
+        "ref": 1113.1982935399353,
+        "loss": 43.400937177706055,
+        "source": "Quest: The Green Hills of Stranglethorn"
+      },
+      {
+        "item": "Hellion Boots",
+        "id": 6791,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1068.749405338066,
+        "ref": 1113.1982935399353,
+        "loss": 44.448888201869295,
+        "source": "Quest: The Karnitol Shipwreck"
+      },
+      {
+        "item": "Hazecover Boots",
+        "id": 12050,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1067.679355509982,
+        "ref": 1113.1982935399353,
+        "loss": 45.51893802995323,
+        "source": "Quest: A Little Slime Goes a Long Way"
+      },
+      {
+        "item": "Adventurer's Lost Boots",
+        "id": 260167,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1067.617279842968,
+        "ref": 1113.1982935399353,
+        "loss": 45.581013696967375,
+        "source": "Quest: Master Feardred"
+      },
+      {
+        "item": "Goblin Rocket Boots",
+        "id": 7189,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1066.1723033064745,
+        "ref": 1113.1982935399353,
+        "loss": 47.02599023346079,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Gnomish Rocket Boots",
+        "id": 10724,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1066.1723033064745,
+        "ref": 1113.1982935399353,
+        "loss": 47.02599023346079,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Deep-Sea Waders",
+        "id": 259890,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1066.1312928511218,
+        "ref": 1113.1982935399353,
+        "loss": 47.06700068881355,
+        "source": "World drop / no source data"
+      }
+    ],
+    "hands": [
+      {
+        "item": "Brazen Gauntlets",
+        "id": 12051,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1086.9171015207087,
+        "ref": 1113.1982935399353,
+        "loss": 26.281192019226637,
+        "source": "Quest: A Little Slime Goes a Long Way"
+      },
+      {
+        "item": "Maddening Gauntlets",
+        "id": 11867,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1085.2508617057724,
+        "ref": 1113.1982935399353,
+        "loss": 27.9474318341629,
+        "source": "Quest: Ogre Head On A Stick = Party"
+      },
+      {
+        "item": "Traveled Gloves",
+        "id": 277223,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1084.7121087404223,
+        "ref": 1113.1982935399353,
+        "loss": 28.486184799513012,
+        "source": "Quest: No Honor Among Thieves"
+      },
+      {
+        "item": "Pratt's Handcrafted Gloves",
+        "id": 9631,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1084.4246096244237,
+        "ref": 1113.1982935399353,
+        "loss": 28.773683915511583,
+        "source": "Quest: The Mark of Quality"
+      },
+      {
+        "item": "Ironforge Agent's Gloves",
+        "id": 270089,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1083.8517229526701,
+        "ref": 1113.1982935399353,
+        "loss": 29.346570587265205,
+        "source": "Quest: An Ambassador of Evil"
+      },
+      {
+        "item": "Granite Grips",
+        "id": 9656,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1083.3879868121846,
+        "ref": 1113.1982935399353,
+        "loss": 29.810306727750685,
+        "source": "Quest: Wandering Shay"
+      },
+      {
+        "item": "Seawolf Gloves",
+        "id": 4509,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1082.2595220629125,
+        "ref": 1113.1982935399353,
+        "loss": 30.938771477022783,
+        "source": "Quest: Drowned Sorrows"
+      },
+      {
+        "item": "Slagplate Gauntlets",
+        "id": 19126,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1082.0454274589515,
+        "ref": 1113.1982935399353,
+        "loss": 31.152866080983813,
+        "source": "Quest: Curse These Fat Fingers"
+      },
+      {
+        "item": "Fists of Impending Doom",
+        "id": 270075,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1081.875586425176,
+        "ref": 1113.1982935399353,
+        "loss": 31.322707114759396,
+        "source": "Quest: Solution to Doom"
+      },
+      {
+        "item": "Prisoner Handwraps",
+        "id": 275021,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1081.3110921441398,
+        "ref": 1113.1982935399353,
+        "loss": 31.8872013957955,
+        "source": "Quest: Dunston Checks Out"
+      },
+      {
+        "item": "Prospector Gloves",
+        "id": 4980,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1081.2184291726703,
+        "ref": 1113.1982935399353,
+        "loss": 31.97986436726501,
+        "source": "Quest: Agmond's Fate"
+      },
+      {
+        "item": "Stormfire Gauntlets",
+        "id": 6794,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1080.6789956058337,
+        "ref": 1113.1982935399353,
+        "loss": 32.51929793410159,
+        "source": "Quest: Reagents for Reclaimers Inc."
+      },
+      {
+        "item": "Alterac Assassin's Gloves",
+        "id": 270072,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1080.1673334545535,
+        "ref": 1113.1982935399353,
+        "loss": 33.03096008538182,
+        "source": "Quest: Crushridge Warmongers"
+      },
+      {
+        "item": "Branchclaw Gauntlets",
+        "id": 17770,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1080.0139498829744,
+        "ref": 1113.1982935399353,
+        "loss": 33.18434365696089,
+        "source": "Quest: Vyletongue Corruption"
+      },
+      {
+        "item": "Excavator Gauntlets",
+        "id": 270060,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1079.7815812015901,
+        "ref": 1113.1982935399353,
+        "loss": 33.41671233834518,
+        "source": "Quest: Agmond's Fate"
+      },
+      {
+        "item": "Razzeric's Racing Grips",
+        "id": 6727,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1078.6585527246382,
+        "ref": 1113.1982935399353,
+        "loss": 34.53974081529714,
+        "source": "Quest: Safety First"
+      },
+      {
+        "item": "Witherseed Gloves",
+        "id": 16738,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1078.4951497023067,
+        "ref": 1113.1982935399353,
+        "loss": 34.70314383762866,
+        "source": "Quest: The Dunemaul Compound"
+      },
+      {
+        "item": "Restorer's Fine Gloves",
+        "id": 270059,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1076.926950423796,
+        "ref": 1113.1982935399353,
+        "loss": 36.271343116139406,
+        "source": "Quest: Agmond's Fate"
+      }
+    ],
+    "head": [
+      {
+        "item": "Moonshadow Hood",
+        "id": 22273,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1084.077365593557,
+        "ref": 1113.1982935399353,
+        "loss": 29.120927946378288,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Shapeshifter's Helm",
+        "id": 270117,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1075.0882794762836,
+        "ref": 1113.1982935399353,
+        "loss": 38.11001406365176,
+        "source": "Quest: The God Hakkar"
+      },
+      {
+        "item": "Spellpower Goggles Xtreme Plus",
+        "id": 15999,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1074.6911623425146,
+        "ref": 1113.1982935399353,
+        "loss": 38.50713119742068,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Speedy Racer Goggles",
+        "id": 9653,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1073.7619880995826,
+        "ref": 1113.1982935399353,
+        "loss": 39.436305440352726,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Spellpower Goggles Xtreme",
+        "id": 10502,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1072.2499858725475,
+        "ref": 1113.1982935399353,
+        "loss": 40.94830766738778,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Blackwater Cap",
+        "id": 270093,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1071.6062217194067,
+        "ref": 1113.1982935399353,
+        "loss": 41.592071820528645,
+        "source": "Quest: The Bloodsail Buccaneers"
+      },
+      {
+        "item": "Magister Cowl",
+        "id": 270099,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1071.373268452411,
+        "ref": 1113.1982935399353,
+        "loss": 41.82502508752441,
+        "source": "Quest: Divino-matic Rod"
+      },
+      {
+        "item": "Soldier's Visor",
+        "id": 277235,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1071.0672922465997,
+        "ref": 1113.1982935399353,
+        "loss": 42.13100129333566,
+        "source": "Quest: No Honor Among Thieves"
+      },
+      {
+        "item": "Gemburst Circlet",
+        "id": 10751,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1070.8714106751604,
+        "ref": 1113.1982935399353,
+        "loss": 42.326882864774916,
+        "source": "Quest: The God Hakkar"
+      },
+      {
+        "item": "Hakkari Shroud",
+        "id": 10782,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1070.6225348925689,
+        "ref": 1113.1982935399353,
+        "loss": 42.575758647366456,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      },
+      {
+        "item": "Lordrec Helmet",
+        "id": 10741,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1070.466932001285,
+        "ref": 1113.1982935399353,
+        "loss": 42.73136153865039,
+        "source": "Quest: Rise, Obsidion!"
+      },
+      {
+        "item": "Drakefire Headguard",
+        "id": 10743,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1069.1940099508076,
+        "ref": 1113.1982935399353,
+        "loss": 44.00428358912768,
+        "source": "Quest: Set Them Ablaze!"
+      },
+      {
+        "item": "Twilight Mine Light",
+        "id": 275028,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1068.9950839125909,
+        "ref": 1113.1982935399353,
+        "loss": 44.20320962734445,
+        "source": "Quest: A Miner Problem"
+      },
+      {
+        "item": "Pirate's Eye Patch",
+        "id": 19986,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1068.5785997505352,
+        "ref": 1113.1982935399353,
+        "loss": 44.61969378940012,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Sprightring Helm",
+        "id": 17776,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1068.1896189606782,
+        "ref": 1113.1982935399353,
+        "loss": 45.008674579257104,
+        "source": "Quest: Twisted Evils"
+      },
+      {
+        "item": "Engineer's Guild Headpiece",
+        "id": 9534,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1067.9086729147014,
+        "ref": 1113.1982935399353,
+        "loss": 45.289620625233965,
+        "source": "Quest: Divino-matic Rod"
+      },
+      {
+        "item": "Sentinel's Guard",
+        "id": 9664,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1067.490516189589,
+        "ref": 1113.1982935399353,
+        "loss": 45.707777350346305,
+        "source": "Quest: Delivering the Relic"
+      },
+      {
+        "item": "Gnomish Goggles",
+        "id": 10545,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1067.4636691665467,
+        "ref": 1113.1982935399353,
+        "loss": 45.73462437338867,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Avenguard Helm",
+        "id": 10749,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1067.448185614788,
+        "ref": 1113.1982935399353,
+        "loss": 45.750107925147404,
+        "source": "Quest: The God Hakkar"
+      },
+      {
+        "item": "Southsea Head Bucket",
+        "id": 20640,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1066.7180738955872,
+        "ref": 1113.1982935399353,
+        "loss": 46.48021964434815,
+        "source": "Quest: Southsea Shakedown"
+      },
+      {
+        "item": "Gnomish Mind Control Cap",
+        "id": 10726,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7620793736842,
+        "ref": 1113.1982935399353,
+        "loss": 49.43621416625115,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Catseye Ultra Goggles",
+        "id": 10501,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7058682276622,
+        "ref": 1113.1982935399353,
+        "loss": 49.4924253122731,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Deepdive Helmet",
+        "id": 10506,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7058682276622,
+        "ref": 1113.1982935399353,
+        "loss": 49.4924253122731,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Goblin Construction Helmet",
+        "id": 10543,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7058682276622,
+        "ref": 1113.1982935399353,
+        "loss": 49.4924253122731,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Goblin Rocket Helmet",
+        "id": 10588,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7058682276622,
+        "ref": 1113.1982935399353,
+        "loss": 49.4924253122731,
+        "source": "Crafted: Engineering"
+      },
+      {
+        "item": "Wide-Brimmed Fishing Hat",
+        "id": 259846,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1063.7018196656438,
+        "ref": 1113.1982935399353,
+        "loss": 49.496473874291496,
+        "source": "World drop / no source data"
+      }
+    ],
+    "legs": [
+      {
+        "item": "Gryphon Rider's Leggings",
+        "id": 9652,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1076.4524212599285,
+        "ref": 1113.1982935399353,
+        "loss": 36.74587228000678,
+        "source": "Quest: Saving Sharpbeak"
+      },
+      {
+        "item": "Centurion Legplates",
+        "id": 10740,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1076.4524212599285,
+        "ref": 1113.1982935399353,
+        "loss": 36.74587228000678,
+        "source": "Quest: Rise, Obsidion!"
+      },
+      {
+        "item": "Dragonscale Pants",
+        "id": 270114,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1073.428404231535,
+        "ref": 1113.1982935399353,
+        "loss": 39.76988930840025,
+        "source": "Quest: Set Them Ablaze!"
+      },
+      {
+        "item": "Doomcaller's Pants",
+        "id": 270074,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1072.3354638567114,
+        "ref": 1113.1982935399353,
+        "loss": 40.862829683223936,
+        "source": "Quest: Solution to Doom"
+      },
+      {
+        "item": "Dragonflight Leggings",
+        "id": 10742,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1070.7646084510106,
+        "ref": 1113.1982935399353,
+        "loss": 42.433685088924676,
+        "source": "Quest: Set Them Ablaze!"
+      },
+      {
+        "item": "Windshear Leggings",
+        "id": 12041,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1070.2224175584838,
+        "ref": 1113.1982935399353,
+        "loss": 42.97587598145151,
+        "source": "Quest: Abandoned Hope"
+      },
+      {
+        "item": "Undertow Legguards",
+        "id": 270077,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1069.9357468751934,
+        "ref": 1113.1982935399353,
+        "loss": 43.262546664741876,
+        "source": "Quest: The Curse of the Tides"
+      },
+      {
+        "item": "Southern Watch Leggings",
+        "id": 274939,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1069.5161356481258,
+        "ref": 1113.1982935399353,
+        "loss": 43.68215789180954,
+        "source": "Quest: Snargl's Snout"
+      },
+      {
+        "item": "Archer's Leggings",
+        "id": 270097,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1069.4949820006386,
+        "ref": 1113.1982935399353,
+        "loss": 43.70331153929669,
+        "source": "Quest: Mai'Zoth"
+      },
+      {
+        "item": "Slagplate Leggings",
+        "id": 19124,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1068.6287565610291,
+        "ref": 1113.1982935399353,
+        "loss": 44.56953697890617,
+        "source": "Quest: STOLEN: Smithing Tuyere and Lookout's Spyglass"
+      },
+      {
+        "item": "Beggar's Leggings",
+        "id": 270090,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1067.9578209080776,
+        "ref": 1113.1982935399353,
+        "loss": 45.240472631857756,
+        "source": "Quest: Cracking Maury's Foot"
+      },
+      {
+        "item": "Crocskin Waders",
+        "id": 274962,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1066.8286650140697,
+        "ref": 1113.1982935399353,
+        "loss": 46.369628525865664,
+        "source": "Quest: WANTED: Ghostmaw"
+      },
+      {
+        "item": "Panther Hunter Leggings",
+        "id": 4108,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1066.5520762081867,
+        "ref": 1113.1982935399353,
+        "loss": 46.64621733174863,
+        "source": "Quest: Panther Mastery"
+      },
+      {
+        "item": "Bolder'ok Loincloth",
+        "id": 275023,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1065.9660716500712,
+        "ref": 1113.1982935399353,
+        "loss": 47.23222188986415,
+        "source": "Quest: Dunston Checks Out"
+      }
+    ],
+    "main_hand": [
+      {
+        "item": "Whisper",
+        "id": 221518,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 998.1750271003305,
+        "ref": 1113.1982935399353,
+        "loss": 115.02326643960487,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Rock Pulverizer",
+        "id": 4983,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 972.7985805870495,
+        "ref": 1113.1982935399353,
+        "loss": 140.3997129528858,
+        "source": "Quest: Murdaloc"
+      },
+      {
+        "item": "Dark Hearted Hammer",
+        "id": 270071,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 966.204895886793,
+        "ref": 1113.1982935399353,
+        "loss": 146.99339765314232,
+        "source": "Quest: Colonel Kurzen"
+      },
+      {
+        "item": "Bonebiter",
+        "id": 6830,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 965.9847781842918,
+        "ref": 1113.1982935399353,
+        "loss": 147.2135153556435,
+        "source": "Quest: In the Name of the Light"
+      },
+      {
+        "item": "Rageroar's Best Club",
+        "id": 260166,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 959.0862224792902,
+        "ref": 1113.1982935399353,
+        "loss": 154.11207106064512,
+        "source": "Quest: Master Feardred"
+      }
+    ],
+    "neck": [
+      {
+        "item": "Talvash's Enhancing Necklace",
+        "id": 7673,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1087.8331891292257,
+        "ref": 1113.1982935399353,
+        "loss": 25.36510441070959,
+        "source": "Quest: Restoring the Necklace"
+      },
+      {
+        "item": "Timbermaw Prayer Beads",
+        "id": 260171,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1086.7895805554426,
+        "ref": 1113.1982935399353,
+        "loss": 26.408712984492695,
+        "source": "Quest: Potential Panacea"
+      },
+      {
+        "item": "Whelpscale Necklace",
+        "id": 281302,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1086.5423635033296,
+        "ref": 1113.1982935399353,
+        "loss": 26.655930036605696,
+        "source": "Quest: Whelps are the Worst!"
+      },
+      {
+        "item": "Feardred's Cleansed Amulet",
+        "id": 259892,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1086.3691166677493,
+        "ref": 1113.1982935399353,
+        "loss": 26.829176872186054,
+        "source": "Quest: Master Feardred"
+      },
+      {
+        "item": "Prodigious Shadowshard Pendant",
+        "id": 17773,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1086.348492001536,
+        "ref": 1113.1982935399353,
+        "loss": 26.849801538399333,
+        "source": "Quest: Shadowshard Fragments"
+      },
+      {
+        "item": "Zealous Shadowshard Pendant",
+        "id": 17772,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1085.6438684759457,
+        "ref": 1113.1982935399353,
+        "loss": 27.554425063989584,
+        "source": "Quest: Shadowshard Fragments"
+      },
+      {
+        "item": "Medal of Valor",
+        "id": 270095,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1085.415482900848,
+        "ref": 1113.1982935399353,
+        "loss": 27.7828106390873,
+        "source": "Quest: The Lost Tablets of Will"
+      },
+      {
+        "item": "Amberglow Talisman",
+        "id": 10824,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1083.0469285386985,
+        "ref": 1113.1982935399353,
+        "loss": 30.151365001236854,
+        "source": "Quest: Bring the End; Quest: Bring the Light"
+      },
+      {
+        "item": "Medal of Courage",
+        "id": 6723,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1082.5853493750599,
+        "ref": 1113.1982935399353,
+        "loss": 30.612944164875444,
+        "source": "Quest: Saving Yenniku; Quest: The Lost Tablets of Will"
+      }
+    ],
+    "rings": [
+      {
+        "item": "Chivalrous Signet",
+        "id": 20505,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1107.3951380355581,
+        "ref": 1113.1982935399353,
+        "loss": 5.803155504377173,
+        "source": "Quest: Forging the Mightstone"
+      },
+      {
+        "item": "Purified Ring",
+        "id": 270081,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1104.899286557593,
+        "ref": 1113.1982935399353,
+        "loss": 8.299006982342235,
+        "source": "Quest: Bring the End; Quest: Bring the Light"
+      },
+      {
+        "item": "Masons Fraternity Ring",
+        "id": 9533,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1104.6860963313543,
+        "ref": 1113.1982935399353,
+        "loss": 8.512197208581028,
+        "source": "Quest: Divino-matic Rod"
+      },
+      {
+        "item": "Woodseed Hoop",
+        "id": 17768,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1104.5202162901649,
+        "ref": 1113.1982935399353,
+        "loss": 8.678077249770467,
+        "source": "Quest: Vyletongue Corruption"
+      },
+      {
+        "item": "Mark of Hakkar",
+        "id": 10780,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1102.072962460479,
+        "ref": 1113.1982935399353,
+        "loss": 11.125331079456373,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      },
+      {
+        "item": "Seedtime Hoop",
+        "id": 9655,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1101.1678046585275,
+        "ref": 1113.1982935399353,
+        "loss": 12.030488881407791,
+        "source": "Quest: The Morrow Stone"
+      },
+      {
+        "item": "Determined Band",
+        "id": 277208,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1100.95034461258,
+        "ref": 1113.1982935399353,
+        "loss": 12.24794892735531,
+        "source": "Quest: No Honor Among Thieves"
+      },
+      {
+        "item": "Seafire Band",
+        "id": 4549,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1100.600364286629,
+        "ref": 1113.1982935399353,
+        "loss": 12.597929253306347,
+        "source": "Quest: Death From Below"
+      },
+      {
+        "item": "Smotts' Pinky Ring",
+        "id": 270109,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1100.5920564478974,
+        "ref": 1113.1982935399353,
+        "loss": 12.606237092037873,
+        "source": "Quest: Facing Negolash"
+      }
+    ],
+    "shoulder": [
+      {
+        "item": "Pauldrons of Vindication",
+        "id": 277236,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1086.4887706273191,
+        "ref": 1113.1982935399353,
+        "loss": 26.709522912616194,
+        "source": "Quest: Aeonas the Vindicated"
+      },
+      {
+        "item": "Failed Flying Experiment",
+        "id": 9647,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1084.6967359540877,
+        "ref": 1113.1982935399353,
+        "loss": 28.50155758584765,
+        "source": "Quest: Rescue OOX-22/FE!"
+      },
+      {
+        "item": "Amice of Sorrow",
+        "id": 260169,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1082.9001872964834,
+        "ref": 1113.1982935399353,
+        "loss": 30.29810624345191,
+        "source": "Quest: Potential Panacea"
+      },
+      {
+        "item": "Bark Iron Pauldrons",
+        "id": 11889,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1082.8537489765865,
+        "ref": 1113.1982935399353,
+        "loss": 30.34454456334879,
+        "source": "Quest: The Mystery of Morrowgrain"
+      },
+      {
+        "item": "Snarkshaw Spaulders",
+        "id": 11871,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1081.4708284356104,
+        "ref": 1113.1982935399353,
+        "loss": 31.727465104324892,
+        "source": "Quest: Calm Before the Storm"
+      },
+      {
+        "item": "Rugwood Mantle",
+        "id": 16739,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1081.2967477976406,
+        "ref": 1113.1982935399353,
+        "loss": 31.90154574229473,
+        "source": "Quest: The Dunemaul Compound"
+      },
+      {
+        "item": "Kaylari Shoulders",
+        "id": 10745,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1081.0233086511985,
+        "ref": 1113.1982935399353,
+        "loss": 32.174984888736844,
+        "source": "Quest: Prayer to Elune"
+      },
+      {
+        "item": "Pauldron of Order",
+        "id": 275036,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1080.988491614804,
+        "ref": 1113.1982935399353,
+        "loss": 32.20980192513139,
+        "source": "Quest: Drop the Hammer"
+      },
+      {
+        "item": "Gemshale Pauldrons",
+        "id": 9531,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1080.2166060129207,
+        "ref": 1113.1982935399353,
+        "loss": 32.98168752701463,
+        "source": "Quest: Tiara of the Deep"
+      },
+      {
+        "item": "Sanguine Pauldrons",
+        "id": 6792,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1079.2069335790725,
+        "ref": 1113.1982935399353,
+        "loss": 33.99135996086284,
+        "source": "Quest: The Karnitol Shipwreck"
+      },
+      {
+        "item": "Penance Spaulders",
+        "id": 11963,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1078.4026883964073,
+        "ref": 1113.1982935399353,
+        "loss": 34.795605143528064,
+        "source": "Quest: Ribbly Screwspigot"
+      },
+      {
+        "item": "Dank Shoulderpads",
+        "id": 270098,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1076.680643884247,
+        "ref": 1113.1982935399353,
+        "loss": 36.517649655688274,
+        "source": "Quest: Tiara of the Deep"
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Cleansed Vilebranch Icon",
+        "id": 270276,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1106.2053725577196,
+        "ref": 1113.1982935399353,
+        "loss": 6.9929209822157645,
+        "source": "Quest: Saving Sharpbeak"
+      },
+      {
+        "item": "Sanctified Orb",
+        "id": 20512,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1105.125278434801,
+        "ref": 1113.1982935399353,
+        "loss": 8.073015105134346,
+        "source": "Quest: Forging the Mightstone"
+      },
+      {
+        "item": "Thunderbrew's Boot Flask",
+        "id": 744,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1103.1606770177862,
+        "ref": 1113.1982935399353,
+        "loss": 10.037616522149165,
+        "source": "Quest: Sweet Amber"
+      },
+      {
+        "item": "Cleansed Vilebranch Medallion",
+        "id": 270275,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 7,
+        "dps": 1101.850705431467,
+        "ref": 1113.1982935399353,
+        "loss": 11.347588108468244,
+        "full_loss": -0.7734870423339544,
+        "source": "Quest: Saving Sharpbeak"
+      },
+      {
+        "item": "Golden Banana",
+        "id": 270226,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1100.3860751942577,
+        "ref": 1113.1982935399353,
+        "loss": 12.812218345677593,
+        "source": "Quest: Message in a Bottle"
+      },
+      {
+        "item": "Earthen Sigil",
+        "id": 20525,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1099.6437973386512,
+        "ref": 1113.1982935399353,
+        "loss": 13.55449620128411,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Mark of the Chosen",
+        "id": 17774,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1099.4883231194617,
+        "ref": 1113.1982935399353,
+        "loss": 13.70997042047361,
+        "source": "Quest: The Pariah's Instructions"
+      }
+    ],
+    "waist": [
+      {
+        "item": "Vinehedge Cinch",
+        "id": 9657,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1093.898455014928,
+        "ref": 1113.1982935399353,
+        "loss": 19.299838525007317,
+        "source": "Quest: Wandering Shay"
+      },
+      {
+        "item": "Nightscale Girdle",
+        "id": 10706,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1093.898455014928,
+        "ref": 1113.1982935399353,
+        "loss": 19.299838525007317,
+        "source": "Quest: Doling Justice"
+      },
+      {
+        "item": "Sagebrush Girdle",
+        "id": 17778,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1093.5562572213921,
+        "ref": 1113.1982935399353,
+        "loss": 19.642036318543205,
+        "source": "Quest: Vyletongue Corruption"
+      },
+      {
+        "item": "Girdle of Reprisal",
+        "id": 11861,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1092.9985704612877,
+        "ref": 1113.1982935399353,
+        "loss": 20.199723078647594,
+        "source": "Quest: Ledger from Tanaris"
+      },
+      {
+        "item": "Swashbuckler Sash",
+        "id": 9636,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1092.0986859076481,
+        "ref": 1113.1982935399353,
+        "loss": 21.09960763228719,
+        "source": "Quest: Deliver to MacKinley"
+      },
+      {
+        "item": "Belt of the Den Watcher",
+        "id": 21312,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1091.6487436308282,
+        "ref": 1113.1982935399353,
+        "loss": 21.5495499091071,
+        "source": "Quest: Timbermaw Ally"
+      },
+      {
+        "item": "Elunar Belt",
+        "id": 260182,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1091.6409503028008,
+        "ref": 1113.1982935399353,
+        "loss": 21.557343237134546,
+        "source": "Quest: Murloc Thieves"
+      },
+      {
+        "item": "Seared Mail Girdle",
+        "id": 19125,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1091.294379502032,
+        "ref": 1113.1982935399353,
+        "loss": 21.903914037903405,
+        "source": "Quest: Fiery Menace!"
+      }
+    ],
+    "wrist": [
+      {
+        "item": "Projectile Redirectors",
+        "id": 270102,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1101.10078687665,
+        "ref": 1113.1982935399353,
+        "loss": 12.09750666328523,
+        "source": "Quest: Rescue OOX-17/TN!"
+      },
+      {
+        "item": "First Mate's Armguards",
+        "id": 270110,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1100.3300503902258,
+        "ref": 1113.1982935399353,
+        "loss": 12.868243149709542,
+        "source": "Quest: Facing Negolash"
+      },
+      {
+        "item": "Arathi Armbands",
+        "id": 270080,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1099.700782209872,
+        "ref": 1113.1982935399353,
+        "loss": 13.49751133006339,
+        "source": "Quest: WANTED: Otto and Falconcrest"
+      },
+      {
+        "item": "Bloodband Bracers",
+        "id": 11469,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1099.3458155042074,
+        "ref": 1113.1982935399353,
+        "loss": 13.852478035727927,
+        "source": "Quest: The Captain's Chest"
+      },
+      {
+        "item": "Tidal Bracers",
+        "id": 270076,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1098.8100812965363,
+        "ref": 1113.1982935399353,
+        "loss": 14.388212243399039,
+        "source": "Quest: The Curse of the Tides"
+      },
+      {
+        "item": "Reloading Assist Armbands",
+        "id": 270103,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1098.5059060865083,
+        "ref": 1113.1982935399353,
+        "loss": 14.692387453427045,
+        "source": "Quest: Rescue OOX-17/TN!"
+      },
+      {
+        "item": "Firwillow Wristbands",
+        "id": 10705,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1098.1712283092525,
+        "ref": 1113.1982935399353,
+        "loss": 15.027065230682865,
+        "source": "Quest: Doling Justice"
+      },
+      {
+        "item": "Seadog's Battered Cuffs",
+        "id": 270091,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1097.6833041334137,
+        "ref": 1113.1982935399353,
+        "loss": 15.514989406521636,
+        "source": "Quest: Cracking Maury's Foot"
+      },
+      {
+        "item": "Freebooter's Armband",
+        "id": 270100,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1095.577852677629,
+        "ref": 1113.1982935399353,
+        "loss": 17.620440862306396,
+        "source": "Quest: The Captain's Chest"
+      },
+      {
+        "item": "War Rider Bracers",
+        "id": 4745,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1095.3703096830814,
+        "ref": 1113.1982935399353,
+        "loss": 17.82798385685396,
+        "source": "Quest: WANTED: Otto and Falconcrest"
+      },
+      {
+        "item": "Runesteel Vambraces",
+        "id": 10746,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1095.1334546114485,
+        "ref": 1113.1982935399353,
+        "loss": 18.06483892848678,
+        "source": "Quest: Prayer to Elune"
+      }
+    ]
+  },
+  "empty": {
+    "back": 1084.108912028175,
+    "chest": 1048.1884739477546,
+    "feet": 1063.2595033503708,
+    "hands": 1068.6903285569697,
+    "head": 1056.3994798647432,
+    "legs": 1057.1375963501298,
+    "main_hand": 575.8348320395335,
+    "neck": 1080.1365299983017,
+    "ranged": 1102.7426354265017,
+    "rings": 1098.9296324863626,
+    "shoulder": 1075.2055514538538,
+    "trinkets": 1098.692669418712,
+    "waist": 1086.3294296010242,
+    "wrist": 1087.6162197499386
+  },
+  "notes": {
+    "ranged": "No libram does better than leaving the slot empty (1102.7 DPS)."
+  },
+  "hit_items": [
+    {
+      "item": "Cleansed Vilebranch Medallion",
+      "id": 270275,
+      "slot": "trinkets",
+      "replaces": "Highborne Research Tablet",
+      "hit": 7,
+      "dps": 1101.850705431467,
+      "ref": 1113.1982935399353,
+      "loss": 11.347588108468244,
+      "full_loss": -0.7734870423339544,
+      "source": "Quest: Saving Sharpbeak"
+    }
+  ],
+  "set_bonuses": [
+    {
+      "set": "Beaststalker Armor",
+      "id": 186,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1119.9765512624633,
+          "worth": 6.7782577225279965,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1118.4997277454495,
+          "worth": -1.4768235170138269,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1118.2322204935806,
+          "worth": -0.2675072518688921,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Bloodmail Regalia",
+      "id": 123,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1115.4577127807775,
+          "worth": 2.259419240842135,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1119.2007249681265,
+          "worth": 3.743012187348995,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1119.2007249681265,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1132.0935467211898,
+          "worth": 12.892821753063345,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Dal'Rend's Arms",
+      "id": 41,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1124.4953897441485,
+          "worth": 11.297096204213176,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Defias Enforcer's Garb",
+      "id": 2136,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1121.8652976752187,
+          "worth": 8.667004135283378,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Dreadmist Raiment",
+      "id": 183,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.7855527069244,
+          "worth": 7.587259166989043,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1120.3191696480396,
+          "worth": -0.4663830588847304,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1120.319229774655,
+          "worth": 0.000060126615380795556,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Armor",
+      "id": 2107,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.2510983103982,
+          "worth": 0.05280477046289889,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1113.2510983103982,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1117.0075345466857,
+          "worth": 3.756436236287527,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1117.0075345466857,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Battlegear",
+      "id": 2106,
+      "worn": 5,
+      "no_bonus": 1082.039273086984,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1087.4374737666144,
+          "worth": 5.398200679630463,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1087.4374737666144,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1092.8954764132818,
+          "worth": 5.45800264666741,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1113.1982935399353,
+          "worth": 20.30281712665351,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Battleplate",
+      "id": 2108,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1117.1414494953676,
+          "worth": 3.943155955432303,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1117.1414494953676,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Lightforge Armor",
+      "id": 188,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.7855527069244,
+          "worth": 7.587259166989043,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1126.4575564802608,
+          "worth": 5.672003773336428,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1127.0293204888903,
+          "worth": 0.5717640086295432,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Magister's Regalia",
+      "id": 181,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1120.7855527069244,
+          "worth": 7.587259166989043,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1120.2317946726419,
+          "worth": -0.5537580342825095,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1119.9796499842093,
+          "worth": -0.2521446884325087,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Rider of the Plaguelands",
+      "id": 2130,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1116.0203396893735,
+          "worth": 2.8220461494381652,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Scale of the Gods",
+      "id": 241,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Shadowcraft Armor",
+      "id": 184,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1119.9765512624633,
+          "worth": 6.7782577225279965,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1119.9765512624633,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Soulforge Armor",
+      "id": 1673,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1113.1654118640356,
+          "worth": -0.032881675899716356,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1119.510391503133,
+          "worth": 6.344979639097346,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1129.117911873823,
+          "worth": 9.607520370690054,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Spider's Kiss",
+      "id": 65,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1114.9972792254625,
+          "worth": 1.7989856855272137,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Spirit of Eskhandar",
+      "id": 261,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1121.7579467655055,
+          "worth": 8.559653225570173,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Stormshroud Armor",
+      "id": 142,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1115.2575742333916,
+          "worth": 2.0592806934562304,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1115.2575742333916,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1118.4208986473914,
+          "worth": 3.163324413999817,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Teachings of the Furbolgs",
+      "id": 2071,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1119.1779851193628,
+          "worth": 5.979691579427481,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Elements",
+      "id": 187,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.7855527069244,
+          "worth": 7.587259166989043,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1126.4575564802608,
+          "worth": 5.672003773336428,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1127.0293204888903,
+          "worth": 0.5717640086295432,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Gladiator",
+      "id": 1,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1117.71713202162,
+          "worth": 4.518838481684725,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1127.213119695845,
+          "worth": 9.495987674225034,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1135.8784749696626,
+          "worth": 8.665355273817568,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Fortitude",
+      "id": 470,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1114.1884478525103,
+          "worth": 0.9901543125749868,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Intent",
+      "id": 473,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1114.1884478525103,
+          "worth": 0.9901543125749868,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Purpose",
+      "id": 471,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.8458616393873,
+          "worth": 7.6475680994519735,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Resolution",
+      "id": 467,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.8458616393873,
+          "worth": 7.6475680994519735,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Resolve",
+      "id": 468,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1120.8458616393873,
+          "worth": 7.6475680994519735,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Will",
+      "id": 472,
+      "worn": 0,
+      "no_bonus": 1113.1982935399353,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1113.1982935399353,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1114.1884478525103,
+          "worth": 0.9901543125749868,
+          "room": true
+        }
+      ]
+    }
+  ]
+}

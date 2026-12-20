@@ -24,7 +24,13 @@
 <main>
   <div class="view" data-view="gear/t1-bis" data-title="T1 BiS" hidden>
     <header class="page titlebar">
-      <h1>T1 BiS</h1>
+      <div class="titlehead">
+        <h1>T1 BiS</h1>
+        <div class="seg" role="group" aria-label="Slot lists show" id="mode">
+          <button type="button" data-mode="tier" aria-pressed="true">Tier</button>
+          <button type="button" data-mode="dps" aria-pressed="false">DPS</button>
+        </div>
+      </div>
       <div class="seg" role="group" aria-label="Gear set" id="seg">
         <button type="button" data-set="bis" aria-pressed="true">Tier 1</button>
         <button type="button" data-set="noT1" aria-pressed="false">Alternative</button>
@@ -206,14 +212,15 @@ const num = (v, title, extra = "") => `<span class="schg num${extra}${v < -EB ? 
 // An effect the sim lacks makes an item's number low.
 const tagsOf = r => [r.nm ? '<span class="stag">bonus not in sim</span>' : ""].filter(Boolean);
 // One two-line row of a window: the icon, the name and a number on the right, then small text with a second number.
-function listRow(r, { top, below = "", meta = [], tip = "", src = true }) {
+// side sits at the row's right edge, past both lines: the Tier view's box.
+function listRow(r, { top = "", below = "", side = "", meta = [], tip = "", src = true }) {
   const icon = ICONS[ICON_OF[r.id]];
   const href = `https://www.wowhead.com/forever/item=${r.id}`;
   const small = [...meta, src ? srcCat(r) : ""].filter(Boolean).join(" · ");
   return `<li class="srow ${rowCls(r)}"${tip ? ` title="${esc(tip)}"` : ""}>` +
     `<a class="gicon q${r.q}" href="${href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${icon ? `<img src="${icon}" alt="" width="30" height="30" loading="lazy">` : ""}</a>` +
     `<div class="sbody"><div class="sline1"><a class="sname q${r.q}" href="${href}" target="_blank" rel="noopener">${esc(r.n)}</a>${top}</div>` +
-    `<div class="sline2"><span class="smeta">${small}</span>${below}</div></div></li>`;
+    `<div class="sline2"><span class="smeta">${small}</span>${below}</div></div>${side}</li>`;
 }
 // A window: a header and a list of rows, a fixed number of rows tall and scrolled for the rest.
 const win = (id, title, rows, cls = "", head = "") =>
@@ -231,12 +238,51 @@ function changeNums(r) {
 }
 const itemTip = r => [r.t ? plain(setShort(r.t)) : "", r.st != null ? plain(setWorth(r.st)) : "", r.os ? `Without its ${r.os}-piece bonus` : "", r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
 
-// One slot as a window: each item with its DPS change, its hit rating, short tags and source.
+// Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit].
+// The comment is the box's hover text; a hit item's box has a white ring around it.
+const TIERS = (/*TIERS*/null)["t1-bis"] || {};
+// A tier is any text. Its first letter sets its colour, an item quality's (S legendary, A epic, B rare, C uncommon,
+// D common, any other letter poor), and its place: S, then A to Z, then a tier starting with no letter. Each + moves
+// it up within its letter and each - down, so "C-" follows "C".
+const TIER_QUALITY = { S: 5, A: 4, B: 3, C: 2, D: 1 };
+const tierLetter = t => t[0].toUpperCase();
+const tierRank = t => {
+  const l = tierLetter(t);
+  const base = l === "S" ? 0 : /[A-Z]/.test(l) ? l.charCodeAt(0) - 64 : 99;
+  return base - ((t.match(/\+/g) || []).length - (t.match(/[-−]/g) || []).length) / 10;
+};
+const tierOf = r => TIERS[r.id] ? tierRank(TIERS[r.id][0]) : Infinity;
+const tierBox = r => {
+  const [t, c, hit] = TIERS[r.id];
+  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}"${c ? ` title="${esc(c)}"` : ""}>${esc(t)}</span>`;
+};
+// In the Tier view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
+const tierNums = r => TIERS[r.id] ? { side: tierBox(r) } : { top: r.w ? changeNums(r).top : "" };
+// What the slot lists show: "tier" or "dps". The page always opens on the Tier view.
+let MODE = "tier";
+
+// One slot as a window: each item with its DPS change, short tags and source. The Tier view shows each item's tier
+// instead and lists the best tier first, untiered items last, each tier in DPS order.
 function renderSlot(k) {
-  const rows = D.slots[k] || [];
+  let rows = D.slots[k] || [];
   if (!rows.length) return "";
-  return win(k, SLOT_LABEL[k], rows.map(r => listRow(r, { ...changeNums(r), meta: tagsOf(r), tip: itemTip(r) })).join(""), "", SLOT_HEAD);
+  const tier = MODE === "tier";
+  if (tier) rows = [...rows].sort((a, b) => tierOf(a) - tierOf(b));
+  const head = tier ? `<span class="shead">Tier</span>` : SLOT_HEAD;
+  return win(k, SLOT_LABEL[k], rows.map(r => listRow(r, { ...(tier ? tierNums(r) : changeNums(r)), meta: tagsOf(r), tip: itemTip(r) })).join(""), "", head);
 }
+function renderSlots() {
+  const grid = document.getElementById("slotgrid");
+  grid.innerHTML = ORDER.map(renderSlot).join("");
+  for (const b of document.querySelectorAll("#mode button")) b.setAttribute("aria-pressed", String(b.dataset.mode === MODE));
+  window.WH?.Tooltips?.attachTouchTooltips?.(grid);
+}
+document.getElementById("mode").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b || b.dataset.mode === MODE) return;
+  MODE = b.dataset.mode;
+  renderSlots();
+});
 // A three-column window: item, a middle column, DPS. The item cell is the icon, the name and a small line under it.
 const ITEM_COL = "Item";
 function itemCell(r, small) {
@@ -315,8 +361,9 @@ function mobSection() {
   return `<section class="swin big mobs" id="mob"><div class="swin-head"><h3>Mob types and families</h3></div><div class="mobgrid">${wins}</div></section>`;
 }
 
-document.getElementById("slots").innerHTML = `<div class="slotswrap"><div class="slotgrid">${ORDER.map(renderSlot).join("")}</div></div>` +
+document.getElementById("slots").innerHTML = `<div class="slotswrap"><div class="slotgrid" id="slotgrid"></div></div>` +
   `<div class="slotswrap"><div class="slotgrid two">${hitSection()}${setSection()}${zoneSection()}${mobSection()}</div></div>`;
+renderSlots();
 
 // Hover texts: each title shows in Wowhead's tooltip frame (its table of corner cells) instead of the browser's own,
 // up and to the right of the pointer as Wowhead places its tooltips. The title moves to data-tip on first hover so

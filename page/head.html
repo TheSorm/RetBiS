@@ -112,6 +112,17 @@ td .pill:first-of-type { margin-left: 8px; }
 
 /* Gear set: a two-way toggle, then the slots as in the character window, sized to fit one screen */
 header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.titlehead { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+/* A tier box in the game's item quality colours by the tier's first letter: S legendary, A epic, B rare, C uncommon,
+   D common, any other poor; each 15% darker than the game's (#ff8000, #a335ee, #0070dd, #1eff00, #ffffff, #9d9d9d),
+   and the uncommon green darker and duller still, since the game's glares. White letters. A square as far from the
+   row's top, right and bottom edges as the row's side padding: (49px row - 29px) / 2 = 10px. A longer tier widens it.
+   A hit item's box (tiers.json "hit") has a white ring drawn outside it, so every box keeps the same size. */
+.tier { flex: none; min-width: 29px; height: 29px; padding: 0 4px; display: grid; place-items: center; border-radius: 4px; font: 700 13px/1 var(--body); color: #fff; }
+.tier[title], .tier[data-tip] { cursor: help; }
+.tier.tq5 { background: #d96d00; } .tier.tq4 { background: #8b2dca; } .tier.tq3 { background: #005fbc; }
+.tier.tq2 { background: #33a02c; } .tier.tq1 { background: #d9d9d9; } .tier.tq0 { background: #868686; }
+.tier.thit { box-shadow: 0 0 0 2px #fff; }
 .seg { display: inline-flex; gap: 2px; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 9px; }
 .seg button { border: 0; background: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; color: var(--muted); }
 .seg button:hover { color: var(--fg); }
@@ -241,8 +252,10 @@ header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; jus
 .sfull:not(.gain) { color: var(--fg); }
 .ssep { margin: 0 6px; color: var(--muted); }
 .stag { color: var(--unc); }
-/* Source categories: gray, with no underline even when linked. */
+/* Source categories: gray, with no underline even when linked. A linked one takes the link cursor; one with nothing to
+   link (a world drop, rank 14) the help cursor, for its hover text. */
 .scat { font-weight: 600; letter-spacing: .02em; color: var(--muted); cursor: help; text-decoration: none; }
+a.scat { cursor: pointer; }
 
 /* Slot lists */
 .slothead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
