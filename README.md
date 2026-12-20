@@ -1,4 +1,16 @@
 # RetBIS
 
-Best-in-slot gear lists for Retribution Paladin in WoW Forever, built from [WoWSims](https://github.com/wowsims)
-simulations.
+Best-in-slot gear for Retribution Paladin in WoW Forever, found by simulation with
+[WoWSims Forever](https://github.com/wowsims/forever). The results are published from `docs/`.
+
+## Running
+
+Needs Go, Node, and `FOREVER` set to a WoWSims Forever checkout.
+
+```bash
+export FOREVER=/path/to/forever
+scripts/run_t1.sh          # every step (hours)
+scripts/run_t1.sh page     # rebuild docs/ from runs/
+```
+
+`tools/prebis/README.md` describes the method.

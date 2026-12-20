@@ -1,0 +1,186 @@
+{
+  "pool": "raid",
+  "best_dps": 1171.2691486854249,
+  "ref_at_cap": 1170.0229354642545,
+  "target_error_pct": 0.1,
+  "gear_hit": 53,
+  "cap": 50,
+  "cutoff": 117.00229354642545,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, The Wild King (by name; no source recorded)",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Gorget of Remorse",
+      "id": 278475,
+      "hit": 5,
+      "source": "Raid: Hyjal Summit, Nythus the Dreambound",
+      "enchant": "8218"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Vambraces of Echoing Stone",
+      "id": 279494,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "7646"
+    },
+    {
+      "slot": "waist",
+      "item": "Moonsplitter Cord",
+      "id": 278308,
+      "hit": 10,
+      "source": "Raid: Hyjal Summit, Anara Chillwind"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, likely The Wild King (no source recorded)"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World drop / no source data"
+    }
+  ],
+  "slots": {
+    "trinkets": [
+      {
+        "item": "Highborne Research Tablet",
+        "id": 260205,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1182.8878992987404,
+        "ref": 1170.0229354642545,
+        "loss": -12.864963834485934,
+        "source": "Quest: Your Final Reward"
+      }
+    ]
+  },
+  "empty": {
+    "back": 1143.1529274869956,
+    "chest": 1108.3972335552091,
+    "feet": 1123.7702473637507,
+    "hands": 1128.7648076254752,
+    "head": 1114.2026765068654,
+    "legs": 1116.7957431131333,
+    "main_hand": 630.7598400487982,
+    "neck": 1145.131427734217,
+    "ranged": 1158.6671831336134,
+    "rings": 1155.9622550579115,
+    "shoulder": 1135.685233623358,
+    "trinkets": 1155.118976904829,
+    "waist": 1146.8745753153257,
+    "wrist": 1141.2774814448965
+  },
+  "notes": {
+    "back": "No back item does better than leaving the slot empty (1143.2 DPS).",
+    "chest": "No chest item does better than leaving the slot empty (1108.4 DPS).",
+    "feet": "No feet item does better than leaving the slot empty (1123.8 DPS).",
+    "hands": "No hands item does better than leaving the slot empty (1128.8 DPS).",
+    "head": "No head item does better than leaving the slot empty (1114.2 DPS).",
+    "legs": "No legs item does better than leaving the slot empty (1116.8 DPS).",
+    "main_hand": "No main_hand item does better than leaving the slot empty (630.8 DPS).",
+    "neck": "No neck item does better than leaving the slot empty (1145.1 DPS).",
+    "ranged": "No libram does better than leaving the slot empty (1158.7 DPS).",
+    "rings": "No ring does better than leaving the slot empty (1156.0 DPS).",
+    "shoulder": "No shoulder item does better than leaving the slot empty (1135.7 DPS).",
+    "waist": "No waist item does better than leaving the slot empty (1146.9 DPS).",
+    "wrist": "No wrist item does better than leaving the slot empty (1141.3 DPS)."
+  },
+  "hit_items": null
+}

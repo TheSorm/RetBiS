@@ -1,0 +1,67 @@
+18:04:46 zone: none
+18:04:46 [raid] 279 raid items in the pool; 74 items ranked as source unconfirmed
+18:06:37 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.49 DPS per rating below it
+18:06:39 [raid] start 968.4 DPS: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Pristine Scorpid Leggings, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Channeler's Ring, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Destiny, ranged=Libram of Fervor
+18:07:00 [raid] pass 1 head: Lionheart Helm -> Thaloruun, Crown of the Wild King (968.4 -> 985.6)
+18:07:20 [raid] pass 1 neck: Mark of Fordring -> Gorget of Remorse (985.6 -> 992.8)
+18:07:51 [raid] pass 1 back: Arcanoweave Cloak -> Cloak of the Verdant Conclave (992.8 -> 1008.7)
+18:08:34 [raid] pass 1 hands: Soulforge Gauntlets -> Huntmaster's Gauntlets (1008.7 -> 1009.9)
+18:08:47 [raid] pass 1 waist: Soulforge Belt -> Waistguard of Hidden Splendor (1009.9 -> 1021.1)
+18:08:58 [raid] pass 1 legs: Pristine Scorpid Leggings -> Undertow Legplates (1021.1 -> 1027.2)
+18:09:09 [raid] pass 1 feet: Soulforge Warboots -> Justice Greaves (1027.2 -> 1031.6)
+18:09:20 [raid] pass 1 finger1: Don Julio's Band -> Loop of Lingering Echoes (1031.6 -> 1039.7)
+18:09:31 [raid] pass 1 finger2: Channeler's Ring -> Ring of Violet Diamonds (1039.7 -> 1048.6)
+18:10:03 [raid] pass 1 trinket2: Adaptive Combat Assistant -> Darkmoon Card: Maelstrom (1048.6 -> 1061.7)
+18:10:57 [raid] pass 1 main_hand: Destiny -> Wyr'raendor, the Rotcleaver (1061.7 -> 1088.4)
+18:11:32 [raid] pass 2 neck: Gorget of Remorse -> Seed of Unreason (1088.4 -> 1089.5)
+18:11:42 [raid] pass 2 shoulder: Soulforge Spaulders -> Pauldrons of Zin-Azshari (1089.5 -> 1099.3)
+18:12:04 [raid] pass 2 chest: Soulforge Breastplate -> Justice Breastplate (1099.3 -> 1108.2)
+18:12:16 [raid] pass 2 wrist: Soulforge Bracers -> Vambraces of Echoing Stone (1108.2 -> 1116.9)
+18:12:29 [raid] pass 2 hands: Huntmaster's Gauntlets -> Grips of Fading Life (1116.9 -> 1119.4)
+18:41:59 [raid] round 1: 217 proposals, best 1095.6 DPS at 48 hit: head=Thaloruun, Crown of the Wild King, neck=Seed of Unreason, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Moonsplitter Cord, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Hand of Justice, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+18:41:59 [raid]   set Spirit of Eskhandar x2: 1079.5 DPS
+18:41:59 [raid]   set The Highlander's Resolve x2: 1070.6 DPS
+18:41:59 [raid]   set The Highlander's Resolve x3: 1059.6 DPS
+18:41:59 [raid]   set Bloodmail Regalia x2: 1069.7 DPS
+18:41:59 [raid]   set Justice Battlegear x4: 1087.2 DPS
+18:41:59 [raid]   set Justice Battlegear x5: 1095.6 DPS
+18:41:59 [raid]   set Justice Battlegear x6: 1073.4 DPS
+18:41:59 [raid]   set Soulforge Armor x2: 1074.8 DPS
+18:41:59 [raid]   set Soulforge Armor x3: 1064.7 DPS
+18:41:59 [raid]   set Soulforge Armor x4: 1054.4 DPS
+18:41:59 [raid]   set Soulforge Armor x5: 1034.4 DPS
+19:05:39 [raid] round 2: 214 proposals, best 1096.3 DPS at 53 hit: head=Thaloruun, Crown of the Wild King, neck=Gorget of Remorse, shoulder=Justice Spaulders, back=Eskhandar's Pelt, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Winterhide Cinch, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+19:05:39 [raid]   set Spirit of Eskhandar x2: 1085.3 DPS
+19:05:39 [raid]   set The Highlander's Resolve x2: 1062.7 DPS
+19:05:39 [raid]   set Soulforge Armor x2: 1049.8 DPS
+19:05:39 [raid]   set Soulforge Armor x3: 1045.0 DPS
+19:05:39 [raid]   set Soulforge Armor x4: 1047.7 DPS
+19:05:39 [raid]   set Soulforge Armor x5: 1031.5 DPS
+19:05:39 [raid]   set Soulforge Armor x6: 1040.5 DPS
+19:28:01 [raid] round 3: 211 proposals, best 1099.0 DPS at 53 hit: head=Thaloruun, Crown of the Wild King, neck=Gorget of Remorse, shoulder=Justice Spaulders, back=Eskhandar's Pelt, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Winterhide Cinch, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+19:28:01 [raid]   set Soulforge Armor x2: 1065.6 DPS
+19:28:01 [raid]   set Soulforge Armor x3: 1047.1 DPS
+19:28:01 [raid]   set Soulforge Armor x4: 1036.0 DPS
+19:28:01 [raid]   set Soulforge Armor x5: 1025.0 DPS
+19:28:01 [raid]   set Spirit of Eskhandar x2: 1085.7 DPS
+19:28:01 [raid]   set The Highlander's Resolve x2: 1063.7 DPS
+19:28:01 [raid]   set The Highlander's Resolve x3: 1054.2 DPS
+19:54:54 [raid] round 4: 204 proposals, best 1105.1 DPS at 53 hit: head=Thaloruun, Crown of the Wild King, neck=Gorget of Remorse, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Moonsplitter Cord, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+19:54:54 [raid]   set Spirit of Eskhandar x2: 1085.7 DPS
+19:54:54 [raid]   set The Highlander's Resolve x2: 1063.7 DPS
+19:54:54 [raid]   set Soulforge Armor x2: 1066.8 DPS
+19:54:54 [raid]   set Soulforge Armor x3: 1057.3 DPS
+19:54:54 [raid]   set Soulforge Armor x4: 1044.8 DPS
+19:54:54 [raid]   set Soulforge Armor x5: 1034.0 DPS
+20:16:13 [raid] round 5: 203 proposals, best 1105.1 DPS at 53 hit: head=Thaloruun, Crown of the Wild King, neck=Gorget of Remorse, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Moonsplitter Cord, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+20:16:13 [raid]   set Spirit of Eskhandar x2: 1079.9 DPS
+20:16:13 [raid]   set The Highlander's Resolve x2: 1064.2 DPS
+20:16:13 [raid]   set Soulforge Armor x2: 1070.3 DPS
+20:16:13 [raid]   set Soulforge Armor x3: 1050.5 DPS
+20:16:13 [raid]   set Soulforge Armor x4: 1040.0 DPS
+20:16:13 [raid]   set Soulforge Armor x5: 1029.4 DPS
+20:16:13 [raid] best 1105.1 DPS (hit 53, cap 50) after 2h11m27s: head=Thaloruun, Crown of the Wild King, neck=Gorget of Remorse, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Vambraces of Echoing Stone, hands=Justice Gauntlets, waist=Moonsplitter Cord, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+20:18:09 [raid] swap ranking, hit ignored: 892 sims
+20:53:30 [raid] swap ranking, full impact: 174 sims
+21:02:13 [raid] wrote the swap ranking
+21:02:13 wrote runs/bis_search

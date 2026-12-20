@@ -1,0 +1,399 @@
+{
+  "pool": "raid",
+  "best_dps": 1171.2691486854249,
+  "ref_at_cap": 1170.0229354642545,
+  "target_error_pct": 0.1,
+  "gear_hit": 53,
+  "cap": 50,
+  "cutoff": 117.00229354642545,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, The Wild King (by name; no source recorded)",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Gorget of Remorse",
+      "id": 278475,
+      "hit": 5,
+      "source": "Raid: Hyjal Summit, Nythus the Dreambound",
+      "enchant": "8218"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Vambraces of Echoing Stone",
+      "id": 279494,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "7646"
+    },
+    {
+      "slot": "waist",
+      "item": "Moonsplitter Cord",
+      "id": 278308,
+      "hit": 10,
+      "source": "Raid: Hyjal Summit, Anara Chillwind"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, likely The Wild King (no source recorded)"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World drop / no source data"
+    }
+  ],
+  "slots": {
+    "chest": [
+      {
+        "item": "Darlissa's Embrace",
+        "id": 278964,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1141.7084176558528,
+        "ref": 1170.0229354642545,
+        "loss": 28.31451780840166,
+        "source": "Raid: The Barrow Deeps, Darlissa",
+        "raid": true
+      }
+    ],
+    "feet": [
+      {
+        "item": "Legionstriders",
+        "id": 278266,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1149.6284126830342,
+        "ref": 1170.0229354642545,
+        "loss": 20.394522781220303,
+        "source": "Raid: Hyjal Summit, Vaelorian",
+        "raid": true
+      }
+    ],
+    "hands": [
+      {
+        "item": "Vaelorian's Clutches",
+        "id": 278264,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1155.9491565963453,
+        "ref": 1170.0229354642545,
+        "loss": 14.073778867909141,
+        "source": "Raid: Hyjal Summit, Vaelorian",
+        "raid": true
+      }
+    ],
+    "head": [
+      {
+        "item": "Moon Guard Warhelm",
+        "id": 278524,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1153.114181668863,
+        "ref": 1170.0229354642545,
+        "loss": 16.908753795391476,
+        "source": "Raid: Hyjal Summit, Anara Chillwind",
+        "raid": true
+      }
+    ],
+    "legs": [
+      {
+        "item": "Kaldorei Resistance Leggings",
+        "id": 278511,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1154.4718824955391,
+        "ref": 1170.0229354642545,
+        "loss": 15.55105296871534,
+        "source": "Raid: Hyjal Summit, Ancient of Decay",
+        "raid": true
+      }
+    ],
+    "main_hand": [
+      {
+        "item": "Abysswalker Greathammer",
+        "id": 280206,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1203.3732531484668,
+        "ref": 1170.0229354642545,
+        "loss": -33.350317684212314,
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+        "raid": true
+      },
+      {
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "slot": "main_hand",
+        "hit": 16,
+        "dps": 1176.0608281381853,
+        "ref": 1170.0229354642545,
+        "loss": -6.037892673930855,
+        "full_loss": -34.72319043339394,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      },
+      {
+        "item": "Demonslayer",
+        "id": 13044,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1041.7189320319103,
+        "ref": 1170.0229354642545,
+        "loss": 128.3040034323442,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Quel'Shalla, the Perfect Darkness",
+        "id": 276786,
+        "with": "Hand of Edward the Odd",
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 982.037499425574,
+        "ref": 1170.0229354642545,
+        "loss": 187.98543603868052,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      },
+      {
+        "item": "Enchanted Azsharite Felbane Sword",
+        "id": 10696,
+        "with": "Hand of Edward the Odd",
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 923.2372917033086,
+        "ref": 1170.0229354642545,
+        "loss": 246.78564376094585,
+        "source": "Quest: Enchanted Azsharite Fel Weaponry"
+      }
+    ],
+    "neck": [
+      {
+        "item": "Demon Worshipper's Necklace",
+        "id": 287035,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1161.7214780501379,
+        "ref": 1170.0229354642545,
+        "loss": 8.301457414116612,
+        "source": "World Drop"
+      },
+      {
+        "item": "Demonstrike Emblem",
+        "id": 284708,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1154.8696265377075,
+        "ref": 1170.0229354642545,
+        "loss": 15.15330892654697,
+        "source": "Drop: Desolace"
+      }
+    ],
+    "rings": [
+      {
+        "item": "Band of the Bound Wyrm",
+        "id": 278395,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 13,
+        "dps": 1174.599917833554,
+        "ref": 1170.0229354642545,
+        "loss": -4.576982369299458,
+        "full_loss": 0.9696525877739077,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      }
+    ],
+    "shoulder": [
+      {
+        "item": "Skullforged Pauldrons",
+        "id": 278925,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1158.9438336332341,
+        "ref": 1170.0229354642545,
+        "loss": 11.079101831020353,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Shard of the Splithooves",
+        "id": 10659,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1161.1888101287193,
+        "ref": 1170.0229354642545,
+        "loss": 8.834125335535191,
+        "source": "Quest: Heroes of Old"
+      },
+      {
+        "item": "Right Tusk of Umbrinoth",
+        "id": 280573,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1157.9768507071913,
+        "ref": 1170.0229354642545,
+        "loss": 12.046084757063227,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      }
+    ],
+    "wrist": [
+      {
+        "item": "Demon Howl Wristguards",
+        "id": 18394,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1153.3251234681793,
+        "ref": 1170.0229354642545,
+        "loss": 16.69781199607519,
+        "source": "Dungeon: Dire Maul"
+      }
+    ]
+  },
+  "empty": {
+    "back": 1143.1529274869956,
+    "chest": 1108.3972335552091,
+    "feet": 1123.7702473637507,
+    "hands": 1128.7648076254752,
+    "head": 1114.2026765068654,
+    "legs": 1116.7957431131333,
+    "main_hand": 630.7598400487982,
+    "neck": 1145.131427734217,
+    "ranged": 1158.6671831336134,
+    "rings": 1155.9622550579115,
+    "shoulder": 1135.685233623358,
+    "trinkets": 1155.118976904829,
+    "waist": 1146.8745753153257,
+    "wrist": 1141.2774814448965
+  },
+  "notes": {
+    "back": "No back item does better than leaving the slot empty (1143.2 DPS).",
+    "ranged": "No libram does better than leaving the slot empty (1158.7 DPS).",
+    "waist": "No waist item does better than leaving the slot empty (1146.9 DPS)."
+  },
+  "hit_items": [
+    {
+      "item": "Drazhuul, Harvester of Empires",
+      "id": 278678,
+      "slot": "main_hand",
+      "hit": 16,
+      "dps": 1176.0608281381853,
+      "ref": 1170.0229354642545,
+      "loss": -6.037892673930855,
+      "full_loss": -34.72319043339394,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+      "unconfirmed": true
+    },
+    {
+      "item": "Band of the Bound Wyrm",
+      "id": 278395,
+      "slot": "rings",
+      "replaces": "Band of Fallen Ambition",
+      "hit": 13,
+      "dps": 1174.599917833554,
+      "ref": 1170.0229354642545,
+      "loss": -4.576982369299458,
+      "full_loss": 0.9696525877739077,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+      "unconfirmed": true
+    }
+  ]
+}

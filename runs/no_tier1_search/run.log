@@ -1,0 +1,40 @@
+23:44:16 zone: none
+23:44:16 [raid] 261 raid items in the pool; 60 items ranked as source unconfirmed
+23:45:52 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.49 DPS per rating below it
+23:45:53 [raid] start 968.4 DPS: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Pristine Scorpid Leggings, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Channeler's Ring, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Destiny, ranged=Libram of Fervor
+23:46:04 [raid] pass 1 head: Lionheart Helm -> Thaloruun, Crown of the Wild King (968.4 -> 985.6)
+23:46:14 [raid] pass 1 neck: Mark of Fordring -> Gorget of Remorse (985.6 -> 992.8)
+23:46:37 [raid] pass 1 back: Arcanoweave Cloak -> Cloak of the Verdant Conclave (992.8 -> 1008.7)
+23:47:09 [raid] pass 1 hands: Soulforge Gauntlets -> Huntmaster's Gauntlets (1008.7 -> 1009.9)
+23:47:20 [raid] pass 1 waist: Soulforge Belt -> Waistguard of Hidden Splendor (1009.9 -> 1021.1)
+23:47:31 [raid] pass 1 legs: Pristine Scorpid Leggings -> Undertow Legplates (1021.1 -> 1027.2)
+23:47:53 [raid] pass 1 finger1: Don Julio's Band -> Loop of Lingering Echoes (1027.2 -> 1035.2)
+23:48:04 [raid] pass 1 finger2: Channeler's Ring -> Ring of Violet Diamonds (1035.2 -> 1044.1)
+23:48:32 [raid] pass 1 trinket2: Adaptive Combat Assistant -> Darkmoon Card: Maelstrom (1044.1 -> 1059.3)
+23:49:25 [raid] pass 1 main_hand: Destiny -> Wyr'raendor, the Rotcleaver (1059.3 -> 1085.0)
+23:50:15 [raid] pass 2 shoulder: Soulforge Spaulders -> Pauldrons of Zin-Azshari (1085.0 -> 1085.9)
+23:50:36 [raid] pass 2 chest: Soulforge Breastplate -> Chain of the Dark Elder (1085.9 -> 1092.5)
+23:50:48 [raid] pass 2 wrist: Soulforge Bracers -> Vambraces of Echoing Stone (1092.5 -> 1101.0)
+23:51:30 [raid] pass 2 feet: Soulforge Warboots -> Stillwater Striders (1101.0 -> 1105.1)
+23:52:05 [raid] pass 2 trinket1: Heart of Wyrmthalak -> Hand of Justice (1105.1 -> 1105.8)
+23:53:53 [raid] pass 3 neck: Gorget of Remorse -> Seed of Unreason (1105.8 -> 1106.0)
+23:54:29 [raid] pass 3 chest: Chain of the Dark Elder -> Convergence Plate (1106.0 -> 1106.6)
+23:54:40 [raid] pass 3 wrist: Vambraces of Echoing Stone -> Bracers of Borrowed Power (1106.6 -> 1106.8)
+00:28:42 [raid] round 1: 213 proposals, best 1089.2 DPS at 56 hit: head=Thaloruun, Crown of the Wild King, neck=King's Covenant, shoulder=Pauldrons of Zin-Azshari, back=Cloak of the Verdant Conclave, chest=Vest of the Lightless Sky, wrist=Bracers of Borrowed Power, hands=Huntmaster's Gauntlets, waist=Winterhide Cinch, legs=Undertow Legplates, feet=Summitrider Footpads, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+00:28:42 [raid]   set Soulforge Armor x2: 1071.2 DPS
+00:28:42 [raid]   set Soulforge Armor x3: 1057.1 DPS
+00:28:42 [raid]   set Soulforge Armor x4: 1052.7 DPS
+00:28:42 [raid]   set Soulforge Armor x5: 1034.3 DPS
+00:28:42 [raid]   set Spirit of Eskhandar x2: 1079.5 DPS
+00:28:42 [raid]   set The Highlander's Resolve x2: 1066.6 DPS
+00:28:42 [raid]   set The Highlander's Resolve x3: 1061.0 DPS
+00:52:25 [raid] round 2: 212 proposals, best 1089.2 DPS at 56 hit: head=Thaloruun, Crown of the Wild King, neck=King's Covenant, shoulder=Pauldrons of Zin-Azshari, back=Cloak of the Verdant Conclave, chest=Vest of the Lightless Sky, wrist=Bracers of Borrowed Power, hands=Huntmaster's Gauntlets, waist=Winterhide Cinch, legs=Undertow Legplates, feet=Summitrider Footpads, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+00:52:25 [raid]   set Soulforge Armor x2: 1071.8 DPS
+00:52:25 [raid]   set Soulforge Armor x3: 1057.5 DPS
+00:52:25 [raid]   set Soulforge Armor x4: 1053.1 DPS
+00:52:25 [raid]   set Soulforge Armor x5: 1034.9 DPS
+00:52:25 [raid]   set Spirit of Eskhandar x2: 1078.1 DPS
+00:52:25 [raid]   set The Highlander's Resolve x2: 1070.1 DPS
+00:52:25 [raid]   set The Highlander's Resolve x3: 1065.1 DPS
+00:52:25 [raid] best 1089.2 DPS (hit 56, cap 50) after 1h8m9s: head=Thaloruun, Crown of the Wild King, neck=King's Covenant, shoulder=Pauldrons of Zin-Azshari, back=Cloak of the Verdant Conclave, chest=Vest of the Lightless Sky, wrist=Bracers of Borrowed Power, hands=Huntmaster's Gauntlets, waist=Winterhide Cinch, legs=Undertow Legplates, feet=Summitrider Footpads, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+00:52:25 wrote runs/no_tier1_search

@@ -1,0 +1,466 @@
+{
+  "pool": "raid",
+  "best_dps": 1105.0654695809503,
+  "ref_at_cap": 1104.1994622831505,
+  "target_error_pct": 0.1,
+  "gear_hit": 53,
+  "cap": 50,
+  "cutoff": 110.41994622831506,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, The Wild King (by name; no source recorded)",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Gorget of Remorse",
+      "id": 278475,
+      "hit": 5,
+      "source": "Raid: Hyjal Summit, Nythus the Dreambound",
+      "enchant": "8218"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Vambraces of Echoing Stone",
+      "id": 279494,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "7646"
+    },
+    {
+      "slot": "waist",
+      "item": "Moonsplitter Cord",
+      "id": 278308,
+      "hit": 10,
+      "source": "Raid: Hyjal Summit, Anara Chillwind"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Sentinel token (Justice)",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, likely The Wild King (no source recorded)"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World drop / no source data"
+    }
+  ],
+  "slots": {
+    "back": [
+      {
+        "item": "Eskhandar's Pelt",
+        "id": 18204,
+        "slot": "back",
+        "hit": 10,
+        "dps": 1092.9160121092657,
+        "ref": 1104.1994622831505,
+        "loss": 11.28345017388483,
+        "full_loss": -7.786897485056784,
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "source": "Raid: The Barrow Deeps, Chillhowl",
+        "raid": true
+      }
+    ],
+    "chest": [
+      {
+        "item": "Vest of Unshackled Beasts",
+        "id": 278541,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1072.905297625714,
+        "ref": 1104.1994622831505,
+        "loss": 31.294164657436568,
+        "source": "Raid: Hyjal Summit, Elder Minderel",
+        "raid": true
+      },
+      {
+        "item": "Silithid Queen's Husk",
+        "id": 286590,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1065.3419929714596,
+        "ref": 1104.1994622831505,
+        "loss": 38.85746931169092,
+        "source": "Drop: Silithus"
+      }
+    ],
+    "feet": [
+      {
+        "item": "Footpads of Final Judgment",
+        "id": 278976,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1084.151082938351,
+        "ref": 1104.1994622831505,
+        "loss": 20.048379344799514,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      },
+      {
+        "item": "Shadowy Mail Greaves",
+        "id": 18694,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1065.4962564258965,
+        "ref": 1104.1994622831505,
+        "loss": 38.703205857254034,
+        "source": "Dungeon: Scholomance"
+      }
+    ],
+    "hands": [
+      {
+        "item": "Felclaw Gauntlets",
+        "id": 278655,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1090.9878748211247,
+        "ref": 1104.1994622831505,
+        "loss": 13.211587462025818,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      },
+      {
+        "item": "Atal'ai Gloves of Holy Wrath",
+        "id": 10787,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1082.0609429446679,
+        "ref": 1104.1994622831505,
+        "loss": 22.138519338482638,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      },
+      {
+        "item": "Atal'ai Gloves of Magic",
+        "id": 10787,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1081.9987978370586,
+        "ref": 1104.1994622831505,
+        "loss": 22.200664446091878,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      },
+      {
+        "item": "Atal'ai Gloves of Intellect",
+        "id": 10787,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1079.0387719774205,
+        "ref": 1104.1994622831505,
+        "loss": 25.160690305729986,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      }
+    ],
+    "legs": [
+      {
+        "item": "Prestor's Stride",
+        "id": 278553,
+        "slot": "legs",
+        "hit": 10,
+        "dps": 1076.729823636087,
+        "ref": 1104.1994622831505,
+        "loss": 27.469638647063448,
+        "full_loss": 5.41767325876026,
+        "source": "Raid: Onyxia's Lair, Onyxia",
+        "raid": true
+      }
+    ],
+    "main_hand": [
+      {
+        "item": "Temerabor, Greatsword of Reckoning",
+        "id": 278478,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1081.2691640404432,
+        "ref": 1104.1994622831505,
+        "loss": 22.930298242707295,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true
+      },
+      {
+        "item": "Barbarous Blade",
+        "id": 18520,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1004.2942994435163,
+        "ref": 1104.1994622831505,
+        "loss": 99.90516283963427,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Cannibal's Cleaver",
+        "id": 286641,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 995.5811294819453,
+        "ref": 1104.1994622831505,
+        "loss": 108.61833280120527,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Monstrous Glaive",
+        "id": 18502,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 980.7152546685612,
+        "ref": 1104.1994622831505,
+        "loss": 123.48420761458931,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Deepscar Knucklebreaker",
+        "id": 278555,
+        "with": "Hand of Edward the Odd",
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 934.6865742770742,
+        "ref": 1104.1994622831505,
+        "loss": 169.5128880060763,
+        "source": "Raid: The Barrow Deeps, Chillhowl",
+        "raid": true
+      }
+    ],
+    "neck": [
+      {
+        "item": "Eskhandar's Collar",
+        "id": 18205,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1099.6265754938236,
+        "ref": 1104.1994622831505,
+        "loss": 4.572886789326958,
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "source": "Raid: Onyxia's Lair, Onyxia",
+        "raid": true
+      },
+      {
+        "item": "Hunter's Trophy",
+        "id": 278980,
+        "slot": "neck",
+        "hit": 16,
+        "dps": 1092.8133779970397,
+        "ref": 1104.1994622831505,
+        "loss": 11.386084286110872,
+        "full_loss": -8.048088608386024,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      },
+      {
+        "item": "Courier's Clasp",
+        "id": 279833,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1090.780662782487,
+        "ref": 1104.1994622831505,
+        "loss": 13.418799500663454,
+        "source": "Quest: Shaw Needs To Know; Quest: Thrall Needs to Know"
+      },
+      {
+        "item": "Nama's Cherished Necklace",
+        "id": 279893,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1087.4937335130094,
+        "ref": 1104.1994622831505,
+        "loss": 16.70572877014115,
+        "source": "Quest: A Lost Memento"
+      },
+      {
+        "item": "Blisterpaw Bones",
+        "id": 286568,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1085.07352786571,
+        "ref": 1104.1994622831505,
+        "loss": 19.125934417440476,
+        "source": "Drop: Tanaris"
+      },
+      {
+        "item": "Twitching Eye",
+        "id": 285095,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1084.6334904752919,
+        "ref": 1104.1994622831505,
+        "loss": 19.56597180785866,
+        "source": "Drop: Dustwallow Marsh"
+      },
+      {
+        "item": "Abomination Chain",
+        "id": 274385,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1083.3133783040375,
+        "ref": 1104.1994622831505,
+        "loss": 20.886083979112982,
+        "source": "Dungeon: Razorfen Downs"
+      }
+    ],
+    "waist": [
+      {
+        "item": "Waistguard of the Inexorable",
+        "id": 278944,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1102.9307500130053,
+        "ref": 1104.1994622831505,
+        "loss": 1.2687122701452154,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "unconfirmed": true
+      }
+    ]
+  },
+  "empty": {
+    "back": 1075.9985707922685,
+    "chest": 1040.7419809921823,
+    "feet": 1055.8474826566905,
+    "hands": 1061.135410038977,
+    "head": 1047.0189372605118,
+    "legs": 1050.0791656112362,
+    "main_hand": 574.7451501074165,
+    "neck": 1078.1983160576606,
+    "ranged": 1093.7707213901315,
+    "rings": 1090.0612078916015,
+    "shoulder": 1067.1988728872166,
+    "trinkets": 1089.5116997839243,
+    "waist": 1081.6085089685466,
+    "wrist": 1077.207683513156
+  },
+  "notes": {
+    "head": "No head item does better than leaving the slot empty (1047.0 DPS).",
+    "ranged": "No libram does better than leaving the slot empty (1093.8 DPS).",
+    "rings": "No ring does better than leaving the slot empty (1090.1 DPS).",
+    "shoulder": "No shoulder item does better than leaving the slot empty (1067.2 DPS).",
+    "trinkets": "No trinket does better than leaving the slot empty (1089.5 DPS).",
+    "wrist": "No wrist item does better than leaving the slot empty (1077.2 DPS)."
+  },
+  "hit_items": [
+    {
+      "item": "Hunter's Trophy",
+      "id": 278980,
+      "slot": "neck",
+      "hit": 16,
+      "dps": 1092.8133779970397,
+      "ref": 1104.1994622831505,
+      "loss": 11.386084286110872,
+      "full_loss": -8.048088608386024,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+      "unconfirmed": true
+    },
+    {
+      "item": "Eskhandar's Pelt",
+      "id": 18204,
+      "slot": "back",
+      "hit": 10,
+      "dps": 1092.9160121092657,
+      "ref": 1104.1994622831505,
+      "loss": 11.28345017388483,
+      "full_loss": -7.786897485056784,
+      "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+      "source": "Raid: The Barrow Deeps, Chillhowl",
+      "raid": true
+    },
+    {
+      "item": "Prestor's Stride",
+      "id": 278553,
+      "slot": "legs",
+      "hit": 10,
+      "dps": 1076.729823636087,
+      "ref": 1104.1994622831505,
+      "loss": 27.469638647063448,
+      "full_loss": 5.41767325876026,
+      "source": "Raid: Onyxia's Lair, Onyxia",
+      "raid": true
+    }
+  ]
+}
