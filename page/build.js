@@ -10,11 +10,11 @@ const d = fs.readFileSync(N + "/bisdata.json", "utf8").replace(/</g, "\\u003c");
 const imap = JSON.parse(fs.readFileSync(N + "/icons_map.json", "utf8"));
 const icons = {};
 for (const n of new Set(Object.values(imap))) icons[n] = `https://wow.zamimg.com/images/wow/icons/medium/${n}.jpg`;
-// Hand-set tiers (inputs/tiers.json), one section per BiS list, by item id: { list: { id: [tier, comment, hit] } },
-// hit 1 for an item marked as a hit item. An item is named as that list's slot lists show it, or by id where two share
-// a name. A tier is any text. A name the list doesn't show, an empty tier, a hit that isn't true or false, or a list
-// the site doesn't know stops the build. A list whose page has no data yet (pre-bis) is
-// kept unchecked and not shown.
+// Hand-set tiers (inputs/tiers.json), one section per BiS list, by item id: { list: { id: [tier, comment, hit, at] } },
+// hit 1 for an item marked as a hit item and at the entry's place in its list, which orders items within a tier. An
+// item is named as that list's slot lists show it, or by id where two share a name. A tier is any text. A name the
+// list doesn't show, an empty tier, a hit that isn't true or false, or a list the site doesn't know stops the build.
+// A list whose page has no data yet (pre-bis) is kept unchecked and not shown.
 const LISTS = { "t1-bis": Object.values(JSON.parse(fs.readFileSync(N + "/bisdata.json", "utf8")).slots).flat(), "pre-bis": null };
 const tiers = {};
 for (const [list, entries] of Object.entries(JSON.parse(fs.readFileSync(path.join(N, "..", "inputs", "tiers.json"), "utf8")).lists)) {
@@ -22,14 +22,14 @@ for (const [list, entries] of Object.entries(JSON.parse(fs.readFileSync(path.joi
   const shown = LISTS[list];
   if (!shown) { if (entries.length) console.log(`tiers ${list}: ${entries.length}, not checked or shown until its page has data`); continue; }
   tiers[list] = {};
-  for (const t of entries) {
+  for (const [at, t] of entries.entries()) {
     const where = `inputs/tiers.json: ${list}: ${t.item || t.id}:`;
     if (typeof t.tier !== "string" || !t.tier.trim()) throw new Error(`${where} no tier`);
     if (t.hit != null && typeof t.hit !== "boolean") throw new Error(`${where} hit must be true or false`);
     const ids = [...new Set(shown.filter(r => t.id ? r.id === t.id : r.n === t.item).map(r => r.id))];
     if (!ids.length) throw new Error(`${where} no slot list shows this item`);
     if (ids.length > 1) throw new Error(`${where} several items have this name (${ids.join(", ")}); add "id"`);
-    tiers[list][ids[0]] = t.hit ? [t.tier.trim(), t.comment || "", 1] : [t.tier.trim(), t.comment || ""];
+    tiers[list][ids[0]] = [t.tier.trim(), t.comment || "", t.hit ? 1 : 0, at];
   }
   console.log(`tiers ${list}: ${Object.keys(tiers[list]).length}`);
 }

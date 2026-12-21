@@ -2,9 +2,9 @@
   "spec": "Retribution Paladin, Unsealed Wrath build, default rotation",
   "character": "Human with Engineering and Blacksmithing, the build's enchants and consumables",
   "target": "the spec's raid target (level 63), 180 s, no mob type and no zone outside their own sections",
-  "pool": "phase 1 raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source outside them; Band of the Better Half left out; rank-14 PvP weapons and items with an hour's cooldown ranked but kept out of BiS",
-  "forever_commit": "1b9f109080",
-  "database": "1.60.1.71427",
-  "runs": "2026-12-17 to 2026-12-20",
+  "pool": "phase 1 raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source outside them; Band of the Better Half left out; rank-14 PvP weapons and items with an hour's cooldown ranked but kept out of BiS; items new in 1.60.1 with no known source searched as raid loot",
+  "forever_commit": "449e873fc9 (v1.0.108)",
+  "runs": "2026-12-20",
+  "older_sections": "mob types, creature families and the set without tier 1 are from the 2026-12-17 runs on 1b9f109080 (database 1.60.1.71427) until their rerun lands",
   "sources_commit": "449e873fc9"
 }

@@ -8,12 +8,10 @@
 	{ "item": "Thaloruun, Crown of the Wild King", "tier": "S"},
 	{ "item": "Lionheart Helm", "tier": "A", "comment": "Lionheart Helm is a crafted item which makes it significantly easier to get that items here. Its amazing +2% hit on top of that makes gearing very easy, we recommend that you craft it ASAP if you have the gold for it and don't pay too much attention to your helm slot until Crown of the Wild King drops.", "hit": true },
 	{ "item": "Helm of the Empty Vessel", "tier": "A"},
-	{ "item": "Stalwart Helm", "tier": "A"},
-	{ "item": "Stalwart Helm", "tier": "A"},
+	{ "item": "Stalwart Helm", "tier": "A", "hit": true},
 	{ "item": "Black Dragonscale Helm", "tier": "B"},
 	{ "item": "Soulforge Greathelm", "tier": "B"},
 	{ "item": "Justice Crown", "tier": "B"},
-	{ "item": "Crown of Vigilance", "tier": "C"},
 	{ "item": "Crown of Vigilance", "tier": "C"},
 	{ "item": "Mask of the Unforgiven", "tier": "C-", "comment": "Easy to farm before crafting Lionheart Helm", "hit": true }
 ],

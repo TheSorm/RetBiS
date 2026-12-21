@@ -2,7 +2,8 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
-const N = path.join(ROOT, "runs");
+// RUNS names another folder of runs, such as one that fills a rerun's unfinished side runs with older ones.
+const N = process.env.RUNS || path.join(ROOT, "runs");
 const REPO = process.env.FOREVER;
 if (!REPO) throw new Error("set FOREVER to a WoWSims Forever checkout");
 const db = require(REPO + "/assets/database/db.json");
@@ -173,7 +174,7 @@ console.log("zone rows", out.zone.length);
 // Mob-type and creature-family section.
 const MOB = { 1: "Beast", 2: "Demon", 3: "Dragonkin", 4: "Elemental", 5: "Giant", 6: "Humanoid", 7: "Mechanical", 8: "Undead" };
 const FAMILY = ["Unknown", "Naga", "Satyr", "Aquatic", "EarthElemental", "FireElemental", "MountainGiant", "Swine", "Plant", "Troll", "Orc", "Ogre",
-  "Wolf", "Worgen", "Murloc", "Furbolg", "Dwarf", "Dinosaur", "Serpentine", "Elf"];
+  "Wolf", "Worgen", "Murloc", "Furbolg", "Dwarf", "Dinosaur", "Serpentine", "Elf", "Winged"];
 const spaced = s => s.replace(/([a-z])([A-Z])/g, "$1 $2");
 // Each item against no mob type and no family: the mob-type side run, else the main and no-level runs, which use the same target.
 const noneOf = new Map();

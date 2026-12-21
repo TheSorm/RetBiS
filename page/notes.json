@@ -1,60 +1,60 @@
 {
  "main": [
   [
-   "Heart of Wyrmthalak and Maelstrom replace the Dragonling",
-   "With Arcanite Dragonling out of the search, Darkmoon Card: Maelstrom takes its trinket slot next to Heart of Wyrmthalak, and the set sims 1105.1 DPS. The Dragonling would still gain 2.7 DPS over Maelstrom, but its one-hour cooldown keeps it out of BiS. Highborne Research Tablet and Hand of Justice are within the error of Maelstrom (~0)."
+   "Unconfirmed items now join the search",
+   "Since 2026-12-20 the search also takes the items new in 1.60.1 that have no known source yet, as raid loot. Two of them make BiS: Destructive Bindings and Worldbreaker Belt. Locket of Forbidden Love, which now has a source (Darlissa), replaces Gorget of Remorse, and Highborne Research Tablet takes the second trinket slot. The set sims 1111.5 DPS at 49 hit, one under the cap, and 1113.2 with hit held at the cap. The 2026-12-17 set simmed 1105.1."
+  ],
+  [
+   "Two BiS pieces with no known source",
+   "Neither the database nor Wowhead lists a source for Destructive Bindings or Worldbreaker Belt. If either turns out unobtainable, the 2026-12-17 set wore Vambraces of Echoing Stone and Moonsplitter Cord in those slots. Thaloruun and Band of Fallen Ambition, whose sources were guessed before, now have one in the database (Valdrus Blackthorne)."
+  ],
+  [
+   "Older sections",
+   "The mob-type and creature-family windows, and the Alternative set without tier 1, still come from the 2026-12-17 runs against that BiS (1105.1). Their numbers are against that set until their rerun lands; the Alternative's change against BiS mixes the two runs."
   ],
   [
    "Why some items beat BiS with hit ignored",
-   "BiS reaches the cap through Band of Fallen Ambition (16 hit), Moonsplitter Cord (10), Justice Gauntlets and Spaulders (11 each) and Gorget of Remorse (5). With hit ignored, Loop of Lingering Echoes (+5.6), Nighthunt Signet (+2.8) and Warden's Signet of Brilliance (+1.7) beat the Band, and Waistguard of Hidden Splendor (+1.4) beats the Cord. Taking either hit piece out drops the set under the cap, which costs more than these gains. Pick them only when the hit comes from somewhere else."
+   "BiS reaches 49 hit through Band of Fallen Ambition (16), Destructive Bindings, Justice Gauntlets and Justice Spaulders (11 each). With hit ignored, Loop of Lingering Echoes (+5.8), Nighthunt Signet (+2.6) and Warden's Signet of Brilliance (+1.8) beat the Band, and Vambraces of Echoing Stone (+1.6) beats Destructive Bindings. Taking either hit piece out drops the set further under the cap, which costs more than these gains. Pick them only when the hit comes from somewhere else."
   ],
   [
    "Hit items for gear short on hit",
-   "Counted in full, 19 hit items with a known source beat their BiS piece outside the Justice slots. Lionheart Helm (+11.8), Kindred Bands (+9.5) and Stalwart Helm (+7.6) lead, and the cloaks and bracers with 10 hit all gain 4 to 6 DPS. In the Justice slots, 24 beat the Justice piece's own stats on full impact, but only 4 also make up the 5-piece bonus, which is worth 13.1 to 14.8 DPS on that base 5% under the cap: Scarletfang Vest (+19.9), Sentinel's Lamellar Legguards (+15.1), Summitrider Footpads (+13.9) and Dreadspun Legwraps (+13.4, within noise of the bonus). With the 3-piece Spirit of Eskhandar bonus on, Eskhandar's Pelt reaches +12.6."
-  ],
-  [
-   "What other sets' bonuses are worth",
-   "No other set reaches BiS. The strongest bonuses elsewhere are Wildheart Raiment's 3-piece (+14.2), Bloodmail Regalia's 5-piece (+12.8), The Gladiator's 4-piece (+12.2), Dal'Rend's Arms (+11.2) and Soulforge Armor's 6-piece (+9.5). Most 3-piece Highlander's bonuses add 7.4. Each is measured in BiS with no item swapped; wearing the real pieces would also cost what they give up against BiS in their slots. The table at the end lists every set."
-  ],
-  [
-   "Two pieces with a guessed source",
-   "Thaloruun is placed on The Wild King by its name, and Band of Fallen Ambition (also Bracers of Borrowed Power) as likely Wild King loot. Neither the database nor Wowhead lists a source for them yet."
+   "Counted in full, 46 hit items beat their BiS piece, 40 of them with a known source. Outside the Justice slots, Drazhuul, Harvester of Empires (+12.6, source unconfirmed), Moonsplitter Cord (+12.3), Lionheart Helm (+10.8) and Girdle of the Drowned (+8.9) lead. In the Justice slots an item must also make up the 5-piece bonus, worth 13.9 to 14.3 on that base 5% under the cap: Scarletfang Vest (+19.8), Legplates of Predatory Instinct (+16.1) and Sentinel's Lamellar Legguards (+15.3) do, and Summitrider Footpads (+14.5) ties with it (~0.0)."
   ],
   [
    "Justice at five pieces",
-   "Five Justice Battlegear pieces sim best. Together their bonuses are worth 29.1 DPS: the 2-piece adds 4.6, the 3-piece nothing, the 4-piece 5.3 and the 5-piece 19.1. In the five Justice slots every change is against the Justice piece with its 5-piece bonus counted out, so items compare on their own stats, the same way pieces of other sets are measured. An item from outside the set also breaks that bonus, so it has to beat the Justice piece by more than 19.1 (hit ignored) to be an upgrade. None does: Convergence Plate leads the chest at +1.2, Undertow Legplates the legs at +9.3, Gloves of Distant Self the hands at +9.9 and Mantle of Desire the shoulders at +12.3. The zone and mob-type sections measure these slots the same way. The bonuses stop at 5, so Justice Crown as a sixth piece costs 22.8 DPS against Thaloruun. The crafted Justice pieces trail the Sentinel-token ones by 2.5 to 4.0 DPS."
+   "Five Justice Battlegear pieces sim best. Together their bonuses are worth 31.2 DPS: the 2-piece adds 5.4, the 3-piece nothing, the 4-piece 5.5 and the 5-piece 20.3. In the five Justice slots every change is against the Justice piece with its 5-piece bonus counted out, so an item from outside the set has to beat it by more than 20.3 (hit ignored) to be an upgrade. None does: Mantle of Desire leads the shoulders at +13.9, Gloves of Distant Self the hands at +10.0 (source unconfirmed), Undertow Legplates the legs at +9.7, Direclaw Greaves the feet at +5.3, and Convergence Plate ties with the breastplate (~0.0). Justice Crown as a sixth piece costs 22.9 against Thaloruun. The crafted Justice pieces trail the Sentinel-token ones by 1.8 to 3.7 DPS."
   ],
   [
-   "Unconfirmed items to watch",
-   "52 ranked items new in 1.60.1 still have no known source, so they stayed out of the BiS search. Locket of Forbidden Love beats Gorget of Remorse by 6.1 DPS with hit ignored. Drazhuul, Harvester of Empires (+18.0) and Nightwarden Bindings (+13.4) lead their slots on full impact."
+   "What other sets' bonuses are worth",
+   "No other set reaches BiS. The strongest bonuses elsewhere are Bloodmail Regalia's 5-piece (+12.9), Soulforge Armor's 6-piece (+9.6), The Gladiator's 4-piece (+9.5) and Defias Enforcer's Garb's 5-piece (+8.7). Each is measured in BiS with no item swapped; wearing the real pieces would also cost what they give up against BiS in their slots."
   ],
   [
    "Close calls",
-   "Bracers of Borrowed Power tie with Vambraces of Echoing Stone, and Winterhide Cinch and Belt of Faded Steps with Moonsplitter Cord, hit ignored. Every sim is known to ±0.1%, ±1.1 DPS, so gaps that small read ~0."
+   "Highborne Research Tablet, Darkmoon Card: Maelstrom and Hand of Justice tie for the second trinket slot (~0.0). Bracers of Borrowed Power tie with Destructive Bindings, hit ignored. Arcanite Dragonling would gain 3.0, but its one-hour cooldown keeps it out of BiS. Every sim is known to ±0.1%, ±1.1 DPS, so gaps that small read ~0.0."
   ],
   [
    "Rank 14 weapons",
-   "Premier Grand Marshal's Demolisher is 5.6 DPS behind Wyr'raendor, ahead of every other two-hander. The Sunderer, Battle Hammer, Glaive and Claymore share their stats and all cost 11.4, since Forever's Human racial gives crit, not weapon skill. They are ranked only, never in the BiS search."
+   "Premier Grand Marshal's Demolisher is 13.5 DPS behind Wyr'raendor, behind Abysswalker Greathammer (−9.3). The Sunderer, Battle Hammer, Glaive and Claymore share their stats and all cost 19.4, since Forever's Human racial gives crit, not weapon skill. They are ranked only, never in the BiS search."
   ]
  ],
  "zone": [
   [
    "Nothing changes BiS in either raid",
-   "No zone item displaces a BiS piece once hit is counted. Girdle of Living Granite gains 1.8 DPS over Moonsplitter Cord in Hyjal Summit with hit ignored, but the Cord's 10 hit keeps the set at the cap. Loop of Lingering Echoes already beats Band of Fallen Ambition with hit ignored and gains 2.7 more in The Barrow Deeps."
+   "BiS wears no zone item, so it gains nothing in either raid. Loop of Lingering Echoes already beats Band of Fallen Ambition with hit ignored (+5.8) and gains 2.6 more in The Barrow Deeps, but the Band's 16 hit keeps it in BiS."
   ],
   [
    "Hyjal Summit",
-   "Cleansed Vilebranch Icon ties with Maelstrom (~0; 7.2 behind with no zone), and Cleansed Vilebranch Medallion within 5.3, or +8.2 on full impact. Golden Banana gains 5.1 DPS and Pauldrons of Shattered Summits 3.2."
+   "Cleansed Vilebranch Icon ties with BiS's trinkets there (~0.0; −7.0 with no zone), and Cleansed Vilebranch Medallion comes within 5.0. Golden Banana gains 4.4, Pauldrons of Shattered Summits 3.6 and Girdle of Living Granite 2.5, none enough to reach BiS."
   ],
   [
    "The Barrow Deeps",
-   "Loop of Lingering Echoes (+2.7) and Phantomspeaker Mask (+2.5) gain the most. Mana effects (Sanctified Orb, Second Wind, the Haunted Royal Seal, Wisdom of Ursol) move 1.2 DPS at most in either raid, and movement, stealth and block effects change nothing. Onyxia's Lair was not simmed."
+   "Loop of Lingering Echoes (+2.6) and Phantomspeaker Mask (+2.4) gain the most. Mana effects (Sanctified Orb, Second Wind, Royal Seal of Eldre'Thalas, Wisdom of Ursol) move it 0.4 DPS at most in either raid, and movement, stealth and block effects change nothing. Onyxia's Lair was not simmed."
   ]
  ],
  "mob": [
   [
    "Against Demons and Undead",
-   "Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 33.4 DPS better than Wyr'raendor. Against Undead the gap is only 6.7, because Wyr'raendor's own proc also triples against Undead. Rune of the Dawn (+4.8) and Seal of the Dawn (+2.7) beat Maelstrom against Undead, and Gharalis' Nightmare ties with Gorget of Remorse (~0). Drazhuul (+6.0) and Band of the Bound Wyrm (+4.6) lead against Demons, but both have unconfirmed sources."
+   "From the 2026-12-17 runs, against that BiS. Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 33.4 DPS better than Wyr'raendor. Against Undead the gap is only 6.7, because Wyr'raendor's own proc also triples against Undead. Rune of the Dawn (+4.8) and Seal of the Dawn (+2.7) beat Maelstrom against Undead, and Gharalis' Nightmare ties with Gorget of Remorse (~0). Drazhuul (+6.0) and Band of the Bound Wyrm (+4.6) lead against Demons, but both have unconfirmed sources."
   ],
   [
    "Librams",

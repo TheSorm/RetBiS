@@ -41,9 +41,13 @@ for (const i of db.items) {
 
 // Creature-family items, by proto CreatureFamily name.
 const F = ["Unknown", "Naga", "Satyr", "Aquatic", "EarthElemental", "FireElemental", "MountainGiant", "Swine", "Plant", "Troll", "Orc", "Ogre",
-  "Wolf", "Worgen", "Murloc", "Furbolg", "Dwarf", "Dinosaur", "Serpentine", "Elf"];
+  "Wolf", "Worgen", "Murloc", "Furbolg", "Dwarf", "Dinosaur", "Serpentine", "Elf", "Winged"];
 const fam = {};
-for (const i of db.items) for (const c of i.creatureFamilies || []) (fam[F[c]] ??= []).push(i.id);
+for (const i of db.items) for (const c of i.creatureFamilies || []) {
+  // A family the database gained after this list: add its proto name above (page/make_data.js keeps the same list).
+  if (!F[c]) throw new Error(`${i.name} (${i.id}) has creature family ${c}, which F does not name`);
+  (fam[F[c]] ??= []).push(i.id);
+}
 
 const files = {
   "zone_ids.txt": zone.join(","),

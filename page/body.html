@@ -27,13 +27,13 @@
       <div class="titlehead">
         <h1>T1 BiS</h1>
         <div class="seg" role="group" aria-label="Slot lists show" id="mode">
-          <button type="button" data-mode="tier" aria-pressed="true">Tier</button>
-          <button type="button" data-mode="dps" aria-pressed="false">DPS</button>
+          <button type="button" data-mode="simple" aria-pressed="true">Simple</button>
+          <button type="button" data-mode="detailed" aria-pressed="false">Detailed</button>
         </div>
-      </div>
-      <div class="seg" role="group" aria-label="Gear set" id="seg">
-        <button type="button" data-set="bis" aria-pressed="true">Tier 1</button>
-        <button type="button" data-set="noT1" aria-pressed="false">Alternative</button>
+        <div class="seg" role="group" aria-label="Gear set" id="seg">
+          <button type="button" data-set="bis" aria-pressed="true">Tier 1</button>
+          <button type="button" data-set="noT1" aria-pressed="false">Alternative</button>
+        </div>
       </div>
     </header>
 
@@ -44,7 +44,7 @@
 
     <div id="slots" style="display:flex;flex-direction:column;gap:32px"></div>
 
-    <footer>Sims: WoWSims Forever 1b9f109080, database 1.60.1.71427; drop locations from 449e873fc9, <span id="foot"></span> ·
+    <footer>Sims: WoWSims Forever v1.0.108 (449e873fc9); mob types, families and the set without tier 1 still from 1b9f109080, <span id="foot"></span> ·
       <a href="retribution_t1_bis.json">data</a> · <a href="https://github.com/TheSorm/RetBis">source</a></footer>
   </div>
 
@@ -116,13 +116,6 @@ function srcCat(r) {
   return u ? `<a class="scat" href="${u}" target="_blank" rel="noopener" data-disable-wowhead-tooltip="true" title="${esc(tip)}">${c}</a>`
     : `<span class="scat" title="${esc(tip)}">${c}</span>`;
 }
-function setShort(t) {
-  if (!t) return "";
-  const m = t.match(/^(\d+) (.+?) pieces worn/);
-  if (!m) return esc(t);
-  const act = t.match(/([\d, ]+)-piece bonus active/);
-  return `${esc(m[2])}: ${m[1]} worn` + (act ? `, bonuses ${esc(act[1].trim())}` : ", no bonus");
-}
 // One sim's 95% error bound at the target error: a change or bonus no larger than it is within the error of 0.
 const EB = D.target / 100 * D.bestCap;
 const nil = v => Math.abs(v) <= EB;
@@ -131,16 +124,18 @@ const sg = v => nil(v) ? "~0.0" : v > 0 ? "−" + f1(v) : "+" + f1(-v);
 const plus = v => nil(v) ? "~0.0" : (v > 0 ? "+" : "−") + f1(Math.abs(v));
 // Hit as a percent: 10 hit rating is 1% (core.HitRatingPerHitPercent).
 const pct = rating => f1(rating / 10) + "%";
-// What each bonus of the item's set is worth, and for a set BiS wears, what taking one piece out costs.
-function setWorth(st) {
-  const v = st == null ? null : D.sets[st];
-  if (!v) return "";
-  const parts = v.b.map(b => `${b.p}-pc ${b.v == null ? "n/a" : plus(b.v)}`);
-  const brk = v.b.find(b => b.p === v.w && b.v != null);
-  return `<span class="sub">Bonuses: ${parts.join(" · ")}${brk ? ` · breaking ${brk.p}-pc costs ${f1(brk.v)}` : ""}</span>`;
+// A hover text line with tabs between its cells shows as a table row, the cells split by gray bars (fillTip).
+const TAB = "\t";
+const bonusNum = b => b.v == null ? "n/a" : plus(b.v);
+// The item's set in a hover text: its name, then each bonus and what it is worth.
+function setTip(r) {
+  const v = r.st == null ? null : D.sets[r.st];
+  if (!v) return [];
+  return [v.n,["Bonus", ...v.b.map(b => b.p)].join(TAB), ["DPS", ...v.b.map(bonusNum)].join(TAB)];
 }
-// The top number of a hit item in a slot window, which the window header does not describe.
-const TIP_FULL = "For items with hit: the rest of the gear 5% under the cap, the item's own hit on top.";
+// A hit item's two numbers as one hover text: with its hit counted (the rest of the gear 5% under the cap, the item's
+// own hit on top), then with hit held at the cap.
+const hitTip = r => [["", "Non hit capped", "Hit capped"].join(TAB), ["DPS vs. BiS", sg(r.f), sg(r.l)].join(TAB)].join("\n");
 
 document.getElementById("foot").textContent = `95% confidence interval ±${D.target}% of DPS (±${f1(EB)}), seed ${D.seed}`;
 
@@ -156,11 +151,11 @@ const SETS = {
   bis: { dps: D.best, hit: D.hit, cap: D.cap, gear: D.bis },
   noT1: D.noT1 && { dps: D.noT1.dps, hit: D.noT1.hit, cap: D.noT1.cap, vs: D.noT1.dps - D.best, gear: D.noT1.gear },
 };
-// One slot in three lines: the slot, the item, and the enchant and source.
+// One slot in two lines: the slot with its enchant, then the item. The slot lists show the source.
 function gslot(slot, g, side) {
   if (!g) {
     return `<div class="gslot ${side} none"><span class="gicon"></span><div class="ginfo"><span class="glabel"><span class="gslotname">${SHEET_LABEL[slot]}</span></span>` +
-      `<span class="gname">&nbsp;</span><span class="gline">&nbsp;</span></div></div>`;
+      `<span class="gname">&nbsp;</span></div></div>`;
   }
   const src = ICONS[ICON_OF[g.id]];
   const href = `https://www.wowhead.com/forever/item=${g.id}`;
@@ -169,11 +164,8 @@ function gslot(slot, g, side) {
   const icon = `<a class="gicon q${g.q}" href="${href}"${pcs} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${src ? `<img src="${src}" alt="" width="40" height="40">` : ""}</a>`;
   const ench = g.e ? (g.ee ? `<a class="gench" href="https://www.wowhead.com/forever/${g.ee.it ? "item=" + g.ee.it : "spell=" + g.ee.sp}" target="_blank" rel="noopener">` +
     `<img src="https://wow.zamimg.com/images/wow/icons/small/${g.ee.ic}.jpg" alt="" width="15" height="15">${esc(g.e)}</a>` : `<span class="gench">${esc(g.e)}</span>`) : "";
-  const source = srcCat(g);
-  // The slot and its enchant share the first line; the source has the third to itself.
   return `<div class="gslot ${side}">${icon}<div class="ginfo"><span class="glabel"><span class="gslotname">${SHEET_LABEL[slot]}</span>${ench}</span>` +
-    `<a class="gname q${g.q}" href="${href}"${pcs} target="_blank" rel="noopener">${esc(g.n)}</a>` +
-    `<span class="gline">${source}</span></div></div>`;
+    `<a class="gname q${g.q}" href="${href}"${pcs} target="_blank" rel="noopener">${esc(g.n)}</a></div></div>`;
 }
 function renderSheet(which) {
   const s = SETS.cur = SETS[which];
@@ -181,23 +173,14 @@ function renderSheet(which) {
   // The worn pieces of each set, as the set lists them (a crafted Justice piece stands for its token piece).
   s.pcs = {};
   for (const g of s.gear) if (g.st != null) (s.pcs[g.st] ??= []).push(+(D.sets[g.st].pv?.[g.id] ?? g.id));
-  // The sets the gear wears two or more pieces of, laid out like the game's set tooltip: the name and count, the
-  // pieces (worn ones lit), then each bonus, active ones in green, with what it is worth.
-  const sets = Object.entries(s.pcs).filter(([, ids]) => ids.length > 1).map(([st, ids]) => {
-    const v = D.sets[st], n = ids.length;
-    const pieces = (v.pc || []).map(p => `<li class="${ids.includes(p.id) ? "on" : ""}"><a href="https://www.wowhead.com/forever/item=${p.id}" target="_blank" rel="noopener">${esc(p.n)}</a></li>`).join("");
-    const bonuses = v.b.map(b => `<li class="${n >= b.p ? "on" : ""}"><span class="cd">(${b.p}) Set: ${esc(b.d || "")}</span>` +
-      `<span class="cv num${b.v != null && b.v > EB ? " gain" : ""}">${b.v == null ? "n/a" : plus(b.v)}</span></li>`).join("");
-    return `<div class="cset"><div class="chead">${setLink(v)} (${n}/${v.np || n})</div><ul class="cpieces">${pieces}</ul><ul class="cbonus">${bonuses}</ul>` +
-      `<div class="ctotal"><span>All bonuses</span><span class="num${v.t > EB ? " gain" : ""}">${plus(v.t)}</span></div></div>`;
-  }).join("");
   const facts = [[f1(s.dps), "DPS"], [`${pct(s.hit)} / ${pct(s.cap)}`, "hit / cap"]];
   if (s.vs != null) facts.push([sg(-s.vs), "against Tier 1"]);
-  const center = `<div class="gcenter"><div class="facts">${facts.map(([b, l]) => `<div class="fact"><b>${b}</b><span>${l}</span></div>`).join("")}</div>${sets}</div>`;
+  const center = `<div class="gcenter"><div class="facts">${facts.map(([b, l]) => `<div class="fact"><b>${b}</b><span>${l}</span></div>`).join("")}</div></div>`;
   document.getElementById("sheet").innerHTML =
     `<div class="gcol left">${SHEET_LEFT.map(k => gslot(k, by[k], "left")).join("")}</div>${center}` +
     `<div class="gcol right">${SHEET_RIGHT.map(k => gslot(k, by[k], "right")).join("")}</div>` +
-    `<div class="gcol bottom">${SHEET_BOTTOM.map(k => gslot(k, by[k], "bottom")).join("")}</div>`;
+    // The libram sits under the right column and is aligned like it.
+    `<div class="gcol bottom">${SHEET_BOTTOM.map(k => gslot(k, by[k], k === "ranged" ? "bottom right" : "bottom")).join("")}</div>`;
   for (const b of document.querySelectorAll("#seg button")) b.setAttribute("aria-pressed", String(b.dataset.set === which));
   // On touch devices Wowhead binds a tap tooltip to each link once at load; links drawn later need it again.
   window.WH?.Tooltips?.attachTouchTooltips?.(document.getElementById("sheet"));
@@ -207,12 +190,11 @@ document.getElementById("seg").addEventListener("click", e => { const b = e.targ
 renderSheet("bis");
 
 const rowCls = r => [r.w ? "worn" : "", r.u ? "unc" : "", r.k ? "r14" : ""].join(" ").trim();
-const plain = h => String(h).replace(/<[^>]+>/g, "");
 const num = (v, title, extra = "") => `<span class="schg num${extra}${v < -EB ? " gain" : ""}"${title ? ` title="${title}"` : ""}>${sg(v)}</span>`;
 // An effect the sim lacks makes an item's number low.
 const tagsOf = r => [r.nm ? '<span class="stag">bonus not in sim</span>' : ""].filter(Boolean);
 // One two-line row of a window: the icon, the name and a number on the right, then small text with a second number.
-// side sits at the row's right edge, past both lines: the Tier view's box.
+// side sits at the row's right edge, past both lines: the Simple view's tier box.
 function listRow(r, { top = "", below = "", side = "", meta = [], tip = "", src = true }) {
   const icon = ICONS[ICON_OF[r.id]];
   const href = `https://www.wowhead.com/forever/item=${r.id}`;
@@ -231,15 +213,16 @@ const SLOT_HEAD = `<span class="shead">DPS vs. BiS<small>no set bonus</small><sm
 // The DPS change. An item with hit shows its full impact, then the hit-ignored change, on one line: "+6.8 | −2.1".
 function changeNums(r) {
   if (r.w) return { top: `<span class="schg bis">${r.h ? "BiS hit" : "BiS"}</span>` };
-  const chg = num(r.l);
-  if (r.h && r.f != null) return { top: `<span class="schg spair"><span class="sfull num${r.f < -EB ? " gain" : ""}" title="${TIP_FULL}">${sg(r.f)}</span>` +
-    `<span class="ssep">|</span>${chg}</span>` };
-  return { top: chg };
+  if (r.h && r.f != null) return { top: `<span class="schg spair" title="${esc(hitTip(r))}"><span class="sfull num${r.f < -EB ? " gain" : ""}">${sg(r.f)}</span>` +
+    `<span class="ssep">|</span>${num(r.l)}</span>` };
+  return { top: num(r.l) };
 }
-const itemTip = r => [r.t ? plain(setShort(r.t)) : "", r.st != null ? plain(setWorth(r.st)) : "", r.os ? `Without its ${r.os}-piece bonus` : "", r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
+const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
 
-// Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit].
-// The comment is the box's hover text; a hit item's box has a white ring around it.
+// Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit,
+// at], at the entry's place in the list.
+// The box's hover text is the item's DPS change, then the comment. A box with a comment has a white ring around it,
+// and a hit item's box shows HIT under its tier.
 const TIERS = (/*TIERS*/null)["t1-bis"] || {};
 // A tier is any text. Its first letter sets its colour, an item quality's (S legendary, A epic, B rare, C uncommon,
 // D common, any other letter poor), and its place: S, then A to Z, then a tier starting with no letter. Each + moves
@@ -252,24 +235,33 @@ const tierRank = t => {
   return base - ((t.match(/\+/g) || []).length - (t.match(/[-−]/g) || []).length) / 10;
 };
 const tierOf = r => TIERS[r.id] ? tierRank(TIERS[r.id][0]) : Infinity;
+// Within one tier, items keep the order tiers.json lists them in; untiered items keep the slot list's DPS order.
+const tierAt = r => TIERS[r.id] ? TIERS[r.id][3] : 0;
+// The DPS change the Detailed view shows, as a hover text table: a hit item's two numbers as in hitTip, any other
+// item's one number, a BiS item its BiS mark.
+const dpsTip = r => r.w ? (r.h ? "BiS hit" : "BiS") : r.h && r.f != null ? hitTip(r) : ["DPS vs. BiS", sg(r.l)].join(TAB);
 const tierBox = r => {
   const [t, c, hit] = TIERS[r.id];
-  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}"${c ? ` title="${esc(c)}"` : ""}>${esc(t)}</span>`;
+  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}" title="${esc([dpsTip(r), c].filter(Boolean).join("\n"))}">${esc(t)}</span>`;
 };
-// In the Tier view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
+// In the Simple view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
 const tierNums = r => TIERS[r.id] ? { side: tierBox(r) } : { top: r.w ? changeNums(r).top : "" };
-// What the slot lists show: "tier" or "dps". The page always opens on the Tier view.
-let MODE = "tier";
+// What the slot lists show: "simple" (tiers) or "detailed" (DPS changes). The page always opens on the Simple view.
+let MODE = "simple";
 
-// One slot as a window: each item with its DPS change, short tags and source. The Tier view shows each item's tier
-// instead and lists the best tier first, untiered items last, each tier in DPS order.
+// One slot as a window: each item with its DPS change, short tags and source. The Simple view shows each item's tier
+// instead and lists the best tier first, each tier in tiers.json's order, then the untiered items in DPS order. Its
+// rows' hover texts start with the DPS change, above the set's bonuses.
 function renderSlot(k) {
   let rows = D.slots[k] || [];
   if (!rows.length) return "";
-  const tier = MODE === "tier";
-  if (tier) rows = [...rows].sort((a, b) => tierOf(a) - tierOf(b));
-  const head = tier ? `<span class="shead">Tier</span>` : SLOT_HEAD;
-  return win(k, SLOT_LABEL[k], rows.map(r => listRow(r, { ...(tier ? tierNums(r) : changeNums(r)), meta: tagsOf(r), tip: itemTip(r) })).join(""), "", head);
+  const simple = MODE === "simple";
+  if (simple) rows = [...rows].sort((a, b) => tierOf(a) - tierOf(b) || tierAt(a) - tierAt(b));
+  const head = simple ? `<span class="shead">Tier</span>` : SLOT_HEAD;
+  return win(k, SLOT_LABEL[k], rows.map(r => listRow(r, {
+    ...(simple ? tierNums(r) : changeNums(r)), meta: tagsOf(r),
+    tip: simple ? [dpsTip(r), itemTip(r)].filter(Boolean).join("\n") : itemTip(r),
+  })).join(""), "", head);
 }
 function renderSlots() {
   const grid = document.getElementById("slotgrid");
@@ -301,7 +293,7 @@ const twin = (id, title, cols, cls, rows) =>
 // Every item with hit, all slots, by its DPS with its hit counted (the rest of the gear 5% under the cap).
 function hitSection() {
   return twin("hit-items", "Hit items", [ITEM_COL, "Hit", "DPS vs. BiS<small>full hit counted</small>"], "big t-hit", D.hitItems.map(r => {
-    const dps = r.w ? '<span class="schg bis">BiS</span>' : num(r.f);
+    const dps = r.w ? '<span class="schg bis">BiS</span>' : num(r.f, esc(hitTip(r)));
     const tip = [itemTip(r), r.w ? "" : `Hit ignored: ${sg(r.l)}`].filter(Boolean).join("\n");
     const small = [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r), srcCat(r)].filter(Boolean).join(" · ");
     return trow(rowCls(r), tip, [itemCell(r, small), `<div class="tcell tmid num">${pct(r.h)}</div>`, dpsCell(dps)]);
@@ -312,7 +304,7 @@ function setSection() {
   const total = v => v.t ?? v.b.reduce((s, b) => s + (b.v ?? 0), 0);
   const rows = D.sets.filter(v => v.b.some(b => b.v != null)).sort((a, b) => total(b) - total(a) || a.n.localeCompare(b.n));
   return twin("sets", "Set bonuses", ["Set", "Bonuses", "DPS from full set"], "big t-set", rows.map(v => {
-    const tip = [v.w ? `${v.w} worn in BiS` : "", ...v.b.map(b => `${b.p} pieces: ${b.d || ""} (${b.v == null ? "n/a" : plus(b.v)})`)].filter(Boolean).join("\n");
+    const tip = v.b.map(b => [`(${b.p})`, b.d || "", bonusNum(b)].join(TAB)).join("\n");
     // The set's icon is its main piece's (the chest, else the weapon), framed in that piece's quality.
     const ic = ICONS[ICON_OF[v.mi]];
     const icon = `<a class="gicon q${v.mq ?? 4}" href="https://www.wowhead.com/forever/item=${v.mi}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">` +
@@ -376,6 +368,32 @@ document.body.append(tip);
 const tipText = tip.querySelector("td");
 const WH_TIP = /wowhead\.com\/forever\/(item|spell|npc|quest|item-set|object)=/;
 let tipFor = null;
+// Plain lines stay text; a run of tabbed lines becomes one grid, so their cells line up, with a gray bar between
+// cells. A number cell sits right, and a gain above the error bound is green, as in the windows.
+function fillTip(text) {
+  tipText.replaceChildren();
+  let grid = null;
+  for (const line of text.split("\n")) {
+    if (!line.includes(TAB)) {
+      grid = null;
+      const d = document.createElement("div"); d.textContent = line; tipText.append(d);
+      continue;
+    }
+    const cells = line.split(TAB);
+    if (!grid) {
+      grid = document.createElement("div"); grid.className = "tipgrid";
+      grid.style.gridTemplateColumns = `auto repeat(${cells.length - 1}, auto auto)`;
+      tipText.append(grid);
+    }
+    cells.forEach((c, i) => {
+      if (i) { const s = document.createElement("span"); s.className = "tsep"; s.textContent = "|"; grid.append(s); }
+      const d = document.createElement("span");
+      const n = /^([+−~(]?\d|n\/a$)/.test(c);
+      d.className = (i ? "" : "tlab ") + (n ? "tnum" : "") + (/^\+\d/.test(c) && parseFloat(c.slice(1)) > EB ? " gain" : "");
+      d.textContent = c; grid.append(d);
+    });
+  }
+}
 function placeTip(x, y) {
   const w = tip.offsetWidth, h = tip.offsetHeight, pad = 8;
   let left = x + 15, top = y - h - 15;
@@ -398,11 +416,18 @@ document.addEventListener("pointerover", e => {
   if (el?.hasAttribute("title")) { el.dataset.tip = el.title; el.removeAttribute("title"); }
   const link = e.target.closest?.("a[href]");
   if (!el || !el.dataset.tip || (link && WH_TIP.test(link.href) && !link.dataset.disableWowheadTooltip)) return hideTip();
-  if (el !== tipFor) { tipFor = el; tipText.textContent = el.dataset.tip; }
+  if (el !== tipFor) { tipFor = el; fillTip(el.dataset.tip); }
   tip.style.visibility = "visible";
-  placeTip(e.clientX, e.clientY);
+  moveTip(e);
 });
-document.addEventListener("pointermove", e => { if (tipFor && e.pointerType === "mouse") placeTip(e.clientX, e.clientY); });
+// A tier box's tip opens from the box's top right corner, so it stays put while the pointer moves over the box;
+// every other tip follows the pointer.
+function moveTip(e) {
+  if (!tipFor.classList.contains("tier")) return placeTip(e.clientX, e.clientY);
+  const r = tipFor.getBoundingClientRect();
+  placeTip(r.right - 11, r.top + 11);
+}
+document.addEventListener("pointermove", e => { if (tipFor && e.pointerType === "mouse") moveTip(e); });
 // A tap shows the text until the next tap elsewhere or a scroll; a mouse hides it on leaving the element.
 document.addEventListener("pointerout", e => { if (tipFor && e.pointerType === "mouse" && !tipFor.contains(e.relatedTarget)) hideTip(); });
 document.addEventListener("pointerdown", e => { if (tipFor && !tipFor.contains(e.target)) hideTip(); });

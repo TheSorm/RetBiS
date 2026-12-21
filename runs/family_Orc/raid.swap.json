@@ -1,0 +1,855 @@
+{
+  "pool": "raid",
+  "best_dps": 1142.9071590725152,
+  "ref_at_cap": 1144.6993258617379,
+  "target_error_pct": 0.1,
+  "gear_hit": 49,
+  "cap": 50,
+  "cutoff": 114.4699325861738,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Locket of Forbidden Love",
+      "id": 279498,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Darlissa",
+      "enchant": "8218"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Hyjal Summit, Kathris",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "hit": 11,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "7646"
+    },
+    {
+      "slot": "waist",
+      "item": "Worldbreaker Belt",
+      "id": 278989,
+      "hit": 0,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Highborne Research Tablet",
+      "id": 260205,
+      "hit": 0,
+      "source": "Quest: Your Final Reward"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World drop / no source data"
+    }
+  ],
+  "slots": {
+    "main_hand": [
+      {
+        "item": "Angerforge's Battle Axe",
+        "id": 11816,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1011.3168157100955,
+        "ref": 1144.6993258617379,
+        "loss": 133.38251015164235,
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "item": "Ironfoe",
+        "id": 11684,
+        "with": "Hand of Edward the Odd",
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1000.1788414600009,
+        "ref": 1144.6993258617379,
+        "loss": 144.520484401737,
+        "source": "Dungeon: Blackrock Depths"
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Blackhand's Breadth",
+        "id": 13965,
+        "slot": "trinkets",
+        "replaces": "Highborne Research Tablet",
+        "hit": 0,
+        "dps": 1146.9367728734414,
+        "ref": 1144.6993258617379,
+        "loss": -2.23744701170358,
+        "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise"
+      },
+      {
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "slot": "trinkets",
+        "hit": 0,
+        "dps": 1144.6993258617379,
+        "ref": 1144.6993258617379,
+        "loss": 0,
+        "worn": true,
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ]
+  },
+  "empty": {
+    "back": 1115.0646013537578,
+    "chest": 1078.4800781773952,
+    "feet": 1094.3065112569732,
+    "hands": 1099.7342164093652,
+    "head": 1087.1467055641074,
+    "legs": 1087.9601720254147,
+    "main_hand": 591.5634768674191,
+    "neck": 1111.0839142921811,
+    "ranged": 1134.2443346154193,
+    "rings": 1130.423275827828,
+    "shoulder": 1106.3196864785293,
+    "trinkets": 1130.2572511856722,
+    "waist": 1117.6618090642146,
+    "wrist": 1118.8950762699874
+  },
+  "notes": {
+    "back": "No back item does better than leaving the slot empty (1115.1 DPS).",
+    "chest": "No chest item does better than leaving the slot empty (1078.5 DPS).",
+    "feet": "No feet item does better than leaving the slot empty (1094.3 DPS).",
+    "hands": "No hands item does better than leaving the slot empty (1099.7 DPS).",
+    "head": "No head item does better than leaving the slot empty (1087.1 DPS).",
+    "legs": "No legs item does better than leaving the slot empty (1088.0 DPS).",
+    "neck": "No neck item does better than leaving the slot empty (1111.1 DPS).",
+    "ranged": "No libram does better than leaving the slot empty (1134.2 DPS).",
+    "rings": "No ring does better than leaving the slot empty (1130.4 DPS).",
+    "shoulder": "No shoulder item does better than leaving the slot empty (1106.3 DPS).",
+    "waist": "No waist item does better than leaving the slot empty (1117.7 DPS).",
+    "wrist": "No wrist item does better than leaving the slot empty (1118.9 DPS)."
+  },
+  "hit_items": null,
+  "set_bonuses": [
+    {
+      "set": "Beaststalker Armor",
+      "id": 186,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1151.4767663750513,
+          "worth": 6.777440513313422,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1150.279577034076,
+          "worth": -1.1971893409752283,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1149.7120615105644,
+          "worth": -0.5675155235117018,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Bloodmail Regalia",
+      "id": 123,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1146.9584726995097,
+          "worth": 2.259146837771823,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1150.7653645732694,
+          "worth": 3.806891873759696,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1150.7653645732694,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1163.8033094431994,
+          "worth": 13.037944869930016,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Dal'Rend's Arms",
+      "id": 41,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1155.995060050593,
+          "worth": 11.29573418885525,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Defias Enforcer's Garb",
+      "id": 2136,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1153.4820192215361,
+          "worth": 8.782693359798259,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Dreadmist Raiment",
+      "id": 183,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.2892951839865,
+          "worth": 7.589969322248635,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1152.116735766307,
+          "worth": -0.17255941767939476,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1151.9368448279354,
+          "worth": -0.17989093837172732,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Armor",
+      "id": 2107,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.769654767765,
+          "worth": 0.07032890602704356,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1144.769654767765,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1148.5260161352014,
+          "worth": 3.7563613674365115,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1148.5260161352014,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Battlegear",
+      "id": 2106,
+      "worn": 5,
+      "no_bonus": 1112.9331651158268,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1118.675490665301,
+          "worth": 5.742325549474117,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1118.675490665301,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1124.0461740160322,
+          "worth": 5.3706833507312695,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1144.6993258617379,
+          "worth": 20.65315184570568,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Justice Battleplate",
+      "id": 2108,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1148.8275383018004,
+          "worth": 4.128212440062498,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1148.8275383018004,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Lightforge Armor",
+      "id": 188,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.2892951839865,
+          "worth": 7.589969322248635,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1158.1683019228187,
+          "worth": 5.879006738832231,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1158.6971166605522,
+          "worth": 0.5288147377334553,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Magister's Regalia",
+      "id": 181,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1152.2892951839865,
+          "worth": 7.589969322248635,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1151.7945455991967,
+          "worth": -0.49474958478981534,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1151.6348379230117,
+          "worth": -0.15970767618500759,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Rider of the Plaguelands",
+      "id": 2130,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1147.3745515796645,
+          "worth": 2.6752257179266508,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Scale of the Gods",
+      "id": 241,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Shadowcraft Armor",
+      "id": 184,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1151.4767663750513,
+          "worth": 6.777440513313422,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1151.4767663750513,
+          "worth": 0,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Soulforge Armor",
+      "id": 1673,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1144.7258255258498,
+          "worth": 0.02649966411195237,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1151.2679511720185,
+          "worth": 6.542125646168643,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1160.785642353665,
+          "worth": 9.517691181646569,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Spider's Kiss",
+      "id": 65,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1146.4981555136017,
+          "worth": 1.798829651863798,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Spirit of Eskhandar",
+      "id": 261,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1151.4767663750513,
+          "worth": 6.777440513313422,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1160.2303380780832,
+          "worth": 8.753571703031866,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Stormshroud Armor",
+      "id": 142,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1146.8122519644712,
+          "worth": 2.112926102733354,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1146.8122519644712,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1149.9753691270303,
+          "worth": 3.163117162559047,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "Teachings of the Furbolgs",
+      "id": 2071,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1150.6761568048048,
+          "worth": 5.976830943066943,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Elements",
+      "id": 187,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.2892951839865,
+          "worth": 7.589969322248635,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1158.1683019228187,
+          "worth": 5.879006738832231,
+          "room": true
+        },
+        {
+          "pieces": 6,
+          "dps": 1158.6971166605522,
+          "worth": 0.5288147377334553,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Gladiator",
+      "id": 1,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 3,
+          "dps": 1149.2176195372797,
+          "worth": 4.518293675541827,
+          "room": true
+        },
+        {
+          "pieces": 4,
+          "dps": 1159.215922903549,
+          "worth": 9.998303366269283,
+          "room": true
+        },
+        {
+          "pieces": 5,
+          "dps": 1168.0369692499264,
+          "worth": 8.821046346377443,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Determination",
+      "id": 469,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.3421155991432,
+          "worth": 7.642789737405337,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Fortitude",
+      "id": 470,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1145.755181203717,
+          "worth": 1.0558553419791679,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Intent",
+      "id": 473,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1145.755181203717,
+          "worth": 1.0558553419791679,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Resolution",
+      "id": 467,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.3421155991432,
+          "worth": 7.642789737405337,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Resolve",
+      "id": 468,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1152.3421155991432,
+          "worth": 7.642789737405337,
+          "room": true
+        }
+      ]
+    },
+    {
+      "set": "The Highlander's Will",
+      "id": 472,
+      "worn": 0,
+      "no_bonus": 1144.6993258617379,
+      "bonuses": [
+        {
+          "pieces": 2,
+          "dps": 1144.6993258617379,
+          "worth": 0,
+          "room": true
+        },
+        {
+          "pieces": 3,
+          "dps": 1145.755181203717,
+          "worth": 1.0558553419791679,
+          "room": true
+        }
+      ]
+    }
+  ]
+}
