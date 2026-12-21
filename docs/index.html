@@ -46,8 +46,13 @@ button { font: inherit; color: inherit; }
 .menu-btn { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 8px;
   background: var(--surface); cursor: pointer; }
 .menu-btn:hover { border-color: var(--accent); }
+.brandwrap { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+/* The page's name stays on the site name's line, on its baseline, with the authors below both. */
+.brandline { display: flex; align-items: baseline; gap: 12px; min-width: 0; }
 .brand { font: 20px/1 var(--display); text-decoration: none; white-space: nowrap; }
 .brand b { color: var(--accent); font-weight: 400; }
+/* The authors, small under the site's name. */
+.byline { font-size: 11px; line-height: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .crumb { color: var(--muted); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .side { position: fixed; z-index: 35; top: calc(var(--top) + env(safe-area-inset-top, 0px)); bottom: 0; left: 0; width: var(--side);
   padding: 16px 10px calc(16px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
@@ -290,8 +295,13 @@ footer { font-size: 13px; color: var(--muted); }
   <button class="menu-btn" id="menu" type="button" aria-label="Menu" aria-controls="side" aria-expanded="true">
     <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
   </button>
-  <a class="brand" href="#/gear/t1-bis">Retribution <b>BiS</b></a>
-  <span class="crumb" id="crumb"></span>
+  <div class="brandwrap">
+    <div class="brandline">
+      <a class="brand" href="#/gear/t1-bis">Retribution <b>BiS</b></a>
+      <span class="crumb" id="crumb"></span>
+    </div>
+    <span class="byline">by Sules, Pride, TheSorm, Baranor and Thorgeirr</span>
+  </div>
 </header>
 
 <nav class="side" id="side" aria-label="Pages">
