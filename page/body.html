@@ -101,7 +101,7 @@ addEventListener("hashchange", route);
 route();
 
 const D = /*DATA*/null;
-const SLOT_LABEL = {head:"Head",neck:"Neck",shoulder:"Shoulder",back:"Back",chest:"Chest",wrist:"Wrist",hands:"Hands",waist:"Waist",legs:"Legs",feet:"Feet",finger1:"Ring",finger2:"Ring",rings:"Rings",trinket1:"Trinket",trinket2:"Trinket",trinkets:"Trinkets",main_hand:"Main hand",ranged:"Libram"};
+const SLOT_LABEL = {head:"Head",neck:"Neck",shoulder:"Shoulder",back:"Back",chest:"Chest",wrist:"Wrist",hands:"Hands",waist:"Waist",legs:"Legs",feet:"Feet",finger1:"Ring",finger2:"Ring",rings:"Rings",trinket1:"Trinket",trinket2:"Trinket",trinkets:"Trinkets",main_hand:"Weapon",ranged:"Libram"};
 const ORDER = ["head","neck","shoulder","back","chest","wrist","hands","waist","legs","feet","rings","trinkets","main_hand","ranged"];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const f1 = x => (Math.round(x*10)/10).toFixed(1);
@@ -141,11 +141,11 @@ document.getElementById("foot").textContent = `95% confidence interval ±${D.tar
 
 // A set links to its Wowhead Forever page by set id; Wowhead fixes up the name in the path.
 const setLink = v => v.id ? `<a href="https://www.wowhead.com/forever/item-set=${v.id}/${v.n.toLowerCase().replace(/[']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}" target="_blank" rel="noopener">${esc(v.n)}</a>` : esc(v.n);
-// The gear sets laid out like the character window: the left column, the right column, the weapons under the middle.
-const SHEET_LEFT = ["head", "neck", "shoulder", "back", "chest", "shirt", "tabard", "wrist"];
-const SHEET_RIGHT = ["hands", "waist", "legs", "feet", "finger1", "finger2", "trinket1", "trinket2"];
-const SHEET_BOTTOM = ["main_hand", "off_hand", "ranged"];
-const SHEET_LABEL = { ...SLOT_LABEL, shirt: "Shirt", tabard: "Tabard", off_hand: "Off hand" };
+// The gear sets laid out like the character window: the left column with the weapon at its foot, the right column
+// with the libram, and the middle box as tall as both. A two-hander leaves no off hand, so the sheet has no such slot.
+const SHEET_LEFT = ["head", "neck", "shoulder", "back", "chest", "shirt", "tabard", "wrist", "main_hand"];
+const SHEET_RIGHT = ["hands", "waist", "legs", "feet", "finger1", "finger2", "trinket1", "trinket2", "ranged"];
+const SHEET_LABEL = { ...SLOT_LABEL, shirt: "Shirt", tabard: "Tabard" };
 const slotKey = s => s.startsWith("finger") ? "rings" : s.startsWith("trinket") ? "trinkets" : s;
 const SETS = {
   bis: { dps: D.best, hit: D.hit, cap: D.cap, gear: D.bis },
@@ -178,9 +178,7 @@ function renderSheet(which) {
   const center = `<div class="gcenter"><div class="facts">${facts.map(([b, l]) => `<div class="fact"><b>${b}</b><span>${l}</span></div>`).join("")}</div></div>`;
   document.getElementById("sheet").innerHTML =
     `<div class="gcol left">${SHEET_LEFT.map(k => gslot(k, by[k], "left")).join("")}</div>${center}` +
-    `<div class="gcol right">${SHEET_RIGHT.map(k => gslot(k, by[k], "right")).join("")}</div>` +
-    // The libram sits under the right column and is aligned like it.
-    `<div class="gcol bottom">${SHEET_BOTTOM.map(k => gslot(k, by[k], k === "ranged" ? "bottom right" : "bottom")).join("")}</div>`;
+    `<div class="gcol right">${SHEET_RIGHT.map(k => gslot(k, by[k], "right")).join("")}</div>`;
   for (const b of document.querySelectorAll("#seg button")) b.setAttribute("aria-pressed", String(b.dataset.set === which));
   // On touch devices Wowhead binds a tap tooltip to each link once at load; links drawn later need it again.
   window.WH?.Tooltips?.attachTouchTooltips?.(document.getElementById("sheet"));
