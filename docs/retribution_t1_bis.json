@@ -7,7 +7,6 @@
   "pool": "phase 1 raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source outside them; Band of the Better Half left out; rank-14 PvP weapons and items with an hour's cooldown ranked but kept out of BiS; items new in 1.60.1 with no known source searched as raid loot",
   "forever_commit": "449e873fc9 (v1.0.108)",
   "runs": "2026-12-20",
-  "older_sections": "mob types, creature families and the set without tier 1 are from the 2026-12-17 runs on 1b9f109080 (database 1.60.1.71427) until their rerun lands",
   "sources_commit": "449e873fc9"
  },
  "sim": {
@@ -267,14 +266,42 @@
     "set": null,
     "slot_worth_dps": 10.5,
     "source": "World drop / no source data"
+   },
+   {
+    "slot": "shirt",
+    "item": "Premo's Poise-Demanding Uniform",
+    "id": 221316,
+    "wowhead": "https://www.wowhead.com/forever/item=221316",
+    "quality": "common",
+    "item_level": 55,
+    "hit_rating": 0,
+    "source_category": "Quest",
+    "enchant": null,
+    "set": null,
+    "slot_worth_dps": null,
+    "source": "Quest: Ever After; Vendor: Rix Xizzix"
+   },
+   {
+    "slot": "tabard",
+    "item": "Guild Tabard",
+    "id": 5976,
+    "wowhead": "https://www.wowhead.com/forever/item=5976",
+    "quality": "common",
+    "item_level": 1,
+    "hit_rating": 0,
+    "source_category": "Vendor",
+    "enchant": null,
+    "set": null,
+    "slot_worth_dps": null,
+    "source": "Vendor: Lyesa Steelbrow; Vendor: Edward Remington; Vendor: Garyl; Vendor: Thrumn; Vendor: Merill Pleasance; Vendor: Shalumon; Vendor: Rebecca Laughlin"
    }
   ]
  },
  "without_tier1": {
   "description": "The best gear with every Justice piece, Sentinel token and crafted, left out: its own search over the same sources and rules.",
-  "dps": 1089.2,
-  "dps_against_bis": -22.3,
-  "gear_hit_rating": 56,
+  "dps": 1116.2,
+  "dps_against_bis": 4.7,
+  "gear_hit_rating": 54,
   "hit_cap_rating": 50,
   "gear": [
    {
@@ -293,31 +320,30 @@
    },
    {
     "slot": "neck",
-    "item": "King's Covenant",
-    "id": 278495,
-    "wowhead": "https://www.wowhead.com/forever/item=278495",
+    "item": "Locket of Forbidden Love",
+    "id": 279498,
+    "wowhead": "https://www.wowhead.com/forever/item=279498",
     "quality": "epic",
-    "item_level": 72,
-    "hit_rating": 11,
+    "item_level": 75,
+    "hit_rating": 0,
     "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250079",
+    "source_link": "https://www.wowhead.com/forever/npc=259906",
     "enchant": "Spell Power",
-    "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    "also_in_bis": true,
+    "source": "Raid: The Barrow Deeps, Darlissa"
    },
    {
     "slot": "shoulder",
-    "item": "Pauldrons of Zin-Azshari",
-    "id": 278526,
-    "wowhead": "https://www.wowhead.com/forever/item=278526",
+    "item": "Pauldrons of Shattered Summits",
+    "id": 278915,
+    "wowhead": "https://www.wowhead.com/forever/item=278915",
     "quality": "epic",
-    "item_level": 68,
-    "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250081",
+    "item_level": 72,
+    "hit_rating": 11,
+    "source_category": "Unknown",
     "enchant": null,
     "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Vaelorian"
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
    },
    {
     "slot": "back",
@@ -335,59 +361,55 @@
    },
    {
     "slot": "chest",
-    "item": "Vest of the Lightless Sky",
-    "id": 278509,
-    "wowhead": "https://www.wowhead.com/forever/item=278509",
-    "quality": "epic",
-    "item_level": 65,
-    "hit_rating": 10,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=249790",
-    "enchant": "Greater Stats",
-    "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
-   },
-   {
-    "slot": "wrist",
-    "item": "Bracers of Borrowed Power",
-    "id": 280211,
-    "wowhead": "https://www.wowhead.com/forever/item=280211",
+    "item": "Warplate of Burden",
+    "id": 278452,
+    "wowhead": "https://www.wowhead.com/forever/item=278452",
     "quality": "epic",
     "item_level": 72,
     "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250079",
-    "enchant": "Greater Spellpower",
+    "source_category": "Unknown",
+    "enchant": "Greater Stats",
     "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+   },
+   {
+    "slot": "wrist",
+    "item": "Destructive Bindings",
+    "id": 278948,
+    "wowhead": "https://www.wowhead.com/forever/item=278948",
+    "quality": "epic",
+    "item_level": 72,
+    "hit_rating": 11,
+    "source_category": "Unknown",
+    "enchant": "Greater Spellpower",
+    "also_in_bis": true,
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
    },
    {
     "slot": "hands",
-    "item": "Huntmaster's Gauntlets",
-    "id": 278277,
-    "wowhead": "https://www.wowhead.com/forever/item=278277",
+    "item": "Talons of the Iron Raven",
+    "id": 279503,
+    "wowhead": "https://www.wowhead.com/forever/item=279503",
     "quality": "epic",
-    "item_level": 70,
+    "item_level": 75,
     "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=257638",
+    "source_category": "Unknown",
     "enchant": "Holy Power",
     "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
    },
    {
     "slot": "waist",
-    "item": "Winterhide Cinch",
-    "id": 278616,
-    "wowhead": "https://www.wowhead.com/forever/item=278616",
+    "item": "Worldbreaker Belt",
+    "id": 278989,
+    "wowhead": "https://www.wowhead.com/forever/item=278989",
     "quality": "epic",
-    "item_level": 65,
+    "item_level": 72,
     "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=259867",
+    "source_category": "Unknown",
     "enchant": null,
-    "also_in_bis": false,
-    "source": "Raid: The Barrow Deeps, Chillhowl"
+    "also_in_bis": true,
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
    },
    {
     "slot": "legs",
@@ -405,17 +427,17 @@
    },
    {
     "slot": "feet",
-    "item": "Summitrider Footpads",
-    "id": 278274,
-    "wowhead": "https://www.wowhead.com/forever/item=278274",
+    "item": "Direclaw Greaves",
+    "id": 278459,
+    "wowhead": "https://www.wowhead.com/forever/item=278459",
     "quality": "epic",
     "item_level": 70,
-    "hit_rating": 19,
+    "hit_rating": 0,
     "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=257638",
+    "source_link": "https://www.wowhead.com/forever/zone=16597",
     "enchant": "Greater Agility",
     "also_in_bis": false,
-    "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+    "source": "Raid: Hyjal Summit"
    },
    {
     "slot": "finger1",
@@ -447,17 +469,17 @@
    },
    {
     "slot": "trinket1",
-    "item": "Darkmoon Card: Maelstrom",
-    "id": 19289,
-    "wowhead": "https://www.wowhead.com/forever/item=19289",
-    "quality": "epic",
-    "item_level": 65,
+    "item": "Hand of Justice",
+    "id": 11815,
+    "wowhead": "https://www.wowhead.com/forever/item=11815",
+    "quality": "rare",
+    "item_level": 58,
     "hit_rating": 0,
-    "source_category": "Quest",
-    "source_link": "https://www.wowhead.com/forever/quest=7929",
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=1584",
     "enchant": null,
     "also_in_bis": false,
-    "source": "Quest: Darkmoon Elementals Deck"
+    "source": "Dungeon: Blackrock Depths"
    },
    {
     "slot": "trinket2",
@@ -475,17 +497,16 @@
    },
    {
     "slot": "main_hand",
-    "item": "Wyr'raendor, the Rotcleaver",
-    "id": 278217,
-    "wowhead": "https://www.wowhead.com/forever/item=278217",
+    "item": "Drazhuul, Harvester of Empires",
+    "id": 278678,
+    "wowhead": "https://www.wowhead.com/forever/item=278678",
     "quality": "epic",
     "item_level": 70,
-    "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250076",
+    "hit_rating": 16,
+    "source_category": "Unknown",
     "enchant": "Crusader",
-    "also_in_bis": true,
-    "source": "Raid: Hyjal Summit, Ancient of Decay"
+    "also_in_bis": false,
+    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
    },
    {
     "slot": "ranged",
@@ -499,6 +520,32 @@
     "enchant": null,
     "also_in_bis": true,
     "source": "World drop / no source data"
+   },
+   {
+    "slot": "shirt",
+    "item": "Premo's Poise-Demanding Uniform",
+    "id": 221316,
+    "wowhead": "https://www.wowhead.com/forever/item=221316",
+    "quality": "common",
+    "item_level": 55,
+    "hit_rating": 0,
+    "source_category": "Quest",
+    "enchant": null,
+    "also_in_bis": true,
+    "source": "Quest: Ever After; Vendor: Rix Xizzix"
+   },
+   {
+    "slot": "tabard",
+    "item": "Guild Tabard",
+    "id": 5976,
+    "wowhead": "https://www.wowhead.com/forever/item=5976",
+    "quality": "common",
+    "item_level": 1,
+    "hit_rating": 0,
+    "source_category": "Vendor",
+    "enchant": null,
+    "also_in_bis": true,
+    "source": "Vendor: Lyesa Steelbrow; Vendor: Edward Remington; Vendor: Garyl; Vendor: Thrumn; Vendor: Merill Pleasance; Vendor: Shalumon; Vendor: Rebecca Laughlin"
    }
   ]
  },
@@ -1135,7 +1182,7 @@
     "hit_rating": 0,
     "source_category": "Dungeon",
     "source_link": "https://www.wowhead.com/forever/zone=209",
-    "dps_change": -24.2,
+    "dps_change": -24.7,
     "within_error": false,
     "source": "Dungeon: Shadowfang Keep"
    },
@@ -1161,7 +1208,7 @@
     "hit_rating": 0,
     "source_category": "Dungeon",
     "source_link": "https://www.wowhead.com/forever/zone=1581",
-    "dps_change": -25.5,
+    "dps_change": -26,
     "within_error": false,
     "source": "Dungeon: The Deadmines"
    },
@@ -1647,19 +1694,6 @@
     "source": "Dungeon: Blackrock Spire"
    },
    {
-    "item": "Darlissa's Embrace",
-    "id": 278964,
-    "wowhead": "https://www.wowhead.com/forever/item=278964",
-    "quality": "epic",
-    "item_level": 70,
-    "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=259906",
-    "dps_change": -24.3,
-    "within_error": false,
-    "source": "Raid: The Barrow Deeps, Darlissa"
-   },
-   {
     "item": "Chestplate of Tranquility",
     "id": 18373,
     "wowhead": "https://www.wowhead.com/forever/item=18373",
@@ -1695,23 +1729,9 @@
     "hit_rating": 0,
     "source_category": "Drop",
     "source_link": "https://www.wowhead.com/forever/zone=1377",
-    "dps_change": -25,
+    "dps_change": -26.3,
     "within_error": false,
     "source": "Drop: Silithus"
-   },
-   {
-    "item": "Shaper's Robe",
-    "id": 287037,
-    "wowhead": "https://www.wowhead.com/forever/item=287037",
-    "quality": "rare",
-    "item_level": 60,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=16667",
-    "dps_change": -26.5,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Dungeon: The Shaper's Terrace"
    },
    {
     "item": "Tunic of the Restless",
@@ -1726,6 +1746,33 @@
     "full_impact_change": -6.7,
     "within_error": false,
     "source": "Raid: Hyjal Summit, Kathris"
+   },
+   {
+    "item": "Darlissa's Embrace",
+    "id": 278964,
+    "wowhead": "https://www.wowhead.com/forever/item=278964",
+    "quality": "epic",
+    "item_level": 70,
+    "hit_rating": 0,
+    "source_category": "Raid",
+    "source_link": "https://www.wowhead.com/forever/npc=259906",
+    "dps_change": -27.3,
+    "within_error": false,
+    "source": "Raid: The Barrow Deeps, Darlissa"
+   },
+   {
+    "item": "Shaper's Robe",
+    "id": 287037,
+    "wowhead": "https://www.wowhead.com/forever/item=287037",
+    "quality": "rare",
+    "item_level": 60,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=16667",
+    "dps_change": -27.9,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Dungeon: The Shaper's Terrace"
    },
    {
     "item": "Singed Cloth Robe",
@@ -2597,20 +2644,6 @@
     "source": "Raid: Hyjal Summit"
    },
    {
-    "item": "Skin-Flayed Footguards",
-    "id": 287000,
-    "wowhead": "https://www.wowhead.com/forever/item=287000",
-    "quality": "rare",
-    "item_level": 39,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=16550",
-    "dps_change": -18.9,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Dungeon: The Drowned City"
-   },
-   {
     "item": "Excelsior Boots",
     "id": 4109,
     "wowhead": "https://www.wowhead.com/forever/item=4109",
@@ -2665,6 +2698,20 @@
     "source": "Quest: Mazen's Behest"
    },
    {
+    "item": "Skin-Flayed Footguards",
+    "id": 287000,
+    "wowhead": "https://www.wowhead.com/forever/item=287000",
+    "quality": "rare",
+    "item_level": 39,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=16550",
+    "dps_change": -20,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Dungeon: The Drowned City"
+   },
+   {
     "item": "Southsea Mojo Boots",
     "id": 20641,
     "wowhead": "https://www.wowhead.com/forever/item=20641",
@@ -2689,19 +2736,6 @@
     "dps_change": -20.4,
     "within_error": false,
     "source": "Quest: Ribbly Screwspigot"
-   },
-   {
-    "item": "Verdant Footpads",
-    "id": 13954,
-    "wowhead": "https://www.wowhead.com/forever/item=13954",
-    "quality": "rare",
-    "item_level": 62,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2017",
-    "dps_change": -20.4,
-    "within_error": false,
-    "source": "Dungeon: Stratholme"
    },
    {
     "item": "Shieldplate Sabatons",
@@ -2769,30 +2803,17 @@
     "source": "Quest: The Mark of Quality"
    },
    {
-    "item": "Corpselight Greaves",
-    "id": 14537,
-    "wowhead": "https://www.wowhead.com/forever/item=14537",
+    "item": "Verdant Footpads",
+    "id": 13954,
+    "wowhead": "https://www.wowhead.com/forever/item=13954",
     "quality": "rare",
     "item_level": 62,
     "hit_rating": 0,
     "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2057",
-    "dps_change": -22.4,
+    "source_link": "https://www.wowhead.com/forever/zone=2017",
+    "dps_change": -22.2,
     "within_error": false,
-    "source": "Dungeon: Scholomance"
-   },
-   {
-    "item": "Shadowy Mail Greaves",
-    "id": 18694,
-    "wowhead": "https://www.wowhead.com/forever/item=18694",
-    "quality": "rare",
-    "item_level": 62,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2057",
-    "dps_change": -22.4,
-    "within_error": false,
-    "source": "Dungeon: Scholomance"
+    "source": "Dungeon: Stratholme"
    },
    {
     "item": "Jungle Boots",
@@ -2806,6 +2827,32 @@
     "dps_change": -23.1,
     "within_error": false,
     "source": "Quest: The Green Hills of Stranglethorn"
+   },
+   {
+    "item": "Corpselight Greaves",
+    "id": 14537,
+    "wowhead": "https://www.wowhead.com/forever/item=14537",
+    "quality": "rare",
+    "item_level": 62,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=2057",
+    "dps_change": -23.5,
+    "within_error": false,
+    "source": "Dungeon: Scholomance"
+   },
+   {
+    "item": "Shadowy Mail Greaves",
+    "id": 18694,
+    "wowhead": "https://www.wowhead.com/forever/item=18694",
+    "quality": "rare",
+    "item_level": 62,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=2057",
+    "dps_change": -23.5,
+    "within_error": false,
+    "source": "Dungeon: Scholomance"
    },
    {
     "item": "Hellion Boots",
@@ -3033,20 +3080,6 @@
     "source": "Vendor: Mokvar; Vendor: Deliana"
    },
    {
-    "item": "Gloves of Holy Might",
-    "id": 867,
-    "wowhead": "https://www.wowhead.com/forever/item=867",
-    "quality": "epic",
-    "item_level": 42,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=796",
-    "dps_change": 2.4,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Dungeon: Scarlet Monastery; Dungeon: Uldaman; Drop: Riverglades"
-   },
-   {
     "item": "Theramore Gauntlets",
     "id": 271940,
     "wowhead": "https://www.wowhead.com/forever/item=271940",
@@ -3147,6 +3180,20 @@
     "source": "Raid: The Barrow Deeps, Umbrinoth"
    },
    {
+    "item": "Gloves of Holy Might",
+    "id": 867,
+    "wowhead": "https://www.wowhead.com/forever/item=867",
+    "quality": "epic",
+    "item_level": 42,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=796",
+    "dps_change": -0.2,
+    "within_error": true,
+    "bind_on_equip": true,
+    "source": "Dungeon: Scarlet Monastery; Dungeon: Uldaman; Drop: Riverglades"
+   },
+   {
     "item": "Timbermaw Brawlers",
     "id": 19049,
     "wowhead": "https://www.wowhead.com/forever/item=19049",
@@ -3245,19 +3292,6 @@
     "source": "Quest: Unfinished Gordok Business"
    },
    {
-    "item": "Gargoyle Slashers",
-    "id": 13957,
-    "wowhead": "https://www.wowhead.com/forever/item=13957",
-    "quality": "rare",
-    "item_level": 61,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2057",
-    "dps_change": -2.7,
-    "within_error": false,
-    "source": "Dungeon: Scholomance"
-   },
-   {
     "item": "Soulwake Gauntlets",
     "id": 278438,
     "wowhead": "https://www.wowhead.com/forever/item=278438",
@@ -3285,17 +3319,17 @@
     "source": "Raid: Hyjal Summit, Nythus the Dreambound"
    },
    {
-    "item": "Vaelorian's Clutches",
-    "id": 278264,
-    "wowhead": "https://www.wowhead.com/forever/item=278264",
-    "quality": "epic",
-    "item_level": 68,
+    "item": "Gargoyle Slashers",
+    "id": 13957,
+    "wowhead": "https://www.wowhead.com/forever/item=13957",
+    "quality": "rare",
+    "item_level": 61,
     "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250081",
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=2057",
     "dps_change": -3.9,
     "within_error": false,
-    "source": "Raid: Hyjal Summit, Vaelorian"
+    "source": "Dungeon: Scholomance"
    },
    {
     "item": "Felclaw Gauntlets",
@@ -3326,19 +3360,6 @@
     "source": "Raid: The Barrow Deeps, Ravus; Sentinel token"
    },
    {
-    "item": "Fists of Phalanx",
-    "id": 11745,
-    "wowhead": "https://www.wowhead.com/forever/item=11745",
-    "quality": "rare",
-    "item_level": 56,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=1584",
-    "dps_change": -4.6,
-    "within_error": false,
-    "source": "Dungeon: Blackrock Depths"
-   },
-   {
     "item": "Theramore Handguards",
     "id": 271950,
     "wowhead": "https://www.wowhead.com/forever/item=271950",
@@ -3365,6 +3386,19 @@
     "source": "New in 1.60.1, no source yet"
    },
    {
+    "item": "Vaelorian's Clutches",
+    "id": 278264,
+    "wowhead": "https://www.wowhead.com/forever/item=278264",
+    "quality": "epic",
+    "item_level": 68,
+    "hit_rating": 0,
+    "source_category": "Raid",
+    "source_link": "https://www.wowhead.com/forever/npc=250081",
+    "dps_change": -5.1,
+    "within_error": false,
+    "source": "Raid: Hyjal Summit, Vaelorian"
+   },
+   {
     "item": "Death Grips",
     "id": 18722,
     "wowhead": "https://www.wowhead.com/forever/item=18722",
@@ -3377,6 +3411,19 @@
     "full_impact_change": -15.1,
     "within_error": false,
     "source": "Dungeon: Stratholme"
+   },
+   {
+    "item": "Fists of Phalanx",
+    "id": 11745,
+    "wowhead": "https://www.wowhead.com/forever/item=11745",
+    "quality": "rare",
+    "item_level": 56,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=1584",
+    "dps_change": -5.9,
+    "within_error": false,
+    "source": "Dungeon: Blackrock Depths"
    },
    {
     "item": "Brazen Gauntlets",
@@ -3420,19 +3467,6 @@
     "source": "Raid: Hyjal Summit, Old Gloomlurker"
    },
    {
-    "item": "Atal'ai Gloves of Holy Wrath",
-    "id": 10787,
-    "wowhead": "https://www.wowhead.com/forever/item=10787",
-    "quality": "rare",
-    "item_level": 52,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=1477",
-    "dps_change": -7.2,
-    "within_error": false,
-    "source": "Dungeon: The Temple of Atal'Hakkar"
-   },
-   {
     "item": "Maddening Gauntlets",
     "id": 11867,
     "wowhead": "https://www.wowhead.com/forever/item=11867",
@@ -3470,6 +3504,19 @@
     "dps_change": -8.5,
     "within_error": false,
     "source": "Quest: The Mark of Quality"
+   },
+   {
+    "item": "Atal'ai Gloves of Holy Wrath",
+    "id": 10787,
+    "wowhead": "https://www.wowhead.com/forever/item=10787",
+    "quality": "rare",
+    "item_level": 52,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=1477",
+    "dps_change": -8.7,
+    "within_error": false,
+    "source": "Dungeon: The Temple of Atal'Hakkar"
    },
    {
     "item": "Ironforge Agent's Gloves",
@@ -3525,19 +3572,6 @@
     "dps_change": -10.6,
     "within_error": false,
     "source": "Quest: Drowned Sorrows"
-   },
-   {
-    "item": "Dog Training Gloves",
-    "id": 7756,
-    "wowhead": "https://www.wowhead.com/forever/item=7756",
-    "quality": "rare",
-    "item_level": 36,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=796",
-    "dps_change": -10.8,
-    "within_error": false,
-    "source": "Dungeon: Scarlet Monastery"
    },
    {
     "item": "Slagplate Gauntlets",
@@ -3634,6 +3668,19 @@
     "dps_change": -12.2,
     "within_error": false,
     "source": "Quest: Reagents for Reclaimers Inc."
+   },
+   {
+    "item": "Dog Training Gloves",
+    "id": 7756,
+    "wowhead": "https://www.wowhead.com/forever/item=7756",
+    "quality": "rare",
+    "item_level": 36,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=796",
+    "dps_change": -12.2,
+    "within_error": false,
+    "source": "Dungeon: Scarlet Monastery"
    },
    {
     "item": "Alterac Assassin's Gloves",
@@ -4109,19 +4156,6 @@
     "source": "Raid: Hyjal Summit, Anara Chillwind"
    },
    {
-    "item": "Moon Guard Warhelm",
-    "id": 278524,
-    "wowhead": "https://www.wowhead.com/forever/item=278524",
-    "quality": "epic",
-    "item_level": 65,
-    "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=249787",
-    "dps_change": -31.9,
-    "within_error": false,
-    "source": "Raid: Hyjal Summit, Anara Chillwind"
-   },
-   {
     "item": "Crown of the Hollow Queen",
     "id": 278615,
     "wowhead": "https://www.wowhead.com/forever/item=278615",
@@ -4148,6 +4182,19 @@
     "full_impact_change": -13.9,
     "within_error": false,
     "source": "Raid: Hyjal Summit, Vaelorian"
+   },
+   {
+    "item": "Moon Guard Warhelm",
+    "id": 278524,
+    "wowhead": "https://www.wowhead.com/forever/item=278524",
+    "quality": "epic",
+    "item_level": 65,
+    "hit_rating": 0,
+    "source_category": "Raid",
+    "source_link": "https://www.wowhead.com/forever/npc=249787",
+    "dps_change": -32.7,
+    "within_error": false,
+    "source": "Raid: Hyjal Summit, Anara Chillwind"
    },
    {
     "item": "Insightful Hood",
@@ -4394,20 +4441,6 @@
     "source": "Dungeon: Blackrock Depths"
    },
    {
-    "item": "Death Howl's Guise",
-    "id": 284199,
-    "wowhead": "https://www.wowhead.com/forever/item=284199",
-    "quality": "uncommon",
-    "item_level": 51,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=361",
-    "dps_change": -41.9,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Drop: Felwood"
-   },
-   {
     "item": "Soldier's Visor",
     "id": 277235,
     "wowhead": "https://www.wowhead.com/forever/item=277235",
@@ -4472,6 +4505,20 @@
     "dps_change": -42.7,
     "within_error": false,
     "source": "Quest: Rise, Obsidion!"
+   },
+   {
+    "item": "Death Howl's Guise",
+    "id": 284199,
+    "wowhead": "https://www.wowhead.com/forever/item=284199",
+    "quality": "uncommon",
+    "item_level": 51,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=361",
+    "dps_change": -42.8,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Drop: Felwood"
    },
    {
     "item": "Drakefire Headguard",
@@ -5321,19 +5368,6 @@
     "source": "Crafted: Blacksmithing"
    },
    {
-    "item": "Threadbare Trousers",
-    "id": 18346,
-    "wowhead": "https://www.wowhead.com/forever/item=18346",
-    "quality": "rare",
-    "item_level": 60,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2557",
-    "dps_change": -19.8,
-    "within_error": false,
-    "source": "Dungeon: Dire Maul"
-   },
-   {
     "item": "Doomcaller's Pants",
     "id": 270074,
     "wowhead": "https://www.wowhead.com/forever/item=270074",
@@ -5345,6 +5379,19 @@
     "dps_change": -20.6,
     "within_error": false,
     "source": "Quest: Solution to Doom"
+   },
+   {
+    "item": "Threadbare Trousers",
+    "id": 18346,
+    "wowhead": "https://www.wowhead.com/forever/item=18346",
+    "quality": "rare",
+    "item_level": 60,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=2557",
+    "dps_change": -21.3,
+    "within_error": false,
+    "source": "Dungeon: Dire Maul"
    },
    {
     "item": "Dragonflight Leggings",
@@ -6044,7 +6091,7 @@
     "hit_rating": 0,
     "source_category": "Dungeon",
     "source_link": "https://www.wowhead.com/forever/zone=2017",
-    "dps_change": -88.2,
+    "dps_change": -90.9,
     "within_error": false,
     "source": "Dungeon: Stratholme"
    },
@@ -6218,19 +6265,6 @@
     "source": "Quest: Contents Under Pressure"
    },
    {
-    "item": "Bonecrusher",
-    "id": 18420,
-    "wowhead": "https://www.wowhead.com/forever/item=18420",
-    "quality": "rare",
-    "item_level": 63,
-    "hit_rating": 0,
-    "source_category": "Quest",
-    "source_link": "https://www.wowhead.com/forever/quest=7877",
-    "dps_change": -109.5,
-    "within_error": false,
-    "source": "Quest: The Treasure of the Shen'dralar"
-   },
-   {
     "item": "Brutehammer of the Tiger",
     "id": 15267,
     "wowhead": "https://www.wowhead.com/forever/item=15267",
@@ -6393,19 +6427,6 @@
     "source": "Quest: 1200 Tickets - Amulet of the Darkmoon"
    },
    {
-    "item": "Courier's Clasp",
-    "id": 279833,
-    "wowhead": "https://www.wowhead.com/forever/item=279833",
-    "quality": "rare",
-    "item_level": 55,
-    "hit_rating": 0,
-    "source_category": "Quest",
-    "source_link": "https://www.wowhead.com/forever/quest=95264",
-    "dps_change": -17.3,
-    "within_error": false,
-    "source": "Quest: Shaw Needs To Know; Quest: Thrall Needs to Know"
-   },
-   {
     "item": "King's Covenant",
     "id": 278495,
     "wowhead": "https://www.wowhead.com/forever/item=278495",
@@ -6445,20 +6466,6 @@
     "full_impact_change": -1.3,
     "within_error": false,
     "source": "Raid quest: For All To See; Raid quest: Celebrating Good Times"
-   },
-   {
-    "item": "Demonstrike Emblem",
-    "id": 284708,
-    "wowhead": "https://www.wowhead.com/forever/item=284708",
-    "quality": "uncommon",
-    "item_level": 42,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=405",
-    "dps_change": -19.1,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Drop: Desolace"
    },
    {
     "item": "Tempest Talisman",
@@ -6511,32 +6518,6 @@
     "within_error": false,
     "bind_on_equip": true,
     "source": "World drop / no source data"
-   },
-   {
-    "item": "Ghostshard Talisman",
-    "id": 7731,
-    "wowhead": "https://www.wowhead.com/forever/item=7731",
-    "quality": "rare",
-    "item_level": 35,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=796",
-    "dps_change": -20.4,
-    "within_error": false,
-    "source": "Dungeon: Scarlet Monastery"
-   },
-   {
-    "item": "Nama's Cherished Necklace",
-    "id": 279893,
-    "wowhead": "https://www.wowhead.com/forever/item=279893",
-    "quality": "uncommon",
-    "item_level": 57,
-    "hit_rating": 0,
-    "source_category": "Quest",
-    "source_link": "https://www.wowhead.com/forever/quest=92070",
-    "dps_change": -20.9,
-    "within_error": false,
-    "source": "Quest: A Lost Memento"
    },
    {
     "item": "Skywarden Pendant",
@@ -6631,19 +6612,6 @@
     "source": "Quest: 1200 Tickets - Orb of the Darkmoon"
    },
    {
-    "item": "Stygian Bone Amulet",
-    "id": 6695,
-    "wowhead": "https://www.wowhead.com/forever/item=6695",
-    "quality": "rare",
-    "item_level": 34,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=491",
-    "dps_change": -21.5,
-    "within_error": false,
-    "source": "Dungeon: Razorfen Kraul"
-   },
-   {
     "item": "Demon Worshipper's Necklace",
     "id": 287035,
     "wowhead": "https://www.wowhead.com/forever/item=287035",
@@ -6707,19 +6675,6 @@
     "within_error": false,
     "bind_on_equip": true,
     "source": "World drop / no source data"
-   },
-   {
-    "item": "Abomination Chain",
-    "id": 274385,
-    "wowhead": "https://www.wowhead.com/forever/item=274385",
-    "quality": "rare",
-    "item_level": 42,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=722",
-    "dps_change": -22.2,
-    "within_error": false,
-    "source": "Dungeon: Razorfen Downs"
    },
    {
     "item": "Prismatic Pendant of the Falcon",
@@ -6787,45 +6742,17 @@
     "source": "World drop / no source data"
    },
    {
-    "item": "Gharalis' Nightmare",
-    "id": 278504,
-    "wowhead": "https://www.wowhead.com/forever/item=278504",
-    "quality": "epic",
-    "item_level": 75,
+    "item": "Courier's Clasp",
+    "id": 279833,
+    "wowhead": "https://www.wowhead.com/forever/item=279833",
+    "quality": "rare",
+    "item_level": 55,
     "hit_rating": 0,
-    "source_category": "Raid",
-    "source_link": "https://www.wowhead.com/forever/npc=250075",
-    "dps_change": -23.5,
+    "source_category": "Quest",
+    "source_link": "https://www.wowhead.com/forever/quest=95264",
+    "dps_change": -24.1,
     "within_error": false,
-    "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
-   },
-   {
-    "item": "Twitching Eye",
-    "id": 285095,
-    "wowhead": "https://www.wowhead.com/forever/item=285095",
-    "quality": "uncommon",
-    "item_level": 40,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=15",
-    "dps_change": -23.5,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Drop: Dustwallow Marsh"
-   },
-   {
-    "item": "Blisterpaw Bones",
-    "id": 286568,
-    "wowhead": "https://www.wowhead.com/forever/item=286568",
-    "quality": "uncommon",
-    "item_level": 45,
-    "hit_rating": 0,
-    "source_category": "BoE",
-    "source_link": "https://www.wowhead.com/forever/zone=440",
-    "dps_change": -23.5,
-    "within_error": false,
-    "bind_on_equip": true,
-    "source": "Drop: Tanaris"
+    "source": "Quest: Shaw Needs To Know; Quest: Thrall Needs to Know"
    },
    {
     "item": "Nacreous Shell Necklace",
@@ -6881,6 +6808,20 @@
     "full_impact_change": 2,
     "within_error": false,
     "source": "Raid: The Barrow Deeps"
+   },
+   {
+    "item": "Demonstrike Emblem",
+    "id": 284708,
+    "wowhead": "https://www.wowhead.com/forever/item=284708",
+    "quality": "uncommon",
+    "item_level": 42,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=405",
+    "dps_change": -26.2,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Drop: Desolace"
    },
    {
     "item": "Pendant of Celerity",
@@ -6962,6 +6903,19 @@
     "source": "Quest: Shadowshard Fragments"
    },
    {
+    "item": "Ghostshard Talisman",
+    "id": 7731,
+    "wowhead": "https://www.wowhead.com/forever/item=7731",
+    "quality": "rare",
+    "item_level": 35,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=796",
+    "dps_change": -27.6,
+    "within_error": false,
+    "source": "Dungeon: Scarlet Monastery"
+   },
+   {
     "item": "Medal of Valor",
     "id": 270095,
     "wowhead": "https://www.wowhead.com/forever/item=270095",
@@ -6973,6 +6927,19 @@
     "dps_change": -27.8,
     "within_error": false,
     "source": "Quest: The Lost Tablets of Will"
+   },
+   {
+    "item": "Nama's Cherished Necklace",
+    "id": 279893,
+    "wowhead": "https://www.wowhead.com/forever/item=279893",
+    "quality": "uncommon",
+    "item_level": 57,
+    "hit_rating": 0,
+    "source_category": "Quest",
+    "source_link": "https://www.wowhead.com/forever/quest=92070",
+    "dps_change": -28,
+    "within_error": false,
+    "source": "Quest: A Lost Memento"
    },
    {
     "item": "Star of Mystaria",
@@ -6987,6 +6954,32 @@
     "full_impact_change": -5.8,
     "within_error": false,
     "source": "Dungeon: Stratholme"
+   },
+   {
+    "item": "Stygian Bone Amulet",
+    "id": 6695,
+    "wowhead": "https://www.wowhead.com/forever/item=6695",
+    "quality": "rare",
+    "item_level": 34,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=491",
+    "dps_change": -28.5,
+    "within_error": false,
+    "source": "Dungeon: Razorfen Kraul"
+   },
+   {
+    "item": "Abomination Chain",
+    "id": 274385,
+    "wowhead": "https://www.wowhead.com/forever/item=274385",
+    "quality": "rare",
+    "item_level": 42,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=722",
+    "dps_change": -29.3,
+    "within_error": false,
+    "source": "Dungeon: Razorfen Downs"
    },
    {
     "item": "Amberglow Talisman",
@@ -7041,6 +7034,47 @@
     "dps_change": -30.6,
     "within_error": false,
     "source": "Quest: Saving Yenniku; Quest: The Lost Tablets of Will"
+   },
+   {
+    "item": "Gharalis' Nightmare",
+    "id": 278504,
+    "wowhead": "https://www.wowhead.com/forever/item=278504",
+    "quality": "epic",
+    "item_level": 75,
+    "hit_rating": 0,
+    "source_category": "Raid",
+    "source_link": "https://www.wowhead.com/forever/npc=250075",
+    "dps_change": -30.6,
+    "within_error": false,
+    "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+   },
+   {
+    "item": "Twitching Eye",
+    "id": 285095,
+    "wowhead": "https://www.wowhead.com/forever/item=285095",
+    "quality": "uncommon",
+    "item_level": 40,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=15",
+    "dps_change": -30.6,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Drop: Dustwallow Marsh"
+   },
+   {
+    "item": "Blisterpaw Bones",
+    "id": 286568,
+    "wowhead": "https://www.wowhead.com/forever/item=286568",
+    "quality": "uncommon",
+    "item_level": 45,
+    "hit_rating": 0,
+    "source_category": "BoE",
+    "source_link": "https://www.wowhead.com/forever/zone=440",
+    "dps_change": -30.6,
+    "within_error": false,
+    "bind_on_equip": true,
+    "source": "Drop: Tanaris"
    }
   ],
   "ranged": [
@@ -7967,7 +8001,7 @@
     "hit_rating": 0,
     "source_category": "Raid",
     "source_link": "https://www.wowhead.com/forever/npc=250078",
-    "dps_change": 0.1,
+    "dps_change": -0.6,
     "within_error": true,
     "source": "Raid: Hyjal Summit, Nythus the Dreambound"
    },
@@ -8443,19 +8477,6 @@
     "source": "Quest: Tiara of the Deep"
    },
    {
-    "item": "Sandcaster's Mantle",
-    "id": 286552,
-    "wowhead": "https://www.wowhead.com/forever/item=286552",
-    "quality": "rare",
-    "item_level": 48,
-    "hit_rating": 0,
-    "source_category": "Drop",
-    "source_link": "https://www.wowhead.com/forever/zone=440",
-    "dps_change": -13,
-    "within_error": false,
-    "source": "Drop: Tanaris"
-   },
-   {
     "item": "Sanguine Pauldrons",
     "id": 6792,
     "wowhead": "https://www.wowhead.com/forever/item=6792",
@@ -8467,6 +8488,19 @@
     "dps_change": -13.7,
     "within_error": false,
     "source": "Quest: The Karnitol Shipwreck"
+   },
+   {
+    "item": "Sandcaster's Mantle",
+    "id": 286552,
+    "wowhead": "https://www.wowhead.com/forever/item=286552",
+    "quality": "rare",
+    "item_level": 48,
+    "hit_rating": 0,
+    "source_category": "Drop",
+    "source_link": "https://www.wowhead.com/forever/zone=440",
+    "dps_change": -14.1,
+    "within_error": false,
+    "source": "Drop: Tanaris"
    },
    {
     "item": "Penance Spaulders",
@@ -9468,19 +9502,6 @@
     "source": "Dungeon: Blackrock Depths"
    },
    {
-    "item": "Waistguard of the Inexorable",
-    "id": 278944,
-    "wowhead": "https://www.wowhead.com/forever/item=278944",
-    "quality": "epic",
-    "item_level": 72,
-    "hit_rating": 0,
-    "source_category": "Unknown",
-    "dps_change": -12.5,
-    "within_error": false,
-    "source_unconfirmed": true,
-    "source": "New in 1.60.1, no source yet"
-   },
-   {
     "item": "Highlander's Mail Girdle",
     "id": 20044,
     "wowhead": "https://www.wowhead.com/forever/item=20044",
@@ -9584,18 +9605,6 @@
     "source": "Raid: Hyjal Summit, Elder Minderel"
    },
    {
-    "item": "Umbral Scaled Belt",
-    "id": 286658,
-    "wowhead": "https://www.wowhead.com/forever/item=286658",
-    "quality": "rare",
-    "item_level": 40,
-    "hit_rating": 0,
-    "source_category": "Drop",
-    "dps_change": -15.6,
-    "within_error": false,
-    "source": "World drop / no source data"
-   },
-   {
     "item": "Webwoven Sash",
     "id": 278659,
     "wowhead": "https://www.wowhead.com/forever/item=278659",
@@ -9608,6 +9617,19 @@
     "full_impact_change": 1.1,
     "within_error": false,
     "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner"
+   },
+   {
+    "item": "Waistguard of the Inexorable",
+    "id": 278944,
+    "wowhead": "https://www.wowhead.com/forever/item=278944",
+    "quality": "epic",
+    "item_level": 72,
+    "hit_rating": 0,
+    "source_category": "Unknown",
+    "dps_change": -16.6,
+    "within_error": false,
+    "source_unconfirmed": true,
+    "source": "New in 1.60.1, no source yet"
    },
    {
     "item": "Wildkeeper's Cord",
@@ -9703,6 +9725,18 @@
     "dps_change": -19.6,
     "within_error": false,
     "source": "Quest: Vyletongue Corruption"
+   },
+   {
+    "item": "Umbral Scaled Belt",
+    "id": 286658,
+    "wowhead": "https://www.wowhead.com/forever/item=286658",
+    "quality": "rare",
+    "item_level": 40,
+    "hit_rating": 0,
+    "source_category": "Drop",
+    "dps_change": -20,
+    "within_error": false,
+    "source": "World drop / no source data"
    },
    {
     "item": "Girdle of Reprisal",
@@ -10319,6 +10353,19 @@
     "source": "Quest: The Curse of the Tides"
    },
    {
+    "item": "Scarlet Forgemaster's Bindings",
+    "id": 284091,
+    "wowhead": "https://www.wowhead.com/forever/item=284091",
+    "quality": "rare",
+    "item_level": 64,
+    "hit_rating": 0,
+    "source_category": "Drop",
+    "source_link": "https://www.wowhead.com/forever/zone=28",
+    "dps_change": -14.4,
+    "within_error": false,
+    "source": "Drop: Western Plaguelands"
+   },
+   {
     "item": "Spike Crested Bracers",
     "id": 280061,
     "wowhead": "https://www.wowhead.com/forever/item=280061",
@@ -10372,19 +10419,6 @@
     "source": "Quest: Cracking Maury's Foot"
    },
    {
-    "item": "Scarlet Forgemaster's Bindings",
-    "id": 284091,
-    "wowhead": "https://www.wowhead.com/forever/item=284091",
-    "quality": "rare",
-    "item_level": 64,
-    "hit_rating": 0,
-    "source_category": "Drop",
-    "source_link": "https://www.wowhead.com/forever/zone=28",
-    "dps_change": -15.8,
-    "within_error": false,
-    "source": "Drop: Western Plaguelands"
-   },
-   {
     "item": "Slashclaw Bracers",
     "id": 13211,
     "wowhead": "https://www.wowhead.com/forever/item=13211",
@@ -10411,6 +10445,19 @@
     "full_impact_change": -16.9,
     "within_error": false,
     "source": "Dungeon: Blackrock Spire"
+   },
+   {
+    "item": "Demon Howl Wristguards",
+    "id": 18394,
+    "wowhead": "https://www.wowhead.com/forever/item=18394",
+    "quality": "rare",
+    "item_level": 62,
+    "hit_rating": 0,
+    "source_category": "Dungeon",
+    "source_link": "https://www.wowhead.com/forever/zone=2557",
+    "dps_change": -16.7,
+    "within_error": false,
+    "source": "Dungeon: Dire Maul"
    },
    {
     "item": "Freebooter's Armband",
@@ -10464,19 +10511,6 @@
     "dps_change": -18.1,
     "within_error": false,
     "source": "Quest: Prayer to Elune"
-   },
-   {
-    "item": "Demon Howl Wristguards",
-    "id": 18394,
-    "wowhead": "https://www.wowhead.com/forever/item=18394",
-    "quality": "rare",
-    "item_level": 62,
-    "hit_rating": 0,
-    "source_category": "Dungeon",
-    "source_link": "https://www.wowhead.com/forever/zone=2557",
-    "dps_change": -18.1,
-    "within_error": false,
-    "source": "Dungeon: Dire Maul"
    },
    {
     "item": "Time-Forgotten Bindings",
@@ -11564,42 +11598,42 @@
   {
    "against": "Undead",
    "kind": "mob type",
-   "bis_gain_dps": 108.4
-  },
-  {
-   "against": "Demon",
-   "kind": "mob type",
-   "bis_gain_dps": 65.8
+   "bis_gain_dps": 102.4
   },
   {
    "against": "Satyr",
    "kind": "creature family",
-   "bis_gain_dps": 65.8
+   "bis_gain_dps": 73.3
+  },
+  {
+   "against": "Demon",
+   "kind": "mob type",
+   "bis_gain_dps": 59.6
   },
   {
    "against": "Plant",
    "kind": "creature family",
-   "bis_gain_dps": 41.3
+   "bis_gain_dps": 41.5
   },
   {
    "against": "Orc",
    "kind": "creature family",
-   "bis_gain_dps": 31.3
+   "bis_gain_dps": 31.5
   },
   {
-   "against": "Aquatic",
+   "against": "Naga",
    "kind": "creature family",
-   "bis_gain_dps": 14.4
+   "bis_gain_dps": 13.4
   },
   {
    "against": "Elemental",
    "kind": "mob type",
-   "bis_gain_dps": 6.7
+   "bis_gain_dps": 6.8
   },
   {
    "against": "Earth Elemental",
    "kind": "creature family",
-   "bis_gain_dps": 6.7
+   "bis_gain_dps": 6.8
   },
   {
    "against": "Dwarf",
@@ -11607,7 +11641,7 @@
    "bis_gain_dps": 0
   },
   {
-   "against": "Naga",
+   "against": "Aquatic",
    "kind": "creature family",
    "bis_gain_dps": 0
   },
@@ -11622,12 +11656,12 @@
    "bis_gain_dps": 0
   },
   {
-   "against": "Dinosaur",
+   "against": "Troll",
    "kind": "creature family",
    "bis_gain_dps": 0
   },
   {
-   "against": "Troll",
+   "against": "Dinosaur",
    "kind": "creature family",
    "bis_gain_dps": 0
   },
@@ -11642,13 +11676,18 @@
    "bis_gain_dps": 0
   },
   {
-   "against": "Humanoid",
-   "kind": "mob type",
+   "against": "Furbolg",
+   "kind": "creature family",
    "bis_gain_dps": 0
   },
   {
-   "against": "Furbolg",
+   "against": "Murloc",
    "kind": "creature family",
+   "bis_gain_dps": 0
+  },
+  {
+   "against": "Humanoid",
+   "kind": "mob type",
    "bis_gain_dps": 0
   },
   {
@@ -11678,12 +11717,12 @@
    "effect": "Deal 151 to 185 Holy damage to the target. Deals 3 times as much damage to Undead and Demons.",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-   "vs_bis_on_target": 33.4,
+   "vs_bis_on_target": 37.7,
    "with_target": {
-    "dps_change": 99.2
+    "dps_change": 97.3
    },
    "no_target_type": {
-    "dps_change": -8.7
+    "dps_change": -9.3
    }
   },
   {
@@ -11701,55 +11740,36 @@
    "effect": "1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect.",
    "effect_not_in_sim": false,
    "source": "Dungeon: Blackrock Depths",
-   "vs_bis_on_target": 21.1,
+   "vs_bis_on_target": 21.6,
    "with_target": {
-    "dps_change": 21.1
+    "dps_change": 21.6
    },
    "no_target_type": {
     "dps_change": -0.6
    }
   },
   {
-   "item": "Highborne Research Tablet",
-   "id": 260205,
-   "wowhead": "https://www.wowhead.com/forever/item=260205",
-   "quality": "uncommon",
-   "item_level": 55,
+   "item": "Darkmoon Card: Maelstrom",
+   "id": 19289,
+   "wowhead": "https://www.wowhead.com/forever/item=19289",
+   "quality": "epic",
+   "item_level": 65,
    "hit_rating": 0,
    "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=89053",
+   "source_link": "https://www.wowhead.com/forever/quest=7929",
    "slot": "trinkets",
-   "against": "Satyr",
+   "against": "Aquatic",
    "kind": "creature family",
-   "effect": "Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs.",
+   "effect": "Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
    "effect_not_in_sim": false,
-   "source": "Quest: Your Final Reward",
-   "vs_bis_on_target": 12.9,
+   "source": "Quest: Darkmoon Elementals Deck",
+   "vs_bis_on_target": 14.1,
    "with_target": {
-    "dps_change": 78.7
+    "dps_change": 14.1
    },
-   "no_target_type": null
-  },
-  {
-   "item": "Highborne Research Tablet",
-   "id": 260205,
-   "wowhead": "https://www.wowhead.com/forever/item=260205",
-   "quality": "uncommon",
-   "item_level": 55,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=89053",
-   "slot": "trinkets",
-   "against": "Naga",
-   "kind": "creature family",
-   "effect": "Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs.",
-   "effect_not_in_sim": false,
-   "source": "Quest: Your Final Reward",
-   "vs_bis_on_target": 12.7,
-   "with_target": {
-    "dps_change": 12.7
-   },
-   "no_target_type": null
+   "no_target_type": {
+    "dps_change": -0.4
+   }
   },
   {
    "item": "Abysswalker Greathammer",
@@ -11766,12 +11786,35 @@
    "effect": "Deal 151 to 185 Holy damage to the target. Deals 3 times as much damage to Undead and Demons.",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-   "vs_bis_on_target": 6.7,
+   "vs_bis_on_target": 10.9,
    "with_target": {
-    "dps_change": 115.1
+    "dps_change": 113.4
    },
    "no_target_type": {
-    "dps_change": -8.7
+    "dps_change": -9.3
+   }
+  },
+  {
+   "item": "Bands of the Abyss",
+   "id": 278435,
+   "wowhead": "https://www.wowhead.com/forever/item=278435",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250075",
+   "slot": "wrist",
+   "against": "Undead",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+   "vs_bis_on_target": 6.7,
+   "with_target": {
+    "dps_change": 109.1
+   },
+   "no_target_type": {
+    "dps_change": -8.2
    }
   },
   {
@@ -11789,9 +11832,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-   "vs_bis_on_target": 6.1,
+   "vs_bis_on_target": 6.3,
    "with_target": {
-    "dps_change": 6.1
+    "dps_change": 6.3
    },
    "no_target_type": null
   },
@@ -11809,12 +11852,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": 6,
+   "vs_bis_on_target": 6.3,
    "with_target": {
-    "dps_change": 71.9
+    "dps_change": 66
    },
    "no_target_type": {
-    "dps_change": -8.1
+    "dps_change": -16.6
    }
   },
   {
@@ -11832,9 +11875,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-   "vs_bis_on_target": 5.5,
+   "vs_bis_on_target": 5.8,
    "with_target": {
-    "dps_change": 5.5
+    "dps_change": 5.8
    },
    "no_target_type": null
   },
@@ -11855,7 +11898,7 @@
    "source": "Quest: The Active Agent",
    "vs_bis_on_target": 4.8,
    "with_target": {
-    "dps_change": 113.2
+    "dps_change": 107.3
    },
    "no_target_type": null
   },
@@ -11873,34 +11916,13 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": 4.6,
+   "vs_bis_on_target": 4.3,
    "with_target": {
-    "dps_change": 70.4
+    "dps_change": 64
    },
    "no_target_type": {
-    "dps_change": -7.9
+    "dps_change": -8.1
    }
-  },
-  {
-   "item": "Libram of the Wild Sky",
-   "id": 278278,
-   "wowhead": "https://www.wowhead.com/forever/item=278278",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=257638",
-   "slot": "ranged",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by 1.0 sec.",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
-   "vs_bis_on_target": 3,
-   "with_target": {
-    "dps_change": 3
-   },
-   "no_target_type": null
   },
   {
    "item": "Seal of the Dawn",
@@ -11917,9 +11939,30 @@
    "effect": "+78 Attack Power against Undead. Allows the acquisition of Scourgestones on behalf of the Argent Dawn.",
    "effect_not_in_sim": false,
    "source": "Quest: The Active Agent",
-   "vs_bis_on_target": 2.7,
+   "vs_bis_on_target": 3,
    "with_target": {
-    "dps_change": 111.1
+    "dps_change": 105.4
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Libram of the Wild Sky",
+   "id": 278278,
+   "wowhead": "https://www.wowhead.com/forever/item=278278",
+   "quality": "epic",
+   "item_level": 70,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=257638",
+   "slot": "ranged",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by 1.0 sec.",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+   "vs_bis_on_target": 2.4,
+   "with_target": {
+    "dps_change": 2.4
    },
    "no_target_type": null
   },
@@ -11938,12 +11981,35 @@
    "effect": "Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%. Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres.",
    "effect_not_in_sim": false,
    "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise",
-   "vs_bis_on_target": 1.6,
+   "vs_bis_on_target": 2.2,
    "with_target": {
-    "dps_change": 32.9
+    "dps_change": 33.7
    },
    "no_target_type": {
     "dps_change": -2.4
+   }
+  },
+  {
+   "item": "Chained Essence of Eranikus",
+   "id": 10455,
+   "wowhead": "https://www.wowhead.com/forever/item=10455",
+   "quality": "uncommon",
+   "item_level": 60,
+   "hit_rating": 0,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=3373",
+   "slot": "trinkets",
+   "against": "Troll",
+   "kind": "creature family",
+   "effect": "Creates a cloud of poison in a 0 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec. Deals 2 times as much damage to Trolls. Lasts for 20 sec.",
+   "effect_not_in_sim": false,
+   "source": "Quest: The Essence of Eranikus",
+   "vs_bis_on_target": 1.9,
+   "with_target": {
+    "dps_change": 1.9
+   },
+   "no_target_type": {
+    "dps_change": -6
    }
   },
   {
@@ -11961,12 +12027,35 @@
    "effect": "Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%. Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres.",
    "effect_not_in_sim": false,
    "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise",
-   "vs_bis_on_target": 1.5,
+   "vs_bis_on_target": 1.9,
    "with_target": {
-    "dps_change": 1.5
+    "dps_change": 1.9
    },
    "no_target_type": {
     "dps_change": -2.4
+   }
+  },
+  {
+   "item": "Bolt's Charged Eyeball",
+   "id": 280032,
+   "wowhead": "https://www.wowhead.com/forever/item=280032",
+   "quality": "rare",
+   "item_level": 63,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=16667",
+   "slot": "trinkets",
+   "against": "Dinosaur",
+   "kind": "creature family",
+   "effect": "Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: The Shaper's Terrace",
+   "vs_bis_on_target": 1.2,
+   "with_target": {
+    "dps_change": 1.2
+   },
+   "no_target_type": {
+    "dps_change": -9
    }
   },
   {
@@ -11987,7 +12076,7 @@
    "source": "Raid: Hyjal Summit, Ancient of Decay",
    "vs_bis_on_target": 0,
    "with_target": {
-    "dps_change": 6.7
+    "dps_change": 6.8
    },
    "no_target_type": {
     "dps_change": 0
@@ -12011,31 +12100,55 @@
    "source": "Raid: Hyjal Summit, Ancient of Decay",
    "vs_bis_on_target": 0,
    "with_target": {
-    "dps_change": 108.4
+    "dps_change": 102.4
    },
    "no_target_type": {
     "dps_change": 0
    }
   },
   {
-   "item": "Darkmoon Card: Maelstrom",
-   "id": 19289,
-   "wowhead": "https://www.wowhead.com/forever/item=19289",
-   "quality": "epic",
-   "item_level": 65,
+   "item": "Highborne Research Tablet",
+   "id": 260205,
+   "wowhead": "https://www.wowhead.com/forever/item=260205",
+   "quality": "uncommon",
+   "item_level": 55,
    "hit_rating": 0,
    "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=7929",
+   "source_link": "https://www.wowhead.com/forever/quest=89053",
    "bis": true,
    "slot": "trinkets",
-   "against": "Aquatic",
+   "against": "Naga",
    "kind": "creature family",
-   "effect": "Chance to strike your melee target with lightning for 200 to 300 Nature damage. Deals 2 times as much damage to Aquatic enemies.",
+   "effect": "Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs.",
    "effect_not_in_sim": false,
-   "source": "Quest: Darkmoon Elementals Deck",
+   "source": "Quest: Your Final Reward",
    "vs_bis_on_target": 0,
    "with_target": {
-    "dps_change": 14.4
+    "dps_change": 13.4
+   },
+   "no_target_type": {
+    "dps_change": 0
+   }
+  },
+  {
+   "item": "Highborne Research Tablet",
+   "id": 260205,
+   "wowhead": "https://www.wowhead.com/forever/item=260205",
+   "quality": "uncommon",
+   "item_level": 55,
+   "hit_rating": 0,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=89053",
+   "bis": true,
+   "slot": "trinkets",
+   "against": "Satyr",
+   "kind": "creature family",
+   "effect": "Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs.",
+   "effect_not_in_sim": false,
+   "source": "Quest: Your Final Reward",
+   "vs_bis_on_target": 0,
+   "with_target": {
+    "dps_change": 73.3
    },
    "no_target_type": {
     "dps_change": 0
@@ -12059,7 +12172,7 @@
    "source": "Raid: Hyjal Summit, Ancient of Decay",
    "vs_bis_on_target": 0,
    "with_target": {
-    "dps_change": 41.3
+    "dps_change": 41.5
    },
    "no_target_type": {
     "dps_change": 0
@@ -12083,56 +12196,33 @@
    "source": "Dungeon: Blackrock Spire",
    "vs_bis_on_target": 0,
    "with_target": {
-    "dps_change": 31.3
+    "dps_change": 31.5
    },
    "no_target_type": {
     "dps_change": 0
    }
   },
   {
-   "item": "Gharalis' Nightmare",
-   "id": 278504,
-   "wowhead": "https://www.wowhead.com/forever/item=278504",
+   "item": "Gloves of Holy Might",
+   "id": 867,
+   "wowhead": "https://www.wowhead.com/forever/item=867",
    "quality": "epic",
-   "item_level": 75,
+   "item_level": 42,
    "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250075",
-   "slot": "neck",
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=796",
+   "slot": "hands",
    "against": "Undead",
    "kind": "mob type",
-   "effect": "",
+   "effect": "Has a 15% chance when landing a harmful spell or attack to Smite the target for 101 to 123 Holy damage. Damage is tripled against Undead.",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-   "vs_bis_on_target": 1,
+   "source": "Dungeon: Scarlet Monastery; Dungeon: Uldaman; Drop: Riverglades",
+   "vs_bis_on_target": 0.8,
    "with_target": {
-    "dps_change": 109.4
+    "dps_change": 103.3
    },
    "no_target_type": {
-    "dps_change": -23.5
-   }
-  },
-  {
-   "item": "Bolt's Charged Eyeball",
-   "id": 280032,
-   "wowhead": "https://www.wowhead.com/forever/item=280032",
-   "quality": "rare",
-   "item_level": 63,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=16667",
-   "slot": "trinkets",
-   "against": "Dinosaur",
-   "kind": "creature family",
-   "effect": "Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: The Shaper's Terrace",
-   "vs_bis_on_target": 0.7,
-   "with_target": {
-    "dps_change": 0.7
-   },
-   "no_target_type": {
-    "dps_change": -9
+    "dps_change": -20.5
    }
   },
   {
@@ -12152,51 +12242,7 @@
    "source": "Crafted: Enchanting",
    "vs_bis_on_target": 0.2,
    "with_target": {
-    "dps_change": 108.6
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Chained Essence of Eranikus",
-   "id": 10455,
-   "wowhead": "https://www.wowhead.com/forever/item=10455",
-   "quality": "uncommon",
-   "item_level": 60,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=3373",
-   "slot": "trinkets",
-   "against": "Troll",
-   "kind": "creature family",
-   "effect": "Creates a cloud of poison in a 0 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec. Deals 2 times as much damage to Trolls. Lasts for 20 sec.",
-   "effect_not_in_sim": false,
-   "source": "Quest: The Essence of Eranikus",
-   "vs_bis_on_target": -0.6,
-   "with_target": {
-    "dps_change": -0.6
-   },
-   "no_target_type": {
-    "dps_change": -6
-   }
-  },
-  {
-   "item": "Old Gloomlurker Eye",
-   "id": 278419,
-   "wowhead": "https://www.wowhead.com/forever/item=278419",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250070",
-   "slot": "trinkets",
-   "against": "Elemental",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Old Gloomlurker",
-   "vs_bis_on_target": -0.9,
-   "with_target": {
-    "dps_change": 5.8
+    "dps_change": 102.7
    },
    "no_target_type": null
   },
@@ -12215,12 +12261,56 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Nythus the Dreambound",
-   "vs_bis_on_target": -1,
+   "vs_bis_on_target": 0.1,
    "with_target": {
-    "dps_change": -1
+    "dps_change": 0.1
    },
    "no_target_type": {
-    "dps_change": -9.7
+    "dps_change": -8.7
+   }
+  },
+  {
+   "item": "Old Gloomlurker Eye",
+   "id": 278419,
+   "wowhead": "https://www.wowhead.com/forever/item=278419",
+   "quality": "epic",
+   "item_level": 65,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250070",
+   "slot": "trinkets",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Old Gloomlurker",
+   "vs_bis_on_target": -0.8,
+   "with_target": {
+    "dps_change": 6
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Scarlet Forgemaster's Bindings",
+   "id": 284091,
+   "wowhead": "https://www.wowhead.com/forever/item=284091",
+   "quality": "rare",
+   "item_level": 64,
+   "hit_rating": 0,
+   "source_category": "Drop",
+   "source_link": "https://www.wowhead.com/forever/zone=28",
+   "slot": "wrist",
+   "against": "Undead",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Western Plaguelands",
+   "vs_bis_on_target": -0.9,
+   "with_target": {
+    "dps_change": 101.6
+   },
+   "no_target_type": {
+    "dps_change": -14.4
    }
   },
   {
@@ -12238,12 +12328,139 @@
    "effect": "+30 Attack Power, doubled against Mechanical units.",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -1.2,
+   "vs_bis_on_target": -1,
    "with_target": {
-    "dps_change": -1.2
+    "dps_change": -1
    },
    "no_target_type": {
-    "dps_change": -8
+    "dps_change": -7.7
+   }
+  },
+  {
+   "item": "Bark of the Scale",
+   "id": 278476,
+   "wowhead": "https://www.wowhead.com/forever/item=278476",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 0,
+   "source_category": "Unknown",
+   "slot": "trinkets",
+   "against": "Dragonkin",
+   "kind": "mob type",
+   "effect": "Restores 235 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.",
+   "effect_not_in_sim": false,
+   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+   "vs_bis_on_target": -1.6,
+   "with_target": {
+    "dps_change": -1.6
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Shard of the Scale",
+   "id": 17064,
+   "wowhead": "https://www.wowhead.com/forever/item=17064",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=10184",
+   "slot": "trinkets",
+   "against": "Dragonkin",
+   "kind": "mob type",
+   "effect": "Restores 235 Mana when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.",
+   "effect_not_in_sim": false,
+   "source": "Raid: Onyxia's Lair, Onyxia",
+   "vs_bis_on_target": -1.7,
+   "with_target": {
+    "dps_change": -1.7
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Stoneslayer",
+   "id": 9418,
+   "wowhead": "https://www.wowhead.com/forever/item=9418",
+   "quality": "rare",
+   "item_level": 49,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=1337",
+   "slot": "main_hand",
+   "against": "Earth Elemental",
+   "kind": "creature family",
+   "effect": "Rend earth and stone, dealing 196 Physical damage. Deals 3 times as much damage to Earth Elementals, Golems, and Titan-forged.",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Uldaman",
+   "vs_bis_on_target": -3.9,
+   "with_target": {
+    "dps_change": 2.8
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Scented Runewood Brooch",
+   "id": 269741,
+   "wowhead": "https://www.wowhead.com/forever/item=269741",
+   "quality": "uncommon",
+   "item_level": 58,
+   "hit_rating": 0,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=91696",
+   "slot": "trinkets",
+   "against": "Furbolg",
+   "kind": "creature family",
+   "effect": "Harmful spell casts and attacks against Furbolg have a chance to deal 84 to 126 Nature damage. Charm target Furbolg for 20 sec. Only works on targets not in combat.",
+   "effect_not_in_sim": false,
+   "source": "Quest: Open Season",
+   "vs_bis_on_target": -4,
+   "with_target": {
+    "dps_change": -4
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Cursed Murloc Eye",
+   "id": 273840,
+   "wowhead": "https://www.wowhead.com/forever/item=273840",
+   "quality": "rare",
+   "item_level": 29,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=719",
+   "slot": "trinkets",
+   "against": "Murloc",
+   "kind": "creature family",
+   "effect": "Spells and attacks deal 2 Shadow damage. Deals 4 times as much damage to Murlocs.",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Blackfathom Deeps",
+   "vs_bis_on_target": -4.3,
+   "with_target": {
+    "dps_change": -4.3
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Cannonball Runner",
+   "id": 13382,
+   "wowhead": "https://www.wowhead.com/forever/item=13382",
+   "quality": "rare",
+   "item_level": 61,
+   "hit_rating": 5,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=2017",
+   "slot": "trinkets",
+   "against": "Undead",
+   "kind": "mob type",
+   "effect": "Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies.",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Stratholme",
+   "vs_bis_on_target": -4.7,
+   "with_target": {
+    "dps_change": 97.8
+   },
+   "no_target_type": {
+    "dps_change": -10.5
    }
   },
   {
@@ -12260,12 +12477,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -1.3,
+   "vs_bis_on_target": -5.1,
    "with_target": {
-    "dps_change": -1.3
+    "dps_change": -5.1
    },
    "no_target_type": {
-    "dps_change": -12.5
+    "dps_change": -16.6
    }
   },
   {
@@ -12283,210 +12500,57 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner",
-   "vs_bis_on_target": -1.5,
+   "vs_bis_on_target": -5.5,
    "with_target": {
-    "dps_change": -1.5
+    "dps_change": -5.5
    },
    "no_target_type": {
-    "dps_change": -12.3
+    "dps_change": -16.5
    }
   },
   {
-   "item": "Bark of the Scale",
-   "id": 278476,
-   "wowhead": "https://www.wowhead.com/forever/item=278476",
+   "item": "Skullforged Pauldrons",
+   "id": 278925,
+   "wowhead": "https://www.wowhead.com/forever/item=278925",
    "quality": "epic",
    "item_level": 72,
    "hit_rating": 0,
    "source_category": "Unknown",
-   "slot": "trinkets",
-   "against": "Dragonkin",
+   "slot": "shoulder",
+   "against": "Demon",
    "kind": "mob type",
-   "effect": "Restores 235 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.",
+   "effect": "",
    "effect_not_in_sim": false,
    "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -1.7,
+   "vs_bis_on_target": -5.7,
    "with_target": {
-    "dps_change": -1.7
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Gloves of Holy Might",
-   "id": 867,
-   "wowhead": "https://www.wowhead.com/forever/item=867",
-   "quality": "epic",
-   "item_level": 42,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=796",
-   "slot": "hands",
-   "against": "Undead",
-   "kind": "mob type",
-   "effect": "Has a 15% chance when landing a harmful spell or attack to Smite the target for 101 to 123 Holy damage. Damage is tripled against Undead.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Scarlet Monastery; Dungeon: Uldaman; Drop: Riverglades",
-   "vs_bis_on_target": -1.9,
-   "with_target": {
-    "dps_change": 106.5
+    "dps_change": 54
    },
    "no_target_type": {
-    "dps_change": -17.9
+    "dps_change": -22.9
    }
   },
   {
-   "item": "Shard of the Scale",
-   "id": 17064,
-   "wowhead": "https://www.wowhead.com/forever/item=17064",
+   "item": "Gharalis' Nightmare",
+   "id": 278504,
+   "wowhead": "https://www.wowhead.com/forever/item=278504",
    "quality": "epic",
-   "item_level": 68,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=10184",
-   "slot": "trinkets",
-   "against": "Dragonkin",
-   "kind": "mob type",
-   "effect": "Restores 235 Mana when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.",
-   "effect_not_in_sim": false,
-   "source": "Raid: Onyxia's Lair, Onyxia",
-   "vs_bis_on_target": -2.5,
-   "with_target": {
-    "dps_change": -2.5
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Bands of the Abyss",
-   "id": 278435,
-   "wowhead": "https://www.wowhead.com/forever/item=278435",
-   "quality": "epic",
-   "item_level": 68,
+   "item_level": 75,
    "hit_rating": 0,
    "source_category": "Raid",
    "source_link": "https://www.wowhead.com/forever/npc=250075",
-   "slot": "wrist",
+   "slot": "neck",
    "against": "Undead",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-   "vs_bis_on_target": -2.6,
+   "vs_bis_on_target": -6.3,
    "with_target": {
-    "dps_change": 105.9
+    "dps_change": 96.1
    },
    "no_target_type": {
-    "dps_change": -9.7
-   }
-  },
-  {
-   "item": "Scented Runewood Brooch",
-   "id": 269741,
-   "wowhead": "https://www.wowhead.com/forever/item=269741",
-   "quality": "uncommon",
-   "item_level": 58,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=91696",
-   "slot": "trinkets",
-   "against": "Furbolg",
-   "kind": "creature family",
-   "effect": "Harmful spell casts and attacks against Furbolg have a chance to deal 84 to 126 Nature damage. Charm target Furbolg for 20 sec. Only works on targets not in combat.",
-   "effect_not_in_sim": false,
-   "source": "Quest: Open Season",
-   "vs_bis_on_target": -4.5,
-   "with_target": {
-    "dps_change": -4.5
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Eskhandar's Collar",
-   "id": 18205,
-   "wowhead": "https://www.wowhead.com/forever/item=18205",
-   "quality": "epic",
-   "item_level": 68,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=10184",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Onyxia's Lair, Onyxia",
-   "vs_bis_on_target": -4.6,
-   "with_target": {
-    "dps_change": -4.6
-   },
-   "no_target_type": {
-    "dps_change": -10.4
-   }
-  },
-  {
-   "item": "Cannonball Runner",
-   "id": 13382,
-   "wowhead": "https://www.wowhead.com/forever/item=13382",
-   "quality": "rare",
-   "item_level": 61,
-   "hit_rating": 5,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=2017",
-   "slot": "trinkets",
-   "against": "Undead",
-   "kind": "mob type",
-   "effect": "Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Stratholme",
-   "vs_bis_on_target": -6.2,
-   "with_target": {
-    "dps_change": 102.2
-   },
-   "no_target_type": {
-    "dps_change": -10.1
-   }
-  },
-  {
-   "item": "Stoneslayer",
-   "id": 9418,
-   "wowhead": "https://www.wowhead.com/forever/item=9418",
-   "quality": "rare",
-   "item_level": 49,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1337",
-   "slot": "main_hand",
-   "against": "Earth Elemental",
-   "kind": "creature family",
-   "effect": "Rend earth and stone, dealing 196 Physical damage. Deals 3 times as much damage to Earth Elementals, Golems, and Titan-forged.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Uldaman",
-   "vs_bis_on_target": -6.2,
-   "with_target": {
-    "dps_change": 0.5
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Thunderbrew's Boot Flask",
-   "id": 744,
-   "wowhead": "https://www.wowhead.com/forever/item=744",
-   "quality": "uncommon",
-   "item_level": 44,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=53",
-   "slot": "trinkets",
-   "against": "Plant",
-   "kind": "creature family",
-   "effect": "Deals 75 Fire damage every 1 sec for 5 sec to all enemies in front of you. Deals 2 times as much damage to Plants. Gets you quite drunk too!",
-   "effect_not_in_sim": false,
-   "source": "Quest: Sweet Amber",
-   "vs_bis_on_target": -7.5,
-   "with_target": {
-    "dps_change": 33.8
-   },
-   "no_target_type": {
-    "dps_change": -10
+    "dps_change": -30.6
    }
   },
   {
@@ -12504,57 +12568,58 @@
    "effect": "Deal 607 Physical damage split between up to 4 nearby enemies. Deals 2 times as much damage to Plants.",
    "effect_not_in_sim": false,
    "source": "Rep: Everlook Honored; Vendor: Zippie Fizzbolt",
-   "vs_bis_on_target": -8.1,
+   "vs_bis_on_target": -7.6,
    "with_target": {
-    "dps_change": 33.1
+    "dps_change": 33.9
    },
    "no_target_type": {
     "dps_change": -10.7
    }
   },
   {
-   "item": "Demon Worshipper's Necklace",
-   "id": 287035,
-   "wowhead": "https://www.wowhead.com/forever/item=287035",
+   "item": "Demon Howl Wristguards",
+   "id": 18394,
+   "wowhead": "https://www.wowhead.com/forever/item=18394",
    "quality": "rare",
-   "item_level": 59,
+   "item_level": 62,
    "hit_rating": 0,
-   "source_category": "BoE",
-   "slot": "neck",
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=2557",
+   "slot": "wrist",
    "against": "Demon",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "World Drop",
-   "vs_bis_on_target": -8.3,
+   "source": "Dungeon: Dire Maul",
+   "vs_bis_on_target": -7.7,
    "with_target": {
-    "dps_change": 57.5
+    "dps_change": 52
    },
    "no_target_type": {
-    "dps_change": -15.1
+    "dps_change": -16.7
    }
   },
   {
-   "item": "Strataspike",
-   "id": 278614,
-   "wowhead": "https://www.wowhead.com/forever/item=278614",
-   "quality": "epic",
-   "item_level": 70,
+   "item": "Thunderbrew's Boot Flask",
+   "id": 744,
+   "wowhead": "https://www.wowhead.com/forever/item=744",
+   "quality": "uncommon",
+   "item_level": 44,
    "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259907",
-   "slot": "main_hand",
-   "against": "Giant",
-   "kind": "mob type",
-   "effect": "",
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=53",
+   "slot": "trinkets",
+   "against": "Plant",
+   "kind": "creature family",
+   "effect": "Deals 75 Fire damage every 1 sec for 5 sec to all enemies in front of you. Deals 2 times as much damage to Plants. Gets you quite drunk too!",
    "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Amethrax",
-   "vs_bis_on_target": -8.3,
+   "source": "Quest: Sweet Amber",
+   "vs_bis_on_target": -7.7,
    "with_target": {
-    "dps_change": -8.3
+    "dps_change": 33.8
    },
    "no_target_type": {
-    "dps_change": -17.8
+    "dps_change": -10
    }
   },
   {
@@ -12572,12 +12637,35 @@
    "effect": "Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants.",
    "effect_not_in_sim": false,
    "source": "Quest: The Great Ezra Grimm",
-   "vs_bis_on_target": -8.7,
+   "vs_bis_on_target": -8.3,
    "with_target": {
-    "dps_change": 32.6
+    "dps_change": 33.2
    },
    "no_target_type": {
     "dps_change": -10.9
+   }
+  },
+  {
+   "item": "Vaelorian's Clutches",
+   "id": 278264,
+   "wowhead": "https://www.wowhead.com/forever/item=278264",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250081",
+   "slot": "hands",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Vaelorian",
+   "vs_bis_on_target": -9.5,
+   "with_target": {
+    "dps_change": 50.1
+   },
+   "no_target_type": {
+    "dps_change": -25.4
    }
   },
   {
@@ -12595,76 +12683,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Quest: Heroes of Old",
-   "vs_bis_on_target": -8.8,
+   "vs_bis_on_target": -9.6,
    "with_target": {
-    "dps_change": 57
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Gemcutter's Grips",
-   "id": 278918,
-   "wowhead": "https://www.wowhead.com/forever/item=278918",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259907",
-   "slot": "hands",
-   "against": "Elemental",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Amethrax",
-   "vs_bis_on_target": -9.8,
-   "with_target": {
-    "dps_change": -3
-   },
-   "no_target_type": {
-    "dps_change": -17.2
-   }
-  },
-  {
-   "item": "Scarlet Forgemaster's Bindings",
-   "id": 284091,
-   "wowhead": "https://www.wowhead.com/forever/item=284091",
-   "quality": "rare",
-   "item_level": 64,
-   "hit_rating": 0,
-   "source_category": "Drop",
-   "source_link": "https://www.wowhead.com/forever/zone=28",
-   "slot": "wrist",
-   "against": "Undead",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Western Plaguelands",
-   "vs_bis_on_target": -10,
-   "with_target": {
-    "dps_change": 98.4
-   },
-   "no_target_type": {
-    "dps_change": -15.8
-   }
-  },
-  {
-   "item": "Predaceous Band",
-   "id": 287043,
-   "wowhead": "https://www.wowhead.com/forever/item=287043",
-   "quality": "rare",
-   "item_level": 60,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=16667",
-   "slot": "rings",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: The Shaper's Terrace",
-   "vs_bis_on_target": -10.1,
-   "with_target": {
-    "dps_change": -10.1
+    "dps_change": 50
    },
    "no_target_type": null
   },
@@ -12683,328 +12704,56 @@
    "effect": "Increase your agility by 33 for 30 sec. If there is an elemental nearby, gain an additional 33.",
    "effect_not_in_sim": false,
    "source": "Dungeon: Blackmaw Hold",
-   "vs_bis_on_target": -10.1,
+   "vs_bis_on_target": -9.8,
    "with_target": {
-    "dps_change": -3.3
+    "dps_change": -3.1
    },
    "no_target_type": {
-    "dps_change": -12.4
+    "dps_change": -12.2
    }
   },
   {
-   "item": "Great-Horn Gauntlets",
-   "id": 278537,
-   "wowhead": "https://www.wowhead.com/forever/item=278537",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 11,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=257638",
-   "slot": "hands",
+   "item": "Predaceous Band",
+   "id": 287043,
+   "wowhead": "https://www.wowhead.com/forever/item=287043",
+   "quality": "rare",
+   "item_level": 60,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=16667",
+   "slot": "rings",
    "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
-   "vs_bis_on_target": -10.7,
+   "source": "Dungeon: The Shaper's Terrace",
+   "vs_bis_on_target": -10.2,
    "with_target": {
-    "dps_change": -10.7
-   },
-   "no_target_type": {
-    "dps_change": -16.7
-   }
-  },
-  {
-   "item": "Skullforged Pauldrons",
-   "id": 278925,
-   "wowhead": "https://www.wowhead.com/forever/item=278925",
-   "quality": "epic",
-   "item_level": 72,
-   "hit_rating": 0,
-   "source_category": "Unknown",
-   "slot": "shoulder",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -11.1,
-   "with_target": {
-    "dps_change": 54.7
-   },
-   "no_target_type": {
-    "dps_change": -22.1
-   }
-  },
-  {
-   "item": "Eskhandar's Pelt",
-   "id": 18204,
-   "wowhead": "https://www.wowhead.com/forever/item=18204",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 10,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259867",
-   "slot": "back",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Chillhowl",
-   "vs_bis_on_target": -11.3,
-   "with_target": {
-    "dps_change": -11.3
-   },
-   "no_target_type": {
-    "dps_change": -14.6
-   }
-  },
-  {
-   "item": "Drake Root Pauldrons",
-   "id": 278394,
-   "wowhead": "https://www.wowhead.com/forever/item=278394",
-   "quality": "epic",
-   "item_level": 72,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250078",
-   "slot": "shoulder",
-   "against": "Dragonkin",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Nythus the Dreambound",
-   "vs_bis_on_target": -11.4,
-   "with_target": {
-    "dps_change": -11.4
-   },
-   "no_target_type": {
-    "dps_change": -20.2
-   }
-  },
-  {
-   "item": "Hunter's Trophy",
-   "id": 278980,
-   "wowhead": "https://www.wowhead.com/forever/item=278980",
-   "quality": "epic",
-   "item_level": 72,
-   "hit_rating": 16,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/zone=16871",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps",
-   "vs_bis_on_target": -11.4,
-   "with_target": {
-    "dps_change": -11.4
-   },
-   "no_target_type": {
-    "dps_change": -18.7
-   }
-  },
-  {
-   "item": "Draconic Infused Emblem",
-   "id": 22268,
-   "wowhead": "https://www.wowhead.com/forever/item=22268",
-   "quality": "rare",
-   "item_level": 63,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1583",
-   "slot": "trinkets",
-   "against": "Dragonkin",
-   "kind": "mob type",
-   "effect": "Chance on harmful spellcast to increase your spell damage and healing by up to 35 for 10 sec. This spell damage increase is doubled against Dragonkin.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Blackrock Spire",
-   "vs_bis_on_target": -11.8,
-   "with_target": {
-    "dps_change": -11.8
-   },
-   "no_target_type": {
-    "dps_change": -12.9
-   }
-  },
-  {
-   "item": "Right Tusk of Umbrinoth",
-   "id": 280573,
-   "wowhead": "https://www.wowhead.com/forever/item=280573",
-   "quality": "epic",
-   "item_level": 72,
-   "hit_rating": 0,
-   "source_category": "Unknown",
-   "slot": "trinkets",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "Melee and ranged attacks against Demons have a chance to deal 368 to 416 Shadowflame damage.",
-   "effect_not_in_sim": true,
-   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -12,
-   "with_target": {
-    "dps_change": 53.8
-   },
-   "no_target_type": {
-    "dps_change": -12.1
-   }
-  },
-  {
-   "item": "Mark of the Red Flight",
-   "id": 282778,
-   "wowhead": "https://www.wowhead.com/forever/item=282778",
-   "quality": "rare",
-   "item_level": 46,
-   "hit_rating": 0,
-   "source_category": "Drop",
-   "source_link": "https://www.wowhead.com/forever/zone=36",
-   "slot": "trinkets",
-   "against": "Dragonkin",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Alterac Mountains",
-   "vs_bis_on_target": -12,
-   "with_target": {
-    "dps_change": -12
+    "dps_change": -10.2
    },
    "no_target_type": null
   },
   {
-   "item": "Umbral Scaled Belt",
-   "id": 286658,
-   "wowhead": "https://www.wowhead.com/forever/item=286658",
-   "quality": "rare",
-   "item_level": 40,
+   "item": "Gemcutter's Grips",
+   "id": 278918,
+   "wowhead": "https://www.wowhead.com/forever/item=278918",
+   "quality": "epic",
+   "item_level": 65,
    "hit_rating": 0,
-   "source_category": "Drop",
-   "slot": "waist",
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=259907",
+   "slot": "hands",
    "against": "Elemental",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "World drop / no source data",
-   "vs_bis_on_target": -12,
+   "source": "Raid: The Barrow Deeps, Amethrax",
+   "vs_bis_on_target": -10.4,
    "with_target": {
-    "dps_change": -5.2
+    "dps_change": -3.6
    },
    "no_target_type": {
-    "dps_change": -15.6
-   }
-  },
-  {
-   "item": "Felclaw Gauntlets",
-   "id": 278655,
-   "wowhead": "https://www.wowhead.com/forever/item=278655",
-   "quality": "epic",
-   "item_level": 72,
-   "hit_rating": 0,
-   "source_category": "Unknown",
-   "slot": "hands",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -13.2,
-   "with_target": {
-    "dps_change": -13.2
-   },
-   "no_target_type": {
-    "dps_change": -23.3
-   }
-  },
-  {
-   "item": "Courier's Clasp",
-   "id": 279833,
-   "wowhead": "https://www.wowhead.com/forever/item=279833",
-   "quality": "rare",
-   "item_level": 55,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=95264",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Quest: Shaw Needs To Know; Quest: Thrall Needs to Know",
-   "vs_bis_on_target": -13.4,
-   "with_target": {
-    "dps_change": -13.4
-   },
-   "no_target_type": {
-    "dps_change": -17.3
-   }
-  },
-  {
-   "item": "Godhunter Grips",
-   "id": 278390,
-   "wowhead": "https://www.wowhead.com/forever/item=278390",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 5,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250074",
-   "slot": "hands",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Tracker Stillwind",
-   "vs_bis_on_target": -14,
-   "with_target": {
-    "dps_change": -14
-   },
-   "no_target_type": {
-    "dps_change": -19.4
-   }
-  },
-  {
-   "item": "Vaelorian's Clutches",
-   "id": 278264,
-   "wowhead": "https://www.wowhead.com/forever/item=278264",
-   "quality": "epic",
-   "item_level": 68,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250081",
-   "slot": "hands",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Vaelorian",
-   "vs_bis_on_target": -14.1,
-   "with_target": {
-    "dps_change": 51.7
-   },
-   "no_target_type": {
-    "dps_change": -24.2
-   }
-  },
-  {
-   "item": "Demonstrike Emblem",
-   "id": 284708,
-   "wowhead": "https://www.wowhead.com/forever/item=284708",
-   "quality": "uncommon",
-   "item_level": 42,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=405",
-   "slot": "neck",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Desolace",
-   "vs_bis_on_target": -15.2,
-   "with_target": {
-    "dps_change": 50.7
-   },
-   "no_target_type": {
-    "dps_change": -19.1
+    "dps_change": -17.9
    }
   },
   {
@@ -13022,58 +12771,170 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Ancient of Decay",
-   "vs_bis_on_target": -15.6,
+   "vs_bis_on_target": -10.5,
    "with_target": {
-    "dps_change": 50.3
+    "dps_change": 49.1
    },
    "no_target_type": {
-    "dps_change": -28.1
+    "dps_change": -29.3
    }
   },
   {
-   "item": "Stygian Bone Amulet",
-   "id": 6695,
-   "wowhead": "https://www.wowhead.com/forever/item=6695",
-   "quality": "rare",
-   "item_level": 34,
+   "item": "Strataspike",
+   "id": 278614,
+   "wowhead": "https://www.wowhead.com/forever/item=278614",
+   "quality": "epic",
+   "item_level": 70,
    "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=491",
-   "slot": "neck",
-   "against": "Undead",
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=259907",
+   "slot": "main_hand",
+   "against": "Giant",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Dungeon: Razorfen Kraul",
-   "vs_bis_on_target": -15.6,
+   "source": "Raid: The Barrow Deeps, Amethrax",
+   "vs_bis_on_target": -10.8,
    "with_target": {
-    "dps_change": 92.8
+    "dps_change": -10.8
    },
    "no_target_type": {
-    "dps_change": -21.5
+    "dps_change": -20.3
    }
   },
   {
-   "item": "Crown of the Blackmaw",
-   "id": 278960,
-   "wowhead": "https://www.wowhead.com/forever/item=278960",
+   "item": "Great-Horn Gauntlets",
+   "id": 278537,
+   "wowhead": "https://www.wowhead.com/forever/item=278537",
    "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 0,
+   "item_level": 70,
+   "hit_rating": 11,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259904",
-   "slot": "head",
+   "source_link": "https://www.wowhead.com/forever/npc=257638",
+   "slot": "hands",
    "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Elder Tangleclaw",
-   "vs_bis_on_target": -16.4,
+   "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+   "vs_bis_on_target": -11.3,
    "with_target": {
-    "dps_change": -16.4
+    "dps_change": -11.3
    },
    "no_target_type": {
-    "dps_change": -29.5
+    "dps_change": -17.4
+   }
+  },
+  {
+   "item": "Right Tusk of Umbrinoth",
+   "id": 280573,
+   "wowhead": "https://www.wowhead.com/forever/item=280573",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 0,
+   "source_category": "Unknown",
+   "slot": "trinkets",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "Melee and ranged attacks against Demons have a chance to deal 368 to 416 Shadowflame damage.",
+   "effect_not_in_sim": false,
+   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+   "vs_bis_on_target": -11.4,
+   "with_target": {
+    "dps_change": 48.2
+   },
+   "no_target_type": {
+    "dps_change": -10
+   }
+  },
+  {
+   "item": "Eskhandar's Collar",
+   "id": 18205,
+   "wowhead": "https://www.wowhead.com/forever/item=18205",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=10184",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Onyxia's Lair, Onyxia",
+   "vs_bis_on_target": -11.4,
+   "with_target": {
+    "dps_change": -11.4
+   },
+   "no_target_type": {
+    "dps_change": -17.3
+   }
+  },
+  {
+   "item": "Eskhandar's Pelt",
+   "id": 18204,
+   "wowhead": "https://www.wowhead.com/forever/item=18204",
+   "quality": "epic",
+   "item_level": 65,
+   "hit_rating": 10,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=259867",
+   "slot": "back",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: The Barrow Deeps, Chillhowl",
+   "vs_bis_on_target": -11.6,
+   "with_target": {
+    "dps_change": -11.6
+   },
+   "no_target_type": {
+    "dps_change": -14.9
+   }
+  },
+  {
+   "item": "Mark of the Red Flight",
+   "id": 282778,
+   "wowhead": "https://www.wowhead.com/forever/item=282778",
+   "quality": "rare",
+   "item_level": 46,
+   "hit_rating": 0,
+   "source_category": "Drop",
+   "source_link": "https://www.wowhead.com/forever/zone=36",
+   "slot": "trinkets",
+   "against": "Dragonkin",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Alterac Mountains",
+   "vs_bis_on_target": -11.8,
+   "with_target": {
+    "dps_change": -11.8
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Drake Root Pauldrons",
+   "id": 278394,
+   "wowhead": "https://www.wowhead.com/forever/item=278394",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250078",
+   "slot": "shoulder",
+   "against": "Dragonkin",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Nythus the Dreambound",
+   "vs_bis_on_target": -12.1,
+   "with_target": {
+    "dps_change": -12.1
+   },
+   "no_target_type": {
+    "dps_change": -20.9
    }
   },
   {
@@ -13091,242 +12952,102 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Scholomance",
-   "vs_bis_on_target": -16.5,
+   "vs_bis_on_target": -12.1,
    "with_target": {
-    "dps_change": 91.9
+    "dps_change": 90.3
    },
    "no_target_type": {
-    "dps_change": -23
+    "dps_change": -24.2
    }
   },
   {
-   "item": "Demon Howl Wristguards",
-   "id": 18394,
-   "wowhead": "https://www.wowhead.com/forever/item=18394",
+   "item": "Draconic Infused Emblem",
+   "id": 22268,
+   "wowhead": "https://www.wowhead.com/forever/item=22268",
    "quality": "rare",
-   "item_level": 62,
+   "item_level": 63,
    "hit_rating": 0,
    "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=2557",
-   "slot": "wrist",
-   "against": "Demon",
+   "source_link": "https://www.wowhead.com/forever/zone=1583",
+   "slot": "trinkets",
+   "against": "Dragonkin",
    "kind": "mob type",
-   "effect": "",
+   "effect": "Chance on harmful spellcast to increase your spell damage and healing by up to 35 for 10 sec. This spell damage increase is doubled against Dragonkin.",
    "effect_not_in_sim": false,
-   "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -16.7,
+   "source": "Dungeon: Blackrock Spire",
+   "vs_bis_on_target": -12.3,
    "with_target": {
-    "dps_change": 49.1
+    "dps_change": -12.3
    },
    "no_target_type": {
-    "dps_change": -18.1
+    "dps_change": -13.4
    }
   },
   {
-   "item": "Nama's Cherished Necklace",
-   "id": 279893,
-   "wowhead": "https://www.wowhead.com/forever/item=279893",
-   "quality": "uncommon",
-   "item_level": 57,
-   "hit_rating": 0,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=92070",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Quest: A Lost Memento",
-   "vs_bis_on_target": -16.7,
-   "with_target": {
-    "dps_change": -16.7
-   },
-   "no_target_type": {
-    "dps_change": -20.9
-   }
-  },
-  {
-   "item": "Moon Guard Warhelm",
-   "id": 278524,
-   "wowhead": "https://www.wowhead.com/forever/item=278524",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=249787",
-   "slot": "head",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Anara Chillwind",
-   "vs_bis_on_target": -16.9,
-   "with_target": {
-    "dps_change": 48.9
-   },
-   "no_target_type": {
-    "dps_change": -31.9
-   }
-  },
-  {
-   "item": "Ghostshard Talisman",
-   "id": 7731,
-   "wowhead": "https://www.wowhead.com/forever/item=7731",
-   "quality": "rare",
-   "item_level": 35,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=796",
-   "slot": "neck",
-   "against": "Undead",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Scarlet Monastery",
-   "vs_bis_on_target": -17.2,
-   "with_target": {
-    "dps_change": 91.2
-   },
-   "no_target_type": {
-    "dps_change": -20.4
-   }
-  },
-  {
-   "item": "Spaulders of the King's Hunt",
-   "id": 278410,
-   "wowhead": "https://www.wowhead.com/forever/item=278410",
+   "item": "Godhunter Grips",
+   "id": 278390,
+   "wowhead": "https://www.wowhead.com/forever/item=278390",
    "quality": "epic",
    "item_level": 70,
-   "hit_rating": 11,
+   "hit_rating": 5,
    "source_category": "Raid",
    "source_link": "https://www.wowhead.com/forever/npc=250074",
-   "slot": "shoulder",
+   "slot": "hands",
    "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Tracker Stillwind",
-   "vs_bis_on_target": -18,
+   "vs_bis_on_target": -14.6,
    "with_target": {
-    "dps_change": -18
+    "dps_change": -14.6
    },
    "no_target_type": {
-    "dps_change": -24.7
+    "dps_change": -20.1
    }
   },
   {
-   "item": "Pulsewalker Boots",
-   "id": 278919,
-   "wowhead": "https://www.wowhead.com/forever/item=278919",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259907",
-   "slot": "feet",
-   "against": "Elemental",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Amethrax",
-   "vs_bis_on_target": -19,
-   "with_target": {
-    "dps_change": -12.3
-   },
-   "no_target_type": {
-    "dps_change": -27.9
-   }
-  },
-  {
-   "item": "Blisterpaw Bones",
-   "id": 286568,
-   "wowhead": "https://www.wowhead.com/forever/item=286568",
-   "quality": "uncommon",
-   "item_level": 45,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=440",
-   "slot": "neck",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Tanaris",
-   "vs_bis_on_target": -19.1,
-   "with_target": {
-    "dps_change": -19.1
-   },
-   "no_target_type": {
-    "dps_change": -23.5
-   }
-  },
-  {
-   "item": "Blisterpaw Bones",
-   "id": 286568,
-   "wowhead": "https://www.wowhead.com/forever/item=286568",
-   "quality": "uncommon",
-   "item_level": 45,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=440",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Tanaris",
-   "vs_bis_on_target": -19.1,
-   "with_target": {
-    "dps_change": -19.1
-   },
-   "no_target_type": {
-    "dps_change": -23.5
-   }
-  },
-  {
-   "item": "Twitching Eye",
-   "id": 285095,
-   "wowhead": "https://www.wowhead.com/forever/item=285095",
-   "quality": "uncommon",
-   "item_level": 40,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=15",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Drop: Dustwallow Marsh",
-   "vs_bis_on_target": -19.6,
-   "with_target": {
-    "dps_change": -19.6
-   },
-   "no_target_type": {
-    "dps_change": -23.5
-   }
-  },
-  {
-   "item": "Footpads of Final Judgment",
-   "id": 278976,
-   "wowhead": "https://www.wowhead.com/forever/item=278976",
+   "item": "Felclaw Gauntlets",
+   "id": 278655,
+   "wowhead": "https://www.wowhead.com/forever/item=278655",
    "quality": "epic",
    "item_level": 72,
    "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/zone=16871",
-   "slot": "feet",
+   "source_category": "Unknown",
+   "slot": "hands",
    "against": "Humanoid",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps",
-   "vs_bis_on_target": -20,
+   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+   "vs_bis_on_target": -14.6,
    "with_target": {
-    "dps_change": -20
+    "dps_change": -14.6
    },
    "no_target_type": {
-    "dps_change": -31.4
+    "dps_change": -24.8
+   }
+  },
+  {
+   "item": "Demon Worshipper's Necklace",
+   "id": 287035,
+   "wowhead": "https://www.wowhead.com/forever/item=287035",
+   "quality": "rare",
+   "item_level": 59,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "slot": "neck",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "World Drop",
+   "vs_bis_on_target": -15,
+   "with_target": {
+    "dps_change": 44.7
+   },
+   "no_target_type": {
+    "dps_change": -21.9
    }
   },
   {
@@ -13344,193 +13065,103 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Vaelorian",
-   "vs_bis_on_target": -20.4,
+   "vs_bis_on_target": -15.4,
    "with_target": {
-    "dps_change": 45.4
+    "dps_change": 44.3
    },
    "no_target_type": {
-    "dps_change": -30.9
+    "dps_change": -32.3
    }
   },
   {
-   "item": "Abomination Chain",
-   "id": 274385,
-   "wowhead": "https://www.wowhead.com/forever/item=274385",
+   "item": "Umbral Scaled Belt",
+   "id": 286658,
+   "wowhead": "https://www.wowhead.com/forever/item=286658",
    "quality": "rare",
-   "item_level": 42,
+   "item_level": 40,
    "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=722",
-   "slot": "neck",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Razorfen Downs",
-   "vs_bis_on_target": -20.9,
-   "with_target": {
-    "dps_change": -20.9
-   },
-   "no_target_type": {
-    "dps_change": -22.2
-   }
-  },
-  {
-   "item": "Flickerstep Treads",
-   "id": 278937,
-   "wowhead": "https://www.wowhead.com/forever/item=278937",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 0,
-   "source_category": "Unknown",
-   "slot": "feet",
+   "source_category": "Drop",
+   "slot": "waist",
    "against": "Elemental",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-   "vs_bis_on_target": -21,
+   "source": "World drop / no source data",
+   "vs_bis_on_target": -16.3,
    "with_target": {
-    "dps_change": -14.3
+    "dps_change": -9.5
    },
    "no_target_type": {
-    "dps_change": -28.2
+    "dps_change": -20
    }
   },
   {
-   "item": "Spaulders of Lost Paths",
-   "id": 278421,
-   "wowhead": "https://www.wowhead.com/forever/item=278421",
+   "item": "Crown of the Blackmaw",
+   "id": 278960,
+   "wowhead": "https://www.wowhead.com/forever/item=278960",
    "quality": "epic",
    "item_level": 65,
-   "hit_rating": 10,
+   "hit_rating": 0,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250070",
-   "slot": "shoulder",
-   "against": "Elemental",
+   "source_link": "https://www.wowhead.com/forever/npc=259904",
+   "slot": "head",
+   "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Old Gloomlurker",
-   "vs_bis_on_target": -21.7,
+   "source": "Raid: The Barrow Deeps, Elder Tangleclaw",
+   "vs_bis_on_target": -16.8,
    "with_target": {
-    "dps_change": -15
+    "dps_change": -16.8
    },
    "no_target_type": {
     "dps_change": -29.8
    }
   },
   {
-   "item": "Atal'ai Gloves",
-   "id": 10787,
-   "wowhead": "https://www.wowhead.com/forever/item=10787",
-   "quality": "rare",
-   "item_level": 52,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1477",
-   "slot": "hands",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: The Temple of Atal'Hakkar",
-   "vs_bis_on_target": -22.1,
-   "with_target": {
-    "dps_change": -22.1
-   },
-   "no_target_type": {
-    "dps_change": -27.5
-   }
-  },
-  {
-   "item": "Wolfmaster Cape",
-   "id": 6314,
-   "wowhead": "https://www.wowhead.com/forever/item=6314",
-   "quality": "rare",
-   "item_level": 27,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=209",
-   "slot": "back",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Shadowfang Keep",
-   "vs_bis_on_target": -22.2,
-   "with_target": {
-    "dps_change": -22.2
-   },
-   "no_target_type": {
-    "dps_change": -24.2
-   }
-  },
-  {
-   "item": "Atal'ai Gloves",
-   "id": 10787,
-   "wowhead": "https://www.wowhead.com/forever/item=10787",
-   "quality": "rare",
-   "item_level": 52,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1477",
-   "slot": "hands",
-   "against": "Humanoid",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: The Temple of Atal'Hakkar",
-   "vs_bis_on_target": -22.2,
-   "with_target": {
-    "dps_change": -22.2
-   },
-   "no_target_type": {
-    "dps_change": -27.5
-   }
-  },
-  {
-   "item": "Swine Fists",
-   "id": 10760,
-   "wowhead": "https://www.wowhead.com/forever/item=10760",
-   "quality": "rare",
-   "item_level": 42,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=722",
-   "slot": "hands",
-   "against": "Swine",
-   "kind": "creature family",
-   "effect": "Spells and attacks against Swine deal 2 Nature damage.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Razorfen Downs",
-   "vs_bis_on_target": -22.6,
-   "with_target": {
-    "dps_change": -22.6
-   },
-   "no_target_type": null
-  },
-  {
-   "item": "Temerabor, Greatsword of Reckoning",
-   "id": 278478,
-   "wowhead": "https://www.wowhead.com/forever/item=278478",
+   "item": "Moon Guard Warhelm",
+   "id": 278524,
+   "wowhead": "https://www.wowhead.com/forever/item=278524",
    "quality": "epic",
-   "item_level": 70,
+   "item_level": 65,
    "hit_rating": 0,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250079",
-   "slot": "main_hand",
+   "source_link": "https://www.wowhead.com/forever/npc=249787",
+   "slot": "head",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Anara Chillwind",
+   "vs_bis_on_target": -17.3,
+   "with_target": {
+    "dps_change": 42.3
+   },
+   "no_target_type": {
+    "dps_change": -32.7
+   }
+  },
+  {
+   "item": "Hunter's Trophy",
+   "id": 278980,
+   "wowhead": "https://www.wowhead.com/forever/item=278980",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 16,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/zone=16871",
+   "slot": "neck",
    "against": "Humanoid",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-   "vs_bis_on_target": -22.9,
+   "source": "Raid: The Barrow Deeps",
+   "vs_bis_on_target": -18.4,
    "with_target": {
-    "dps_change": -22.9
+    "dps_change": -18.4
    },
    "no_target_type": {
-    "dps_change": -36
+    "dps_change": -25.7
    }
   },
   {
@@ -13548,81 +13179,218 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Raid: Hyjal Summit, Vaelorian",
-   "vs_bis_on_target": -23.5,
+   "vs_bis_on_target": -18.4,
    "with_target": {
-    "dps_change": 84.9
+    "dps_change": 84.1
    },
    "no_target_type": {
-    "dps_change": -33.7
+    "dps_change": -35
    }
   },
   {
-   "item": "Rootbreaker Boots",
-   "id": 278214,
-   "wowhead": "https://www.wowhead.com/forever/item=278214",
+   "item": "Spaulders of the King's Hunt",
+   "id": 278410,
+   "wowhead": "https://www.wowhead.com/forever/item=278410",
+   "quality": "epic",
+   "item_level": 70,
+   "hit_rating": 11,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250074",
+   "slot": "shoulder",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Tracker Stillwind",
+   "vs_bis_on_target": -18.7,
+   "with_target": {
+    "dps_change": -18.7
+   },
+   "no_target_type": {
+    "dps_change": -25.6
+   }
+  },
+  {
+   "item": "Pulsewalker Boots",
+   "id": 278919,
+   "wowhead": "https://www.wowhead.com/forever/item=278919",
    "quality": "epic",
    "item_level": 65,
    "hit_rating": 0,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=249790",
+   "source_link": "https://www.wowhead.com/forever/npc=259907",
    "slot": "feet",
    "against": "Elemental",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian",
-   "vs_bis_on_target": -23.6,
+   "source": "Raid: The Barrow Deeps, Amethrax",
+   "vs_bis_on_target": -20.1,
    "with_target": {
-    "dps_change": -16.9
+    "dps_change": -13.3
    },
    "no_target_type": {
-    "dps_change": -30.2
+    "dps_change": -29
    }
   },
   {
-   "item": "Fists of Phalanx",
-   "id": 11745,
-   "wowhead": "https://www.wowhead.com/forever/item=11745",
+   "item": "Courier's Clasp",
+   "id": 279833,
+   "wowhead": "https://www.wowhead.com/forever/item=279833",
    "quality": "rare",
-   "item_level": 56,
+   "item_level": 55,
    "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1584",
-   "slot": "hands",
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=95264",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Quest: Shaw Needs To Know; Quest: Thrall Needs to Know",
+   "vs_bis_on_target": -20.3,
+   "with_target": {
+    "dps_change": -20.3
+   },
+   "no_target_type": {
+    "dps_change": -24.1
+   }
+  },
+  {
+   "item": "Footpads of Final Judgment",
+   "id": 278976,
+   "wowhead": "https://www.wowhead.com/forever/item=278976",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/zone=16871",
+   "slot": "feet",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: The Barrow Deeps",
+   "vs_bis_on_target": -21.2,
+   "with_target": {
+    "dps_change": -21.2
+   },
+   "no_target_type": {
+    "dps_change": -32.6
+   }
+  },
+  {
+   "item": "Demonstrike Emblem",
+   "id": 284708,
+   "wowhead": "https://www.wowhead.com/forever/item=284708",
+   "quality": "uncommon",
+   "item_level": 42,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=405",
+   "slot": "neck",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Desolace",
+   "vs_bis_on_target": -22,
+   "with_target": {
+    "dps_change": 37.6
+   },
+   "no_target_type": {
+    "dps_change": -26.2
+   }
+  },
+  {
+   "item": "Spaulders of Lost Paths",
+   "id": 278421,
+   "wowhead": "https://www.wowhead.com/forever/item=278421",
+   "quality": "epic",
+   "item_level": 65,
+   "hit_rating": 10,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250070",
+   "slot": "shoulder",
    "against": "Elemental",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Dungeon: Blackrock Depths",
-   "vs_bis_on_target": -23.6,
+   "source": "Raid: Hyjal Summit, Old Gloomlurker",
+   "vs_bis_on_target": -22.4,
    "with_target": {
-    "dps_change": -16.9
+    "dps_change": -15.6
    },
    "no_target_type": {
-    "dps_change": -24.9
+    "dps_change": -30.5
    }
   },
   {
-   "item": "Miner's Cape",
-   "id": 5444,
-   "wowhead": "https://www.wowhead.com/forever/item=5444",
+   "item": "Flickerstep Treads",
+   "id": 278937,
+   "wowhead": "https://www.wowhead.com/forever/item=278937",
+   "quality": "epic",
+   "item_level": 70,
+   "hit_rating": 0,
+   "source_category": "Unknown",
+   "slot": "feet",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+   "vs_bis_on_target": -22.5,
+   "with_target": {
+    "dps_change": -15.7
+   },
+   "no_target_type": {
+    "dps_change": -29.8
+   }
+  },
+  {
+   "item": "Wolfmaster Cape",
+   "id": 6314,
+   "wowhead": "https://www.wowhead.com/forever/item=6314",
    "quality": "rare",
-   "item_level": 22,
+   "item_level": 27,
    "hit_rating": 0,
    "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1581",
+   "source_link": "https://www.wowhead.com/forever/zone=209",
    "slot": "back",
-   "against": "Elemental",
+   "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Dungeon: The Deadmines",
-   "vs_bis_on_target": -24.3,
+   "source": "Dungeon: Shadowfang Keep",
+   "vs_bis_on_target": -22.7,
    "with_target": {
-    "dps_change": -17.6
+    "dps_change": -22.7
    },
    "no_target_type": {
-    "dps_change": -25.5
+    "dps_change": -24.7
+   }
+  },
+  {
+   "item": "Stygian Bone Amulet",
+   "id": 6695,
+   "wowhead": "https://www.wowhead.com/forever/item=6695",
+   "quality": "rare",
+   "item_level": 34,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=491",
+   "slot": "neck",
+   "against": "Undead",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Razorfen Kraul",
+   "vs_bis_on_target": -22.8,
+   "with_target": {
+    "dps_change": 79.7
+   },
+   "no_target_type": {
+    "dps_change": -28.5
    }
   },
   {
@@ -13640,104 +13408,81 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: The Temple of Atal'Hakkar",
-   "vs_bis_on_target": -25.2,
+   "vs_bis_on_target": -23.6,
    "with_target": {
-    "dps_change": -25.2
+    "dps_change": -23.6
    },
    "no_target_type": {
-    "dps_change": -27.5
+    "dps_change": -29
    }
   },
   {
-   "item": "Dog Training Gloves",
-   "id": 7756,
-   "wowhead": "https://www.wowhead.com/forever/item=7756",
+   "item": "Atal'ai Gloves",
+   "id": 10787,
+   "wowhead": "https://www.wowhead.com/forever/item=10787",
    "quality": "rare",
-   "item_level": 36,
+   "item_level": 52,
    "hit_rating": 0,
    "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=796",
+   "source_link": "https://www.wowhead.com/forever/zone=1477",
    "slot": "hands",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Scarlet Monastery",
-   "vs_bis_on_target": -26.4,
-   "with_target": {
-    "dps_change": -26.4
-   },
-   "no_target_type": {
-    "dps_change": -31.1
-   }
-  },
-  {
-   "item": "Prestor's Stride",
-   "id": 278553,
-   "wowhead": "https://www.wowhead.com/forever/item=278553",
-   "quality": "epic",
-   "item_level": 68,
-   "hit_rating": 10,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=10184",
-   "slot": "legs",
    "against": "Humanoid",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Onyxia's Lair, Onyxia",
-   "vs_bis_on_target": -27.5,
+   "source": "Dungeon: The Temple of Atal'Hakkar",
+   "vs_bis_on_target": -23.7,
    "with_target": {
-    "dps_change": -27.5
+    "dps_change": -23.7
    },
    "no_target_type": {
-    "dps_change": -34.2
+    "dps_change": -29
    }
   },
   {
-   "item": "Sandcaster's Mantle",
-   "id": 286552,
-   "wowhead": "https://www.wowhead.com/forever/item=286552",
+   "item": "Nama's Cherished Necklace",
+   "id": 279893,
+   "wowhead": "https://www.wowhead.com/forever/item=279893",
+   "quality": "uncommon",
+   "item_level": 57,
+   "hit_rating": 0,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=92070",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Quest: A Lost Memento",
+   "vs_bis_on_target": -23.8,
+   "with_target": {
+    "dps_change": -23.8
+   },
+   "no_target_type": {
+    "dps_change": -28
+   }
+  },
+  {
+   "item": "Ghostshard Talisman",
+   "id": 7731,
+   "wowhead": "https://www.wowhead.com/forever/item=7731",
    "quality": "rare",
-   "item_level": 48,
+   "item_level": 35,
    "hit_rating": 0,
-   "source_category": "Drop",
-   "source_link": "https://www.wowhead.com/forever/zone=440",
-   "slot": "shoulder",
-   "against": "Elemental",
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=796",
+   "slot": "neck",
+   "against": "Undead",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Drop: Tanaris",
-   "vs_bis_on_target": -28,
+   "source": "Dungeon: Scarlet Monastery",
+   "vs_bis_on_target": -24.3,
    "with_target": {
-    "dps_change": -21.3
+    "dps_change": 78.1
    },
    "no_target_type": {
-    "dps_change": -33.3
-   }
-  },
-  {
-   "item": "Darlissa's Embrace",
-   "id": 278964,
-   "wowhead": "https://www.wowhead.com/forever/item=278964",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 0,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=259906",
-   "slot": "chest",
-   "against": "Demon",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: The Barrow Deeps, Darlissa",
-   "vs_bis_on_target": -28.3,
-   "with_target": {
-    "dps_change": 37.5
-   },
-   "no_target_type": {
-    "dps_change": -44.6
+    "dps_change": -27.6
    }
   },
   {
@@ -13755,12 +13500,125 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -28.9,
+   "vs_bis_on_target": -24.5,
    "with_target": {
-    "dps_change": 79.6
+    "dps_change": 77.9
    },
    "no_target_type": {
-    "dps_change": -40.1
+    "dps_change": -41.6
+   }
+  },
+  {
+   "item": "Darlissa's Embrace",
+   "id": 278964,
+   "wowhead": "https://www.wowhead.com/forever/item=278964",
+   "quality": "epic",
+   "item_level": 70,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=259906",
+   "slot": "chest",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: The Barrow Deeps, Darlissa",
+   "vs_bis_on_target": -24.6,
+   "with_target": {
+    "dps_change": 35.1
+   },
+   "no_target_type": {
+    "dps_change": -47.6
+   }
+  },
+  {
+   "item": "Swine Fists",
+   "id": 10760,
+   "wowhead": "https://www.wowhead.com/forever/item=10760",
+   "quality": "rare",
+   "item_level": 42,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=722",
+   "slot": "hands",
+   "against": "Swine",
+   "kind": "creature family",
+   "effect": "Spells and attacks against Swine deal 2 Nature damage.",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Razorfen Downs",
+   "vs_bis_on_target": -24.7,
+   "with_target": {
+    "dps_change": -24.7
+   },
+   "no_target_type": null
+  },
+  {
+   "item": "Miner's Cape",
+   "id": 5444,
+   "wowhead": "https://www.wowhead.com/forever/item=5444",
+   "quality": "rare",
+   "item_level": 22,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=1581",
+   "slot": "back",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: The Deadmines",
+   "vs_bis_on_target": -24.8,
+   "with_target": {
+    "dps_change": -18
+   },
+   "no_target_type": {
+    "dps_change": -26
+   }
+  },
+  {
+   "item": "Rootbreaker Boots",
+   "id": 278214,
+   "wowhead": "https://www.wowhead.com/forever/item=278214",
+   "quality": "epic",
+   "item_level": 65,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=249790",
+   "slot": "feet",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian",
+   "vs_bis_on_target": -24.8,
+   "with_target": {
+    "dps_change": -18
+   },
+   "no_target_type": {
+    "dps_change": -31.5
+   }
+  },
+  {
+   "item": "Fists of Phalanx",
+   "id": 11745,
+   "wowhead": "https://www.wowhead.com/forever/item=11745",
+   "quality": "rare",
+   "item_level": 56,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=1584",
+   "slot": "hands",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Blackrock Depths",
+   "vs_bis_on_target": -24.9,
+   "with_target": {
+    "dps_change": -18.1
+   },
+   "no_target_type": {
+    "dps_change": -26.2
    }
   },
   {
@@ -13778,104 +13636,242 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Stratholme",
-   "vs_bis_on_target": -29.5,
+   "vs_bis_on_target": -25,
    "with_target": {
-    "dps_change": 78.9
+    "dps_change": 77.4
    },
    "no_target_type": {
-    "dps_change": -40.7
+    "dps_change": -42.5
    }
   },
   {
-   "item": "Wyrmhide Spaulders",
-   "id": 12082,
-   "wowhead": "https://www.wowhead.com/forever/item=12082",
-   "quality": "uncommon",
-   "item_level": 58,
-   "hit_rating": 15,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=4024",
-   "slot": "shoulder",
-   "against": "Dragonkin",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Quest: A Taste of Flame",
-   "vs_bis_on_target": -30.3,
-   "with_target": {
-    "dps_change": -30.3
-   },
-   "no_target_type": {
-    "dps_change": -34.3
-   }
-  },
-  {
-   "item": "Vest of Unshackled Beasts",
-   "id": 278541,
-   "wowhead": "https://www.wowhead.com/forever/item=278541",
+   "item": "Temerabor, Greatsword of Reckoning",
+   "id": 278478,
+   "wowhead": "https://www.wowhead.com/forever/item=278478",
    "quality": "epic",
-   "item_level": 68,
+   "item_level": 70,
    "hit_rating": 0,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=253861",
-   "slot": "chest",
+   "source_link": "https://www.wowhead.com/forever/npc=250079",
+   "slot": "main_hand",
    "against": "Humanoid",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Elder Minderel",
-   "vs_bis_on_target": -31.3,
+   "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+   "vs_bis_on_target": -25.3,
    "with_target": {
-    "dps_change": -31.3
+    "dps_change": -25.3
    },
    "no_target_type": {
-    "dps_change": -39.2
+    "dps_change": -38.5
    }
   },
   {
-   "item": "Wildfang Chainmail",
-   "id": 278544,
-   "wowhead": "https://www.wowhead.com/forever/item=278544",
+   "item": "Blisterpaw Bones",
+   "id": 286568,
+   "wowhead": "https://www.wowhead.com/forever/item=286568",
+   "quality": "uncommon",
+   "item_level": 45,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=440",
+   "slot": "neck",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Tanaris",
+   "vs_bis_on_target": -26.2,
+   "with_target": {
+    "dps_change": -26.2
+   },
+   "no_target_type": {
+    "dps_change": -30.6
+   }
+  },
+  {
+   "item": "Blisterpaw Bones",
+   "id": 286568,
+   "wowhead": "https://www.wowhead.com/forever/item=286568",
+   "quality": "uncommon",
+   "item_level": 45,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=440",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Tanaris",
+   "vs_bis_on_target": -26.2,
+   "with_target": {
+    "dps_change": -26.2
+   },
+   "no_target_type": {
+    "dps_change": -30.6
+   }
+  },
+  {
+   "item": "Warhide Vest",
+   "id": 278973,
+   "wowhead": "https://www.wowhead.com/forever/item=278973",
+   "quality": "epic",
+   "item_level": 72,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=259913",
+   "slot": "chest",
+   "against": "Demon",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: The Barrow Deeps, Umbrinoth",
+   "vs_bis_on_target": -26.5,
+   "with_target": {
+    "dps_change": 33.2
+   },
+   "no_target_type": {
+    "dps_change": -41.5
+   }
+  },
+  {
+   "item": "Twitching Eye",
+   "id": 285095,
+   "wowhead": "https://www.wowhead.com/forever/item=285095",
+   "quality": "uncommon",
+   "item_level": 40,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=15",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Dustwallow Marsh",
+   "vs_bis_on_target": -26.7,
+   "with_target": {
+    "dps_change": -26.7
+   },
+   "no_target_type": {
+    "dps_change": -30.6
+   }
+  },
+  {
+   "item": "Atal'ai Gloves",
+   "id": 10787,
+   "wowhead": "https://www.wowhead.com/forever/item=10787",
+   "quality": "rare",
+   "item_level": 52,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=1477",
+   "slot": "hands",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: The Temple of Atal'Hakkar",
+   "vs_bis_on_target": -26.9,
+   "with_target": {
+    "dps_change": -26.9
+   },
+   "no_target_type": {
+    "dps_change": -29
+   }
+  },
+  {
+   "item": "Dog Training Gloves",
+   "id": 7756,
+   "wowhead": "https://www.wowhead.com/forever/item=7756",
+   "quality": "rare",
+   "item_level": 36,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=796",
+   "slot": "hands",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Scarlet Monastery",
+   "vs_bis_on_target": -27.8,
+   "with_target": {
+    "dps_change": -27.8
+   },
+   "no_target_type": {
+    "dps_change": -32.5
+   }
+  },
+  {
+   "item": "Abomination Chain",
+   "id": 274385,
+   "wowhead": "https://www.wowhead.com/forever/item=274385",
+   "quality": "rare",
+   "item_level": 42,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=722",
+   "slot": "neck",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: Razorfen Downs",
+   "vs_bis_on_target": -28,
+   "with_target": {
+    "dps_change": -28
+   },
+   "no_target_type": {
+    "dps_change": -29.3
+   }
+  },
+  {
+   "item": "Prestor's Stride",
+   "id": 278553,
+   "wowhead": "https://www.wowhead.com/forever/item=278553",
    "quality": "epic",
    "item_level": 68,
    "hit_rating": 10,
    "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=253861",
-   "slot": "chest",
-   "against": "Beast",
+   "source_link": "https://www.wowhead.com/forever/npc=10184",
+   "slot": "legs",
+   "against": "Humanoid",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Elder Minderel",
-   "vs_bis_on_target": -32.3,
+   "source": "Raid: Onyxia's Lair, Onyxia",
+   "vs_bis_on_target": -28.6,
    "with_target": {
-    "dps_change": -32.3
+    "dps_change": -28.6
    },
    "no_target_type": {
-    "dps_change": -42.2
+    "dps_change": -35.4
    }
   },
   {
-   "item": "Death Howl's Guise",
-   "id": 284199,
-   "wowhead": "https://www.wowhead.com/forever/item=284199",
-   "quality": "uncommon",
-   "item_level": 51,
+   "item": "Sandcaster's Mantle",
+   "id": 286552,
+   "wowhead": "https://www.wowhead.com/forever/item=286552",
+   "quality": "rare",
+   "item_level": 48,
    "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=361",
-   "slot": "head",
-   "against": "Beast",
+   "source_category": "Drop",
+   "source_link": "https://www.wowhead.com/forever/zone=440",
+   "slot": "shoulder",
+   "against": "Elemental",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Drop: Felwood",
-   "vs_bis_on_target": -33.8,
+   "source": "Drop: Tanaris",
+   "vs_bis_on_target": -29.2,
    "with_target": {
-    "dps_change": -33.8
+    "dps_change": -22.4
    },
    "no_target_type": {
-    "dps_change": -41.9
+    "dps_change": -34.4
    }
   },
   {
@@ -13893,81 +13889,35 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: The Drowned City",
-   "vs_bis_on_target": -35.2,
+   "vs_bis_on_target": -30.2,
    "with_target": {
-    "dps_change": 73.2
+    "dps_change": 72.2
    },
    "no_target_type": {
-    "dps_change": -39.2
+    "dps_change": -40.3
    }
   },
   {
-   "item": "Shaper's Robe",
-   "id": 287037,
-   "wowhead": "https://www.wowhead.com/forever/item=287037",
-   "quality": "rare",
-   "item_level": 60,
-   "hit_rating": 0,
-   "source_category": "BoE",
-   "source_link": "https://www.wowhead.com/forever/zone=16667",
-   "slot": "chest",
-   "against": "Beast",
+   "item": "Wyrmhide Spaulders",
+   "id": 12082,
+   "wowhead": "https://www.wowhead.com/forever/item=12082",
+   "quality": "uncommon",
+   "item_level": 58,
+   "hit_rating": 15,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=4024",
+   "slot": "shoulder",
+   "against": "Dragonkin",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "Dungeon: The Shaper's Terrace",
-   "vs_bis_on_target": -37,
+   "source": "Quest: A Taste of Flame",
+   "vs_bis_on_target": -31.3,
    "with_target": {
-    "dps_change": -37
+    "dps_change": -31.3
    },
    "no_target_type": {
-    "dps_change": -46.8
-   }
-  },
-  {
-   "item": "Tunic of the Restless",
-   "id": 278449,
-   "wowhead": "https://www.wowhead.com/forever/item=278449",
-   "quality": "epic",
-   "item_level": 70,
-   "hit_rating": 13,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250077",
-   "slot": "chest",
-   "against": "Undead",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Kathris",
-   "vs_bis_on_target": -37.1,
-   "with_target": {
-    "dps_change": 71.3
-   },
-   "no_target_type": {
-    "dps_change": -46.2
-   }
-  },
-  {
-   "item": "Blightbark Hauberk",
-   "id": 278251,
-   "wowhead": "https://www.wowhead.com/forever/item=278251",
-   "quality": "epic",
-   "item_level": 65,
-   "hit_rating": 16,
-   "source_category": "Raid",
-   "source_link": "https://www.wowhead.com/forever/npc=250076",
-   "slot": "chest",
-   "against": "Elemental",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Raid: Hyjal Summit, Ancient of Decay",
-   "vs_bis_on_target": -37.6,
-   "with_target": {
-    "dps_change": -30.9
-   },
-   "no_target_type": {
-    "dps_change": -43.4
+    "dps_change": -35.3
    }
   },
   {
@@ -13985,12 +13935,150 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Scholomance",
-   "vs_bis_on_target": -37.6,
+   "vs_bis_on_target": -32.7,
    "with_target": {
-    "dps_change": 70.8
+    "dps_change": 69.8
    },
    "no_target_type": {
-    "dps_change": -42.7
+    "dps_change": -43.8
+   }
+  },
+  {
+   "item": "Vest of Unshackled Beasts",
+   "id": 278541,
+   "wowhead": "https://www.wowhead.com/forever/item=278541",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 0,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=253861",
+   "slot": "chest",
+   "against": "Humanoid",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Elder Minderel",
+   "vs_bis_on_target": -33.1,
+   "with_target": {
+    "dps_change": -33.1
+   },
+   "no_target_type": {
+    "dps_change": -41
+   }
+  },
+  {
+   "item": "Tunic of the Restless",
+   "id": 278449,
+   "wowhead": "https://www.wowhead.com/forever/item=278449",
+   "quality": "epic",
+   "item_level": 70,
+   "hit_rating": 13,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250077",
+   "slot": "chest",
+   "against": "Undead",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Kathris",
+   "vs_bis_on_target": -34,
+   "with_target": {
+    "dps_change": 68.4
+   },
+   "no_target_type": {
+    "dps_change": -47.6
+   }
+  },
+  {
+   "item": "Wildfang Chainmail",
+   "id": 278544,
+   "wowhead": "https://www.wowhead.com/forever/item=278544",
+   "quality": "epic",
+   "item_level": 68,
+   "hit_rating": 10,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=253861",
+   "slot": "chest",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Elder Minderel",
+   "vs_bis_on_target": -34.2,
+   "with_target": {
+    "dps_change": -34.2
+   },
+   "no_target_type": {
+    "dps_change": -44.1
+   }
+  },
+  {
+   "item": "Death Howl's Guise",
+   "id": 284199,
+   "wowhead": "https://www.wowhead.com/forever/item=284199",
+   "quality": "uncommon",
+   "item_level": 51,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=361",
+   "slot": "head",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Drop: Felwood",
+   "vs_bis_on_target": -34.7,
+   "with_target": {
+    "dps_change": -34.7
+   },
+   "no_target_type": {
+    "dps_change": -42.8
+   }
+  },
+  {
+   "item": "Shaper's Robe",
+   "id": 287037,
+   "wowhead": "https://www.wowhead.com/forever/item=287037",
+   "quality": "rare",
+   "item_level": 60,
+   "hit_rating": 0,
+   "source_category": "BoE",
+   "source_link": "https://www.wowhead.com/forever/zone=16667",
+   "slot": "chest",
+   "against": "Beast",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Dungeon: The Shaper's Terrace",
+   "vs_bis_on_target": -38.4,
+   "with_target": {
+    "dps_change": -38.4
+   },
+   "no_target_type": {
+    "dps_change": -48.2
+   }
+  },
+  {
+   "item": "Blightbark Hauberk",
+   "id": 278251,
+   "wowhead": "https://www.wowhead.com/forever/item=278251",
+   "quality": "epic",
+   "item_level": 65,
+   "hit_rating": 16,
+   "source_category": "Raid",
+   "source_link": "https://www.wowhead.com/forever/npc=250076",
+   "slot": "chest",
+   "against": "Elemental",
+   "kind": "mob type",
+   "effect": "",
+   "effect_not_in_sim": false,
+   "source": "Raid: Hyjal Summit, Ancient of Decay",
+   "vs_bis_on_target": -39.1,
+   "with_target": {
+    "dps_change": -32.3
+   },
+   "no_target_type": {
+    "dps_change": -44.9
    }
   },
   {
@@ -14008,12 +14096,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Scholomance",
-   "vs_bis_on_target": -38.7,
+   "vs_bis_on_target": -39.9,
    "with_target": {
-    "dps_change": -38.7
+    "dps_change": -39.9
    },
    "no_target_type": {
-    "dps_change": -42.7
+    "dps_change": -43.8
    }
   },
   {
@@ -14031,12 +14119,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Drop: Silithus",
-   "vs_bis_on_target": -38.9,
+   "vs_bis_on_target": -40.2,
    "with_target": {
-    "dps_change": -38.9
+    "dps_change": -40.2
    },
    "no_target_type": {
-    "dps_change": -45.3
+    "dps_change": -46.6
    }
   },
   {
@@ -14054,12 +14142,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -70.9,
+   "vs_bis_on_target": -73.4,
    "with_target": {
-    "dps_change": -70.9
+    "dps_change": -73.4
    },
    "no_target_type": {
-    "dps_change": -79
+    "dps_change": -81.6
    }
   },
   {
@@ -14077,35 +14165,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Drop: Burning Steppes",
-   "vs_bis_on_target": -82.7,
+   "vs_bis_on_target": -85.3,
    "with_target": {
-    "dps_change": -82.7
+    "dps_change": -85.3
    },
    "no_target_type": {
-    "dps_change": -92
-   }
-  },
-  {
-   "item": "Treant's Bane",
-   "id": 18538,
-   "wowhead": "https://www.wowhead.com/forever/item=18538",
-   "quality": "epic",
-   "item_level": 63,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=2557",
-   "slot": "main_hand",
-   "against": "Plant",
-   "kind": "creature family",
-   "effect": "Deal 138 to 212 Fire damage. Deals 3 times as much damage to Plants.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -93.5,
-   "with_target": {
-    "dps_change": -52.2
-   },
-   "no_target_type": {
-    "dps_change": -100.1
+    "dps_change": -94.5
    }
   },
   {
@@ -14123,34 +14188,36 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -99.9,
+   "vs_bis_on_target": -99.2,
    "with_target": {
-    "dps_change": -99.9
+    "dps_change": -99.2
    },
    "no_target_type": {
-    "dps_change": -106.9
+    "dps_change": -106.2
    }
   },
   {
-   "item": "Beastslayer's Trident",
-   "id": 279910,
-   "wowhead": "https://www.wowhead.com/forever/item=279910",
-   "quality": "rare",
-   "item_level": 62,
-   "hit_rating": 16,
-   "source_category": "Quest",
-   "source_link": "https://www.wowhead.com/forever/quest=95925",
+   "item": "Treant's Bane",
+   "id": 18538,
+   "wowhead": "https://www.wowhead.com/forever/item=18538",
+   "quality": "epic",
+   "item_level": 63,
+   "hit_rating": 0,
+   "source_category": "Dungeon",
+   "source_link": "https://www.wowhead.com/forever/zone=2557",
    "slot": "main_hand",
-   "against": "Beast",
-   "kind": "mob type",
-   "effect": "",
-   "effect_not_in_sim": false,
-   "source": "Quest: Mapping the Way Forward",
-   "vs_bis_on_target": -103.5,
+   "against": "Plant",
+   "kind": "creature family",
+   "effect": "Deal 138 to 212 Fire damage. Deals 3 times as much damage to Plants.",
+   "effect_not_in_sim": true,
+   "source": "Dungeon: Dire Maul",
+   "vs_bis_on_target": -99.4,
    "with_target": {
-    "dps_change": -103.5
+    "dps_change": -57.9
    },
-   "no_target_type": null
+   "no_target_type": {
+    "dps_change": -100.1
+   }
   },
   {
    "item": "Waveslicer",
@@ -14167,29 +14234,30 @@
    "effect": "Slice the target, dealing 70 Nature damage. Deals 3 times as much damage to Aquatic enemies.",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -106.3,
+   "vs_bis_on_target": -102.6,
    "with_target": {
-    "dps_change": -92
+    "dps_change": -102.6
    },
    "no_target_type": null
   },
   {
-   "item": "Cannibal's Cleaver",
-   "id": 286641,
-   "wowhead": "https://www.wowhead.com/forever/item=286641",
+   "item": "Beastslayer's Trident",
+   "id": 279910,
+   "wowhead": "https://www.wowhead.com/forever/item=279910",
    "quality": "rare",
-   "item_level": 50,
-   "hit_rating": 0,
-   "source_category": "Drop",
+   "item_level": 62,
+   "hit_rating": 16,
+   "source_category": "Quest",
+   "source_link": "https://www.wowhead.com/forever/quest=95925",
    "slot": "main_hand",
-   "against": "Humanoid",
+   "against": "Beast",
    "kind": "mob type",
    "effect": "",
    "effect_not_in_sim": false,
-   "source": "World drop / no source data",
-   "vs_bis_on_target": -108.6,
+   "source": "Quest: Mapping the Way Forward",
+   "vs_bis_on_target": -106.5,
    "with_target": {
-    "dps_change": -108.6
+    "dps_change": -106.5
    },
    "no_target_type": null
   },
@@ -14208,12 +14276,12 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Stratholme",
-   "vs_bis_on_target": -118,
+   "vs_bis_on_target": -113.8,
    "with_target": {
-    "dps_change": -9.6
+    "dps_change": -11.3
    },
    "no_target_type": {
-    "dps_change": -88.2
+    "dps_change": -90.9
    }
   },
   {
@@ -14230,9 +14298,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "World drop / no source data",
-   "vs_bis_on_target": -128.3,
+   "vs_bis_on_target": -118.2,
    "with_target": {
-    "dps_change": -62.5
+    "dps_change": -58.5
    },
    "no_target_type": null
   },
@@ -14253,7 +14321,7 @@
    "source": "Dungeon: Blackrock Depths",
    "vs_bis_on_target": -133.4,
    "with_target": {
-    "dps_change": -102.1
+    "dps_change": -101.9
    },
    "no_target_type": null
   },
@@ -14272,32 +14340,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Quest: The Treasure of the Shen'dralar",
-   "vs_bis_on_target": -139.5,
+   "vs_bis_on_target": -138.1,
    "with_target": {
-    "dps_change": -31.1
-   },
-   "no_target_type": {
-    "dps_change": -109.5
-   }
-  },
-  {
-   "item": "Ironfoe",
-   "id": 11684,
-   "wowhead": "https://www.wowhead.com/forever/item=11684",
-   "quality": "epic",
-   "item_level": 60,
-   "hit_rating": 0,
-   "source_category": "Dungeon",
-   "source_link": "https://www.wowhead.com/forever/zone=1584",
-   "slot": "main_hand",
-   "against": "Orc",
-   "kind": "creature family",
-   "effect": "Attacks have a chance to grant 2 extra attacks on your next swing. Attacks against Orcs are 2 times as likely to activate this effect.",
-   "effect_not_in_sim": false,
-   "source": "Dungeon: Blackrock Depths",
-   "vs_bis_on_target": -140.2,
-   "with_target": {
-    "dps_change": -108.9
+    "dps_change": -35.6
    },
    "no_target_type": null
   },
@@ -14316,9 +14361,9 @@
    "effect": "",
    "effect_not_in_sim": false,
    "source": "Dungeon: Dire Maul",
-   "vs_bis_on_target": -162.6,
+   "vs_bis_on_target": -152.7,
    "with_target": {
-    "dps_change": -54.2
+    "dps_change": -50.3
    },
    "no_target_type": null
   }
@@ -14336,8 +14381,8 @@
   },
   {
    "section": "main",
-   "title": "Older sections",
-   "text": "The mob-type and creature-family windows, and the Alternative set without tier 1, still come from the 2026-12-17 runs against that BiS (1105.1). Their numbers are against that set until their rerun lands; the Alternative's change against BiS mixes the two runs."
+   "title": "The set without tier 1 beats this BiS",
+   "text": "The search without any Justice piece found a set at 1116.2 DPS (54 hit), 4.7 above this BiS. Every item in it is also open to the BiS search, which stopped at the Justice set as a local best. It wears Pauldrons of Shattered Summits, Warplate of Burden, Talons of the Iron Raven, Undertow Legplates, Direclaw Greaves, Hand of Justice and Drazhuul, Harvester of Empires, and six of its pieces have no known source yet. A refinement from that set with the full pool is running; this BiS and the lists against it stand until it lands."
   },
   {
    "section": "main",
@@ -14387,27 +14432,22 @@
   {
    "section": "mob",
    "title": "Against Demons and Undead",
-   "text": "From the 2026-12-17 runs, against that BiS. Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 33.4 DPS better than Wyr'raendor. Against Undead the gap is only 6.7, because Wyr'raendor's own proc also triples against Undead. Rune of the Dawn (+4.8) and Seal of the Dawn (+2.7) beat Maelstrom against Undead, and Gharalis' Nightmare ties with Gorget of Remorse (~0). Drazhuul (+6.0) and Band of the Bound Wyrm (+4.6) lead against Demons, but both have unconfirmed sources."
-  },
-  {
-   "section": "mob",
-   "title": "Librams",
-   "text": "Libram of the Wild Sky gains 3.0 DPS over Libram of Fervor against Beasts by cutting Holy Strike's cooldown on each Judgement. Tenets of the Silver Hand, a level 20 libram, ties Fervor against Undead with its 1% damage bonus."
+   "text": "Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 37.7 DPS better than Wyr'raendor; against Undead only 10.9, because Wyr'raendor's own proc also triples against Undead. Bands of the Abyss (+6.7), Rune of the Dawn (+4.8) and Seal of the Dawn (+3.0) gain against Undead too. Drazhuul (+6.3) and Band of the Bound Wyrm (+4.3) lead against Demons, both with unconfirmed sources."
   },
   {
    "section": "mob",
    "title": "Against Beasts",
-   "text": "Wild God's Blessing (+6.1) and Wild God's Favor (+5.5) beat Maelstrom against Beasts."
+   "text": "Wild God's Blessing (+6.3) and Wild God's Favor (+5.8) beat BiS's trinkets against Beasts, and Libram of the Wild Sky gains 2.4 over Libram of Fervor by cutting Holy Strike's cooldown on each Judgement."
   },
   {
    "section": "mob",
    "title": "Against creature families",
-   "text": "Hand of Justice beats Darkmoon Card: Maelstrom by 21.1 DPS against Dwarves, where its extra attack fires three times as often. Highborne Research Tablet is +12.9 against Satyrs and +12.7 against Naga. Blackhand's Breadth gains 1.6 against Orcs and 1.5 against Ogres, while Bolt's Charged Eyeball gains nothing measurable against Dinosaurs (~0). BiS already wears three family items, Maelstrom (Aquatic), Wyr'raendor (Plant) and Heart of Wyrmthalak (Orc), so against those families BiS gains too and the other rows face a stronger set."
+   "text": "Hand of Justice beats BiS by 21.6 DPS against Dwarves, where its extra attack fires three times as often, and Darkmoon Card: Maelstrom by 14.1 against Aquatic targets. BiS gains 73.3 DPS against Satyrs and 13.4 against Naga, partly through Highborne Research Tablet, which it already wears. Blackhand's Breadth gains 2.2 against Orcs and 1.9 against Ogres, Chained Essence of Eranikus 1.9 against Trolls; Bolt's Charged Eyeball and Sky-Shorn Bracers (Dragonkin) tie with BiS (~0.0). BiS wears Wyr'raendor (Plant, Elemental) and Heart of Wyrmthalak (Orc), so against those it gains too and the other rows face a stronger set. Secare'alas, Edge of Shattering Skies (Winged) is not ranked yet."
   },
   {
    "section": "mob",
    "title": "Not in the sim, or below an empty slot",
-   "text": "Right Tusk of Umbrinoth sims the same against Demons as against no mob type, so its Shadowflame proc is not modelled yet; the same goes for Treant's Bane against Plants. Trinkets, rings and librams with nothing but a mob-type bonus do no better than an empty slot against a target with no mob type; their No mob type column says so."
+   "text": "Treant's Bane sims the same against Plants as against no mob type, so its bonus is not modelled yet. Trinkets, rings and librams with nothing but a mob-type bonus do no better than an empty slot against a target with no mob type; their No mob type column says so."
   }
  ]
 }

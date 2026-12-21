@@ -31,3 +31,23 @@
 21:15 family_Murloc
 21:21 family_Serpentine
 21:27 family_Elf
+[eval]:1
+process.stdout.write(require(process.argv[1])[process.argv[2]].join(','))
+                                                              ^
+
+TypeError: Cannot read properties of undefined (reading 'join')
+    at [eval]:1:63
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:485:12
+    at [eval]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:483:60)
+    at evalFunction (node:internal/process/execution:317:30)
+    at evalTypeScript (node:internal/process/execution:329:3)
+    at node:internal/main/eval_string:71:3
+
+Node.js v26.12.1
+21:33 family_undefined
+family_undefined failed, see runs/family_undefined/run.log
+21:33 family_Dinosaur
+21:38 no_tier1_search
+exit 0

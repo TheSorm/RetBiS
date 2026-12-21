@@ -241,6 +241,14 @@ if (fs.existsSync(N + "/no_tier1_search/report.md") && fs.existsSync(N + "/no_ti
   }) };
   console.log("no T1", out.noT1.dps, out.noT1.gear.length);
 }
+// A shirt or tabard has no stats, so no run picks one; both sets wear these. Neither is in the database: the name,
+// quality and item level are Wowhead Forever's.
+const LOOKS = [{ slot: "shirt", id: 221316, n: "Premo's Poise-Demanding Uniform", i: 55 }, { slot: "tabard", id: 5976, n: "Guild Tabard", i: 1 }];
+for (const g of LOOKS) {
+  const o = { slot: g.slot, n: g.n, id: g.id, q: 1, i: g.i, h: 0, s: "", e: "" };
+  if (!out.bis.some(b => b.slot === g.slot)) out.bis.push(o);
+  if (out.noT1 && !out.noT1.gear.some(b => b.slot === g.slot)) out.noT1.gear.push({ ...o, same: 1, set: "" });
+}
 // An item's source with its names linked to Wowhead Forever: the bosses, zones, quests, vendors and crafts of the
 // item's own sources in the database, else any zone, NPC or reputation faction of that exact name. Bracketed notes
 // stay text. Returned as [text] and [text, url] runs, or nothing when no name has a link.

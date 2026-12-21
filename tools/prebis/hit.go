@@ -10,6 +10,7 @@ import (
 	"slices"
 	"strings"
 	"sync"
+	"time"
 
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
@@ -420,10 +421,12 @@ func canonical(g gear) gear {
 // round's proposals rank the items: each item's DPS is the real sim of the best gear rebuilt around it.
 func refine(run *poolRun, start gear) (gear, float64, *results) {
 	bestG, bestDps := canonical(start), realDps(run, []gear{start})[0]
-	var rankings *results
+	var props []proposal
+	var rows []row
+	var empties map[proto.ItemSlot]int
 	for round := 1; round <= 5; round++ {
 		p := buildGroups(run, bestG)
-		props, rows, empties := proposals(p, bestG)
+		props, rows, empties = proposals(p, bestG)
 		gears := make([]gear, len(props))
 		for i, pr := range props {
 			gears[i] = pr.g
@@ -443,12 +446,74 @@ func refine(run *poolRun, start gear) (gear, float64, *results) {
 				log.Printf("[%s]   %s: %.1f DPS", run.name, pr.label, pr.dps)
 			}
 		}
-		rankings = rankingsFrom(rows, props, empties, bestG, bestDps)
 		if !improved {
 			break
 		}
 	}
-	return bestG, bestDps, rankings
+	bestG, bestDps = breakTies(run, bestG, bestDps, props)
+	return bestG, bestDps, rankingsFrom(rows, props, empties, bestG, bestDps)
+}
+
+// The last round's gears whose DPS is within one -target-error ± of the best, the best included, simmed again to the
+// -tie-error ±: the highest wins. A tie at the search's error is most often two rings or trinkets of nearly equal
+// worth. The winner keeps its DPS from the round, so the rankings compare sims of one precision.
+func breakTies(run *poolRun, bestG gear, bestDps float64, props []proposal) (gear, float64) {
+	if *tieError <= 0 || *targetError <= 0 {
+		return bestG, bestDps
+	}
+	bound := *targetError / 100 * bestDps
+	tied := []proposal{{g: bestG, dps: bestDps, label: "best"}}
+	seen := map[gear]bool{bestG: true}
+	for _, pr := range props {
+		if pr.dps >= bestDps-bound && !seen[pr.g] {
+			seen[pr.g] = true
+			tied = append(tied, pr)
+		}
+	}
+	if len(tied) == 1 {
+		log.Printf("[%s] tie break: no gear within %.1f DPS of the best", run.name, bound)
+		return bestG, bestDps
+	}
+	saved := compensate
+	compensate = false
+	defer func() { compensate = saved }()
+	start := time.Now()
+	dps, done, reached := make([]float64, len(tied)), make([]int32, len(tied)), make([]float64, len(tied))
+	jobs := make([]job, len(tied))
+	for i, t := range tied {
+		jobs[i] = job{g: t.g, iters: *finalIters, out: &dps[i], target: *tieError, done: &done[i], reached: &reached[i]}
+	}
+	simAll(run.settings, run.enchants, jobs)
+	win := 0
+	for i := range tied {
+		if dps[i] > dps[win] {
+			win = i
+		}
+	}
+	for i, t := range tied {
+		mark := ""
+		if i == win {
+			mark = " (wins)"
+		}
+		log.Printf("[%s] tie break %s%s: %.2f DPS (±%.3f%%, %d iterations; %.1f at the search's ±): %s", run.name, t.label, mark, dps[i],
+			reached[i], done[i], t.dps, swapsFrom(bestG, t.g))
+	}
+	log.Printf("[%s] tie break: %d gears within %.1f DPS, simmed to ±%.3f%% in %s", run.name, len(tied), bound, *tieError, time.Since(start).Round(time.Second))
+	return tied[win].g, tied[win].dps
+}
+
+// The items g wears that base does not, by slot; "as is" for the same gear.
+func swapsFrom(base, g gear) string {
+	var out []string
+	for slot := range g {
+		if g[slot] != base[slot] {
+			out = append(out, slotNames[slot]+"="+nameOf(g[slot]))
+		}
+	}
+	if len(out) == 0 {
+		return "as is"
+	}
+	return strings.Join(out, ", ")
 }
 
 // The lists a report shows: each slot's items that beat its empty slot, best first, cut at the DPS cutoff but never

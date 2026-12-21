@@ -71,6 +71,9 @@ var (
 	setValsFlag  = flag.Bool("set-values", true, "in the -swap ranking, measure what each bonus of every ranked set is worth in the best gear")
 	ownBonusFlag = flag.Bool("own-bonus", true, "in the -swap ranking, measure a set piece whose own piece switches a bonus on without that bonus, worn or not")
 	searchUnconf = flag.Bool("search-unconfirmed", false, "let the raid pool's search hold the source-unconfirmed items, as raid items still labelled unconfirmed")
+	tieError     = flag.Float64("tie-error", 0.01, "the search's tie break: every gear its last round finds within -target-error of the best is simmed again to this 95% ± (percent of the mean), and the best of them wins; 0 skips it")
+	tieMaxIters  = flag.Int("tie-max-iterations", 2000000, "the most iterations a tie-break sim runs")
+	refineFrom   = flag.String("refine-from", "", "a folder with each pool's <pool>.gear.json: skip the slot passes and refine from that gear, tie break included, then write the search's report")
 	setValsOnly  = flag.Bool("set-values-only", false, "with -swap-from, measure only the set bonus values (<pool>.setvalues.json) and skip the swaps")
 )
 
@@ -280,28 +283,21 @@ func main() {
 		screen(run)
 		if *swapFrom != "" {
 			// Rank swaps into gear an earlier search found, without searching again.
-			g, _ := loadGear(filepath.Join(*swapFrom, name+".gear.json"))
-			for i, c := range g {
-				if c == nil {
-					continue
-				}
-				found := false
-				for _, list := range run.bySlot {
-					for _, pc := range list {
-						if pc.id == c.id && pc.suffix == c.suffix {
-							g[i], found = pc, true
-						}
-					}
-				}
-				if !found {
-					log.Fatalf("%s is not in the %s pool", c.name, name)
-				}
-			}
-			run.best = g
+			run.best = pooledGear(run, *swapFrom)
 			swapRanking(run)
 			continue
 		}
-		optimize(run, poolSettings, poolEnchants)
+		if *refineFrom != "" {
+			// Refine an earlier search's gear again, skipping the slot passes.
+			g := pooledGear(run, *refineFrom)
+			compensate = true
+			if capSlope == 0 {
+				measureSlope(run, g)
+			}
+			refineInto(run, g, time.Now())
+		} else {
+			optimize(run, poolSettings, poolEnchants)
+		}
 		runs = append(runs, run)
 		writeGear(run, poolEnchants)
 		if *swapRank {
@@ -778,18 +774,24 @@ func screen(run *poolRun) {
 }
 
 // The request for the settings with gear g.
-func request(settings *proto.IndividualSimSettings, g gear, enchants map[proto.ItemSlot]int32, iters int, bonusHit float64) *proto.RaidSimRequest {
+func request(settings *proto.IndividualSimSettings, j job, enchants map[proto.ItemSlot]int32) *proto.RaidSimRequest {
+	bonusHit := j.bonusHit
 	if compensate {
-		bonusHit += max(0, capFor(g)-gearHit(g, enchants))
+		bonusHit += max(0, capFor(j.g)-gearHit(j.g, enchants))
 	}
-	return &proto.RaidSimRequest{Raid: raidFor(settings, g, enchants, bonusHit), Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
-		SimOptions: simOptions(iters)}
+	return &proto.RaidSimRequest{Raid: raidFor(settings, j.g, enchants, bonusHit), Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
+		SimOptions: simOptions(j)}
 }
 
-// A final sim stops at the -target-error ±, as the UI's default does; the quick cuts keep their iteration counts.
-func simOptions(iters int) *proto.SimOptions {
-	opts := &proto.SimOptions{Iterations: int32(iters), RandomSeed: *seed}
-	if *targetError > 0 && iters >= *finalIters {
+// A final sim stops at the -target-error ±, as the UI's default does, and a tie-break sim at the job's own target, up
+// to -tie-max-iterations; the quick cuts keep their iteration counts.
+func simOptions(j job) *proto.SimOptions {
+	opts := &proto.SimOptions{Iterations: int32(j.iters), RandomSeed: *seed}
+	switch {
+	case j.target > 0:
+		opts.Precision = &proto.SimPrecision{TargetErrorPct: j.target, Metric: proto.PrecisionMetric_PrecisionMetricDps,
+			MaxIterationMultiplier: int32(max(1, *tieMaxIters/rounds.FloorIterations))}
+	case *targetError > 0 && j.iters >= *finalIters:
 		opts.Precision = &proto.SimPrecision{TargetErrorPct: *targetError, Metric: proto.PrecisionMetric_PrecisionMetricDps,
 			MaxIterationMultiplier: 100}
 	}
@@ -844,6 +846,10 @@ type job struct {
 	iters    int
 	out      *float64
 	bonusHit float64 // hit rating added to the gear
+	target   float64 // a tie-break sim's 95% ± in percent of the mean; 0 for the usual stop
+	// Where a tie-break sim reports the iterations it ran and the ± it reached; nil for any other sim.
+	done    *int32
+	reached *float64
 }
 
 var simCount int64
@@ -857,13 +863,16 @@ func simAll(settings *proto.IndividualSimSettings, enchants map[proto.ItemSlot]i
 		go func() {
 			defer wg.Done()
 			for j := range ch {
-				res := core.RunRaidSim(request(settings, j.g, enchants, j.iters, j.bonusHit))
+				res := core.RunRaidSim(request(settings, j, enchants))
 				if res.Error != nil {
 					*j.out = math.Inf(-1)
 					log.Printf("sim error for %s: %s", describe(j.g), res.Error.Message)
 					continue
 				}
 				*j.out = res.RaidMetrics.Dps.Avg
+				if j.done != nil {
+					*j.done, *j.reached = res.IterationsDone, res.ErrorPct
+				}
 				simMu.Lock()
 				simCount++
 				simMu.Unlock()
@@ -983,8 +992,14 @@ func optimize(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 		}
 	}
 
-	// The search above ran with hit topped up to the cap, so no item won for the hit it carries. Now each slot's options
-	// are valued around that gear, the solver proposes gear that meets the cap, and real sims (no bonus hit) decide.
+	// The search above ran with hit topped up to the cap, so no item won for the hit it carries.
+	refineInto(run, g, start)
+}
+
+// Each slot's options valued around g, the solver's gear that meets the cap, and real sims (no bonus hit) decide; the
+// result becomes the run's best gear and rankings.
+func refineInto(run *poolRun, g gear, start time.Time) {
+	enchants := run.enchants
 	best, bestDps, res := refine(run, g)
 	run.rankings, run.res = res.slots, res
 	run.best, run.bestDps = best, bestDps
@@ -1373,4 +1388,26 @@ func loadGear(path string) (gear, map[proto.ItemSlot]int32) {
 		}
 	}
 	return g, enchants
+}
+
+// The run's <pool>.gear.json in dir, each item as the pool's own candidate; an item the pool lacks stops the run.
+func pooledGear(run *poolRun, dir string) gear {
+	g, _ := loadGear(filepath.Join(dir, run.name+".gear.json"))
+	for i, c := range g {
+		if c == nil {
+			continue
+		}
+		found := false
+		for _, list := range run.bySlot {
+			for _, pc := range list {
+				if pc.id == c.id && pc.suffix == c.suffix {
+					g[i], found = pc, true
+				}
+			}
+		}
+		if !found {
+			log.Fatalf("%s is not in the %s pool", c.name, run.name)
+		}
+	}
+	return g
 }

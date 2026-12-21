@@ -44,7 +44,7 @@
 
     <div id="slots" style="display:flex;flex-direction:column;gap:32px"></div>
 
-    <footer>Sims: WoWSims Forever v1.0.108 (449e873fc9); mob types, families and the set without tier 1 still from 1b9f109080, <span id="foot"></span> ·
+    <footer>Sims: WoWSims Forever v1.0.108 (449e873fc9), <span id="foot"></span> ·
       <a href="retribution_t1_bis.json">data</a> · <a href="https://github.com/TheSorm/RetBis">source</a></footer>
   </div>
 
@@ -221,9 +221,9 @@ const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : ""].filter(Boolean
 
 // Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit,
 // at, role], at the entry's place in the list and role "tank", "caster" or "".
-// The box's hover text is the item's DPS change, then the comment. A box with a comment has a white ring around it,
-// and a hit item's box shows HIT under its tier. A tank item's box shows a shield in its bottom right quarter, a
-// caster item's a wand, and its hover text opens with a small line (ROLE_NOTE) asking to pass it to that role first.
+// The box's hover text is the item's DPS change, a blank line, then the comment. A box with a comment has a white ring
+// around it, and a hit item's box shows HIT under its tier. A tank item has a shield left of its box, a caster item
+// the mage's class icon, and the box's hover text opens with a small line (ROLE_NOTE) asking to pass it to that role.
 const TIERS = (/*TIERS*/null)["t1-bis"] || {};
 // A tier is any text. Its first letter sets its colour, an item quality's (S legendary, A epic, B rare, C uncommon,
 // D common, any other letter poor), and its place: S, then A to Z, then a tier starting with no letter. Each + moves
@@ -238,9 +238,11 @@ const tierRank = t => {
 const tierOf = r => TIERS[r.id] ? tierRank(TIERS[r.id][0]) : Infinity;
 // Within one tier, items keep the order tiers.json lists them in; untiered items keep the slot list's DPS order.
 const tierAt = r => TIERS[r.id] ? TIERS[r.id][3] : 0;
-// The DPS change the Detailed view shows, as a hover text table: a hit item's two numbers as in hitTip, any other
-// item's one number, a BiS item its BiS mark.
-const dpsTip = r => r.w ? (r.h ? "BiS hit" : "BiS") : r.h && r.f != null ? hitTip(r) : ["DPS vs. BiS", sg(r.l)].join(TAB);
+// The DPS change the Detailed view shows, as one hover text line: a hit item's change with hit held at the cap, then
+// with its hit counted; any other item's one number; a BiS item its BiS mark. fillTip colours the numbers.
+const DPS_LINE = "DPS vs BiS: ";
+const dpsTip = r => r.w ? (r.h ? "BiS hit" : "BiS") :
+  DPS_LINE + (r.h && r.f != null ? `${sg(r.l)} (Hit Capped) | ${sg(r.f)} (Not Capped)` : sg(r.l));
 // fillTip prints a line that is one of these smaller and gray.
 const ROLE_NOTE = {
   tank: "A good item, but pass it to tanks if they need it.",
@@ -248,7 +250,9 @@ const ROLE_NOTE = {
 };
 const tierBox = r => {
   const [t, c, hit, , role] = TIERS[r.id];
-  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}${role ? " t" + role : ""}" title="${esc([ROLE_NOTE[role], dpsTip(r), c].filter(Boolean).join("\n"))}">${esc(t)}</span>`;
+  const tip = [ROLE_NOTE[role], dpsTip(r), ...(c ? ["", c] : [])].filter(l => l != null).join("\n");
+  const box = `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}" title="${esc(tip)}">${esc(t)}</span>`;
+  return role ? `<span class="tside"><span class="trole t${role}" title="${esc(ROLE_NOTE[role])}"></span>${box}</span>` : box;
 };
 // In the Simple view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
 const tierNums = r => TIERS[r.id] ? { side: tierBox(r) } : { top: r.w ? changeNums(r).top : "" };
@@ -376,14 +380,28 @@ const WH_TIP = /wowhead\.com\/forever\/(item|spell|npc|quest|item-set|object)=/;
 let tipFor = null;
 // Plain lines stay text; a run of tabbed lines becomes one grid, so their cells line up, with a gray bar between
 // cells. A number cell sits right, and a gain above the error bound is green, as in the windows.
+// A blank line leaves a gap, and the plain lines after it are justified. The "DPS vs BiS: " line's numbers show a loss
+// red and a gain green.
 function fillTip(text) {
   tipText.replaceChildren();
-  let grid = null;
+  let grid = null, just = false;
   for (const line of text.split("\n")) {
     if (!line.includes(TAB)) {
       grid = null;
-      const d = document.createElement("div"); d.textContent = line; tipText.append(d);
+      const d = document.createElement("div"); tipText.append(d);
+      if (!line) { d.className = "tipgap"; just = true; continue; }
+      if (line.startsWith(DPS_LINE)) {
+        for (const part of line.split(/([+−]\d+(?:\.\d+)?|\|)/)) {
+          if (!part) continue;
+          const s = document.createElement("span"); s.textContent = part;
+          s.className = part === "|" ? "tbar" : part[0] === "+" ? "tgain" : part[0] === "−" ? "tloss" : "";
+          d.append(s);
+        }
+        continue;
+      }
+      d.textContent = line;
       if (Object.values(ROLE_NOTE).includes(line)) d.className = "tipnote";
+      else if (just) d.className = "tipjust";
       continue;
     }
     const cells = line.split(TAB);

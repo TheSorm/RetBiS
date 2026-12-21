@@ -55,7 +55,7 @@ const out = {
     dps: d.best, dps_hit_at_cap: d.bestCap, gear_hit_rating: d.hit, hit_cap_rating: d.cap,
     gear: d.bis.map(b => {
       const key = b.slot.startsWith("finger") ? "rings" : b.slot.startsWith("trinket") ? "trinkets" : b.slot;
-      return { slot: b.slot, ...item(b), enchant: b.e || null, set: setName(b.st), slot_worth_dps: r1(d.bestCap - d.empty[key]), source: b.s };
+      return { slot: b.slot, ...item(b), enchant: b.e || null, set: setName(b.st), slot_worth_dps: d.empty[key] == null ? null : r1(d.bestCap - d.empty[key]), source: b.s || null };
     }),
   },
   without_tier1: d.noT1 ? {

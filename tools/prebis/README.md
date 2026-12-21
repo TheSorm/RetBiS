@@ -202,6 +202,13 @@ Every final sim (search proposals, set checks and the swap ranking) stops at `-t
 percent of the mean, by default the UI's 0.1% (`rounds.DefaultTargetErrorPct`), capped at 100,000 iterations. The
 quick cuts keep their `-quick-iterations` and `-iterations` counts. `-target-error 0` runs `-final-iterations`.
 
+The search ends with a tie break (since 2026-12-20, at the user's ask). Every gear of the last refinement round within
+one `-target-error` ± of the best is simmed again to `-tie-error` (0.01% by default, up to `-tie-max-iterations`,
+2,000,000), and the highest wins; the log names each one with its DPS, the ± it reached and its iterations. The winner
+keeps its DPS from the round, so the rankings still compare sims of one precision. In the tier 1 search such ties are
+mostly rings and trinkets. `-tie-error 0` skips it. `-refine-from dir` reruns only the refinement, tie break included,
+from a pool's `<pool>.gear.json` in `dir`, and writes the search's outputs.
+
 `-swap-from dir` reruns only this ranking around a pool's `<pool>.gear.json` in `dir`. Outputs: `<pool>.swap.md` and
 `<pool>.swap.json`, with the same list rules as the other rankings (empty-slot floor, cutoff, at least five, hit list).
 `-swap-slots main_hand,rings` ranks only the slots named, as the report names them; a rerun of one slot then takes

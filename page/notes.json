@@ -9,8 +9,8 @@
    "Neither the database nor Wowhead lists a source for Destructive Bindings or Worldbreaker Belt. If either turns out unobtainable, the 2026-12-17 set wore Vambraces of Echoing Stone and Moonsplitter Cord in those slots. Thaloruun and Band of Fallen Ambition, whose sources were guessed before, now have one in the database (Valdrus Blackthorne)."
   ],
   [
-   "Older sections",
-   "The mob-type and creature-family windows, and the Alternative set without tier 1, still come from the 2026-12-17 runs against that BiS (1105.1). Their numbers are against that set until their rerun lands; the Alternative's change against BiS mixes the two runs."
+   "The set without tier 1 beats this BiS",
+   "The search without any Justice piece found a set at 1116.2 DPS (54 hit), 4.7 above this BiS. Every item in it is also open to the BiS search, which stopped at the Justice set as a local best. It wears Pauldrons of Shattered Summits, Warplate of Burden, Talons of the Iron Raven, Undertow Legplates, Direclaw Greaves, Hand of Justice and Drazhuul, Harvester of Empires, and six of its pieces have no known source yet. A refinement from that set with the full pool is running; this BiS and the lists against it stand until it lands."
   ],
   [
    "Why some items beat BiS with hit ignored",
@@ -54,23 +54,19 @@
  "mob": [
   [
    "Against Demons and Undead",
-   "From the 2026-12-17 runs, against that BiS. Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 33.4 DPS better than Wyr'raendor. Against Undead the gap is only 6.7, because Wyr'raendor's own proc also triples against Undead. Rune of the Dawn (+4.8) and Seal of the Dawn (+2.7) beat Maelstrom against Undead, and Gharalis' Nightmare ties with Gorget of Remorse (~0). Drazhuul (+6.0) and Band of the Bound Wyrm (+4.6) lead against Demons, but both have unconfirmed sources."
-  ],
-  [
-   "Librams",
-   "Libram of the Wild Sky gains 3.0 DPS over Libram of Fervor against Beasts by cutting Holy Strike's cooldown on each Judgement. Tenets of the Silver Hand, a level 20 libram, ties Fervor against Undead with its 1% damage bonus."
+   "Abysswalker Greathammer's Light in the Dark deals triple damage to Demons and Undead. Against Demons that makes it 37.7 DPS better than Wyr'raendor; against Undead only 10.9, because Wyr'raendor's own proc also triples against Undead. Bands of the Abyss (+6.7), Rune of the Dawn (+4.8) and Seal of the Dawn (+3.0) gain against Undead too. Drazhuul (+6.3) and Band of the Bound Wyrm (+4.3) lead against Demons, both with unconfirmed sources."
   ],
   [
    "Against Beasts",
-   "Wild God's Blessing (+6.1) and Wild God's Favor (+5.5) beat Maelstrom against Beasts."
+   "Wild God's Blessing (+6.3) and Wild God's Favor (+5.8) beat BiS's trinkets against Beasts, and Libram of the Wild Sky gains 2.4 over Libram of Fervor by cutting Holy Strike's cooldown on each Judgement."
   ],
   [
    "Against creature families",
-   "Hand of Justice beats Darkmoon Card: Maelstrom by 21.1 DPS against Dwarves, where its extra attack fires three times as often. Highborne Research Tablet is +12.9 against Satyrs and +12.7 against Naga. Blackhand's Breadth gains 1.6 against Orcs and 1.5 against Ogres, while Bolt's Charged Eyeball gains nothing measurable against Dinosaurs (~0). BiS already wears three family items, Maelstrom (Aquatic), Wyr'raendor (Plant) and Heart of Wyrmthalak (Orc), so against those families BiS gains too and the other rows face a stronger set."
+   "Hand of Justice beats BiS by 21.6 DPS against Dwarves, where its extra attack fires three times as often, and Darkmoon Card: Maelstrom by 14.1 against Aquatic targets. BiS gains 73.3 DPS against Satyrs and 13.4 against Naga, partly through Highborne Research Tablet, which it already wears. Blackhand's Breadth gains 2.2 against Orcs and 1.9 against Ogres, Chained Essence of Eranikus 1.9 against Trolls; Bolt's Charged Eyeball and Sky-Shorn Bracers (Dragonkin) tie with BiS (~0.0). BiS wears Wyr'raendor (Plant, Elemental) and Heart of Wyrmthalak (Orc), so against those it gains too and the other rows face a stronger set. Secare'alas, Edge of Shattering Skies (Winged) is not ranked yet."
   ],
   [
    "Not in the sim, or below an empty slot",
-   "Right Tusk of Umbrinoth sims the same against Demons as against no mob type, so its Shadowflame proc is not modelled yet; the same goes for Treant's Bane against Plants. Trinkets, rings and librams with nothing but a mob-type bonus do no better than an empty slot against a target with no mob type; their No mob type column says so."
+   "Treant's Bane sims the same against Plants as against no mob type, so its bonus is not modelled yet. Trinkets, rings and librams with nothing but a mob-type bonus do no better than an empty slot against a target with no mob type; their No mob type column says so."
   ]
  ]
 }
