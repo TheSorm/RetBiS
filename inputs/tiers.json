@@ -1,6 +1,6 @@
 {
-  "how_to": "Tiers the Tier view shows in a BiS list's slot lists, set by hand, one section per list under lists (t1-bis is the T1 BiS page, pre-bis the Pre BiS page). Each entry: item (its name as the page shows it), tier (any text, like S+, A or C-; its first letter sets the colour: S legendary, A epic, B rare, C uncommon, D common, anything else gray, and each + or - moves it up or down within that letter), comment (the tier's hover text, may be empty) and hit (true marks a hit item with a white border around its tier, may be left out). Add \"id\" when two items share a name. Copy the example into a list. Rebuild with node page/build.js.",
-  "example": { "item": "Name", "tier": "S", "comment": "Comment", "hit": false},
+  "how_to": "Tiers the Tier view shows in a BiS list's slot lists, set by hand, one section per list under lists (t1-bis is the T1 BiS page, pre-bis the Pre BiS page). Each entry: item (its name as the page shows it), tier (any text, like S+, A or C-; its first letter sets the colour: S legendary, A epic, B rare, C uncommon, D common, anything else gray, and each + or - moves it up or down within that letter), comment (the tier's hover text, may be empty), hit (true marks a hit item with a white border around its tier, may be left out), tank (true puts a shield on the box and a pass-to-tanks line atop its hover text, may be left out) and caster (the same with a wand and casters; not both). Add \"id\" when two items share a name. Copy the example into a list. Rebuild with node page/build.js.",
+  "example": { "item": "Name", "tier": "S", "comment": "Comment", "hit": false, "tank": false, "caster": false},
   "build": "node page/build.js",
 
   "lists": {
@@ -9,9 +9,12 @@
 	{ "item": "Lionheart Helm", "tier": "A", "comment": "Lionheart Helm is a crafted item which makes it significantly easier to get that items here. Its amazing +2% hit on top of that makes gearing very easy, we recommend that you craft it ASAP if you have the gold for it and don't pay too much attention to your helm slot until Crown of the Wild King drops.", "hit": true },
 	{ "item": "Helm of the Empty Vessel", "tier": "A"},
 	{ "item": "Stalwart Helm", "tier": "A", "hit": true},
+	{ "item": "Tempestwing Circlet", "tier": "B", "hit": false, "tank": false, "caster": true},
 	{ "item": "Black Dragonscale Helm", "tier": "B"},
 	{ "item": "Soulforge Greathelm", "tier": "B"},
+	{ "item": "Hood of Twisted Renewal", "tier": "B", "caster": true},
 	{ "item": "Justice Crown", "tier": "B"},
+	{ "item": "Helm of the Unbreakable", "tier": "C", "tank": true},
 	{ "item": "Crown of Vigilance", "tier": "C"},
 	{ "item": "Mask of the Unforgiven", "tier": "C-", "comment": "Easy to farm before crafting Lionheart Helm", "hit": true }
 ],

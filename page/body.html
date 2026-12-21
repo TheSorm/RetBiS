@@ -220,9 +220,10 @@ function changeNums(r) {
 const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
 
 // Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit,
-// at], at the entry's place in the list.
+// at, role], at the entry's place in the list and role "tank", "caster" or "".
 // The box's hover text is the item's DPS change, then the comment. A box with a comment has a white ring around it,
-// and a hit item's box shows HIT under its tier.
+// and a hit item's box shows HIT under its tier. A tank item's box shows a shield in its bottom right quarter, a
+// caster item's a wand, and its hover text opens with a small line (ROLE_NOTE) asking to pass it to that role first.
 const TIERS = (/*TIERS*/null)["t1-bis"] || {};
 // A tier is any text. Its first letter sets its colour, an item quality's (S legendary, A epic, B rare, C uncommon,
 // D common, any other letter poor), and its place: S, then A to Z, then a tier starting with no letter. Each + moves
@@ -240,9 +241,14 @@ const tierAt = r => TIERS[r.id] ? TIERS[r.id][3] : 0;
 // The DPS change the Detailed view shows, as a hover text table: a hit item's two numbers as in hitTip, any other
 // item's one number, a BiS item its BiS mark.
 const dpsTip = r => r.w ? (r.h ? "BiS hit" : "BiS") : r.h && r.f != null ? hitTip(r) : ["DPS vs. BiS", sg(r.l)].join(TAB);
+// fillTip prints a line that is one of these smaller and gray.
+const ROLE_NOTE = {
+  tank: "A good item, but pass it to tanks if they need it.",
+  caster: "A good item, but pass it to casters if they need it.",
+};
 const tierBox = r => {
-  const [t, c, hit] = TIERS[r.id];
-  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}" title="${esc([dpsTip(r), c].filter(Boolean).join("\n"))}">${esc(t)}</span>`;
+  const [t, c, hit, , role] = TIERS[r.id];
+  return `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}${role ? " t" + role : ""}" title="${esc([ROLE_NOTE[role], dpsTip(r), c].filter(Boolean).join("\n"))}">${esc(t)}</span>`;
 };
 // In the Simple view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
 const tierNums = r => TIERS[r.id] ? { side: tierBox(r) } : { top: r.w ? changeNums(r).top : "" };
@@ -377,6 +383,7 @@ function fillTip(text) {
     if (!line.includes(TAB)) {
       grid = null;
       const d = document.createElement("div"); d.textContent = line; tipText.append(d);
+      if (Object.values(ROLE_NOTE).includes(line)) d.className = "tipnote";
       continue;
     }
     const cells = line.split(TAB);
