@@ -14,11 +14,11 @@ const MAIN = process.env.MAIN || "swap";
 const j = load(MAIN);
 const ench = {};
 for (const e of db.enchants || []) if (!ench[e.effectId]) ench[e.effectId] = e.name.replace(/^Enchant \w+ - /, "");
-// An enchant as the page links it: its item (the Arcanum or armor kit itself, else the formula that teaches it, the
-// database's recipeItemIds), whose Wowhead tooltip says what the enchant does and where it comes from, else its spell
-// (a trainer's enchant has no formula); and an icon. The database's spell is often only the effect's aura, with an
-// empty tooltip. One effect can be several slots' enchants (Greater Agility on bracers, gloves and boots), so the
-// entry for the slot's item type wins. A formula's icon is a recipe note, so enchanting's own icon stands in for it.
+// An enchant as the page links it: an item that is the enchant itself (an Arcanum or armor kit), else the enchanting
+// spell ("Enchant Necklace - Spell Power", the database's applySpellIds); and an icon. The database's spellId is often
+// only the effect's aura (Crusader's is Holy Strength), so it is only the fallback. One effect can be several slots'
+// enchants (Greater Agility on bracers, gloves and boots), so the entry for the slot's item type wins. A formula's
+// icon is a recipe note, so enchanting's own icon stands in for it.
 const SLOT_TYPE = { head: 1, neck: 2, shoulder: 3, back: 4, chest: 5, wrist: 6, hands: 7, waist: 8, legs: 9, feet: 10, finger1: 11, finger2: 11,
   trinket1: 12, trinket2: 12, main_hand: 13, off_hand: 14, ranged: 15 };
 const enchInfo = (effectId, slot) => {
@@ -27,7 +27,7 @@ const enchInfo = (effectId, slot) => {
   const t = SLOT_TYPE[slot];
   const e = all.find(x => x.type === t) || all.find(x => (x.extraTypes || []).includes(t)) || all[0];
   const recipe = !e.icon || /^inv_misc_note|^inv_enchant_formula|^inv_scroll/.test(e.icon);
-  return { it: e.itemId || e.recipeItemIds?.[0], sp: e.spellId, ic: recipe ? "trade_engraving" : e.icon.toLowerCase() };
+  return { it: e.itemId, sp: e.applySpellIds?.[0] || e.spellId, ic: recipe ? "trade_engraving" : e.icon.toLowerCase() };
 };
 const r1 = x => Math.round(x * 10) / 10;
 const q = id => { const i = byId.get(id); return i ? [i.quality, (i.scalingOptions && i.scalingOptions[0] && i.scalingOptions[0].ilvl) || 0] : [0, 0]; };
