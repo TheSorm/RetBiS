@@ -221,9 +221,10 @@ const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : ""].filter(Boolean
 
 // Hand-set tiers (inputs/tiers.json), one section per BiS list; this page's is t1-bis, by item id: [tier, comment, hit,
 // at, role], at the entry's place in the list and role "tank", "caster" or "".
-// The box's hover text is the item's DPS change, a blank line, then the comment. A box with a comment has a white ring
-// around it, and a hit item's box shows HIT under its tier. A tank item has a shield left of its box, a caster item
-// the mage's class icon, and the box's hover text opens with a small line (ROLE_NOTE) asking to pass it to that role.
+// The box's hover text is the item's DPS change. A box with a comment has a "!" icon left of it whose hover text is
+// the comment, and a hit item's box shows HIT under its tier. A tank item has a shield left
+// of those, a caster item the mage's class icon. Only that icon's hover text asks to pass the item to that role
+// (ROLE_NOTE).
 const TIERS = (/*TIERS*/null)["t1-bis"] || {};
 // A tier is any text. Its first letter sets its colour, an item quality's (S legendary, A epic, B rare, C uncommon,
 // D common, any other letter poor), and its place: S, then A to Z, then a tier starting with no letter. Each + moves
@@ -243,16 +244,16 @@ const tierAt = r => TIERS[r.id] ? TIERS[r.id][3] : 0;
 const DPS_LINE = "DPS vs BiS: ";
 const dpsTip = r => r.w ? (r.h ? "BiS hit" : "BiS") :
   DPS_LINE + (r.h && r.f != null ? `${sg(r.l)} (Hit Capped) | ${sg(r.f)} (Not Capped)` : sg(r.l));
-// fillTip prints a line that is one of these smaller and gray.
 const ROLE_NOTE = {
   tank: "A good item, but pass it to tanks if they need it.",
   caster: "A good item, but pass it to casters if they need it.",
 };
 const tierBox = r => {
   const [t, c, hit, , role] = TIERS[r.id];
-  const tip = [ROLE_NOTE[role], dpsTip(r), ...(c ? ["", c] : [])].filter(l => l != null).join("\n");
-  const box = `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${c ? " tcom" : ""}" title="${esc(tip)}">${esc(t)}</span>`;
-  return role ? `<span class="tside"><span class="trole t${role}" title="${esc(ROLE_NOTE[role])}"></span>${box}</span>` : box;
+  const box = `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}" title="${esc(dpsTip(r))}">${esc(t)}</span>`;
+  const icons = (role ? `<span class="trole t${role}" title="${esc(ROLE_NOTE[role])}"></span>` : "") +
+    (c ? `<span class="tinfo" title="${esc(c)}"></span>` : "");
+  return icons ? `<span class="tside">${icons}${box}</span>` : box;
 };
 // In the Simple view a row shows its tier in place of its numbers; a BiS item with none keeps its BiS mark.
 const tierNums = r => TIERS[r.id] ? { side: tierBox(r) } : { top: r.w ? changeNums(r).top : "" };
@@ -380,16 +381,14 @@ const WH_TIP = /wowhead\.com\/forever\/(item|spell|npc|quest|item-set|object)=/;
 let tipFor = null;
 // Plain lines stay text; a run of tabbed lines becomes one grid, so their cells line up, with a gray bar between
 // cells. A number cell sits right, and a gain above the error bound is green, as in the windows.
-// A blank line leaves a gap, and the plain lines after it are justified. The "DPS vs BiS: " line's numbers show a loss
-// red and a gain green.
+// The "DPS vs BiS: " line's numbers show a loss red and a gain green.
 function fillTip(text) {
   tipText.replaceChildren();
-  let grid = null, just = false;
+  let grid = null;
   for (const line of text.split("\n")) {
     if (!line.includes(TAB)) {
       grid = null;
       const d = document.createElement("div"); tipText.append(d);
-      if (!line) { d.className = "tipgap"; just = true; continue; }
       if (line.startsWith(DPS_LINE)) {
         for (const part of line.split(/([+−]\d+(?:\.\d+)?|\|)/)) {
           if (!part) continue;
@@ -400,8 +399,6 @@ function fillTip(text) {
         continue;
       }
       d.textContent = line;
-      if (Object.values(ROLE_NOTE).includes(line)) d.className = "tipnote";
-      else if (just) d.className = "tipjust";
       continue;
     }
     const cells = line.split(TAB);
@@ -441,7 +438,7 @@ document.addEventListener("pointerover", e => {
   if (el?.hasAttribute("title")) { el.dataset.tip = el.title; el.removeAttribute("title"); }
   const link = e.target.closest?.("a[href]");
   if (!el || !el.dataset.tip || (link && WH_TIP.test(link.href) && !link.dataset.disableWowheadTooltip)) return hideTip();
-  if (el !== tipFor) { tipFor = el; fillTip(el.dataset.tip); }
+  if (el !== tipFor) { tipFor = el; fillTip(el.dataset.tip); tip.classList.toggle("tipjust", el.classList.contains("tinfo")); }
   tip.style.visibility = "visible";
   moveTip(e);
 });
