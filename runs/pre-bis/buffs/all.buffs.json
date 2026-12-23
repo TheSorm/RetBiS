@@ -1,0 +1,625 @@
+{
+	"how_to_read": "Each slot is simmed with the build's buffs and that slot cleared (none_dps); each buff is added back alone. gain is the buff's DPS over none. A slot is simmed again to tie_error_pct when two or more of its buffs land within the error bound of its best and give different stats; those rows and that slot's none_dps come from the closer sims. no_effect: the sim gave the very DPS of none, so the buff changed nothing.",
+	"gear": "head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor",
+	"build_buffs_dps": 941.2130274703205,
+	"no_buffs_dps": 521.1983954531227,
+	"build_mana_use_per_s": 79.93982195402114,
+	"build_mana_gain_per_s": 62.27103268185281,
+	"no_buffs_mana_gain_per_s": 21.246403063226875,
+	"target_error_pct": 0.1,
+	"tie_error_pct": 0.02,
+	"error_bound_dps": 0.9412130274703205,
+	"slots": [
+		{
+			"slot": "Attack power (blessing)",
+			"none_dps": 918.3036985458632,
+			"in_build": [
+				"Greater Blessing of Might"
+			],
+			"buffs": [
+				{
+					"name": "Greater Blessing of Might",
+					"wowhead": "spell=25782",
+					"dps": 941.2130274703205,
+					"gain": 22.909328924457327,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Lodestone",
+					"wowhead": "spell=1307254",
+					"dps": 936.7063239515113,
+					"gain": 18.40262540564811,
+					"error_pct": 0.09980924774100418,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Strength",
+			"none_dps": 920.349650159986,
+			"in_build": [
+				"Strength of Earth Totem"
+			],
+			"buffs": [
+				{
+					"name": "Strength of Earth Totem",
+					"wowhead": "spell=10442",
+					"dps": 941.2130274703205,
+					"gain": 20.8633773103345,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Sharpening Wheel",
+					"wowhead": "spell=1307392",
+					"dps": 937.1160242714028,
+					"gain": 16.76637411141678,
+					"error_pct": 0.09981889431058893,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Attack power (shout)",
+			"none_dps": 916.8497661547924,
+			"in_build": [
+				"Battle Shout"
+			],
+			"buffs": [
+				{
+					"name": "Battle Shout",
+					"wowhead": "spell=11551",
+					"dps": 941.2130274703205,
+					"gain": 24.36326131552812,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Furious Howl",
+					"wowhead": "spell=24597",
+					"dps": 933.7958415129709,
+					"gain": 16.94607535817852,
+					"error_pct": 0.09978089191480444,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Crit",
+			"none_dps": 919.2430348355956,
+			"in_build": [
+				"Leader of the Pack"
+			],
+			"buffs": [
+				{
+					"name": "Leader of the Pack",
+					"wowhead": "spell=17007",
+					"dps": 941.2130274703205,
+					"gain": 21.969992634724917,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Moonkin Aura",
+					"wowhead": "spell=24858",
+					"dps": 941.2130274703205,
+					"gain": 21.969992634724917,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				},
+				{
+					"name": "Camp Chair",
+					"wowhead": "spell=1307229",
+					"dps": 933.9244957779604,
+					"gain": 14.681460942364765,
+					"error_pct": 0.09983015740987801,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Agility",
+			"none_dps": 912.2134612799105,
+			"in_build": [
+				"Grace of Air Totem"
+			],
+			"buffs": [
+				{
+					"name": "Grace of Air Totem",
+					"wowhead": "spell=10627",
+					"dps": 941.2130274703205,
+					"gain": 28.999566190410064,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				}
+			]
+		},
+		{
+			"slot": "Weapon totem",
+			"none_dps": 792.0334976890055,
+			"in_build": [
+				"Windfury Totem"
+			],
+			"buffs": [
+				{
+					"name": "Windfury Totem",
+					"wowhead": "spell=10614",
+					"dps": 941.2130274703205,
+					"gain": 149.17952978131507,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Flametongue Totem",
+					"wowhead": "spell=16387",
+					"dps": 807.9110795635171,
+					"gain": 15.877581874511634,
+					"error_pct": 0.09990692953703668,
+					"iterations": 10600
+				}
+			]
+		},
+		{
+			"slot": "All stats",
+			"none_dps": 923.408718525893,
+			"in_build": [
+				"Mark of the Wild"
+			],
+			"buffs": [
+				{
+					"name": "Mark of the Wild",
+					"wowhead": "spell=9885",
+					"dps": 941.2130274703205,
+					"gain": 17.804308944427476,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Enchanted Lute",
+					"wowhead": "spell=1307234",
+					"dps": 937.7592911121789,
+					"gain": 14.350572586285807,
+					"error_pct": 0.09987056757063667,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Stat percent",
+			"none_dps": 907.1733197105497,
+			"in_build": [
+				"Greater Blessing of Kings"
+			],
+			"buffs": [
+				{
+					"name": "Greater Blessing of Kings",
+					"wowhead": "spell=25898",
+					"dps": 941.2130274703205,
+					"gain": 34.03970775977086,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Fish Bowl",
+					"wowhead": "spell=1307245",
+					"dps": 934.3633673743881,
+					"gain": 27.190047663838413,
+					"error_pct": 0.09990812869326196,
+					"iterations": 14400
+				}
+			]
+		},
+		{
+			"slot": "Intellect",
+			"none_dps": 933.4852955280124,
+			"in_build": [
+				"Arcane Intellect"
+			],
+			"buffs": [
+				{
+					"name": "Arcane Intellect",
+					"wowhead": "spell=10157",
+					"dps": 941.2130274703205,
+					"gain": 7.727731942308083,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Incense Candle",
+					"wowhead": "spell=1307251",
+					"dps": 939.5798153604283,
+					"gain": 6.094519832415813,
+					"error_pct": 0.09999060343154449,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Spirit",
+			"none_dps": 941.2937472173383,
+			"in_build": [
+				"Prayer of Spirit"
+			],
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Faction Banner",
+					"wowhead": "spell=1307239",
+					"dps": 941.3202268550132,
+					"gain": 0.02647963767492456,
+					"error_pct": 0.0999477618810451,
+					"iterations": 14500,
+					"mana_per_s": 0.15137292151347737
+				},
+				{
+					"name": "Prayer of Spirit",
+					"wowhead": "spell=27681",
+					"dps": 941.2130274703205,
+					"gain": -0.08071974701772433,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 0.1896972618138122
+				}
+			]
+		},
+		{
+			"slot": "Mana regen (blessing)",
+			"none_dps": 941.0733675931518,
+			"in_build": [
+				"Greater Blessing of Wisdom"
+			],
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Greater Blessing of Wisdom",
+					"wowhead": "spell=25894",
+					"dps": 941.2130274703205,
+					"gain": 0.13965987716869677,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 7.985889621805661
+				},
+				{
+					"name": "Mana Well",
+					"wowhead": "spell=1307259",
+					"dps": 940.3449705562944,
+					"gain": -0.7283970368574728,
+					"error_pct": 0.09971319684391568,
+					"iterations": 14400,
+					"mana_per_s": 6.410047279745697
+				}
+			]
+		},
+		{
+			"slot": "Mana Spring Totem",
+			"none_dps": 940.8395041251898,
+			"in_build": [
+				"Mana Spring Totem"
+			],
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Mana Spring Totem (improved)",
+					"wowhead": "spell=10497",
+					"dps": 941.5374976573951,
+					"gain": 0.6979935322052597,
+					"error_pct": 0.09958664779044613,
+					"iterations": 14600,
+					"mana_per_s": 6.64362465061383
+				},
+				{
+					"name": "Mana Spring Totem",
+					"wowhead": "spell=10497",
+					"dps": 941.2130274703205,
+					"gain": 0.37352334513070673,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 5.536907084024385
+				}
+			]
+		},
+		{
+			"slot": "Headmaster's Charge",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Headmaster's Charge",
+					"wowhead": "item=13937",
+					"dps": 946.116413214444,
+					"gain": 4.903385744123511,
+					"error_pct": 0.09970410664226188,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Dark Inspiration",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Dark Inspiration (5/5)",
+					"wowhead": "spell=1326168",
+					"dps": 941.189969805358,
+					"gain": -0.023057664962493618,
+					"error_pct": 0.09998552054538486,
+					"iterations": 14400,
+					"mana_per_s": 0.0943397529069756
+				}
+			]
+		},
+		{
+			"slot": "Mana Tide Totem",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Mana Tide Totem (1)",
+					"wowhead": "spell=1325256",
+					"dps": 941.1763585255285,
+					"gain": -0.03666894479204075,
+					"error_pct": 0.09966300544606843,
+					"iterations": 14600,
+					"mana_per_s": 8.756048025312786
+				}
+			]
+		},
+		{
+			"slot": "Power Infusion",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Power Infusion (1)",
+					"wowhead": "spell=10060",
+					"dps": 950.9703769471375,
+					"gain": 9.757349476817012,
+					"error_pct": 0.0999674818459767,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Trueshot Aura",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Trueshot Aura",
+					"wowhead": "spell=20906",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"no_effect": true
+				}
+			]
+		},
+		{
+			"slot": "Darkspear",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Darkspear",
+					"wowhead": "item=12802",
+					"dps": 945.3771046738851,
+					"gain": 4.164077203564602,
+					"error_pct": 0.09975053354863714,
+					"iterations": 14400
+				}
+			]
+		},
+		{
+			"slot": "Judgement of the Crusader",
+			"none_dps": 890.7630270779971,
+			"in_build": [
+				"Judgement of the Crusader (Libram of Fervor)"
+			],
+			"other_baseline": true,
+			"buffs": [
+				{
+					"name": "Judgement of the Crusader (Libram of Fervor)",
+					"wowhead": "spell=20308",
+					"dps": 941.2130274703205,
+					"gain": 50.45000039232343,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Judgement of the Crusader",
+					"wowhead": "spell=20308",
+					"dps": 931.399754162863,
+					"gain": 40.636727084865925,
+					"error_pct": 0.09990762095358817,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Judgement of Wisdom",
+			"none_dps": 937.1557217912585,
+			"in_build": [
+				"Judgement of Wisdom"
+			],
+			"mana": true,
+			"buffs": [
+				{
+					"name": "Judgement of Wisdom",
+					"wowhead": "spell=20357",
+					"dps": 941.2130274703205,
+					"gain": 4.057305679061983,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 26.65862747317538
+				}
+			]
+		},
+		{
+			"slot": "Hunter's Mark",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Hunter's Mark",
+					"wowhead": "spell=14325",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"no_effect": true
+				}
+			]
+		},
+		{
+			"slot": "Curse of Elements",
+			"none_dps": 883.5496694069994,
+			"in_build": [
+				"Curse of Elements"
+			],
+			"buffs": [
+				{
+					"name": "Curse of Elements",
+					"wowhead": "spell=1311680",
+					"dps": 941.2130274703205,
+					"gain": 57.663358063321084,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				}
+			]
+		},
+		{
+			"slot": "Minor armor reduction",
+			"none_dps": 919.0636655096778,
+			"in_build": [
+				"Curse of Recklessness",
+				"Faerie Fire"
+			],
+			"buffs": [
+				{
+					"name": "Curse of Recklessness",
+					"wowhead": "spell=11717",
+					"dps": 941.2130274703205,
+					"gain": 22.14936196064275,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Faerie Fire",
+					"wowhead": "spell=9907",
+					"dps": 941.2130274703205,
+					"gain": 22.14936196064275,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"same_as": "Curse of Recklessness"
+				},
+				{
+					"name": "Dust Cloud",
+					"wowhead": "spell=1265911",
+					"dps": 941.2130274703205,
+					"gain": 22.14936196064275,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"same_as": "Curse of Recklessness"
+				},
+				{
+					"name": "Armor Shatter",
+					"wowhead": "spell=16928",
+					"dps": 933.0419173102114,
+					"gain": 13.978251800533599,
+					"error_pct": 0.09996325444455115,
+					"iterations": 14000
+				},
+				{
+					"name": "Puncture Armor (Bashguuder)",
+					"wowhead": "item=13204",
+					"dps": 929.1977775172171,
+					"gain": 10.13411200753933,
+					"error_pct": 0.09999214325923035,
+					"iterations": 14600
+				},
+				{
+					"name": "Puncture Armor (Rivenspike)",
+					"wowhead": "item=13286",
+					"dps": 928.8702329329159,
+					"gain": 9.806567423238107,
+					"error_pct": 0.0998046462394326,
+					"iterations": 14200
+				},
+				{
+					"name": "Puncture Armor (Vibroblade)",
+					"wowhead": "item=9485",
+					"dps": 920.8303885369369,
+					"gain": 1.7667230272591041,
+					"error_pct": 0.0998577727893854,
+					"iterations": 14300
+				}
+			]
+		},
+		{
+			"slot": "Major armor reduction",
+			"none_dps": 862.0307204580567,
+			"in_build": [
+				"Sunder Armor",
+				"Expose Armor"
+			],
+			"buffs": [
+				{
+					"name": "Sunder Armor",
+					"wowhead": "spell=11597",
+					"dps": 941.2130274703205,
+					"gain": 79.18230701226378,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"same_as": "Expose Armor"
+				},
+				{
+					"name": "Expose Armor",
+					"wowhead": "spell=11198",
+					"dps": 941.2130274703205,
+					"gain": 79.18230701226378,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				}
+			]
+		},
+		{
+			"slot": "Gift of Arthas",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"buffs": [
+				{
+					"name": "Gift of Arthas",
+					"wowhead": "spell=11374",
+					"dps": 944.3162140714275,
+					"gain": 3.103186601106927,
+					"error_pct": 0.09992509645906994,
+					"iterations": 14500
+				}
+			]
+		}
+	]
+}

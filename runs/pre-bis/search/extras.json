@@ -1,0 +1,700 @@
+{
+  "all": {
+    "cutoff": 97.29967629473335,
+    "empty": {
+      "back": 959.0737256267585,
+      "chest": 932.3730133630094,
+      "feet": 946.9092394235773,
+      "hands": 939.594228938969,
+      "head": 935.0254483036225,
+      "legs": 935.8521125780919,
+      "neck": 958.0608902297586,
+      "ranged": 963.4122316464886,
+      "rings": 961.2673062682705,
+      "shoulder": 941.9736613204793,
+      "trinkets": 960.1008092368463,
+      "waist": 949.1808551068419,
+      "wrist": 947.3200028002376
+    },
+    "notes": {},
+    "hit_items": [
+      {
+        "rank": 1,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 972.9967629473334,
+        "delta": -0,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 2,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 972.9967629473334,
+        "delta": -0,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 3,
+        "item": "Soulforge Belt",
+        "id": 226971,
+        "dps": 972.9967629473334,
+        "delta": -0,
+        "hit": 10,
+        "set": "6 Soulforge Armor pieces worn; 2, 3, 4, 6-piece bonus active; this piece completes the 6-piece",
+        "slot": "waist",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 4,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 972.9967629473334,
+        "delta": -0,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 971.3053472704887,
+        "delta": -1.6914156768447128,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Channeler's Ring",
+        "id": 272406,
+        "dps": 970.9654732470519,
+        "delta": -2.0312897002814907,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 970.2320061586412,
+        "delta": -2.764756788692239,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 8,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 969.2515108157568,
+        "delta": -3.745252131576649,
+        "hit": 20,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 9,
+        "item": "Cutthroat's Signet",
+        "id": 272408,
+        "dps": 968.7716930226134,
+        "delta": -4.22506992472006,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 10,
+        "item": "Rune Band of Wizardry",
+        "id": 22339,
+        "dps": 968.321284018951,
+        "delta": -4.675478928382404,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "rings",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 11,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 968.0671223343143,
+        "delta": -4.92964061301916,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 12,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 967.1433035350767,
+        "delta": -5.853459412256711,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 13,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 965.1729369033376,
+        "delta": -7.823826043995837,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 14,
+        "item": "Star of Mystaria",
+        "id": 12103,
+        "dps": 964.8143745565595,
+        "delta": -8.182388390773895,
+        "hit": 13,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 15,
+        "item": "Stalwart Cloak",
+        "id": 272415,
+        "dps": 964.6295033647616,
+        "delta": -8.367259582571819,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 16,
+        "item": "Cloak of Flames",
+        "id": 3475,
+        "dps": 964.6295033647616,
+        "delta": -8.367259582571819,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 17,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 964.213914053169,
+        "delta": -8.782848894164431,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 18,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 962.7687566021336,
+        "delta": -10.228006345199788,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 19,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 962.0229255804463,
+        "delta": -10.973837366887096,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 20,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 961.386697087821,
+        "delta": -11.610065859512474,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 21,
+        "item": "Eye of Rend",
+        "id": 12587,
+        "dps": 960.8338811724255,
+        "delta": -12.162881774907873,
+        "hit": 5,
+        "swaps": [
+          "Champion's Legplates -\u003e Sentinel's Lamellar Legguards",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 22,
+        "item": "Marksman's Girdle",
+        "id": 22232,
+        "dps": 960.5557056668148,
+        "delta": -12.441057280518635,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 23,
+        "item": "Blue Dragonscale Helm",
+        "id": 252604,
+        "dps": 960.334415489655,
+        "delta": -12.66234745767838,
+        "hit": 10,
+        "swaps": [
+          "Champion's Legplates -\u003e Sentinel's Lamellar Legguards",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 24,
+        "item": "Windreaver Greaves",
+        "id": 13967,
+        "dps": 959.4540067786767,
+        "delta": -13.542756168656751,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 25,
+        "item": "Brigam Girdle",
+        "id": 13142,
+        "dps": 959.4374141699276,
+        "delta": -13.55934877740583,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 26,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 959.266822756213,
+        "delta": -13.729940191120477,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 27,
+        "item": "Clutch of Andros",
+        "id": 13956,
+        "dps": 958.6378364839427,
+        "delta": -14.35892646339073,
+        "hit": 10,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 28,
+        "item": "Storm Gauntlets",
+        "id": 12632,
+        "dps": 958.611930883232,
+        "delta": -14.384832064101374,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking; Crafted: Blacksmithing"
+      },
+      {
+        "rank": 29,
+        "item": "Slashclaw Bracers",
+        "id": 13211,
+        "dps": 958.1461461582682,
+        "delta": -14.85061678906527,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 30,
+        "item": "Spellweaver's Turban",
+        "id": 22267,
+        "dps": 958.0728836076911,
+        "delta": -14.923879339642326,
+        "hit": 10,
+        "swaps": [
+          "Champion's Legplates -\u003e Sentinel's Lamellar Legguards",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 31,
+        "item": "Kayser's Boots of Precision",
+        "id": 22231,
+        "dps": 957.9782934685968,
+        "delta": -15.01846947873662,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 32,
+        "item": "Scarlet Executioner's Guise",
+        "id": 284086,
+        "dps": 957.9319565085598,
+        "delta": -15.064806438773644,
+        "hit": 15,
+        "swaps": [
+          "Champion's Legplates -\u003e Sentinel's Lamellar Legguards",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "head",
+        "source": "Drop: Western Plaguelands"
+      },
+      {
+        "rank": 33,
+        "item": "Blackmist Armguards",
+        "id": 12966,
+        "dps": 957.9273680857979,
+        "delta": -15.069394861535557,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 34,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 957.6126119429103,
+        "delta": -15.384151004423074,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 35,
+        "item": "Blademaster Leggings",
+        "id": 12963,
+        "dps": 956.2909271037521,
+        "delta": -16.705835843581326,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "legs",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 36,
+        "item": "Stormshroud Gloves",
+        "id": 21278,
+        "dps": 955.2556519015542,
+        "delta": -17.741111045779235,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "set": "1 Stormshroud Armor pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 37,
+        "item": "Plaguehound Leggings",
+        "id": 18736,
+        "dps": 954.9980641928577,
+        "delta": -17.998698754475754,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "legs",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 38,
+        "item": "Gauntlets of Accuracy",
+        "id": 18349,
+        "dps": 953.5147811997806,
+        "delta": -19.481981747552823,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "hands",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 39,
+        "item": "Voone's Vice Grips",
+        "id": 13963,
+        "dps": 951.8410676729212,
+        "delta": -21.15569527441221,
+        "hit": 15,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "hands",
+        "source": "Quest: Warlord's Command; Quest: Maxwell's Mission"
+      },
+      {
+        "rank": 40,
+        "item": "Defias Enforcer's Legguards",
+        "id": 276746,
+        "dps": 951.3728726222416,
+        "delta": -21.623890325091793,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "set": "1 Defias Enforcer's Garb pieces worn, no bonus active",
+        "slot": "legs",
+        "source": "Dungeon: Alcaz Prison"
+      },
+      {
+        "rank": 41,
+        "item": "Soulstealer Mantle",
+        "id": 13374,
+        "dps": 950.2510963351019,
+        "delta": -22.745666612231503,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 42,
+        "item": "Truestrike Shoulders",
+        "id": 12927,
+        "dps": 949.4052923322449,
+        "delta": -23.591470615088497,
+        "hit": 15,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 43,
+        "item": "Hermit's Pauldron",
+        "id": 275737,
+        "dps": 949.1492049476326,
+        "delta": -23.847557999700825,
+        "hit": 13,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "shoulder",
+        "source": "Quest: Work Well Done"
+      },
+      {
+        "rank": 44,
+        "item": "Robes of Dark Summons",
+        "id": 280057,
+        "dps": 947.2399328280525,
+        "delta": -25.75683011928095,
+        "hit": 18,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 45,
+        "item": "Burnished Pridescales",
+        "id": 280073,
+        "dps": 946.5042572131998,
+        "delta": -26.4925057341336,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 46,
+        "item": "Furbolg Rib Protector",
+        "id": 280084,
+        "dps": 946.4214020682246,
+        "delta": -26.57536087910887,
+        "hit": 15,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 47,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 936.145369135503,
+        "delta": -36.85139381183046,
+        "hit": 15,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 48,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 915.7275407950912,
+        "delta": -57.269222152242264,
+        "hit": 10,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 49,
+        "item": "Enchanted Battlehammer",
+        "id": 12776,
+        "dps": 905.3587957396301,
+        "delta": -67.63796720770335,
+        "hit": 20,
+        "swaps": [
+          "Lionheart Helm -\u003e Black Dragonscale Helm",
+          "Darkmoon Card: Maelstrom -\u003e Highborne Research Tablet"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ]
+  }
+}

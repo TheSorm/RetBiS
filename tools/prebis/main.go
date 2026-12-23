@@ -39,6 +39,7 @@ import (
 var (
 	specDir      = flag.String("spec", "ui/specs/paladin/retribution", "the spec's folder under ui/specs")
 	buildName    = flag.String("build", "unsealed_wrath", "the preset build under <spec>/builds")
+	buildFile    = flag.String("build-file", "", "a build SIML file anywhere, by absolute path, in place of -build: its sections replace the spec defaults' as a preset build's do")
 	aplName      = flag.String("apl", "default", "the rotation under <spec>/apls")
 	quickIters   = flag.Int("quick-iterations", 400, "iterations per sim in a slot's first cut, which every candidate runs")
 	keepQuick    = flag.Int("keep", 10, "candidates per slot past the first cut")
@@ -71,11 +72,45 @@ var (
 	setValsFlag  = flag.Bool("set-values", true, "in the -swap ranking, measure what each bonus of every ranked set is worth in the best gear")
 	ownBonusFlag = flag.Bool("own-bonus", true, "in the -swap ranking, measure a set piece whose own piece switches a bonus on without that bonus, worn or not")
 	searchUnconf = flag.Bool("search-unconfirmed", false, "let the raid pool's search hold the source-unconfirmed items, as raid items still labelled unconfirmed")
-	tieError     = flag.Float64("tie-error", 0.01, "the search's tie break: every gear its last round finds within -target-error of the best is simmed again to this 95% ± (percent of the mean), and the best of them wins; 0 skips it")
+	tieError     = flag.Float64("tie-error", 0.01, "the tie break: every gear the search's last round finds within -target-error of the best is simmed again to this 95% ± (percent of the mean); 0 skips it")
 	tieMaxIters  = flag.Int("tie-max-iterations", 2000000, "the most iterations a tie-break sim runs")
+	tieItems     = flag.String("tie-items", "", "item ids the tie break also sims, comma-separated: the winning gear with each one in each place of its slot, to the -tie-error ±, for exact numbers against the piece it replaces; these gears never win (a -rank-only item may be one)")
 	refineFrom   = flag.String("refine-from", "", "a folder with each pool's <pool>.gear.json: skip the slot passes and refine from that gear, tie break included, then write the search's report")
 	setValsOnly  = flag.Bool("set-values-only", false, "with -swap-from, measure only the set bonus values (<pool>.setvalues.json) and skip the swaps")
+	minSetFlag   = flag.String("min-set", "", "name:count, e.g. \"Soulforge Armor:4\": every gear the search holds wears at least count pieces of that item set")
+	buffValsFlag = flag.Bool("buff-values", false, "with -swap-from, measure every raid buff and debuff slot in that gear (<pool>.buffs.json and .md) and stop")
+	buffTieError = flag.Float64("buff-tie-error", 0.02, "with -buff-values, the ± (percent of the mean) a slot's close buffs of different stats are simmed again to")
+	consValsFlag = flag.Bool("consumable-values", false, "with -swap-from, measure every consumable slot in that gear (<pool>.consumes.json and .md) and stop; -buff-tie-error is its tie break's ±")
+	swapSetFlag  = flag.String("swap-set", "", "with -consumable-values, a .gear.siml by absolute path: the build with it as the item swap set is one more stand-alone row, against the build")
+	swapImbue    = flag.Int("swap-imbue", 0, "with -swap-set, the oil or stone item id on the swapped main hand; 0 takes the build's own")
+	enchValsFlag = flag.Bool("enchant-values", false, "with -swap-from, measure every enchant each slot of that gear takes (<pool>.enchants.json and .md) and stop; -buff-tie-error is its tie break's ±")
+	sheetFlag    = flag.Bool("sheet", false, "with -swap-from, write that gear's character sheet (the sim's final stats) and a WoWSims link to it (<pool>.sheet.json) and stop; runs no sim")
+	kitValsFlag  = flag.Bool("kit-values", false,"with -swap-from, sim that gear with raid buffs, consumables and enchants each on or off, all 8 ways (<pool>.kit.json), and stop")
 )
+
+// The -min-set rule, parsed in main: the item set's name and how many of its pieces every searched gear wears.
+var (
+	minSetName  string
+	minSetCount int
+)
+
+// How many pieces of the -min-set item set g wears.
+func minSetPieces(g gear) int {
+	n := 0
+	for _, c := range g {
+		if c != nil && c.set == minSetName {
+			n++
+		}
+	}
+	return n
+}
+
+// Whether g meets -min-set; always true without it.
+func meetsMinSet(g gear) bool { return minSetCount == 0 || minSetPieces(g) >= minSetCount }
+
+// Set during the slot passes, where rankSlot drops any item that takes the gear under -min-set. The refinement ranks
+// every item, since its solver keeps the set's count itself.
+var slotPasses bool
 
 // The raids, by zone id (Player.RAID_IDS in ui/sim/player/player.ts), with Hyjal Summit and The Barrow Deeps from patch
 // 1.60.1.
@@ -198,6 +233,14 @@ type ranked struct {
 func main() {
 	flag.Parse()
 	log.SetFlags(log.Ltime)
+	if *minSetFlag != "" {
+		i := strings.LastIndex(*minSetFlag, ":")
+		n, err := strconv.Atoi((*minSetFlag)[i+1:])
+		if i <= 0 || err != nil || n < 1 {
+			log.Fatalf("-min-set %q: want name:count", *minSetFlag)
+		}
+		minSetName, minSetCount = (*minSetFlag)[:i], n
+	}
 	sim.RegisterAll()
 
 	settings := loadSettings()
@@ -225,12 +268,57 @@ func main() {
 		return
 	}
 	setZone(settings, db)
+	if *buffValsFlag {
+		if *swapFrom == "" {
+			log.Fatal("-buff-values needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		openCache()
+		buffValues(settings)
+		return
+	}
+	if *consValsFlag {
+		if *swapFrom == "" {
+			log.Fatal("-consumable-values needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		openCache()
+		consumableValues(settings, db)
+		return
+	}
+	if *enchValsFlag {
+		if *swapFrom == "" {
+			log.Fatal("-enchant-values needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		openCache()
+		enchantValues(settings, db)
+		return
+	}
+	if *sheetFlag {
+		if *swapFrom == "" {
+			log.Fatal("-sheet needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		sheetValues(settings)
+		return
+	}
+	if *kitValsFlag {
+		if *swapFrom == "" {
+			log.Fatal("-kit-values needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		openCache()
+		kitValues(settings)
+		return
+	}
 	cands := buildCandidates(db, settings.Player)
 	rankOnly := rankOnlyIDs()
 
 	if err := os.MkdirAll(*outDir, 0o755); err != nil {
 		log.Fatal(err)
 	}
+	openCache()
 	var runs []*poolRun
 	for _, name := range strings.Split(*poolsFlag, ",") {
 		poolSettings, poolEnchants := settings, enchants
@@ -316,7 +404,11 @@ func loadSettings() *proto.IndividualSimSettings {
 	if err != nil {
 		log.Fatal(err)
 	}
-	build, err := siml.ReadFile(filepath.Join(*specDir, "builds", *buildName+".siml"))
+	path := filepath.Join(*specDir, "builds", *buildName+".siml")
+	if *buildFile != "" {
+		path = *buildFile
+	}
+	build, err := siml.ReadFile(path)
 	if err != nil {
 		log.Fatal(err)
 	}
@@ -773,12 +865,18 @@ func screen(run *poolRun) {
 	}
 }
 
-// The request for the settings with gear g.
-func request(settings *proto.IndividualSimSettings, j job, enchants map[proto.ItemSlot]int32) *proto.RaidSimRequest {
+// The hit rating a job's sim adds to its gear: its own, and with compensate whatever takes the gear to its cap.
+func jobBonusHit(j job, enchants map[proto.ItemSlot]int32) float64 {
 	bonusHit := j.bonusHit
 	if compensate {
 		bonusHit += max(0, capFor(j.g)-gearHit(j.g, enchants))
 	}
+	return bonusHit
+}
+
+// The request for the settings with gear g.
+func request(settings *proto.IndividualSimSettings, j job, enchants map[proto.ItemSlot]int32) *proto.RaidSimRequest {
+	bonusHit := jobBonusHit(j, enchants)
 	return &proto.RaidSimRequest{Raid: raidFor(settings, j.g, enchants, bonusHit), Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
 		SimOptions: simOptions(j)}
 }
@@ -850,6 +948,16 @@ type job struct {
 	// Where a tie-break sim reports the iterations it ran and the ± it reached; nil for any other sim.
 	done    *int32
 	reached *float64
+	// The settings this sim runs instead of simAll's, for a sim with other buffs (-buff-values); nil for simAll's.
+	settings *proto.IndividualSimSettings
+	// Where a sim that measures mana (-buff-values) puts the player's mana per second (manaRate); nil for any other.
+	mana *float64
+	// Where it puts the mana per second the player spends (manaUse); nil when not asked for.
+	manaUse *float64
+	// mana counts the consumables' mana too (manaGain, -consumable-values), not manaRate's.
+	manaItems bool
+	// The enchants this sim runs instead of simAll's, for a sim with other enchants (-enchant-values); nil for simAll's.
+	enchants map[proto.ItemSlot]int32
 }
 
 var simCount int64
@@ -863,6 +971,28 @@ func simAll(settings *proto.IndividualSimSettings, enchants map[proto.ItemSlot]i
 		go func() {
 			defer wg.Done()
 			for j := range ch {
+				settings, enchants := settings, enchants
+				if j.settings != nil {
+					settings = j.settings
+				}
+				if j.enchants != nil {
+					enchants = j.enchants
+				}
+				key := cacheKey(settings, j, enchants, jobBonusHit(j, enchants))
+				// A cached sim from before mana was kept runs again when this one needs its mana.
+				if c, ok := cached(key); ok && (j.mana == nil || c.Mana != nil) && (j.manaUse == nil || c.ManaUse != nil) {
+					*j.out = c.DPS
+					if j.done != nil {
+						*j.done, *j.reached = c.Iters, c.Reached
+					}
+					if j.mana != nil {
+						*j.mana = *c.Mana
+					}
+					if j.manaUse != nil {
+						*j.manaUse = *c.ManaUse
+					}
+					continue
+				}
 				res := core.RunRaidSim(request(settings, j, enchants))
 				if res.Error != nil {
 					*j.out = math.Inf(-1)
@@ -873,6 +1003,20 @@ func simAll(settings *proto.IndividualSimSettings, enchants map[proto.ItemSlot]i
 				if j.done != nil {
 					*j.done, *j.reached = res.IterationsDone, res.ErrorPct
 				}
+				c := cachedSim{Key: key, DPS: *j.out, Iters: res.IterationsDone, Reached: res.ErrorPct}
+				if j.mana != nil {
+					rate := manaRate
+					if j.manaItems {
+						rate = manaGain
+					}
+					m := rate(res, settings.Encounter.Duration)
+					*j.mana, c.Mana = m, &m
+				}
+				if j.manaUse != nil {
+					u := manaUse(res, settings.Encounter.Duration)
+					*j.manaUse, c.ManaUse = u, &u
+				}
+				storeSim(c)
 				simMu.Lock()
 				simCount++
 				simMu.Unlock()
@@ -955,6 +1099,19 @@ func optimize(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 	if g[proto.ItemSlot_ItemSlotMainHand] != nil && g[proto.ItemSlot_ItemSlotMainHand].twoHand {
 		g[proto.ItemSlot_ItemSlotOffHand] = nil
 	}
+	// Under -min-set the start gear wears the whole set, its best piece by EP per slot; the passes may shed the extra.
+	if !meetsMinSet(g) {
+		for slot, list := range run.bySlot {
+			for _, c := range list {
+				if c.set == minSetName && (g[slot] == nil || g[slot].set != minSetName || c.ep > g[slot].ep) {
+					g[slot] = c
+				}
+			}
+		}
+		if !meetsMinSet(g) {
+			log.Fatalf("[%s] the pool holds only %d pieces of %s", run.name, minSetPieces(g), minSetName)
+		}
+	}
 	compensate = true
 	if capSlope == 0 {
 		measureSlope(run, g)
@@ -963,6 +1120,7 @@ func optimize(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 	simAll(settings, enchants, []job{{g: g, iters: *iterations, out: &cur}})
 	log.Printf("[%s] start %.1f DPS: %s", run.name, cur, describe(g))
 
+	slotPasses = true
 	for pass := 1; pass <= 6; pass++ {
 		changed := false
 		for slot := proto.ItemSlot(0); slot < 17; slot++ {
@@ -991,6 +1149,7 @@ func optimize(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 			break
 		}
 	}
+	slotPasses = false
 
 	// The search above ran with hit topped up to the cap, so no item won for the hit it carries.
 	refineInto(run, g, start)
@@ -1030,6 +1189,11 @@ func rankSlot(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 		if slot == proto.ItemSlot_ItemSlotMainHand && !c.twoHand && offHand == nil {
 			continue
 		}
+		if gg := g; slotPasses {
+			if gg[slot] = c; !meetsMinSet(gg) {
+				continue
+			}
+		}
 		results = append(results, ranked{c: c})
 	}
 	for i := range results {
@@ -1055,11 +1219,14 @@ func rankSlot(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 		kept := append([]ranked(nil), results[:*keepQuick]...)
 		// The three best items carrying 1% hit or more stay too: one may be the cheapest way to the hit cap.
 		hitKept := 0
+		// Under -min-set the set's pieces stay as well, so the solver can move the set between slots.
 		for _, r := range results[*keepQuick:] {
 			if r.c == g[slot] || r.c.hit >= 10 && hitKept < 3 {
 				if r.c != g[slot] {
 					hitKept++
 				}
+				kept = append(kept, r)
+			} else if minSetCount > 0 && r.c.set == minSetName {
 				kept = append(kept, r)
 			}
 		}
@@ -1158,7 +1325,7 @@ func trySets(run *poolRun, settings *proto.IndividualSimSettings, enchants map[p
 				gg[proto.ItemSlot_ItemSlotOffHand] = nil
 			}
 		}
-		if already == len(pieces) {
+		if already == len(pieces) || !meetsMinSet(gg) {
 			continue
 		}
 		trials = append(trials, &trial{name: name, g: gg})
@@ -1238,9 +1405,17 @@ func rankName(slot proto.ItemSlot) string {
 	return slotNames[slot]
 }
 
+// The build the report names: -build, or the -build-file's name alone, since its path is local.
+func buildLabel() string {
+	if *buildFile != "" {
+		return filepath.Base(*buildFile)
+	}
+	return *buildName
+}
+
 func writeReport(runs []*poolRun, settings *proto.IndividualSimSettings) {
 	var b strings.Builder
-	fmt.Fprintf(&b, "# Pre-raid gear: %s, build %s, APL %s\n\n", *specDir, *buildName, *aplName)
+	fmt.Fprintf(&b, "# Pre-raid gear: %s, build %s, APL %s\n\n", *specDir, buildLabel(), *aplName)
 	fmt.Fprintf(&b, "Phase <= %d, required level %d-60, Alliance (%s). Search at %d iterations, ranking at %d, seed %d; %d sims.\n\n",
 		*maxPhase, *minLevel, settings.Player.Race, *iterations, *finalIters, *seed, simCount)
 	fmt.Fprintf(&b, "Each gear set's hit cap comes from the sim's character sheet (%.0f hit rating per 1%%); below it, hit is worth %.2f DPS per rating. "+

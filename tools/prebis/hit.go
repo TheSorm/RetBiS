@@ -310,12 +310,23 @@ func pairGroup(run *poolRun, g gear, pair [2]proto.ItemSlot, center float64) *gr
 }
 
 // The options, one per group, of the most DPS: each option's value summed, less capSlope for each point of hit rating
-// the gear falls short of its main hand's cap. allow, when set, limits which options a group may take.
+// the gear falls short of its main hand's cap. allow, when set, limits which options a group may take. Under -min-set
+// only picks that wear at least that many of the set's pieces count, so a state is the hit and the pieces so far.
 func solve(p *plan, allow func(gi int, o *option) bool) (picks, float64) {
 	const maxHit = 400
+	k := minSetCount + 1 // piece counts 0 to minSetCount, the last meaning "enough"
+	pieces := func(o *option) int {
+		n := 0
+		for _, c := range o.slots {
+			if minSetCount > 0 && c != nil && c.set == minSetName {
+				n++
+			}
+		}
+		return n
+	}
 	neg := math.Inf(-1)
 	type step struct{ opt, prev int }
-	f := make([]float64, maxHit+1)
+	f := make([]float64, (maxHit+1)*k)
 	for i := range f {
 		f[i] = neg
 	}
@@ -328,23 +339,24 @@ func solve(p *plan, allow func(gi int, o *option) bool) (picks, float64) {
 			weaponGroup = gi
 			continue
 		}
-		nf := make([]float64, maxHit+1)
-		st := make([]step, maxHit+1)
+		nf := make([]float64, len(f))
+		st := make([]step, len(f))
 		for i := range nf {
 			nf[i] = neg
 		}
-		for h, v := range f {
+		for s, v := range f {
 			if v == neg {
 				continue
 			}
+			h, n := s/k, s%k
 			for oi, o := range gr.options {
 				if allow != nil && !allow(gi, o) {
 					continue
 				}
-				nh := min(h+o.hit, maxHit)
-				if v+o.value > nf[nh] {
-					nf[nh] = v + o.value
-					st[nh] = step{oi, h}
+				ns := min(h+o.hit, maxHit)*k + min(n+pieces(o), minSetCount)
+				if v+o.value > nf[ns] {
+					nf[ns] = v + o.value
+					st[ns] = step{oi, s}
 				}
 			}
 		}
@@ -352,19 +364,19 @@ func solve(p *plan, allow func(gi int, o *option) bool) (picks, float64) {
 		steps = append(steps, st)
 		order = append(order, gi)
 	}
-	best, bestH, bestW := neg, -1, -1
+	best, bestS, bestW := neg, -1, -1
 	for oi, w := range p.groups[weaponGroup].options {
 		if allow != nil && !allow(weaponGroup, w) {
 			continue
 		}
 		need := w.cap - float64(w.hit+p.enchantHit)
-		for h, v := range f {
-			if v == neg {
+		for s, v := range f {
+			if v == neg || min(s%k+pieces(w), minSetCount) < minSetCount {
 				continue
 			}
-			total := v + w.value - capSlope*max(0, need-float64(h))
+			total := v + w.value - capSlope*max(0, need-float64(s/k))
 			if total > best {
-				best, bestH, bestW = total, h, oi
+				best, bestS, bestW = total, s, oi
 			}
 		}
 	}
@@ -372,11 +384,11 @@ func solve(p *plan, allow func(gi int, o *option) bool) (picks, float64) {
 		return nil, neg
 	}
 	out := picks{p.groups[weaponGroup].options[bestW]}
-	h := bestH
+	s := bestS
 	for i := len(order) - 1; i >= 0; i-- {
-		st := steps[i][h]
+		st := steps[i][s]
 		out = append(out, p.groups[order[i]].options[st.opt])
-		h = st.prev
+		s = st.prev
 	}
 	return out, best
 }
@@ -499,7 +511,77 @@ func breakTies(run *poolRun, bestG gear, bestDps float64, props []proposal) (gea
 			reached[i], done[i], t.dps, swapsFrom(bestG, t.g))
 	}
 	log.Printf("[%s] tie break: %d gears within %.1f DPS, simmed to ±%.3f%% in %s", run.name, len(tied), bound, *tieError, time.Since(start).Round(time.Second))
+	tieItemSims(run, bestG, tied[win].g)
 	return tied[win].g, tied[win].dps
+}
+
+// The -tie-items gears: the tie break's winner with each item in each place of its slot, simmed as the tie break's
+// gears and logged in their form, so the site reads each one's exact DPS against the piece it replaces. None of them can
+// win. base is the round's best, which the logged swaps are taken from, as in the tie break's own lines.
+func tieItemSims(run *poolRun, base, win gear) {
+	var ids []int32
+	for id := range parseIDs(*tieItems) {
+		ids = append(ids, id)
+	}
+	if len(ids) == 0 {
+		return
+	}
+	slices.Sort(ids)
+	type extra struct {
+		g     gear
+		label string
+	}
+	var extras []extra
+	for _, id := range ids {
+		var c *candidate
+		pick := func(list []*candidate) {
+			for _, x := range list {
+				if x.id == id && (c == nil || x.suffix < c.suffix) {
+					c = x
+				}
+			}
+		}
+		for _, list := range run.bySlot {
+			pick(list)
+		}
+		pick(run.unconfirmed)
+		if c == nil {
+			log.Printf("[%s] tie break item %d: not in the pool", run.name, id)
+			continue
+		}
+		if slices.ContainsFunc(win[:], func(w *candidate) bool { return w != nil && w.id == id }) {
+			continue
+		}
+		for _, slot := range c.slots {
+			if win[slot] == nil {
+				continue
+			}
+			g := win
+			g[slot] = c
+			extras = append(extras, extra{g: g, label: "item " + nameOf(c) + " for " + nameOf(win[slot])})
+		}
+	}
+	if len(extras) == 0 {
+		return
+	}
+	saved := compensate
+	compensate = false
+	defer func() { compensate = saved }()
+	start := time.Now()
+	gears := make([]gear, len(extras))
+	dps, done, reached := make([]float64, len(extras)), make([]int32, len(extras)), make([]float64, len(extras))
+	jobs := make([]job, len(extras))
+	for i, e := range extras {
+		gears[i] = e.g
+		jobs[i] = job{g: e.g, iters: *finalIters, out: &dps[i], target: *tieError, done: &done[i], reached: &reached[i]}
+	}
+	simAll(run.settings, run.enchants, jobs)
+	searchDps := realDps(run, gears)
+	for i, e := range extras {
+		log.Printf("[%s] tie break %s: %.2f DPS (±%.3f%%, %d iterations; %.1f at the search's ±): %s", run.name, e.label, dps[i],
+			reached[i], done[i], searchDps[i], swapsFrom(base, e.g))
+	}
+	log.Printf("[%s] tie break items: %d gears simmed to ±%.3f%% in %s", run.name, len(extras), *tieError, time.Since(start).Round(time.Second))
 }
 
 // The items g wears that base does not, by slot; "as is" for the same gear.
@@ -557,7 +639,7 @@ func proposals(p *plan, center gear) (props []proposal, rows []row, empties map[
 			return -1
 		}
 		g := canonical(pk.apply(center))
-		if !legal(g) {
+		if !legal(g) || !meetsMinSet(g) {
 			return -1
 		}
 		if i, ok := index[g]; ok {

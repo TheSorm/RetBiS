@@ -32,6 +32,21 @@ for (const i of db.items) {
   if (off || eff || i.type == 12 || i.type == 16) nolevel.push(i.id);
 }
 
+// Items the -min-level 50 filter keeps out by a required level of 1 to 49 that the game files set: item level 50 and up
+// (some quest rewards up to item level 62 require level 1), or 40 and up with a zone or mob-type bonus, under the
+// nolevel list's stat rule. The pre-raid slot lists rank them with the nolevel list.
+const lowlevel = [];
+for (const i of db.items) {
+  if (!i.reqLvl || i.reqLvl >= 50 || !ok(i)) continue;
+  const s = i.scalingOptions[0]; const il = s.ilvl || 0;
+  const bonus = (i.areaTypes || []).length > 0 || (i.mobTypes || []).length > 0 || (s.mobTypeStats || []).length > 0;
+  if (il < 40 || (il < 50 && !bonus)) continue;
+  const st = s.stats || {};
+  const off = [0, 1, 14, 17, 18, 5, 9].some(k => st[k] > 0);
+  const eff = (tips.items[i.id]?.e || []).length > 0;
+  if (off || eff || bonus || i.type == 12 || i.type == 16) lowlevel.push(i.id);
+}
+
 // Mob-type items, by proto MobType number: the item-level mobTypes field and the stat bonuses' mobTypeStats.
 const mob = {}; const mobAll = new Set();
 for (const i of db.items) {
@@ -52,6 +67,7 @@ for (const i of db.items) for (const c of i.creatureFamilies || []) {
 const files = {
   "zone_ids.txt": zone.join(","),
   "nolevel_ids.txt": nolevel.join(","),
+  "lowlevel_ids.txt": lowlevel.join(","),
   "mob_ids.json": JSON.stringify(mob),
   "mob_all_ids.txt": [...mobAll].join(","),
   "fam_ids.json": JSON.stringify(fam),

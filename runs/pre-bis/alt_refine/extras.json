@@ -1,0 +1,611 @@
+{
+  "all": {
+    "cutoff": 94.54058558925804,
+    "empty": {
+      "back": 931.7669032831501,
+      "chest": 910.6617524833072,
+      "feet": 921.8202352569089,
+      "hands": 920.3404044895673,
+      "head": 905.8389405656126,
+      "legs": 908.4586507888964,
+      "neck": 930.425856351678,
+      "ranged": 935.4532847751349,
+      "rings": 934.6450852820145,
+      "shoulder": 927.4451475958286,
+      "trinkets": 931.933442927596,
+      "waist": 927.7759463164984,
+      "wrist": 927.6544621548323
+    },
+    "notes": {},
+    "hit_items": [
+      {
+        "rank": 1,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 945.4058558925803,
+        "delta": -0,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 945.4058558925803,
+        "delta": -0,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 3,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 945.4058558925803,
+        "delta": -0,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 4,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 945.4058558925803,
+        "delta": -0,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 5,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 943.9481136925106,
+        "delta": -1.457742200069788,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Channeler's Ring",
+        "id": 272406,
+        "dps": 943.6970323164835,
+        "delta": -1.7088235760968473,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 942.6846076926555,
+        "delta": -2.721248199924844,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 8,
+        "item": "Cutthroat's Signet",
+        "id": 272408,
+        "dps": 942.2670756380829,
+        "delta": -3.1387802544974193,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 9,
+        "item": "Rune Band of Wizardry",
+        "id": 22339,
+        "dps": 941.5167373576749,
+        "delta": -3.889118534905492,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 10,
+        "item": "Storm Gauntlets",
+        "id": 12632,
+        "dps": 940.6791704812535,
+        "delta": -4.726685411326798,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking; Crafted: Blacksmithing"
+      },
+      {
+        "rank": 11,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 940.5648636529193,
+        "delta": -4.840992239661091,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 12,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 940.4516992432093,
+        "delta": -4.954156649371043,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 13,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 940.4482438749612,
+        "delta": -4.9576120176191125,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 14,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 940.3706942971199,
+        "delta": -5.0351615954604085,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 15,
+        "item": "Pendant of Celerity",
+        "id": 22340,
+        "dps": 939.223863733793,
+        "delta": -6.181992158787352,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 16,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 938.9741809804977,
+        "delta": -6.431674912082599,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 17,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 938.369041767585,
+        "delta": -7.036814124995317,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 18,
+        "item": "Slashclaw Bracers",
+        "id": 13211,
+        "dps": 938.1921970262932,
+        "delta": -7.213658866287119,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 19,
+        "item": "Stalwart Cloak",
+        "id": 272415,
+        "dps": 938.1072538018005,
+        "delta": -7.298602090779809,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 20,
+        "item": "Cloak of Flames",
+        "id": 3475,
+        "dps": 938.1072538018005,
+        "delta": -7.298602090779809,
+        "hit": 10,
+        "slot": "back",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 21,
+        "item": "Marksman's Girdle",
+        "id": 22232,
+        "dps": 938.0956531150273,
+        "delta": -7.310202777553059,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 22,
+        "item": "Blackmist Armguards",
+        "id": 12966,
+        "dps": 938.0546667920988,
+        "delta": -7.35118910048152,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 23,
+        "item": "Stormshroud Gloves",
+        "id": 21278,
+        "dps": 937.4601975658821,
+        "delta": -7.945658326698208,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "set": "1 Stormshroud Armor pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 24,
+        "item": "Brigam Girdle",
+        "id": 13142,
+        "dps": 937.3860781222116,
+        "delta": -8.019777770368705,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 25,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 937.0775949106705,
+        "delta": -8.328260981909807,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 26,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 937.05434079262,
+        "delta": -8.351515099960352,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 27,
+        "item": "Hermit's Pauldron",
+        "id": 275737,
+        "dps": 935.9585794260612,
+        "delta": -9.447276466519156,
+        "hit": 13,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "shoulder",
+        "source": "Quest: Work Well Done"
+      },
+      {
+        "rank": 28,
+        "item": "Savage Gladiator Shoulders",
+        "id": 277117,
+        "dps": 935.9059040854746,
+        "delta": -9.499951807105731,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "set": "1 The Gladiator pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 29,
+        "item": "Soulstealer Mantle",
+        "id": 13374,
+        "dps": 935.6503400135928,
+        "delta": -9.75551587898758,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 30,
+        "item": "Gauntlets of Accuracy",
+        "id": 18349,
+        "dps": 935.6473941134252,
+        "delta": -9.758461779155141,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "hands",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 31,
+        "item": "Windreaver Greaves",
+        "id": 13967,
+        "dps": 935.4540188680868,
+        "delta": -9.951837024493557,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 32,
+        "item": "Clutch of Andros",
+        "id": 13956,
+        "dps": 935.0921983367126,
+        "delta": -10.313657555867735,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 33,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 934.5385814998195,
+        "delta": -10.867274392760805,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 34,
+        "item": "Kayser's Boots of Precision",
+        "id": 22231,
+        "dps": 932.7818186855752,
+        "delta": -12.62403720700513,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 35,
+        "item": "Blademaster Leggings",
+        "id": 12963,
+        "dps": 931.3874373441517,
+        "delta": -14.018418548428599,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 36,
+        "item": "Eye of Rend",
+        "id": 12587,
+        "dps": 930.9497401805759,
+        "delta": -14.456115712004475,
+        "hit": 5,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 37,
+        "item": "Plaguehound Leggings",
+        "id": 18736,
+        "dps": 930.1888785196659,
+        "delta": -15.21697737291447,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 38,
+        "item": "Blue Dragonscale Helm",
+        "id": 252604,
+        "dps": 930.0115293214166,
+        "delta": -15.394326571163788,
+        "hit": 10,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 39,
+        "item": "Scarlet Executioner's Guise",
+        "id": 284086,
+        "dps": 929.6485994823076,
+        "delta": -15.757256410272703,
+        "hit": 15,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Drop: Western Plaguelands"
+      },
+      {
+        "rank": 40,
+        "item": "Spellweaver's Turban",
+        "id": 22267,
+        "dps": 928.1151310854148,
+        "delta": -17.29072480716559,
+        "hit": 10,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 41,
+        "item": "Defias Enforcer's Legguards",
+        "id": 276746,
+        "dps": 926.5573720917414,
+        "delta": -18.84848380083895,
+        "hit": 10,
+        "set": "1 Defias Enforcer's Garb pieces worn, no bonus active",
+        "slot": "legs",
+        "source": "Dungeon: Alcaz Prison"
+      },
+      {
+        "rank": 42,
+        "item": "Burnished Pridescales",
+        "id": 280073,
+        "dps": 925.8316629312827,
+        "delta": -19.574192961297626,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 43,
+        "item": "Furbolg Rib Protector",
+        "id": 280084,
+        "dps": 925.3805895520732,
+        "delta": -20.025266340507187,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 44,
+        "item": "Robes of Dark Summons",
+        "id": 280057,
+        "dps": 924.9170400842859,
+        "delta": -20.488815808294476,
+        "hit": 18,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 45,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 906.1134979648464,
+        "delta": -39.292357927733974,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 46,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 884.5466944221203,
+        "delta": -60.859161470460094,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 47,
+        "item": "Enchanted Battlehammer",
+        "id": 12776,
+        "dps": 874.5799499244208,
+        "delta": -70.82590596815953,
+        "hit": 20,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ]
+  }
+}

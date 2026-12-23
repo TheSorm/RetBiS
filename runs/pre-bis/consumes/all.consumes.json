@@ -1,0 +1,2893 @@
+{
+	"how_to_read": "Each slot holds consumables only one of which counts. It is simmed with the build's consumables and that slot cleared (none_dps); each consumable is added back alone, and gain is its DPS over none. A slot is simmed again to tie_error_pct when two or more of its consumables land within the error bound of its best and give different stats; those rows and that slot's none_dps come from the closer sims. In a mana slot mana_per_s is the mana per second it adds over none, its own mana included, over the cap too. A slot with raid_buff_off is simmed with that raid buff off, since it overwrites the slot's stat, and the buff is a row of it (raid_buff). The mana potion slot (other_baseline) is simmed with no offensive potion and each mana potion drunk on cooldown. left_out lists the consumables left out and why.",
+	"gear": "head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor",
+	"build_consumables_dps": 941.2130274703205,
+	"no_consumables_dps": 774.7880813835917,
+	"build_mana_use_per_s": 79.93982195402114,
+	"build_mana_gain_per_s": 68.9833296167187,
+	"no_consumables_mana_gain_per_s": 57.78516758883184,
+	"target_error_pct": 0.1,
+	"tie_error_pct": 0.02,
+	"error_bound_dps": 0.9412130274703205,
+	"slots": [
+		{
+			"slot": "Physical Damage elixir",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Elixir of Minor Force",
+					"id": 247755,
+					"wowhead": "item=247755",
+					"dps": 941.6822110205758,
+					"gain": 0.46918355025525216,
+					"error_pct": 0.09991710557153043,
+					"iterations": 14500
+				},
+				{
+					"name": "Bogling Root",
+					"id": 5206,
+					"wowhead": "item=5206",
+					"dps": 941.6822110205758,
+					"gain": 0.46918355025525216,
+					"error_pct": 0.09991710557153043,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Spell Power elixir",
+			"none_dps": 929.8747523881269,
+			"in_build": [
+				"Greater Arcane Elixir"
+			],
+			"consumables": [
+				{
+					"name": "Greater Arcane Elixir",
+					"id": 13454,
+					"wowhead": "item=13454",
+					"dps": 941.2130274703205,
+					"gain": 11.338275082193604,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Arcane Elixir",
+					"id": 9155,
+					"wowhead": "item=9155",
+					"dps": 936.3879604015021,
+					"gain": 6.51320801337522,
+					"error_pct": 0.09974579345695524,
+					"iterations": 14600
+				},
+				{
+					"name": "Lesser Arcane Elixir",
+					"id": 250342,
+					"wowhead": "item=250342",
+					"dps": 934.7688909628952,
+					"gain": 4.894138574768249,
+					"error_pct": 0.09981427162766934,
+					"iterations": 14600
+				},
+				{
+					"name": "Minor Arcane Elixir",
+					"id": 247754,
+					"wowhead": "item=247754",
+					"dps": 931.5307520856825,
+					"gain": 1.6559996975555578,
+					"error_pct": 0.09995215817730316,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Frost Spell Power elixir",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Elixir of Frost Power",
+					"id": 17708,
+					"wowhead": "item=17708",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Holy Spell Power elixir",
+			"none_dps": 928.2557474651735,
+			"in_build": [
+				"Elixir of Holy Power"
+			],
+			"consumables": [
+				{
+					"name": "Elixir of Holy Power",
+					"id": 21546,
+					"wowhead": "item=21546",
+					"dps": 941.2130274703205,
+					"gain": 12.957280005147027,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				}
+			]
+		},
+		{
+			"slot": "Shadow Spell Power elixir",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Elixir of Shadow Power",
+					"id": 9264,
+					"wowhead": "item=9264",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Fire Spell Power elixir",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Elixir of Fire Power",
+					"id": 6373,
+					"wowhead": "item=6373",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Nature Spell Power elixir",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Elixir of Nature Power",
+					"id": 250343,
+					"wowhead": "item=250343",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Strength elixir or scroll",
+			"none_dps": 926.4951437331383,
+			"in_build": [
+				"Juju Power"
+			],
+			"consumables": [
+				{
+					"name": "Juju Power",
+					"id": 12451,
+					"wowhead": "item=12451",
+					"dps": 941.2130274703205,
+					"gain": 14.717883737182206,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Elixir of Greater Strength",
+					"id": 9206,
+					"wowhead": "item=9206",
+					"dps": 938.7548255509702,
+					"gain": 12.259681817831847,
+					"error_pct": 0.09985743734179132,
+					"iterations": 14500
+				},
+				{
+					"name": "Elixir of Brute Force",
+					"id": 13453,
+					"wowhead": "item=13453",
+					"dps": 935.0675226719446,
+					"gain": 8.57237893880631,
+					"error_pct": 0.09977061824295061,
+					"iterations": 14500,
+					"covered": [
+						"Stamina covered by Power Word: Fortitude"
+					]
+				},
+				{
+					"name": "Elixir of Ferocity",
+					"id": 250350,
+					"wowhead": "item=250350",
+					"dps": 935.0675226719446,
+					"gain": 8.57237893880631,
+					"error_pct": 0.09977061824295061,
+					"iterations": 14500,
+					"covered": [
+						"Agility covered by Elixir of the Mongoose"
+					]
+				},
+				{
+					"name": "Scroll of Strength IV",
+					"id": 10310,
+					"wowhead": "item=10310",
+					"dps": 934.657822352052,
+					"gain": 8.162678618913674,
+					"error_pct": 0.09976095006830309,
+					"iterations": 14500
+				},
+				{
+					"name": "Scroll of Strength III",
+					"id": 4426,
+					"wowhead": "item=4426",
+					"dps": 932.6093207525932,
+					"gain": 6.114177019454928,
+					"error_pct": 0.09971254444405833,
+					"iterations": 14500
+				},
+				{
+					"name": "Elixir of Strength",
+					"id": 250349,
+					"wowhead": "item=250349",
+					"dps": 931.4115385916607,
+					"gain": 4.916394858522381,
+					"error_pct": 0.09999807661605137,
+					"iterations": 14400
+				},
+				{
+					"name": "Scroll of Strength II",
+					"id": 2289,
+					"wowhead": "item=2289",
+					"dps": 931.0018390201171,
+					"gain": 4.506695286978811,
+					"error_pct": 0.09998836152216184,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Ogre Strength",
+					"id": 3391,
+					"wowhead": "item=3391",
+					"dps": 930.1824398770299,
+					"gain": 3.687296143891558,
+					"error_pct": 0.09996891842784174,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Giant Growth",
+					"id": 6662,
+					"wowhead": "item=6662",
+					"dps": 928.9535221582374,
+					"gain": 2.458378425099113,
+					"error_pct": 0.0999323602980897,
+					"iterations": 14400
+				},
+				{
+					"name": "Scroll of Strength",
+					"id": 954,
+					"wowhead": "item=954",
+					"dps": 928.9533411623994,
+					"gain": 2.4581974292610766,
+					"error_pct": 0.09993972153786686,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Minor Strength",
+					"id": 2454,
+					"wowhead": "item=2454",
+					"dps": 928.1339420193129,
+					"gain": 1.6387982861746195,
+					"error_pct": 0.09992023545988149,
+					"iterations": 14400
+				}
+			]
+		},
+		{
+			"slot": "Agility elixir or scroll",
+			"none_dps": 916.9869008924214,
+			"in_build": [
+				"Elixir of the Mongoose"
+			],
+			"also_off": [
+				"Elixir of the Mongoose"
+			],
+			"consumables": [
+				{
+					"name": "Elixir of the Mongoose",
+					"id": 13452,
+					"wowhead": "item=13452",
+					"dps": 941.2130274703205,
+					"gain": 24.226126577899095,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"tags": [
+						"Counts with agility"
+					]
+				},
+				{
+					"name": "Elixir of Greater Agility",
+					"id": 9187,
+					"wowhead": "item=9187",
+					"dps": 926.5273572631364,
+					"gain": 9.540456370714992,
+					"error_pct": 0.09971300973428471,
+					"iterations": 14500
+				},
+				{
+					"name": "Elixir of Cunning",
+					"id": 250328,
+					"wowhead": "item=250328",
+					"dps": 926.5273572631364,
+					"gain": 9.540456370714992,
+					"error_pct": 0.09971300973428471,
+					"iterations": 14500,
+					"covered": [
+						"Intellect covered by Arcane Intellect"
+					]
+				},
+				{
+					"name": "Scroll of Agility IV",
+					"id": 10309,
+					"wowhead": "item=10309",
+					"dps": 923.5297880770665,
+					"gain": 6.54288718464511,
+					"error_pct": 0.0999115160320506,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Agility",
+					"id": 8949,
+					"wowhead": "item=8949",
+					"dps": 922.8603006801739,
+					"gain": 5.873399787752419,
+					"error_pct": 0.09990247969655307,
+					"iterations": 14400
+				},
+				{
+					"name": "Scroll of Agility III",
+					"id": 4425,
+					"wowhead": "item=4425",
+					"dps": 922.1708876660603,
+					"gain": 5.183986773638821,
+					"error_pct": 0.09989611857796797,
+					"iterations": 14400
+				},
+				{
+					"name": "Scroll of Agility II",
+					"id": 1477,
+					"wowhead": "item=1477",
+					"dps": 920.4698680099361,
+					"gain": 3.482967117514704,
+					"error_pct": 0.09992423926016532,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Lesser Agility",
+					"id": 3390,
+					"wowhead": "item=3390",
+					"dps": 920.11432044957,
+					"gain": 3.127419557148528,
+					"error_pct": 0.09994994018442961,
+					"iterations": 14400
+				},
+				{
+					"name": "Scroll of Agility",
+					"id": 3012,
+					"wowhead": "item=3012",
+					"dps": 919.0770236596878,
+					"gain": 2.0901227672663936,
+					"error_pct": 0.09992982927549872,
+					"iterations": 14400
+				},
+				{
+					"name": "Elixir of Minor Agility",
+					"id": 2457,
+					"wowhead": "item=2457",
+					"dps": 918.7318247302883,
+					"gain": 1.7449238378668497,
+					"error_pct": 0.09991473178703635,
+					"iterations": 14400
+				}
+			]
+		},
+		{
+			"slot": "Intellect elixir or scroll",
+			"none_dps": 933.4852955280124,
+			"in_build": [
+				"Arcane Intellect"
+			],
+			"raid_buff_off": "Arcane Intellect",
+			"consumables": [
+				{
+					"name": "Arcane Intellect",
+					"id": 0,
+					"wowhead": "spell=10157",
+					"dps": 941.2130274703205,
+					"gain": 7.727731942308083,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"tags": [
+						"Raid buff"
+					],
+					"raid_buff": true
+				},
+				{
+					"name": "Elixir of Greater Intellect",
+					"id": 9179,
+					"wowhead": "item=9179",
+					"dps": 939.5798153604283,
+					"gain": 6.094519832415813,
+					"error_pct": 0.09999060343154449,
+					"iterations": 14500
+				},
+				{
+					"name": "Elixir of the Sages",
+					"id": 13447,
+					"wowhead": "item=13447",
+					"dps": 937.9774284256187,
+					"gain": 4.492132897606211,
+					"error_pct": 0.09968921140073002,
+					"iterations": 14600,
+					"covered": [
+						"Spirit covered by Prayer of Spirit"
+					]
+				},
+				{
+					"name": "Scroll of Intellect IV",
+					"id": 10308,
+					"wowhead": "item=10308",
+					"dps": 937.3636254751659,
+					"gain": 3.8783299471534747,
+					"error_pct": 0.09971583036957136,
+					"iterations": 14600
+				},
+				{
+					"name": "Scroll of Intellect III",
+					"id": 4419,
+					"wowhead": "item=4419",
+					"dps": 936.5467139790974,
+					"gain": 3.0614184510849327,
+					"error_pct": 0.09975407624326899,
+					"iterations": 14600
+				},
+				{
+					"name": "Elixir of Intellect",
+					"id": 250354,
+					"wowhead": "item=250354",
+					"dps": 935.9351172565296,
+					"gain": 2.449821728517122,
+					"error_pct": 0.09977794759599123,
+					"iterations": 14600
+				},
+				{
+					"name": "Scroll of Intellect II",
+					"id": 2290,
+					"wowhead": "item=2290",
+					"dps": 935.5258816496631,
+					"gain": 2.0405861216506764,
+					"error_pct": 0.09979556628083192,
+					"iterations": 14600
+				},
+				{
+					"name": "Elixir of Lesser Intellect",
+					"id": 250353,
+					"wowhead": "item=250353",
+					"dps": 934.9128884176574,
+					"gain": 1.427592889644984,
+					"error_pct": 0.09982944581495848,
+					"iterations": 14600
+				},
+				{
+					"name": "Scroll of Intellect",
+					"id": 955,
+					"wowhead": "item=955",
+					"dps": 934.505807729753,
+					"gain": 1.0205122017405301,
+					"error_pct": 0.09984751319621157,
+					"iterations": 14600
+				},
+				{
+					"name": "Elixir of Wisdom",
+					"id": 3383,
+					"wowhead": "item=3383",
+					"dps": 934.3012191966369,
+					"gain": 0.815923668624464,
+					"error_pct": 0.09985661667047503,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Spirit elixir or scroll",
+			"none_dps": 941.2937472173383,
+			"in_build": [
+				"Prayer of Spirit"
+			],
+			"mana": true,
+			"raid_buff_off": "Prayer of Spirit",
+			"consumables": [
+				{
+					"name": "Prayer of Spirit",
+					"id": 0,
+					"wowhead": "spell=27681",
+					"dps": 941.2130274703205,
+					"gain": -0.08071974701772433,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 0.18338042194606885,
+					"tags": [
+						"Raid buff"
+					],
+					"raid_buff": true
+				},
+				{
+					"name": "Elixir of Greater Spirit",
+					"id": 250347,
+					"wowhead": "item=250347",
+					"dps": 941.3335579820036,
+					"gain": 0.0398107646653898,
+					"error_pct": 0.09975787940531587,
+					"iterations": 14600,
+					"mana_per_s": 0.08301145112682207
+				},
+				{
+					"name": "Scroll of Spirit IV",
+					"id": 10306,
+					"wowhead": "item=10306",
+					"dps": 941.3337987915534,
+					"gain": 0.04005157421511285,
+					"error_pct": 0.09978036103254527,
+					"iterations": 14600,
+					"mana_per_s": 0.06946222887874853
+				},
+				{
+					"name": "Scroll of Spirit III",
+					"id": 4424,
+					"wowhead": "item=4424",
+					"dps": 941.3711300896881,
+					"gain": 0.07738287234985819,
+					"error_pct": 0.09978444728716725,
+					"iterations": 14600,
+					"mana_per_s": 0.05332219256777648
+				},
+				{
+					"name": "Elixir of Spirit",
+					"id": 250346,
+					"wowhead": "item=250346",
+					"dps": 941.3760394585236,
+					"gain": 0.0822922411853142,
+					"error_pct": 0.09977221981679237,
+					"iterations": 14600,
+					"mana_per_s": 0.05033804154859922
+				},
+				{
+					"name": "Scroll of Spirit II",
+					"id": 1712,
+					"wowhead": "item=1712",
+					"dps": 941.3275640422233,
+					"gain": 0.03381682488509341,
+					"error_pct": 0.09983754541867046,
+					"iterations": 14600,
+					"mana_per_s": 0.03363382933174819
+				},
+				{
+					"name": "Elixir of Lesser Spirit",
+					"id": 250345,
+					"wowhead": "item=250345",
+					"dps": 941.335890479172,
+					"gain": 0.042143261833757606,
+					"error_pct": 0.09984961076406333,
+					"iterations": 14600,
+					"mana_per_s": 0.029594834479539145
+				},
+				{
+					"name": "Scroll of Spirit",
+					"id": 1181,
+					"wowhead": "item=1181",
+					"dps": 941.248043218069,
+					"gain": -0.04570399926922164,
+					"error_pct": 0.09981556120287365,
+					"iterations": 14600,
+					"mana_per_s": 0.015937719254168314
+				},
+				{
+					"name": "Elixir of Minor Spirit",
+					"id": 250344,
+					"wowhead": "item=250344",
+					"dps": 941.248043218069,
+					"gain": -0.04570399926922164,
+					"error_pct": 0.09981556120287365,
+					"iterations": 14600,
+					"mana_per_s": 0.015937719254168314
+				}
+			]
+		},
+		{
+			"slot": "Critical Strike elixir",
+			"none_dps": 916.9869008924214,
+			"in_build": [
+				"Elixir of the Mongoose"
+			],
+			"consumables": [
+				{
+					"name": "Elixir of the Mongoose",
+					"id": 13452,
+					"wowhead": "item=13452",
+					"dps": 941.2130274703205,
+					"gain": 24.226126577899095,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Elixir of the Owl",
+					"id": 250337,
+					"wowhead": "item=250337",
+					"dps": 931.6876815217186,
+					"gain": 14.700780629297128,
+					"error_pct": 0.09975431528422751,
+					"iterations": 14500,
+					"covered": [
+						"Intellect covered by Arcane Intellect"
+					]
+				},
+				{
+					"name": "Elixir of Sages",
+					"id": 250338,
+					"wowhead": "item=250338",
+					"dps": 931.6876815217186,
+					"gain": 14.700780629297128,
+					"error_pct": 0.09975431528422751,
+					"iterations": 14500,
+					"covered": [
+						"Spirit covered by Prayer of Spirit"
+					]
+				},
+				{
+					"name": "Elixir of the Whale",
+					"id": 250348,
+					"wowhead": "item=250348",
+					"dps": 931.6876815217186,
+					"gain": 14.700780629297128,
+					"error_pct": 0.09975431528422751,
+					"iterations": 14500,
+					"covered": [
+						"Spirit covered by Prayer of Spirit"
+					]
+				},
+				{
+					"name": "Elixir of the Grizzly",
+					"id": 250351,
+					"wowhead": "item=250351",
+					"dps": 931.6876815217186,
+					"gain": 14.700780629297128,
+					"error_pct": 0.09975431528422751,
+					"iterations": 14500,
+					"covered": [
+						"Strength covered by Juju Power"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Mana Regeneration elixir",
+			"none_dps": 941.5363694945798,
+			"in_build": [
+				"Greater Mageblood Elixir"
+			],
+			"mana": true,
+			"consumables": [
+				{
+					"name": "Greater Mageblood Elixir",
+					"id": 250341,
+					"wowhead": "item=250341",
+					"dps": 941.2130274703205,
+					"gain": -0.32334202425931835,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 3.9637745061437073
+				},
+				{
+					"name": "Lesser Mageblood Elixir",
+					"id": 250340,
+					"wowhead": "item=250340",
+					"dps": 941.1584134270322,
+					"gain": -0.3779560675476432,
+					"error_pct": 0.09994485291543824,
+					"iterations": 14500,
+					"mana_per_s": 1.0518341805634037
+				},
+				{
+					"name": "Minor Mageblood Elixir",
+					"id": 250339,
+					"wowhead": "item=250339",
+					"dps": 941.36372313547,
+					"gain": -0.17264635910987636,
+					"error_pct": 0.09967730095051013,
+					"iterations": 14600,
+					"mana_per_s": 0.5029479501971963
+				}
+			]
+		},
+		{
+			"slot": "Attack Power elixir",
+			"none_dps": 933.0190210724852,
+			"in_build": [
+				"Juju Might"
+			],
+			"consumables": [
+				{
+					"name": "Juju Might",
+					"id": 12460,
+					"wowhead": "item=12460",
+					"dps": 941.2130274703205,
+					"gain": 8.194006397835324,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Winterfall Firewater",
+					"id": 12820,
+					"wowhead": "item=12820",
+					"dps": 940.188776670591,
+					"gain": 7.16975559810578,
+					"error_pct": 0.09989110569980769,
+					"iterations": 14500
+				},
+				{
+					"name": "Distilled Firewater",
+					"id": 246948,
+					"wowhead": "item=246948",
+					"dps": 940.188776670591,
+					"gain": 7.16975559810578,
+					"error_pct": 0.09989110569980769,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Conjured",
+			"none_dps": 941.193916630271,
+			"in_build": [
+				"Demonic Rune"
+			],
+			"mana": true,
+			"consumables": [
+				{
+					"name": "Demonic Rune",
+					"id": 12662,
+					"wowhead": "item=12662",
+					"dps": 941.2130274703205,
+					"gain": 0.019110840049506805,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 6.291857753296107
+				},
+				{
+					"name": "Dark Rune",
+					"id": 20520,
+					"wowhead": "item=20520",
+					"dps": 941.2130274703205,
+					"gain": 0.019110840049506805,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"mana_per_s": 6.291857753296107
+				},
+				{
+					"name": "Fishliver Oil",
+					"id": 1322,
+					"wowhead": "item=1322",
+					"dps": 955.2262294832506,
+					"gain": 14.032312852979544,
+					"error_pct": 0.09997362254464268,
+					"iterations": 14000,
+					"mana_per_s": 0.3387526784282713
+				}
+			]
+		},
+		{
+			"slot": "Explosive",
+			"none_dps": 934.7809143203394,
+			"in_build": [
+				"Holy Hand Grenade of Alterac"
+			],
+			"consumables": [
+				{
+					"name": "Holy Hand Grenade of Alterac",
+					"id": 284868,
+					"wowhead": "item=284868",
+					"dps": 941.2130274703205,
+					"gain": 6.432113149981092,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Dense Dynamite",
+					"id": 18641,
+					"wowhead": "item=18641",
+					"dps": 940.1362410965336,
+					"gain": 5.355326776194147,
+					"error_pct": 0.09964404030460816,
+					"iterations": 14600,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "SAF-T Clever Dynamite",
+					"id": 260814,
+					"wowhead": "item=260814",
+					"dps": 940.1362410965336,
+					"gain": 5.355326776194147,
+					"error_pct": 0.09964404030460816,
+					"iterations": 14600
+				},
+				{
+					"name": "Solid Dynamite",
+					"id": 10507,
+					"wowhead": "item=10507",
+					"dps": 938.2340934105827,
+					"gain": 3.453179090243225,
+					"error_pct": 0.09983380260398118,
+					"iterations": 14600,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Ez-Thro Dynamite II",
+					"id": 18588,
+					"wowhead": "item=18588",
+					"dps": 938.2340934105827,
+					"gain": 3.453179090243225,
+					"error_pct": 0.09983380260398118,
+					"iterations": 14600
+				},
+				{
+					"name": "EZ-Thro Grenade",
+					"id": 260803,
+					"wowhead": "item=260803",
+					"dps": 938.2340934105827,
+					"gain": 3.453179090243225,
+					"error_pct": 0.09983380260398118,
+					"iterations": 14600
+				},
+				{
+					"name": "Heavy Dynamite",
+					"id": 4378,
+					"wowhead": "item=4378",
+					"dps": 936.9659520545443,
+					"gain": 2.1850377342049114,
+					"error_pct": 0.0999651009938269,
+					"iterations": 14600,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Goblin Fishing Pole",
+					"id": 4598,
+					"wowhead": "item=4598",
+					"dps": 936.9659520545443,
+					"gain": 2.1850377342049114,
+					"error_pct": 0.0999651009938269,
+					"iterations": 14600
+				},
+				{
+					"name": "SAF-T Jumbo Dynamite",
+					"id": 260798,
+					"wowhead": "item=260798",
+					"dps": 936.9659520545443,
+					"gain": 2.1850377342049114,
+					"error_pct": 0.0999651009938269,
+					"iterations": 14600
+				},
+				{
+					"name": "Fertile Bulb",
+					"id": 5013,
+					"wowhead": "item=5013",
+					"dps": 935.9682938124881,
+					"gain": 1.1873794921486933,
+					"error_pct": 0.09980046019506539,
+					"iterations": 14700
+				},
+				{
+					"name": "Coarse Dynamite",
+					"id": 4365,
+					"wowhead": "item=4365",
+					"dps": 935.787365565803,
+					"gain": 1.0064512454636088,
+					"error_pct": 0.09974957902273641,
+					"iterations": 14700,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Ez-Thro Dynamite",
+					"id": 6714,
+					"wowhead": "item=6714",
+					"dps": 935.787365565803,
+					"gain": 1.0064512454636088,
+					"error_pct": 0.09974957902273641,
+					"iterations": 14700
+				},
+				{
+					"name": "Rough Dynamite",
+					"id": 4358,
+					"wowhead": "item=4358",
+					"dps": 935.4069429616351,
+					"gain": 0.6260286412956475,
+					"error_pct": 0.0997908398621144,
+					"iterations": 14700,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "SAF-T Dynamite",
+					"id": 260792,
+					"wowhead": "item=260792",
+					"dps": 935.4069429616351,
+					"gain": 0.6260286412956475,
+					"error_pct": 0.0997908398621144,
+					"iterations": 14700
+				},
+				{
+					"name": "Rough Copper Bomb",
+					"id": 4360,
+					"wowhead": "item=4360",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Large Copper Bomb",
+					"id": 4370,
+					"wowhead": "item=4370",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Small Bronze Bomb",
+					"id": 4374,
+					"wowhead": "item=4374",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Big Bronze Bomb",
+					"id": 4380,
+					"wowhead": "item=4380",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Iron Grenade",
+					"id": 4390,
+					"wowhead": "item=4390",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Big Iron Bomb",
+					"id": 4394,
+					"wowhead": "item=4394",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Portable Bronze Mortar",
+					"id": 4403,
+					"wowhead": "item=4403",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Mithril Frag Bomb",
+					"id": 10514,
+					"wowhead": "item=10514",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Hi-Explosive Bomb",
+					"id": 10562,
+					"wowhead": "item=10562",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Thorium Grenade",
+					"id": 15993,
+					"wowhead": "item=15993",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "Dark Iron Bomb",
+					"id": 16005,
+					"wowhead": "item=16005",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800,
+					"tags": [
+						"Engineering"
+					]
+				},
+				{
+					"name": "SAF-T Copper Bomb",
+					"id": 260793,
+					"wowhead": "item=260793",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "EZ-Thro Copper Bomb XL",
+					"id": 260795,
+					"wowhead": "item=260795",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "SAF-T Bronze Bomb",
+					"id": 260797,
+					"wowhead": "item=260797",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "SAF-T Bomb",
+					"id": 260805,
+					"wowhead": "item=260805",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "Tru-Trigger Frag Bomb",
+					"id": 260809,
+					"wowhead": "item=260809",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "EZ-Thro Thorium Grenade",
+					"id": 260816,
+					"wowhead": "item=260816",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "EZ-Thro Dark Bomb",
+					"id": 260817,
+					"wowhead": "item=260817",
+					"dps": 934.9169736659471,
+					"gain": 0.13605934560769128,
+					"error_pct": 0.09977133129915779,
+					"iterations": 14800
+				},
+				{
+					"name": "Flash Bundle",
+					"id": 1127,
+					"wowhead": "item=1127",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "Magic Candle",
+					"id": 1399,
+					"wowhead": "item=1399",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "Brimstone",
+					"id": 1402,
+					"wowhead": "item=1402",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "Stratholme Holy Water",
+					"id": 13180,
+					"wowhead": "item=13180",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "Anthion's Holy Water",
+					"id": 22151,
+					"wowhead": "item=22151",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "Explosive Runeshard",
+					"id": 276145,
+					"wowhead": "item=276145",
+					"dps": 934.7809143203394,
+					"gain": 0,
+					"error_pct": 0.09990389203227285,
+					"iterations": 14700
+				},
+				{
+					"name": "M73 Frag Grenade",
+					"id": 10830,
+					"wowhead": "item=10830",
+					"dps": 934.6711623117625,
+					"gain": -0.10975200857694745,
+					"error_pct": 0.099888674958438,
+					"iterations": 14800
+				},
+				{
+					"name": "Crystal Charge",
+					"id": 11566,
+					"wowhead": "item=11566",
+					"dps": 934.6711623117625,
+					"gain": -0.10975200857694745,
+					"error_pct": 0.099888674958438,
+					"iterations": 14800
+				},
+				{
+					"name": "Explosive Rocket",
+					"id": 1178,
+					"wowhead": "item=1178",
+					"dps": 932.2837800950655,
+					"gain": -2.4971342252739532,
+					"error_pct": 0.09990496486114935,
+					"iterations": 14700
+				},
+				{
+					"name": "The Big One",
+					"id": 10586,
+					"wowhead": "item=10586",
+					"dps": 931.382943120164,
+					"gain": -3.397971200175448,
+					"error_pct": 0.09971177857540582,
+					"iterations": 14600,
+					"tags": [
+						"Engineering"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Flask",
+			"none_dps": 892.5938942845258,
+			"in_build": [
+				"Flask of Supreme Power"
+			],
+			"consumables": [
+				{
+					"name": "Flask of Supreme Power",
+					"id": 13512,
+					"wowhead": "item=13512",
+					"dps": 941.2130274703205,
+					"gain": 48.61913318579468,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Flask of Distilled Wisdom",
+					"id": 13511,
+					"wowhead": "item=13511",
+					"dps": 892.5938942845258,
+					"gain": 0,
+					"error_pct": 0.09973006311419612,
+					"iterations": 15200
+				}
+			]
+		},
+		{
+			"slot": "Food",
+			"none_dps": 931.6495997809283,
+			"in_build": [
+				"Lobster Stew"
+			],
+			"tie_break": true,
+			"consumables": [
+				{
+					"name": "Smoked Desert Dumplings",
+					"id": 20452,
+					"wowhead": "item=20452",
+					"dps": 941.479888355495,
+					"gain": 9.83028857456668,
+					"error_pct": 0.01999949573507452,
+					"iterations": 362000,
+					"tie_break": true
+				},
+				{
+					"name": "Bear Bruscitti",
+					"id": 250070,
+					"wowhead": "item=250070",
+					"dps": 941.9742468625448,
+					"gain": 9.79586700141931,
+					"error_pct": 0.09981268926234178,
+					"iterations": 14700
+				},
+				{
+					"name": "Steaming Stag Steak",
+					"id": 250071,
+					"wowhead": "item=250071",
+					"dps": 941.9742468625448,
+					"gain": 9.79586700141931,
+					"error_pct": 0.09981268926234178,
+					"iterations": 14700
+				},
+				{
+					"name": "Lobster Stew",
+					"id": 13933,
+					"wowhead": "item=13933",
+					"dps": 940.7279297587289,
+					"gain": 9.07832997780065,
+					"error_pct": 0.019998219695521357,
+					"iterations": 357500,
+					"tie_break": true,
+					"in_build": true
+				},
+				{
+					"name": "Baked Salmon",
+					"id": 13935,
+					"wowhead": "item=13935",
+					"dps": 941.2130274703205,
+					"gain": 9.034647609195076,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500
+				},
+				{
+					"name": "Poached Sunscale Salmon",
+					"id": 13932,
+					"wowhead": "item=13932",
+					"dps": 940.335432265498,
+					"gain": 8.157052404372507,
+					"error_pct": 0.0997749629547677,
+					"iterations": 14700
+				},
+				{
+					"name": "Mightfish Steak",
+					"id": 13934,
+					"wowhead": "item=13934",
+					"dps": 940.335432265498,
+					"gain": 8.157052404372507,
+					"error_pct": 0.0997749629547677,
+					"iterations": 14700
+				},
+				{
+					"name": "Flank au Poivre",
+					"id": 250069,
+					"wowhead": "item=250069",
+					"dps": 939.630308895683,
+					"gain": 7.4519290345575655,
+					"error_pct": 0.0998969728095324,
+					"iterations": 14600
+				},
+				{
+					"name": "Swiftstrike Steak",
+					"id": 250072,
+					"wowhead": "item=250072",
+					"dps": 939.630308895683,
+					"gain": 7.4519290345575655,
+					"error_pct": 0.0998969728095324,
+					"iterations": 14600
+				},
+				{
+					"name": "Savory Stag Sliders",
+					"id": 250065,
+					"wowhead": "item=250065",
+					"dps": 939.5160249669744,
+					"gain": 7.337645105848992,
+					"error_pct": 0.09975607368428355,
+					"iterations": 14700
+				},
+				{
+					"name": "Grilled Squid",
+					"id": 13928,
+					"wowhead": "item=13928",
+					"dps": 939.4541372054188,
+					"gain": 7.275757344293311,
+					"error_pct": 0.09983949995763543,
+					"iterations": 14600
+				},
+				{
+					"name": "Hot Smoked Bass",
+					"id": 13929,
+					"wowhead": "item=13929",
+					"dps": 939.4541372054188,
+					"gain": 7.275757344293311,
+					"error_pct": 0.09983949995763543,
+					"iterations": 14600
+				},
+				{
+					"name": "Spotted Yellowtail",
+					"id": 6887,
+					"wowhead": "item=6887",
+					"dps": 939.2701519983528,
+					"gain": 7.0917721372273945,
+					"error_pct": 0.09999647093331804,
+					"iterations": 14500
+				},
+				{
+					"name": "Nightfin Soup",
+					"id": 13931,
+					"wowhead": "item=13931",
+					"dps": 939.2701519983528,
+					"gain": 7.0917721372273945,
+					"error_pct": 0.09999647093331804,
+					"iterations": 14500
+				},
+				{
+					"name": "Cooked Glossy Mightfish",
+					"id": 13927,
+					"wowhead": "item=13927",
+					"dps": 938.2869140191888,
+					"gain": 6.108534158063321,
+					"error_pct": 0.09972770714358115,
+					"iterations": 14700
+				},
+				{
+					"name": "Jungle Stew",
+					"id": 12212,
+					"wowhead": "item=12212",
+					"dps": 937.5966039292515,
+					"gain": 5.418224068126051,
+					"error_pct": 0.09989609539855174,
+					"iterations": 14600
+				},
+				{
+					"name": "Tender Wolf Steak",
+					"id": 18045,
+					"wowhead": "item=18045",
+					"dps": 937.5966039292515,
+					"gain": 5.418224068126051,
+					"error_pct": 0.09989609539855174,
+					"iterations": 14600
+				},
+				{
+					"name": "Soaring Pamplona",
+					"id": 250066,
+					"wowhead": "item=250066",
+					"dps": 937.0788879139953,
+					"gain": 4.900508052869895,
+					"error_pct": 0.09970910952087017,
+					"iterations": 14600
+				},
+				{
+					"name": "Bat Hachee",
+					"id": 250067,
+					"wowhead": "item=250067",
+					"dps": 937.0788879139953,
+					"gain": 4.900508052869895,
+					"error_pct": 0.09970910952087017,
+					"iterations": 14600
+				},
+				{
+					"name": "Prehistoric Pulled Raptor",
+					"id": 250075,
+					"wowhead": "item=250075",
+					"dps": 937.0788879139953,
+					"gain": 4.900508052869895,
+					"error_pct": 0.09970910952087017,
+					"iterations": 14600
+				},
+				{
+					"name": "Blessed Sunfruit",
+					"id": 13810,
+					"wowhead": "item=13810",
+					"dps": 937.0578030714034,
+					"gain": 4.8794232102779915,
+					"error_pct": 0.09969930145347843,
+					"iterations": 14700
+				},
+				{
+					"name": "Bear Brisket",
+					"id": 250074,
+					"wowhead": "item=250074",
+					"dps": 937.0578030714034,
+					"gain": 4.8794232102779915,
+					"error_pct": 0.09969930145347843,
+					"iterations": 14700
+				},
+				{
+					"name": "Plain Ol' Paletusk",
+					"id": 274976,
+					"wowhead": "item=274976",
+					"dps": 937.0578030714034,
+					"gain": 4.8794232102779915,
+					"error_pct": 0.09969930145347843,
+					"iterations": 14700
+				},
+				{
+					"name": "Briny Seafood Stew",
+					"id": 274971,
+					"wowhead": "item=274971",
+					"dps": 936.7117742892234,
+					"gain": 4.5333944280979495,
+					"error_pct": 0.09973213479664489,
+					"iterations": 14600
+				},
+				{
+					"name": "Mithril Head Trout",
+					"id": 8364,
+					"wowhead": "item=8364",
+					"dps": 936.2383957728798,
+					"gain": 4.060015911754363,
+					"error_pct": 0.09968034258455422,
+					"iterations": 14700
+				},
+				{
+					"name": "Tasty Lion Steak",
+					"id": 3728,
+					"wowhead": "item=3728",
+					"dps": 935.8768935755373,
+					"gain": 3.698513714411888,
+					"error_pct": 0.09988099366630174,
+					"iterations": 14600
+				},
+				{
+					"name": "Hot Wolf Ribs",
+					"id": 13851,
+					"wowhead": "item=13851",
+					"dps": 935.8768935755373,
+					"gain": 3.698513714411888,
+					"error_pct": 0.09988099366630174,
+					"iterations": 14600
+				},
+				{
+					"name": "Heavy Crocolisk Stew",
+					"id": 20074,
+					"wowhead": "item=20074",
+					"dps": 935.8768935755373,
+					"gain": 3.698513714411888,
+					"error_pct": 0.09988099366630174,
+					"iterations": 14600
+				},
+				{
+					"name": "Runn Tum Tuber Surprise",
+					"id": 18254,
+					"wowhead": "item=18254",
+					"dps": 935.8554865314667,
+					"gain": 3.6771066703412316,
+					"error_pct": 0.09976374294564799,
+					"iterations": 14600
+				},
+				{
+					"name": "Raptor Rouladen",
+					"id": 250076,
+					"wowhead": "item=250076",
+					"dps": 935.8554865314667,
+					"gain": 3.6771066703412316,
+					"error_pct": 0.09976374294564799,
+					"iterations": 14600
+				},
+				{
+					"name": "Succulent Pork Ribs",
+					"id": 2685,
+					"wowhead": "item=2685",
+					"dps": 934.6367204068249,
+					"gain": 2.458340545699457,
+					"error_pct": 0.09998159971495871,
+					"iterations": 14600
+				},
+				{
+					"name": "Lean Venison",
+					"id": 5480,
+					"wowhead": "item=5480",
+					"dps": 934.6367204068249,
+					"gain": 2.458340545699457,
+					"error_pct": 0.09998159971495871,
+					"iterations": 14600
+				},
+				{
+					"name": "Barbecued Buzzard Wing",
+					"id": 4457,
+					"wowhead": "item=4457",
+					"dps": 934.6318347116847,
+					"gain": 2.4534548505592966,
+					"error_pct": 0.0998147968009641,
+					"iterations": 14600
+				},
+				{
+					"name": "Spiced Chili Crab",
+					"id": 12216,
+					"wowhead": "item=12216",
+					"dps": 934.6318347116847,
+					"gain": 2.4534548505592966,
+					"error_pct": 0.0998147968009641,
+					"iterations": 14600
+				},
+				{
+					"name": "Raging Raptor Ribs",
+					"id": 250073,
+					"wowhead": "item=250073",
+					"dps": 934.6318347116847,
+					"gain": 2.4534548505592966,
+					"error_pct": 0.0998147968009641,
+					"iterations": 14600
+				},
+				{
+					"name": "Sagefish Delight",
+					"id": 21217,
+					"wowhead": "item=21217",
+					"dps": 934.4450770751744,
+					"gain": 2.266697214048918,
+					"error_pct": 0.0998280043378964,
+					"iterations": 14600
+				},
+				{
+					"name": "Longjaw Mud Snapper",
+					"id": 4592,
+					"wowhead": "item=4592",
+					"dps": 934.226996982541,
+					"gain": 2.048617121415532,
+					"error_pct": 0.09997209079192038,
+					"iterations": 14600
+				},
+				{
+					"name": "Seasoned Wolf Kabob",
+					"id": 1017,
+					"wowhead": "item=1017",
+					"dps": 933.8760464814396,
+					"gain": 1.6976666203141804,
+					"error_pct": 0.09988172505040341,
+					"iterations": 14600
+				},
+				{
+					"name": "Crocolisk Gumbo",
+					"id": 3664,
+					"wowhead": "item=3664",
+					"dps": 933.8760464814396,
+					"gain": 1.6976666203141804,
+					"error_pct": 0.09988172505040341,
+					"iterations": 14600
+				},
+				{
+					"name": "Hot Lion Chops",
+					"id": 3727,
+					"wowhead": "item=3727",
+					"dps": 933.8760464814396,
+					"gain": 1.6976666203141804,
+					"error_pct": 0.09988172505040341,
+					"iterations": 14600
+				},
+				{
+					"name": "Lean Wolf Steak",
+					"id": 12209,
+					"wowhead": "item=12209",
+					"dps": 933.8760464814396,
+					"gain": 1.6976666203141804,
+					"error_pct": 0.09988172505040341,
+					"iterations": 14600
+				},
+				{
+					"name": "Goretusk Liver Pie",
+					"id": 724,
+					"wowhead": "item=724",
+					"dps": 933.8172735582582,
+					"gain": 1.638893697132744,
+					"error_pct": 0.0999625775317799,
+					"iterations": 14600
+				},
+				{
+					"name": "Dry Pork Ribs",
+					"id": 2687,
+					"wowhead": "item=2687",
+					"dps": 933.8172735582582,
+					"gain": 1.638893697132744,
+					"error_pct": 0.0999625775317799,
+					"iterations": 14600
+				},
+				{
+					"name": "Blood Sausage",
+					"id": 3220,
+					"wowhead": "item=3220",
+					"dps": 933.8172735582582,
+					"gain": 1.638893697132744,
+					"error_pct": 0.0999625775317799,
+					"iterations": 14600
+				},
+				{
+					"name": "Big Bear Steak",
+					"id": 3726,
+					"wowhead": "item=3726",
+					"dps": 933.8172735582582,
+					"gain": 1.638893697132744,
+					"error_pct": 0.0999625775317799,
+					"iterations": 14600
+				},
+				{
+					"name": "Smoked Sagefish",
+					"id": 21072,
+					"wowhead": "item=21072",
+					"dps": 933.4736354120105,
+					"gain": 1.295255550885031,
+					"error_pct": 0.0998692768846337,
+					"iterations": 14600
+				},
+				{
+					"name": "Slitherskin Mackerel",
+					"id": 787,
+					"wowhead": "item=787",
+					"dps": 933.4075501339748,
+					"gain": 1.2291702728493874,
+					"error_pct": 0.09995305993522846,
+					"iterations": 14600
+				},
+				{
+					"name": "Roast Raptor",
+					"id": 12210,
+					"wowhead": "item=12210",
+					"dps": 933.4049440855065,
+					"gain": 1.2265642243810362,
+					"error_pct": 0.09986823029144332,
+					"iterations": 14600
+				},
+				{
+					"name": "Coyote Steak",
+					"id": 2684,
+					"wowhead": "item=2684",
+					"dps": 933.2004219824904,
+					"gain": 1.0220421213649615,
+					"error_pct": 0.09991632060940403,
+					"iterations": 14600
+				},
+				{
+					"name": "Crocolisk Steak",
+					"id": 3662,
+					"wowhead": "item=3662",
+					"dps": 933.2004219824904,
+					"gain": 1.0220421213649615,
+					"error_pct": 0.09991632060940403,
+					"iterations": 14600
+				},
+				{
+					"name": "Raptor Punch",
+					"id": 5342,
+					"wowhead": "item=5342",
+					"dps": 932.9968017360367,
+					"gain": 0.8184218749112233,
+					"error_pct": 0.09988701367187644,
+					"iterations": 14600
+				},
+				{
+					"name": "Stormstout",
+					"id": 4952,
+					"wowhead": "item=4952",
+					"dps": 932.9656508850278,
+					"gain": 0.787271023902349,
+					"error_pct": 0.09969175635290833,
+					"iterations": 14700
+				},
+				{
+					"name": "Redridge Goulash",
+					"id": 1082,
+					"wowhead": "item=1082",
+					"dps": 932.7926177334797,
+					"gain": 0.6142378723542379,
+					"error_pct": 0.09989680293020926,
+					"iterations": 14600
+				},
+				{
+					"name": "Crab Cake",
+					"id": 2683,
+					"wowhead": "item=2683",
+					"dps": 932.7926177334797,
+					"gain": 0.6142378723542379,
+					"error_pct": 0.09989680293020926,
+					"iterations": 14600
+				},
+				{
+					"name": "Twice-Spiced Raptor Slice",
+					"id": 250077,
+					"wowhead": "item=250077",
+					"dps": 932.7926177334797,
+					"gain": 0.6142378723542379,
+					"error_pct": 0.09989680293020926,
+					"iterations": 14600
+				},
+				{
+					"name": "Roasted Boar Meat",
+					"id": 2681,
+					"wowhead": "item=2681",
+					"dps": 932.5881032854088,
+					"gain": 0.4097234242833565,
+					"error_pct": 0.09993401173582132,
+					"iterations": 14600
+				},
+				{
+					"name": "Beer Basted Boar Ribs",
+					"id": 2888,
+					"wowhead": "item=2888",
+					"dps": 932.5881032854088,
+					"gain": 0.4097234242833565,
+					"error_pct": 0.09993401173582132,
+					"iterations": 14600
+				},
+				{
+					"name": "Brilliant Smallfish",
+					"id": 6290,
+					"wowhead": "item=6290",
+					"dps": 932.5881032854088,
+					"gain": 0.4097234242833565,
+					"error_pct": 0.09993401173582132,
+					"iterations": 14600
+				},
+				{
+					"name": "Smoked Bear Meat",
+					"id": 6890,
+					"wowhead": "item=6890",
+					"dps": 932.5881032854088,
+					"gain": 0.4097234242833565,
+					"error_pct": 0.09993401173582132,
+					"iterations": 14600
+				},
+				{
+					"name": "Spiced Wolf Meat",
+					"id": 2680,
+					"wowhead": "item=2680",
+					"dps": 932.5199103411427,
+					"gain": 0.34153048001724073,
+					"error_pct": 0.09994742036394821,
+					"iterations": 14600
+				},
+				{
+					"name": "Rainbow Fin Albacore",
+					"id": 5095,
+					"wowhead": "item=5095",
+					"dps": 932.5021937488465,
+					"gain": 0.32381388772103037,
+					"error_pct": 0.09991066136474423,
+					"iterations": 14600
+				},
+				{
+					"name": "Cooked Crab Claw",
+					"id": 2682,
+					"wowhead": "item=2682",
+					"dps": 932.3836676458237,
+					"gain": 0.20528778469827103,
+					"error_pct": 0.09991536582821185,
+					"iterations": 14600
+				},
+				{
+					"name": "Strider Stew",
+					"id": 5477,
+					"wowhead": "item=5477",
+					"dps": 932.3836676458237,
+					"gain": 0.20528778469827103,
+					"error_pct": 0.09991536582821185,
+					"iterations": 14600
+				},
+				{
+					"name": "Crispy Bat Wing",
+					"id": 12224,
+					"wowhead": "item=12224",
+					"dps": 932.3836676458237,
+					"gain": 0.20528778469827103,
+					"error_pct": 0.09991536582821185,
+					"iterations": 14600
+				},
+				{
+					"name": "Tasty Raptor Bites",
+					"id": 250079,
+					"wowhead": "item=250079",
+					"dps": 932.3836676458237,
+					"gain": 0.20528778469827103,
+					"error_pct": 0.09991536582821185,
+					"iterations": 14600
+				},
+				{
+					"name": "Pincer Bites",
+					"id": 263512,
+					"wowhead": "item=263512",
+					"dps": 932.3836676458237,
+					"gain": 0.20528778469827103,
+					"error_pct": 0.09991536582821185,
+					"iterations": 14600
+				},
+				{
+					"name": "Slimy Smoothie",
+					"id": 249872,
+					"wowhead": "item=249872",
+					"dps": 932.2124900950164,
+					"gain": 0.034110233890942254,
+					"error_pct": 0.09983379955307528,
+					"iterations": 14600
+				},
+				{
+					"name": "Mrrggl Smrrthle",
+					"id": 249873,
+					"wowhead": "item=249873",
+					"dps": 932.2042947666193,
+					"gain": 0.025914905493891638,
+					"error_pct": 0.09988618344659564,
+					"iterations": 14600
+				},
+				{
+					"name": "Venomous Smoothie",
+					"id": 249871,
+					"wowhead": "item=249871",
+					"dps": 932.1632368150665,
+					"gain": -0.015143046058938125,
+					"error_pct": 0.09987697948194804,
+					"iterations": 14600
+				},
+				{
+					"name": "Lollipop",
+					"id": 7806,
+					"wowhead": "item=7806",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Candy Bar",
+					"id": 7807,
+					"wowhead": "item=7807",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Chocolate Square",
+					"id": 7808,
+					"wowhead": "item=7808",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Cactus Apple Surprise",
+					"id": 11584,
+					"wowhead": "item=11584",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Gingerbread Cookie",
+					"id": 17197,
+					"wowhead": "item=17197",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Egg Nog",
+					"id": 17198,
+					"wowhead": "item=17198",
+					"dps": 932.1623653161926,
+					"gain": -0.016014544932886565,
+					"error_pct": 0.09985977726505825,
+					"iterations": 14600
+				},
+				{
+					"name": "Blessed Sunfruit Juice",
+					"id": 13813,
+					"wowhead": "item=13813",
+					"dps": 932.1278366494007,
+					"gain": -0.05054321172474374,
+					"error_pct": 0.09988258258064406,
+					"iterations": 14600
+				},
+				{
+					"name": "Bottled Alterac Spring Water",
+					"id": 19318,
+					"wowhead": "item=19318",
+					"dps": 932.1278366494007,
+					"gain": -0.05054321172474374,
+					"error_pct": 0.09988258258064406,
+					"iterations": 14600
+				},
+				{
+					"name": "Calcified Smoothie",
+					"id": 249874,
+					"wowhead": "item=249874",
+					"dps": 932.1278366494007,
+					"gain": -0.05054321172474374,
+					"error_pct": 0.09988258258064406,
+					"iterations": 14600
+				},
+				{
+					"name": "Wicked Smoothie",
+					"id": 249876,
+					"wowhead": "item=249876",
+					"dps": 932.1267329024868,
+					"gain": -0.05164695863868474,
+					"error_pct": 0.09967674889136331,
+					"iterations": 14600
+				},
+				{
+					"name": "Clamlette Surprise",
+					"id": 16971,
+					"wowhead": "item=16971",
+					"dps": 932.0790732717919,
+					"gain": -0.09930658933353698,
+					"error_pct": 0.09989257145592884,
+					"iterations": 14600
+				},
+				{
+					"name": "Spicy Smoothie",
+					"id": 249875,
+					"wowhead": "item=249875",
+					"dps": 932.0749515214488,
+					"gain": -0.10342833967661136,
+					"error_pct": 0.09973865776217596,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Hit food",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Dark Desire",
+					"id": 22237,
+					"wowhead": "item=22237",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"tags": [
+						"Love is in the Air"
+					]
+				},
+				{
+					"name": "Fire-toasted Bun",
+					"id": 23327,
+					"wowhead": "item=23327",
+					"dps": 941.2130274703205,
+					"gain": 0,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"tags": [
+						"Midsummer Fire Festival"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Mana potion",
+			"none_dps": 936.2987381078709,
+			"in_build": [
+				"Major Mana Potion"
+			],
+			"mana": true,
+			"other_baseline": true,
+			"consumables": [
+				{
+					"name": "Major Mana Potion",
+					"id": 13444,
+					"wowhead": "item=13444",
+					"dps": 935.4417426767021,
+					"gain": -0.856995431168798,
+					"error_pct": 0.09981873663623038,
+					"iterations": 14500,
+					"in_build": true,
+					"mana_per_s": 19.89536102761872
+				},
+				{
+					"name": "Major Rejuvenation Potion",
+					"id": 18253,
+					"wowhead": "item=18253",
+					"dps": 935.6118057679631,
+					"gain": -0.6869323399077985,
+					"error_pct": 0.0996809278701326,
+					"iterations": 14600,
+					"mana_per_s": 17.632076568827713
+				},
+				{
+					"name": "Superior Mana Potion",
+					"id": 13443,
+					"wowhead": "item=13443",
+					"dps": 935.3191259377335,
+					"gain": -0.9796121701374432,
+					"error_pct": 0.09979710769401824,
+					"iterations": 14500,
+					"mana_per_s": 13.245944077039624
+				},
+				{
+					"name": "Combat Mana Potion",
+					"id": 18841,
+					"wowhead": "item=18841",
+					"dps": 935.3191259377335,
+					"gain": -0.9796121701374432,
+					"error_pct": 0.09979710769401824,
+					"iterations": 14500,
+					"mana_per_s": 13.245944077039624
+				},
+				{
+					"name": "Lily Root",
+					"id": 14894,
+					"wowhead": "item=14894",
+					"dps": 935.6268267188941,
+					"gain": -0.6719113889768096,
+					"error_pct": 0.09968203048167791,
+					"iterations": 14600,
+					"mana_per_s": 13.19413379431316
+				},
+				{
+					"name": "Restored Mana Potion",
+					"id": 282013,
+					"wowhead": "item=282013",
+					"dps": 936.1857254594961,
+					"gain": -0.11301264837481995,
+					"error_pct": 0.09994883686824368,
+					"iterations": 14400,
+					"mana_per_s": 10.396963835421872
+				},
+				{
+					"name": "Wildvine Potion",
+					"id": 9144,
+					"wowhead": "item=9144",
+					"dps": 935.6832620756883,
+					"gain": -0.6154760321826416,
+					"error_pct": 0.09977561671608766,
+					"iterations": 14500,
+					"mana_per_s": 10.259122101176033
+				},
+				{
+					"name": "Greater Mana Potion",
+					"id": 6149,
+					"wowhead": "item=6149",
+					"dps": 935.2883206796153,
+					"gain": -1.0104174282556642,
+					"error_pct": 0.09986884811629362,
+					"iterations": 14500,
+					"mana_per_s": 8.8553021313094
+				},
+				{
+					"name": "Tessa's Tonic",
+					"id": 274935,
+					"wowhead": "item=274935",
+					"dps": 935.520581130725,
+					"gain": -0.7781569771459544,
+					"error_pct": 0.09970478825366431,
+					"iterations": 14500,
+					"mana_per_s": 8.787615029073294
+				},
+				{
+					"name": "Major Mana Draught",
+					"id": 17351,
+					"wowhead": "item=17351",
+					"dps": 935.6297177412255,
+					"gain": -0.6690203666454408,
+					"error_pct": 0.09993552807511254,
+					"iterations": 14600,
+					"mana_per_s": 6.186024490930009
+				},
+				{
+					"name": "Mana Potion",
+					"id": 3827,
+					"wowhead": "item=3827",
+					"dps": 935.0275032483505,
+					"gain": -1.2712348595204048,
+					"error_pct": 0.09977314349841981,
+					"iterations": 14600,
+					"mana_per_s": 5.750334070141818
+				},
+				{
+					"name": "Full Moonshine",
+					"id": 1072,
+					"wowhead": "item=1072",
+					"dps": 935.3561733302123,
+					"gain": -0.9425647776586175,
+					"error_pct": 0.09978886582827425,
+					"iterations": 14600,
+					"mana_per_s": 3.523401251309977
+				},
+				{
+					"name": "Lesser Mana Potion",
+					"id": 3385,
+					"wowhead": "item=3385",
+					"dps": 935.3561733302123,
+					"gain": -0.9425647776586175,
+					"error_pct": 0.09978886582827425,
+					"iterations": 14600,
+					"mana_per_s": 3.523401251309977
+				},
+				{
+					"name": "Superior Mana Draught",
+					"id": 17352,
+					"wowhead": "item=17352",
+					"dps": 935.6297177412255,
+					"gain": -0.6690203666454408,
+					"error_pct": 0.09993552807511254,
+					"iterations": 14600,
+					"mana_per_s": 3.52213407997111
+				},
+				{
+					"name": "Minor Mana Potion",
+					"id": 2455,
+					"wowhead": "item=2455",
+					"dps": 935.3092684956047,
+					"gain": -0.9894696122662481,
+					"error_pct": 0.09994306914671643,
+					"iterations": 14400,
+					"mana_per_s": 1.7477583107502284
+				},
+				{
+					"name": "Mug of Shimmer Stout",
+					"id": 3087,
+					"wowhead": "item=3087",
+					"dps": 935.3092684956047,
+					"gain": -0.9894696122662481,
+					"error_pct": 0.09994306914671643,
+					"iterations": 14400,
+					"mana_per_s": 1.7477583107502284
+				},
+				{
+					"name": "Minor Rejuvenation Potion",
+					"id": 2456,
+					"wowhead": "item=2456",
+					"dps": 935.7646786174578,
+					"gain": -0.5340594904131422,
+					"error_pct": 0.09984449551142391,
+					"iterations": 14500,
+					"mana_per_s": 1.2713313411863254
+				},
+				{
+					"name": "Windstone",
+					"id": 255663,
+					"wowhead": "item=255663",
+					"dps": 936.0628834476713,
+					"gain": -0.23585466019960677,
+					"error_pct": 0.09988511480379808,
+					"iterations": 14400,
+					"mana_per_s": 0.3898718502650951
+				}
+			]
+		},
+		{
+			"slot": "Offensive potion",
+			"none_dps": 935.7801690558796,
+			"in_build": [
+				"Major Spellblasting Potion"
+			],
+			"tie_break": true,
+			"consumables": [
+				{
+					"name": "Major Frenzy Potion",
+					"id": 250943,
+					"wowhead": "item=250943",
+					"dps": 941.112907863847,
+					"gain": 5.3327388079674165,
+					"error_pct": 0.019998174272640015,
+					"iterations": 359900,
+					"tie_break": true
+				},
+				{
+					"name": "Dragonfire Potion",
+					"id": 250953,
+					"wowhead": "item=250953",
+					"dps": 940.9216395887524,
+					"gain": 5.141470532872859,
+					"error_pct": 0.019998746284957385,
+					"iterations": 354600,
+					"tie_break": true
+				},
+				{
+					"name": "Major Spellblasting Potion",
+					"id": 250937,
+					"wowhead": "item=250937",
+					"dps": 940.7279297587289,
+					"gain": 4.947760702849337,
+					"error_pct": 0.019998219695521357,
+					"iterations": 357500,
+					"tie_break": true,
+					"in_build": true
+				},
+				{
+					"name": "Superior Frenzy Potion",
+					"id": 250942,
+					"wowhead": "item=250942",
+					"dps": 940.0462414060585,
+					"gain": 3.6842535040076427,
+					"error_pct": 0.09981341587832668,
+					"iterations": 14600
+				},
+				{
+					"name": "Caustic Smog Potion",
+					"id": 250951,
+					"wowhead": "item=250951",
+					"dps": 939.8604658621605,
+					"gain": 3.4984779601096534,
+					"error_pct": 0.09976698335669382,
+					"iterations": 14500
+				},
+				{
+					"name": "Superior Spellblasting Potion",
+					"id": 250936,
+					"wowhead": "item=250936",
+					"dps": 939.7395656657321,
+					"gain": 3.377577763681302,
+					"error_pct": 0.09995858882060168,
+					"iterations": 14500
+				},
+				{
+					"name": "Greater Frenzy Potion",
+					"id": 250941,
+					"wowhead": "item=250941",
+					"dps": 938.9755261780057,
+					"gain": 2.613538275954852,
+					"error_pct": 0.09977764585181235,
+					"iterations": 14600
+				},
+				{
+					"name": "Greater Spellblasting Potion",
+					"id": 250935,
+					"wowhead": "item=250935",
+					"dps": 938.6870929481688,
+					"gain": 2.325105046117983,
+					"error_pct": 0.09999004914793652,
+					"iterations": 14500
+				},
+				{
+					"name": "Frenzy Potion",
+					"id": 250940,
+					"wowhead": "item=250940",
+					"dps": 938.1724897569645,
+					"gain": 1.8105018549136958,
+					"error_pct": 0.09975110345986332,
+					"iterations": 14600
+				},
+				{
+					"name": "Spellblasting Potion",
+					"id": 250934,
+					"wowhead": "item=250934",
+					"dps": 937.9826293791731,
+					"gain": 1.6206414771222626,
+					"error_pct": 0.09963891593910014,
+					"iterations": 14600
+				},
+				{
+					"name": "Lesser Frenzy Potion",
+					"id": 250939,
+					"wowhead": "item=250939",
+					"dps": 937.5032927394315,
+					"gain": 1.1413048373806305,
+					"error_pct": 0.0997291727869408,
+					"iterations": 14600
+				},
+				{
+					"name": "Lesser Spellblasting Potion",
+					"id": 250933,
+					"wowhead": "item=250933",
+					"dps": 937.4564133568912,
+					"gain": 1.0944254548403478,
+					"error_pct": 0.09965482535763415,
+					"iterations": 14600
+				},
+				{
+					"name": "Minor Frenzy Potion",
+					"id": 250938,
+					"wowhead": "item=250938",
+					"dps": 937.1017745289107,
+					"gain": 0.7397866268598818,
+					"error_pct": 0.09971609683230077,
+					"iterations": 14600
+				},
+				{
+					"name": "Minor Spellblasting Potion",
+					"id": 250932,
+					"wowhead": "item=250932",
+					"dps": 937.0354405390659,
+					"gain": 0.6734526370150888,
+					"error_pct": 0.0996676152633835,
+					"iterations": 14600
+				},
+				{
+					"name": "Potion of Demon Slaying",
+					"id": 9224,
+					"wowhead": "item=9224",
+					"dps": 936.2987381078709,
+					"gain": -0.06324979417991017,
+					"error_pct": 0.09969013137889715,
+					"iterations": 14600
+				},
+				{
+					"name": "Potion of Elemental Purging",
+					"id": 250954,
+					"wowhead": "item=250954",
+					"dps": 936.2987381078709,
+					"gain": -0.06324979417991017,
+					"error_pct": 0.09969013137889715,
+					"iterations": 14600
+				},
+				{
+					"name": "Potion of Beast Slaying",
+					"id": 250955,
+					"wowhead": "item=250955",
+					"dps": 936.2987381078709,
+					"gain": -0.06324979417991017,
+					"error_pct": 0.09969013137889715,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Rum",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Kreeg's Stout Beatdown",
+					"id": 18284,
+					"wowhead": "item=18284",
+					"dps": 939.9197649825859,
+					"gain": -1.293262487734637,
+					"error_pct": 0.09969962127178186,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Weapon oil or stone",
+			"none_dps": 928.5043851815557,
+			"in_build": [
+				"Elemental Sharpening Stone"
+			],
+			"consumables": [
+				{
+					"name": "Elemental Sharpening Stone",
+					"id": 18262,
+					"wowhead": "item=18262",
+					"dps": 941.2130274703205,
+					"gain": 12.70864228876485,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Wizard Oil",
+					"id": 20750,
+					"wowhead": "item=20750",
+					"dps": 936.1704448564224,
+					"gain": 7.666059674866688,
+					"error_pct": 0.09981122563034817,
+					"iterations": 14300
+				},
+				{
+					"name": "Dense Sharpening Stone",
+					"id": 12404,
+					"wowhead": "item=12404",
+					"dps": 934.8006544945175,
+					"gain": 6.29626931296184,
+					"error_pct": 0.09969639988923044,
+					"iterations": 14500
+				},
+				{
+					"name": "Shadow Oil",
+					"id": 3824,
+					"wowhead": "item=3824",
+					"dps": 933.735243054534,
+					"gain": 5.230857872978277,
+					"error_pct": 0.09962798562131656,
+					"iterations": 14000
+				},
+				{
+					"name": "Lesser Wizard Oil",
+					"id": 20746,
+					"wowhead": "item=20746",
+					"dps": 933.6112885056657,
+					"gain": 5.1069033241100215,
+					"error_pct": 0.09991803220041023,
+					"iterations": 14300
+				},
+				{
+					"name": "Solid Sharpening Stone",
+					"id": 7964,
+					"wowhead": "item=7964",
+					"dps": 933.2505801122713,
+					"gain": 4.74619493071566,
+					"error_pct": 0.09997416195045923,
+					"iterations": 14400
+				},
+				{
+					"name": "Frost Oil",
+					"id": 3829,
+					"wowhead": "item=3829",
+					"dps": 932.3852285955378,
+					"gain": 3.88084341398212,
+					"error_pct": 0.0997483959126093,
+					"iterations": 14300
+				},
+				{
+					"name": "Heavy Sharpening Stone",
+					"id": 2871,
+					"wowhead": "item=2871",
+					"dps": 931.6685151353663,
+					"gain": 3.1641299538106296,
+					"error_pct": 0.09993783898406797,
+					"iterations": 14400
+				},
+				{
+					"name": "Minor Wizard Oil",
+					"id": 20744,
+					"wowhead": "item=20744",
+					"dps": 931.0635792269867,
+					"gain": 2.5591940454310134,
+					"error_pct": 0.09975683097082233,
+					"iterations": 14400
+				},
+				{
+					"name": "Coarse Sharpening Stone",
+					"id": 2863,
+					"wowhead": "item=2863",
+					"dps": 930.8774826469139,
+					"gain": 2.373097465358228,
+					"error_pct": 0.09991965351337231,
+					"iterations": 14400
+				},
+				{
+					"name": "Rough Sharpening Stone",
+					"id": 2862,
+					"wowhead": "item=2862",
+					"dps": 930.0864501584606,
+					"gain": 1.5820649769049169,
+					"error_pct": 0.09990145205811254,
+					"iterations": 14400
+				},
+				{
+					"name": "Minor Mana Oil",
+					"id": 20745,
+					"wowhead": "item=20745",
+					"dps": 928.8494501830544,
+					"gain": 0.34506500149871044,
+					"error_pct": 0.0999752340517857,
+					"iterations": 14400
+				},
+				{
+					"name": "Lesser Mana Oil",
+					"id": 20747,
+					"wowhead": "item=20747",
+					"dps": 928.3894779926788,
+					"gain": -0.1149071888768276,
+					"error_pct": 0.09974558672919386,
+					"iterations": 14600
+				}
+			]
+		},
+		{
+			"slot": "Zanza",
+			"none_dps": 928.9533411623994,
+			"in_build": [
+				"R.O.I.D.S."
+			],
+			"consumables": [
+				{
+					"name": "R.O.I.D.S.",
+					"id": 8410,
+					"wowhead": "item=8410",
+					"dps": 941.2130274703205,
+					"gain": 12.259686307921129,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true
+				},
+				{
+					"name": "Ground Scorpok Assay",
+					"id": 8412,
+					"wowhead": "item=8412",
+					"dps": 937.9685661233794,
+					"gain": 9.01522496098005,
+					"error_pct": 0.09995761769048539,
+					"iterations": 14400
+				},
+				{
+					"name": "Cerebral Cortex Compound",
+					"id": 8423,
+					"wowhead": "item=8423",
+					"dps": 935.0856218381965,
+					"gain": 6.132280675797119,
+					"error_pct": 0.09995205980095048,
+					"iterations": 14300
+				},
+				{
+					"name": "Gizzard Gum",
+					"id": 8424,
+					"wowhead": "item=8424",
+					"dps": 928.8973859015349,
+					"gain": -0.05595526086449354,
+					"error_pct": 0.09994825280895422,
+					"iterations": 14300
+				}
+			]
+		},
+		{
+			"slot": "Goblin Sapper Charge",
+			"none_dps": 938.442489263491,
+			"in_build": [
+				"Goblin Sapper Charge"
+			],
+			"consumables": [
+				{
+					"name": "Goblin Sapper Charge",
+					"id": 10646,
+					"wowhead": "item=10646",
+					"dps": 941.2130274703205,
+					"gain": 2.770538206829542,
+					"error_pct": 0.09991512205236965,
+					"iterations": 14500,
+					"in_build": true,
+					"tags": [
+						"Engineering"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Dragonbreath Chili",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Dragonbreath Chili",
+					"id": 12217,
+					"wowhead": "item=12217",
+					"dps": 943.1035267570455,
+					"gain": 1.890499286725003,
+					"error_pct": 0.09965949353642108,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Juju Flurry",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Juju Flurry",
+					"id": 12450,
+					"wowhead": "item=12450",
+					"dps": 939.5292081985499,
+					"gain": -1.6838192717706306,
+					"error_pct": 0.09999089859498557,
+					"iterations": 14200
+				}
+			]
+		},
+		{
+			"slot": "Swiftfeather Token",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Swiftfeather Token",
+					"id": 1400,
+					"wowhead": "item=1400",
+					"dps": 942.7446394767542,
+					"gain": 1.5316120064336474,
+					"error_pct": 0.09991317351191549,
+					"iterations": 14400
+				}
+			]
+		},
+		{
+			"slot": "Very Berry Cream",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Very Berry Cream",
+					"id": 22238,
+					"wowhead": "item=22238",
+					"dps": 948.6922988408982,
+					"gain": 7.479271370577635,
+					"error_pct": 0.09992122139042094,
+					"iterations": 14400,
+					"tags": [
+						"Love is in the Air"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Midsummer Sausage",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Midsummer Sausage",
+					"id": 23326,
+					"wowhead": "item=23326",
+					"dps": 948.6922988408982,
+					"gain": 7.479271370577635,
+					"error_pct": 0.09992122139042094,
+					"iterations": 14400,
+					"tags": [
+						"Midsummer Fire Festival"
+					]
+				}
+			]
+		},
+		{
+			"slot": "Call of the Raptor",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Call of the Raptor",
+					"id": 4546,
+					"wowhead": "item=4546",
+					"dps": 945.6464045004634,
+					"gain": 4.4333770301428785,
+					"error_pct": 0.09985524053750638,
+					"iterations": 14500
+				}
+			]
+		},
+		{
+			"slot": "Oil of Immolation",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Oil of Immolation",
+					"id": 8956,
+					"wowhead": "item=8956",
+					"dps": 959.1581540662519,
+					"gain": 17.945126595931356,
+					"error_pct": 0.09974359965245791,
+					"iterations": 13700
+				}
+			]
+		},
+		{
+			"slot": "Manual Crowd Pummeler swap",
+			"none_dps": 941.2130274703205,
+			"in_build": null,
+			"consumables": [
+				{
+					"name": "Manual Crowd Pummeler swap",
+					"id": 9449,
+					"wowhead": "item=9449",
+					"dps": 940.4382578754694,
+					"gain": -0.7747695948511364,
+					"error_pct": 0.09983549813128238,
+					"iterations": 11900
+				}
+			]
+		}
+	],
+	"left_out": [
+		"Bloodkelp Elixir of Dodging (22192): defensive stats only",
+		"Bloodkelp Elixir of Resistance (22193): defensive stats only",
+		"Boiled Clams (5525): defensive stats only",
+		"Breakfast Omelette (250080): defensive stats only",
+		"Bubbly Beverage (23164): defensive stats only",
+		"Buttermilk Delight (22236): defensive stats only",
+		"Carrion Surprise (12213): defensive stats only",
+		"Clam Chowder (5526): defensive stats only",
+		"Clam Linguine (250081): defensive stats only",
+		"Cleric's Elixir (250332): defensive stats only",
+		"Coarse Weightstone (3240): the main hand does not take it",
+		"Combat Healing Potion (18839): defensive potion",
+		"Crispy Lizard Tail (5479): defensive stats only",
+		"Crystal Basilisk Spine (1703): defensive stats only",
+		"Curiously Tasty Omelet (3665): defensive stats only",
+		"Dense Weightstone (12643): the main hand does not take it",
+		"Dirge's Kickin' Chimaerok Chops (21023): defensive stats only",
+		"Elderberry Pie (23435): defensive stats only",
+		"Elixir of Defense (8951): defensive stats only",
+		"Elixir of Fortitude (250334): defensive stats only",
+		"Elixir of Greater Defense (13445): defensive stats only",
+		"Elixir of Greater Fortitude (250335): defensive stats only",
+		"Elixir of Lesser Defense (3389): defensive stats only",
+		"Elixir of Lesser Fortitude (3825): defensive stats only",
+		"Elixir of Minor Defense (5997): defensive stats only",
+		"Elixir of Minor Fortitude (2458): defensive stats only",
+		"Elixir of Wicked Regeneration (250336): defensive stats only",
+		"Elixir of the Phalanx (250329): defensive stats only",
+		"Expiring Crab Cake (268912): defensive stats only",
+		"Expiring Crocolisk Steak (268913): defensive stats only",
+		"Faintly Glowing Skull (4945): its sim stops with an error, see run.log",
+		"Fire Protection Potion (6049): defensive potion",
+		"Flame Deflector (4376): changes neither DPS nor mana",
+		"Flask of Chromatic Resistance (13513): defensive stats only",
+		"Flask of Natural Accuracy (274273): defensive stats only",
+		"Flask of Natural Aggression (274274): defensive stats only",
+		"Flask of Natural Precision (274275): defensive stats only",
+		"Flask of Natural Swiftness (274276): defensive stats only",
+		"Flask of the Titans (13510): defensive stats only",
+		"Frost Protection Potion (6050): defensive potion",
+		"Giant Clam Scorcho (6038): defensive stats only",
+		"Giant Scrambled Eggs (250078): defensive stats only",
+		"Gift of Arthas (9088): defensive stats only",
+		"Goblin Deviled Clams (5527): defensive stats only",
+		"Gooey Spider Cake (3666): defensive stats only",
+		"Gordok Green Grog (18269): defensive stats only",
+		"Greater Arcane Protection Potion (13461): defensive potion",
+		"Greater Cleric's Elixir (250333): defensive stats only",
+		"Greater Fire Protection Potion (13457): defensive potion",
+		"Greater Frost Protection Potion (13456): defensive potion",
+		"Greater Healing Potion (1710): defensive potion",
+		"Greater Healthstone (19010): changes neither DPS nor mana",
+		"Greater Healthstone (19011): changes neither DPS nor mana",
+		"Greater Healthstone (5510): changes neither DPS nor mana",
+		"Greater Holy Protection Potion (13460): defensive potion",
+		"Greater Mark of the Dawn (23196): defensive stats only",
+		"Greater Mender's Potion (250947): defensive stats only",
+		"Greater Nature Protection Potion (13458): defensive potion",
+		"Greater Shadow Protection Potion (13459): defensive potion",
+		"Greater Stoneshield Potion (13455): defensive potion",
+		"Healing Potion (929): defensive potion",
+		"Healthstone (19008): changes neither DPS nor mana",
+		"Healthstone (19009): changes neither DPS nor mana",
+		"Healthstone (5509): changes neither DPS nor mana",
+		"Heavy Kodo Stew (12215): defensive stats only",
+		"Heavy Weightstone (3241): the main hand does not take it",
+		"Herb Baked Egg (6888): defensive stats only",
+		"Holy Protection Potion (6051): defensive potion",
+		"Ice Deflector (4386): changes neither DPS nor mana",
+		"Kaldorei Spider Kabob (5472): defensive stats only",
+		"Keg of Thunderbrew (1262): defensive stats only",
+		"Lesser Cleric's Elixir (250331): defensive stats only",
+		"Lesser Healing Potion (858): defensive potion",
+		"Lesser Healthstone (19006): changes neither DPS nor mana",
+		"Lesser Healthstone (19007): changes neither DPS nor mana",
+		"Lesser Healthstone (5511): changes neither DPS nor mana",
+		"Lesser Mark of the Dawn (23194): defensive stats only",
+		"Lesser Mender's Potion (250945): defensive stats only",
+		"Lesser Stoneshield Potion (4623): defensive potion",
+		"Lesser Troll's Blood Elixir (3388): defensive stats only",
+		"Lung Juice Cocktail (8411): defensive stats only",
+		"Magic Resistance Potion (9036): defensive potion",
+		"Major Healing Draught (17348): defensive potion",
+		"Major Healing Potion (13446): defensive potion",
+		"Major Healthstone (19012): changes neither DPS nor mana",
+		"Major Healthstone (19013): changes neither DPS nor mana",
+		"Major Healthstone (9421): changes neither DPS nor mana",
+		"Major Mender's Potion (250949): defensive stats only",
+		"Mark of the Dawn (23195): defensive stats only",
+		"Mender's Potion (250946): defensive stats only",
+		"Minor Cleric's Elixir (250330): defensive stats only",
+		"Minor Healing Potion (118): defensive potion",
+		"Minor Healthstone (19004): changes neither DPS nor mana",
+		"Minor Healthstone (19005): changes neither DPS nor mana",
+		"Minor Healthstone (5512): changes neither DPS nor mana",
+		"Minor Magic Resistance Potion (3384): defensive potion",
+		"Minor Mender's Potion (250944): defensive stats only",
+		"Minor Troll's Blood Elixir (3382): defensive stats only",
+		"Monster Omelet (12218): defensive stats only",
+		"Murloc Fin Soup (3663): defensive stats only",
+		"Mystery Stew (12214): defensive stats only",
+		"Nature Protection Potion (6052): defensive potion",
+		"Night Dragon's Breath (11952): changes neither DPS nor mana",
+		"Oil of Olaf (1177): defensive stats only",
+		"Peace Tea (249865): defensive stats only",
+		"Perishable Healing Potion (268883): defensive potion",
+		"Perishable Lesser Healing Potion (268882): defensive potion",
+		"Perishable Minor Healing Potion (268881): defensive potion",
+		"Plated Armorfish (286152): defensive stats only",
+		"Razorlash Root (17747): changes neither DPS nor mana",
+		"Restored Healing Potion (282011): defensive potion",
+		"Roasted Kodo Meat (5474): defensive stats only",
+		"Root Tea (249867): defensive stats only",
+		"Rough Weightstone (3239): the main hand does not take it",
+		"Royal Tea (249866): defensive stats only",
+		"Rumsey Rum (17048): defensive stats only",
+		"Rumsey Rum Black Label (21151): defensive stats only",
+		"Rumsey Rum Dark (21114): defensive stats only",
+		"Rumsey Rum Light (20709): defensive stats only",
+		"Sage's Tea (249870): defensive stats only",
+		"Savory Turtle Stew (250068): defensive stats only",
+		"Scroll of Protection (3013): defensive stats only",
+		"Scroll of Protection II (1478): defensive stats only",
+		"Scroll of Protection III (4421): defensive stats only",
+		"Scroll of Protection IV (10305): defensive stats only",
+		"Scroll of Stamina (1180): defensive stats only",
+		"Scroll of Stamina II (1711): defensive stats only",
+		"Scroll of Stamina III (4422): defensive stats only",
+		"Scroll of Stamina IV (10307): defensive stats only",
+		"Shadow Protection Potion (6048): defensive potion",
+		"Skywall Souffle (263509): defensive stats only",
+		"Solid Weightstone (7965): the main hand does not take it",
+		"Soothing Turtle Bisque (3729): defensive stats only",
+		"Spider Sausage (17222): defensive stats only",
+		"Sunny Tea (249869): defensive stats only",
+		"Superior Healing Draught (17349): defensive potion",
+		"Superior Healing Potion (3928): defensive potion",
+		"Superior Mender's Potion (250948): defensive stats only",
+		"Sweet Surprise (22239): defensive stats only",
+		"Tea with Sugar (15723): changes neither DPS nor mana",
+		"Toasted Smorc (23211): defensive stats only",
+		"Triage Tea (249868): defensive stats only",
+		"Troll's Blood Elixir (3826): defensive stats only",
+		"Undermine Clam Chowder (16766): defensive stats only",
+		"Whipper Root Tuber (11951): changes neither DPS nor mana",
+		"Windblossom Berries (11950): defensive stats only"
+	]
+}

@@ -1,0 +1,9 @@
+{
+  "spec": "Retribution Paladin, Unsealed Wrath build, default rotation",
+  "character": "Human with Engineering and Blacksmithing, the build's enchants and consumables with Enchant Necklace - Strength, Enchant Gloves - Superior Strength and Elemental Sharpening Stone, no Dragonbreath Chili",
+  "target": "the spec's raid target (level 63), 180 s, no mob type and no zone",
+  "pool": "every source outside raids, reputation, battleground reputation and Blood Moon included; left out: raid loot, honor-rank PvP pieces, rank-14 items, the raid reputations' items (The Watchers, Brood of Nozdormu), the crafted Justice pieces, Titanic Leggings, Band of the Better Half, crafted items that need a raid-only material (Malleable Essence of Nature, Molten Core materials, Scale of Onyxia, Zul'Gurub materials), Doomwarden Spaulders and items new in 1.60.1 with no known source; items with an hour's cooldown kept out of the sets; items with a required level under 50 kept out of the sets but ranked in the slot lists",
+  "sets": "Tier 0.5: the best gear with at least four Soulforge Armor pieces. Alternative: the best gear with no Soulforge piece (Lightforge, tier 0, allowed).",
+  "forever_commit": "485e88f3b8 (after v1.0.125)",
+  "runs": "2026-12-22"
+}

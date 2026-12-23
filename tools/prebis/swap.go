@@ -33,9 +33,23 @@ type swapRow struct {
 	worn     bool
 	setNote  string
 	g        gear
-	bonus    int32   // for a set piece's extra row: the piece count its set's bonus is switched on at
-	ownSet   int32   // the set's piece count, when the item's own piece is what switches a bonus on (-own-bonus)
-	setLoss  float64 // with ownSet: the loss with the item counted as its set's piece
+	bonus    int32    // for a set piece's extra row: the piece count its set's bonus is switched on at
+	ownSet   int32    // the set's piece count, when the item's own piece is what switches a bonus on (-own-bonus)
+	setLoss  float64  // with ownSet: the loss with the item counted as its set's piece
+	places   []*place // a ring or trinket: the item in place of each worn one, legal ones only
+}
+
+// A ring or trinket in place of one of the best gear's two: the plain swap, its hit held at the cap, and for an item
+// with hit its full impact on that place's base. The place the row took keeps the row's own numbers, tie break and
+// own-bonus included; the other is the plain swap at the ranking's precision.
+type place struct {
+	slot     proto.ItemSlot
+	replaces *candidate
+	g        gear
+	dps      float64
+	ref      float64 // the best gear, its hit held at the cap
+	fullDps  float64
+	fullRef  float64
 }
 
 // The hit rating 5% of hit chance takes: the full-impact base sits this far under the cap.
@@ -218,6 +232,11 @@ func swapRanking(run *poolRun) {
 			r.dps, r.slot, r.g = t.dps[bi], t.slots[bi], t.gs[bi]
 			r.replaces = best[r.slot]
 			r.loss = r.ref - r.dps
+			if _, pair := pairOf[r.key]; pair {
+				for i := range t.dps {
+					r.places = append(r.places, &place{slot: t.slots[i], replaces: best[t.slots[i]], g: t.gs[i], dps: t.dps[i], ref: refIgn})
+				}
+			}
 		}
 		r.setNote = setNote(r.c, r.g)
 		bySlot[r.key] = append(bySlot[r.key], r)
@@ -264,6 +283,19 @@ func swapRanking(run *poolRun) {
 				fullRefs[k] = new(float64)
 				fullJobs = append(fullJobs, job{g: best, iters: iters, out: fullRefs[k], bonusHit: underCap(best, h)})
 			}
+			// A ring's or trinket's other place, on that place's own base.
+			for _, p := range r.places {
+				if p.slot == r.slot {
+					continue
+				}
+				fullJobs = append(fullJobs, job{g: p.g, iters: iters, out: &p.fullDps, bonusHit: underCap(p.g, r.hit)})
+				h := ownHit(p.slot)
+				k := int(math.Round(h))
+				if fullRefs[k] == nil {
+					fullRefs[k] = new(float64)
+					fullJobs = append(fullJobs, job{g: best, iters: iters, out: fullRefs[k], bonusHit: underCap(best, h)})
+				}
+			}
 		}
 	}
 	// Each set piece's extra rows, one per set bonus, around the gear its plain swap took.
@@ -299,6 +331,11 @@ func swapRanking(run *poolRun) {
 	for _, t := range trials {
 		if r := t.row; hasFull(r) {
 			r.fullRef = *fullRefs[int(math.Round(ownHit(r.slot)))]
+			for _, p := range r.places {
+				if p.slot != r.slot {
+					p.fullRef = *fullRefs[int(math.Round(ownHit(p.slot)))]
+				}
+			}
 		}
 	}
 
@@ -395,6 +432,15 @@ type swapJSON struct {
 	Bonus       int32    `json:"bonus,omitempty"`    // a set piece's extra row: the piece count its set's bonus is switched on at
 	OwnSet      int32    `json:"own_set,omitempty"`  // the loss is without the bonus the item's own piece switches on at this count
 	SetLoss     *float64 `json:"set_loss,omitempty"` // with own_set: the loss with that bonus on
+	// A ring or trinket in place of each of the best gear's two, by slot: a worn one has only its own slot.
+	Places []placeJSON `json:"places,omitempty"`
+}
+
+type placeJSON struct {
+	Slot     string   `json:"slot"`
+	Replaces string   `json:"replaces,omitempty"`
+	Loss     float64  `json:"loss"`
+	FullLoss *float64 `json:"full_loss,omitempty"`
 }
 
 type bestJSON struct {
@@ -440,6 +486,24 @@ func toSwapJSON(r *swapRow) swapJSON {
 	}
 	if r.replaces != nil && (r.key == proto.ItemSlot_ItemSlotFinger1 || r.key == proto.ItemSlot_ItemSlotTrinket1) {
 		s.Replaces = r.replaces.name
+	}
+	if r.bonus == 0 && (r.key == proto.ItemSlot_ItemSlotFinger1 || r.key == proto.ItemSlot_ItemSlotTrinket1) {
+		if r.worn {
+			s.Places = []placeJSON{{Slot: slotNames[r.slot], Loss: s.Loss, FullLoss: s.FullLoss}}
+		}
+		for _, p := range r.places {
+			pj := placeJSON{Slot: slotNames[p.slot], Replaces: p.replaces.name}
+			if p.slot == r.slot {
+				pj.Loss, pj.FullLoss = s.Loss, s.FullLoss
+			} else {
+				pj.Loss = p.ref - p.dps
+				if hasFull(r) {
+					f := p.fullRef - p.fullDps
+					pj.FullLoss = &f
+				}
+			}
+			s.Places = append(s.Places, pj)
+		}
 	}
 	return s
 }

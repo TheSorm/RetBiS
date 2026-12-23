@@ -1,0 +1,29 @@
+# The tier 1 list (page T1 BiS): what sets scripts/run.sh t1-bis apart, the gear it lets in and its setup. Sourced by
+# run.sh after lib.sh.
+#
+# The gear it lets in. The pool is prebis's `raid`: the phase's raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source
+# outside them.
+POOL=raid
+# Left out of every run: Band of the Better Half, and the items in inputs/unobtainable.txt.
+EXCLUDE="284716,$(list unobtainable.txt)"
+# The first set, Tier 1: the best gear, with no rule on what it wears.
+MIN_SET=""
+# The alternative: the best gear with no Justice piece (inputs/no_tier1_exclude.txt).
+ALT_EXCLUDE=$(list no_tier1_exclude.txt)
+# Left out of the rankings besides EXCLUDE: nothing.
+RANK_EXCLUDE=""
+# Every run takes the items new in 1.60.1 with no known source, as raid loot still labelled unconfirmed (user,
+# 2026-12-20); the swap ranking also ranks the rank-14 PvP items, which no search holds.
+INCLUDE="-search-unconfirmed"
+SWAP_INCLUDE="-rank14"
+# No items beyond the tie break's own gears.
+TIE_ITEMS=""
+
+# The setup, in the same variables as scripts/lists/pre-bis.sh, which says what each holds. The spec's unsealed_wrath
+# build with its buffs, consumables and enchants, the default rotation, the spec defaults' fight.
+BUILD=""
+APL=""
+SETUP=""
+# The Manual Crowd Pummeler row as in the pre-raid list.
+SWAP_SET="$FOREVER/ui/specs/paladin/retribution/gear_sets/holy_shock_item_swap.gear.siml"
+SWAP_IMBUE=3829

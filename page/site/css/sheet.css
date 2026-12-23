@@ -1,0 +1,57 @@
+/* Gear set: the slots as in the character window, sized to fit one screen, with the set's DPS, stats and sim link in
+   the middle */
+.sheetwrap { container-type: inline-size; }
+.sheet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 290px) minmax(0, 1fr); grid-template-areas: "left center right"; gap: 6px 12px; align-items: start; }
+.gcol { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.gcol.left { grid-area: left; } .gcol.right { grid-area: right; }
+.gcenter { grid-area: center; align-self: stretch; display: flex; flex-direction: column; gap: 8px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+/* The DPS, centred, its label after the number; under it the gap to the page's other set. */
+.cdps { display: flex; flex-direction: column; align-items: center; gap: 1px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.cnum { display: flex; align-items: baseline; gap: 6px; }
+.cdps b { font: 500 24px/1.15 var(--mono); font-variant-numeric: tabular-nums; }
+.cdps span { font-size: 11px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.cdps em { font-style: normal; font-size: 12px; color: var(--muted); }
+/* The character stats, grouped as the sim's Character Stats panel groups them; the rows grow to the gear columns'
+   height. */
+.cstats { display: flex; flex-direction: column; flex: 1; }
+.cgrp { margin-top: 4px; font: 500 10.5px/15px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.cgrp:first-child { margin-top: 0; }
+.crow { flex: 1 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12.5px; line-height: 15px; }
+.crow span { color: var(--muted); }
+.crow b { font: 500 12.5px/15px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.crow b i { font-style: normal; color: var(--muted); }
+/* Melee hit at or over the cap, and under it. */
+.crow b .hcap { color: var(--gain); }
+.crow b .hunder { color: #f0a04b; }
+.clink { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--accent-soft); color: var(--accent); font-size: 13.5px; font-weight: 500; text-decoration: none; }
+.clink:hover { border-color: var(--accent); }
+.gslot { display: flex; gap: 10px; align-items: center; min-width: 0; padding: 5px 9px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.gslot.right { flex-direction: row-reverse; text-align: right; }
+/* An item icon framed in its quality's colour; the slot lists draw it smaller. */
+.gicon { display: block; flex: none; width: 42px; height: 42px; border: 2px solid currentColor; border-radius: 6px; overflow: hidden; background: var(--raised); }
+.gicon img { display: block; width: 100%; height: 100%; }
+.ginfo { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.ginfo > * { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.glabel { display: flex; align-items: baseline; gap: 10px; font-size: 12.5px; line-height: 18px; }
+.gslot.right .glabel { flex-direction: row-reverse; }
+.gslotname { flex: none; font: 500 10.5px/18px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.glabel .gench { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gname { font-weight: 600; line-height: 20px; text-decoration: none; }
+.gname:hover { text-decoration: underline; }
+.gench { color: var(--q2); text-decoration: none; }
+.gench:hover { text-decoration: underline; }
+.gench img { width: 15px; height: 15px; border-radius: 3px; vertical-align: -3px; margin-right: 4px; }
+.gslot.none { opacity: .5; }
+.gslot.none .gicon { border-color: var(--line); }
+.gslot.none .gname { font-weight: 500; color: var(--muted); }
+@container (max-width: 860px) {
+  .sheet { grid-template-columns: 1fr; grid-template-areas: "center" "left" "right"; }
+  /* Full width above the slots: the stats run in two columns where they fit. */
+  .cstats { display: block; columns: 2 200px; column-gap: 28px; }
+  .crow { break-inside: avoid; }
+  .cgrp { break-after: avoid; }
+  .cgrp:first-child { margin-top: 0; }
+  .gslot.right { flex-direction: row; text-align: left; }
+  .gslot.right .glabel { flex-direction: row; }
+  .gslot.none { display: none; }
+}

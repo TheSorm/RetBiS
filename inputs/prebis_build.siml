@@ -1,0 +1,51 @@
+siml 1
+spec retribution_paladin
+talents "050050002-503-05233011201301351"
+
+// The Pre BiS runs' build (user, 2026-12-22): Forever's unsealed_wrath build with these changes.
+// - Neck Strength and gloves Superior Strength replace Spell Power and Holy Power: both sim higher since the
+//   2026-12-22 hotfix (Forever 485e88f3b8).
+// - No Dragonbreath Chili.
+// - Elemental Sharpening Stone replaces Shadow Oil, which has no spell power coefficient since that hotfix.
+// The gear is the tier 0.5 set; a search keeps only each slot's enchant from it. Raid buffs, the rotation settings and
+// the encounter stay the spec defaults'.
+
+settings:
+  race human
+  profession1 engineering
+  profession2 blacksmithing
+  reaction_time 150ms 350ms
+  distance_from_target 25
+
+consumables:
+  offensive_pot major_spellblasting_potion
+  resource_pot major_mana_potion
+  flask flask_of_supreme_power
+  food lobster_stew
+  conjured demonic_rune
+  mh_imbue elemental_sharpening_stone
+  explosive holy_hand_grenade_of_alterac
+  extra r_o_i_d_s, goblin_sapper_charge, gordok_green_grog, juju_might, juju_power
+  elixir elixir_of_holy_power,
+      elixir_of_the_mongoose,
+      elixir_of_the_phalanx,
+      greater_arcane_elixir,
+      greater_mageblood_elixir
+
+gear:
+  head       lionheart_helm + arcanum_of_rapidity
+  neck       mark_of_fordring + necklace_strength
+  shoulder   soulforge_spaulders_ilvl65
+  back       arcanoweave_cloak + cloak_agility
+  chest      soulforge_breastplate_ilvl60 + chest_greater_stats
+  wrist      soulforge_bracers_ilvl65 + bracer_greater_spellpower
+  hands      soulforge_gauntlets_ilvl55 + gloves_superior_strength
+  waist      soulforge_belt_ilvl65
+  legs       champions_legplates + arcanum_of_rapidity
+  feet       soulforge_warboots + boots_greater_agility
+  finger1    don_julios_band
+  finger2    don_mauricios_band_of_domination
+  trinket1   darkmoon_card_maelstrom
+  trinket2   heart_of_wyrmthalak
+  main_hand  destiny + weapon_crusader
+  ranged     libram_of_fervor

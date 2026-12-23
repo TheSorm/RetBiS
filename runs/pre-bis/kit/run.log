@@ -1,0 +1,11 @@
+22:41:33 zone: none
+22:41:33 [all] kit values in head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+22:41:51 [all] buffs false consumables false enchants false 309.6 DPS, 16.2 mana/s
+22:41:51 [all] buffs true  consumables false enchants false 719.7 DPS, 57.3 mana/s
+22:41:51 [all] buffs false consumables true  enchants false 490.2 DPS, 44.6 mana/s
+22:41:51 [all] buffs true  consumables true  enchants false 881.5 DPS, 68.6 mana/s
+22:41:51 [all] buffs false consumables false enchants true  329.1 DPS, 15.9 mana/s
+22:41:51 [all] buffs true  consumables false enchants true  774.8 DPS, 57.8 mana/s
+22:41:51 [all] buffs false consumables true  enchants true  521.2 DPS, 44.6 mana/s
+22:41:51 [all] buffs true  consumables true  enchants true  941.2 DPS, 69.0 mana/s
+22:41:51 wrote runs/prebis_t05_refine_kit/all.kit.json

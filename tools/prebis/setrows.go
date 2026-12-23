@@ -73,6 +73,7 @@ func cloneAs(c *candidate, s *core.ItemSet) *candidate {
 		ScalingOptions: it.ScalingOptions, ItemEffects: it.ItemEffects, SetName: name, SetId: id,
 	}}})
 	x := *c
+	cloneLabel[cloneNext] = key
 	x.id, x.set = cloneNext, name
 	clones[key] = &x
 	return &x
@@ -156,6 +157,19 @@ type bonusValue struct {
 	Room   bool    `json:"room"`  // false when the best gear has too few plain items to count this many
 }
 
+// Whether the sim can build a character in g. Two set bonuses that are the same proc register one aura twice and
+// panic: Lightforge Armor's 5-piece bonus is Soulforge Armor's 4-piece one, so the tier 0.5 gear can never also count five
+// Lightforge pieces.
+func buildable(g gear) (ok bool) {
+	defer func() {
+		if recover() != nil {
+			ok = false
+		}
+	}()
+	capFor(g)
+	return true
+}
+
 // Measures every bonus of each set the pool or the ranked-only items hold a piece of, in the best gear: plain worn items
 // counted as the set's pieces, or the worn pieces as no set, so no item changes.
 func setValues(run *poolRun, atCap func(gear) float64) []setValue {
@@ -187,7 +201,7 @@ func setValues(run *poolRun, atCap func(gear) float64) []setValue {
 			}
 		}
 		g0, ok := withSetCount(run.best, s, 0, -1)
-		if !ok {
+		if !ok || !buildable(g0) {
 			log.Printf("%s: cannot count the set out of the best gear", s.Name)
 			continue
 		}
@@ -200,6 +214,10 @@ func setValues(run *poolRun, atCap func(gear) float64) []setValue {
 			g, ok := withSetCount(run.best, s, b.Pieces, -1)
 			if !ok {
 				log.Printf("%s: no room to count %d pieces", s.Name, b.Pieces)
+				continue
+			}
+			if !buildable(g) {
+				log.Printf("%s: %d pieces share an effect with a set the best gear wears; the sim cannot count both", s.Name, b.Pieces)
 				continue
 			}
 			b.Room = true

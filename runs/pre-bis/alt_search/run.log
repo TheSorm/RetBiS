@@ -1,0 +1,41 @@
+14:38:55 zone: none
+14:38:55 [all] 0 raid items in the pool; 43 items ranked as source unconfirmed
+14:40:46 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.41 DPS per rating below it
+14:40:48 [all] start 925.7 DPS: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Truestrike Shoulders, back=Arcanoweave Cloak, chest=Dawn Armor, wrist=Battleborn Armbraces, hands=Voone's Vice Grips, waist=Belt of the Archmage, legs=Pristine Scorpid Leggings, feet=Bloodmail Boots, finger1=Don Julio's Band, finger2=Channeler's Ring, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Destiny, ranged=Libram of Fervor
+14:41:02 [all] pass 1 head: Lionheart Helm -> Black Dragonscale Helm (925.7 -> 927.1)
+14:41:31 [all] pass 1 shoulder: Truestrike Shoulders -> Highlander's Lamellar Spaulders (927.1 -> 935.6)
+14:41:55 [all] pass 1 chest: Dawn Armor -> Timbermaw Tunic (935.6 -> 943.4)
+14:42:08 [all] pass 1 wrist: Battleborn Armbraces -> Berserker Bracers (943.4 -> 948.0)
+14:42:21 [all] pass 1 hands: Voone's Vice Grips -> Bloodmail Gauntlets (948.0 -> 960.4)
+14:43:00 [all] pass 1 feet: Bloodmail Boots -> Depleted Thorium Sabatons (960.4 -> 963.1)
+14:43:12 [all] pass 1 finger1: Don Julio's Band -> Don Mauricio's Band of Domination (963.1 -> 964.6)
+14:43:25 [all] pass 1 finger2: Channeler's Ring -> Magni's Will (964.6 -> 967.6)
+14:43:55 [all] pass 1 trinket2: Adaptive Combat Assistant -> Darkmoon Card: Maelstrom (967.6 -> 969.4)
+14:44:59 [all] set The Highlander's Resolve: 969.4 -> 972.5
+14:45:46 [all] pass 2 back: Arcanoweave Cloak -> Heliotrope Cloak (972.5 -> 973.7)
+14:46:22 [all] pass 2 hands: Bloodmail Gauntlets -> Theramore Gauntlets (973.7 -> 975.3)
+15:30:18 [all] round 1: 207 proposals, best 967.5 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Destiny, ranged=Libram of Fervor
+15:30:18 [all]   set The Gladiator x2: 949.6 DPS
+15:30:18 [all]   set Bloodmail Regalia x2: 960.0 DPS
+15:30:18 [all]   set The Highlander's Resolution x2: 959.9 DPS
+16:00:30 [all] round 2: 199 proposals, best 968.5 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+16:00:30 [all]   set The Gladiator x2: 953.1 DPS
+16:00:30 [all]   set The Highlander's Resolve x3: 965.3 DPS
+16:00:30 [all]   set The Highlander's Resolution x2: 961.0 DPS
+16:00:30 [all]   set Lightforge Armor x2: 955.9 DPS
+16:00:30 [all]   set Lightforge Armor x3: 948.4 DPS
+16:00:30 [all]   set Bloodmail Regalia x2: 962.5 DPS
+16:33:02 [all] round 3: 206 proposals, best 968.5 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+16:33:02 [all]   set The Highlander's Resolve x3: 965.3 DPS
+16:33:02 [all]   set Bloodmail Regalia x2: 962.5 DPS
+16:33:02 [all]   set The Highlander's Resolution x2: 961.0 DPS
+16:33:02 [all]   set The Gladiator x2: 953.1 DPS
+17:11:59 [all] tie break best (wins): 968.15 DPS (±0.010%, 1408500 iterations; 968.5 at the search's ±): as is
+17:11:59 [all] tie break solver: 967.66 DPS (±0.010%, 1397300 iterations; 968.0 at the search's ±): legs=Champion's Legplates, finger2=Channeler's Ring
+17:11:59 [all] tie break forced Mantle of the Timbermaw: 967.41 DPS (±0.010%, 1382000 iterations; 967.8 at the search's ±): shoulder=Mantle of the Timbermaw, legs=Champion's Legplates, finger2=Channeler's Ring
+17:11:59 [all] tie break forced Forest Stalker's Bracers: 967.63 DPS (±0.010%, 1395700 iterations; 968.0 at the search's ±): wrist=Forest Stalker's Bracers, legs=Champion's Legplates, finger2=Channeler's Ring
+17:11:59 [all] tie break forced Heartflame Gauntlets: 967.64 DPS (±0.010%, 1376400 iterations; 968.0 at the search's ±): hands=Heartflame Gauntlets, legs=Champion's Legplates, finger2=Channeler's Ring
+17:11:59 [all] tie break forced Pristine Scorpid Leggings: 967.66 DPS (±0.010%, 1397300 iterations; 968.0 at the search's ±): legs=Pristine Scorpid Leggings, finger2=Channeler's Ring
+17:11:59 [all] tie break: 6 gears within 1.0 DPS, simmed to ±0.010% in 38m57s
+17:11:59 [all] best 968.5 DPS (hit 50, cap 50) after 2h33m4s: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+17:11:59 wrote runs/prebis_alt_search

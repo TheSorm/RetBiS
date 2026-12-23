@@ -1,0 +1,57 @@
+16:07:35 zone: none
+16:07:35 [all] 0 raid items in the pool; 22 items ranked as source unconfirmed
+16:08:43 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 51.0; 1.42 DPS per rating below it
+16:30:32 [all] round 1: 209 proposals, best 941.2 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Champion's Legplates, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+16:30:32 [all]   set The Highlander's Purpose x2: 926.3 DPS
+16:30:32 [all]   set The Highlander's Resolution x2: 930.4 DPS
+16:30:32 [all]   set The Gladiator x2: 919.0 DPS
+16:30:32 [all]   set The Highlander's Resolve x2: 938.0 DPS
+16:30:32 [all]   set The Highlander's Resolve x3: 929.4 DPS
+16:30:32 [all]   set Bloodmail Regalia x2: 933.1 DPS
+17:24:42 [all] tie break best: 940.72 DPS (±0.010%, 1403600 iterations; 941.2 at the search's ±): as is
+17:24:42 [all] tie break solver: 940.63 DPS (±0.010%, 1421700 iterations; 941.1 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Amulet of the Darkmoon: 940.46 DPS (±0.010%, 1423400 iterations; 940.9 at the search's ±): neck=Amulet of the Darkmoon, back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Heliotrope Cloak: 940.53 DPS (±0.010%, 1414800 iterations; 941.0 at the search's ±): back=Heliotrope Cloak, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Masterwork Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Masterwork Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Master's Cloak of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Master's Cloak of the Tiger, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Supreme Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Supreme Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Adventurer's Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Adventurer's Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+17:24:42 [all] tie break forced Arcanoweave Cloak: 940.72 DPS (±0.010%, 1403600 iterations; 941.2 at the search's ±): legs=Pristine Scorpid Leggings
+17:24:42 [all] tie break forced Magni's Will (wins): 940.76 DPS (±0.010%, 1428400 iterations; 941.2 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band
+17:24:42 [all] tie break forced Engraved Band: 940.36 DPS (±0.010%, 1431000 iterations; 940.8 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger2=Engraved Band
+17:24:42 [all] tie break forced Protector's Band: 939.97 DPS (±0.010%, 1431000 iterations; 940.4 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger2=Protector's Band
+17:24:42 [all] tie break: 12 gears within 0.9 DPS, simmed to ±0.010% in 54m10s
+17:24:42 [all] best 941.2 DPS (hit 50, cap 50) after 1h15m59s: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+17:24:42 wrote runs/prebis_t05_refine
+20:42 resuming from runs/prebis_t05_refine/sims.cache
+20:42:43 zone: none
+20:42:43 cache: 1336 sims from an earlier run in runs/prebis_t05_refine/sims.cache
+20:42:43 [all] 0 raid items in the pool; 21 items ranked as source unconfirmed
+20:42:43 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 51.0; 1.42 DPS per rating below it
+20:44:03 [all] round 1: 207 proposals, best 941.2 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Champion's Legplates, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+20:44:03 [all]   set The Highlander's Resolve x2: 938.0 DPS
+20:44:03 [all]   set The Highlander's Resolve x3: 929.4 DPS
+20:44:03 [all]   set The Highlander's Purpose x2: 926.3 DPS
+20:44:03 [all]   set The Highlander's Resolution x2: 930.4 DPS
+20:44:03 [all]   set The Gladiator x2: 919.0 DPS
+20:44:03 [all]   set Bloodmail Regalia x2: 933.1 DPS
+20:44:03 [all] tie break best: 940.72 DPS (±0.010%, 1403600 iterations; 941.2 at the search's ±): as is
+20:44:03 [all] tie break solver: 940.63 DPS (±0.010%, 1421700 iterations; 941.1 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Amulet of the Darkmoon: 940.46 DPS (±0.010%, 1423400 iterations; 940.9 at the search's ±): neck=Amulet of the Darkmoon, back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Heliotrope Cloak: 940.53 DPS (±0.010%, 1414800 iterations; 941.0 at the search's ±): back=Heliotrope Cloak, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Masterwork Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Masterwork Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Master's Cloak of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Master's Cloak of the Tiger, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Supreme Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Supreme Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Adventurer's Cape of the Tiger: 939.82 DPS (±0.010%, 1422300 iterations; 940.3 at the search's ±): back=Adventurer's Cape of the Tiger, legs=Sentinel's Lamellar Legguards
+20:44:03 [all] tie break forced Arcanoweave Cloak: 940.72 DPS (±0.010%, 1403600 iterations; 941.2 at the search's ±): legs=Pristine Scorpid Leggings
+20:44:03 [all] tie break forced Magni's Will (wins): 940.76 DPS (±0.010%, 1428400 iterations; 941.2 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band
+20:44:03 [all] tie break forced Engraved Band: 940.36 DPS (±0.010%, 1431000 iterations; 940.8 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger2=Engraved Band
+20:44:03 [all] tie break forced Protector's Band: 939.97 DPS (±0.010%, 1431000 iterations; 940.4 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger2=Protector's Band
+20:44:03 [all] tie break: 12 gears within 0.9 DPS, simmed to ±0.010% in 0s
+21:06:53 [all] tie break item Arcanite Dragonling for Darkmoon Card: Maelstrom: 941.51 DPS (±0.010%, 1388900 iterations; 941.9 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Arcanite Dragonling
+21:06:53 [all] tie break item Arcanite Dragonling for Heart of Wyrmthalak: 940.10 DPS (±0.010%, 1397200 iterations; 940.2 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band, trinket2=Arcanite Dragonling
+21:06:53 [all] tie break item Highborne Research Tablet for Darkmoon Card: Maelstrom: 940.15 DPS (±0.010%, 1422700 iterations; 940.3 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Highborne Research Tablet
+21:06:53 [all] tie break item Highborne Research Tablet for Heart of Wyrmthalak: 938.75 DPS (±0.010%, 1426900 iterations; 938.2 at the search's ±): back=Cape of the Black Baron, legs=Sentinel's Lamellar Legguards, finger1=Magni's Will, finger2=Don Julio's Band, trinket2=Highborne Research Tablet
+21:06:53 [all] tie break items: 4 gears simmed to ±0.010% in 22m50s
+21:06:53 [all] best 941.2 DPS (hit 50, cap 50) after 24m10s: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+21:06:53 wrote runs/prebis_t05_refine

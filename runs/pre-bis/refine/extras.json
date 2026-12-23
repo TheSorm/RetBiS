@@ -1,0 +1,711 @@
+{
+  "all": {
+    "cutoff": 94.12130274703206,
+    "empty": {
+      "back": 929.620723773493,
+      "chest": 904.70685663733,
+      "feet": 917.8496150125422,
+      "hands": 909.4715694744252,
+      "head": 904.2037468995851,
+      "legs": 906.405644384031,
+      "neck": 926.1192188054938,
+      "ranged": 931.4898774647976,
+      "rings": 930.2681192502787,
+      "shoulder": 912.7010567078037,
+      "trinkets": 928.0655426415714,
+      "waist": 920.807621711479,
+      "wrist": 919.2357852843936
+    },
+    "notes": {},
+    "hit_items": [
+      {
+        "rank": 1,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 941.2130274703205,
+        "delta": -0,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Soulforge Belt",
+        "id": 226971,
+        "dps": 941.2130274703205,
+        "delta": -0,
+        "hit": 10,
+        "set": "6 Soulforge Armor pieces worn; 2, 3, 4, 6-piece bonus active; this piece completes the 6-piece",
+        "slot": "waist",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 3,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 941.2130274703205,
+        "delta": -0,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 4,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 941.2130274703205,
+        "delta": -0,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 5,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 941.2393351836404,
+        "delta": -0,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 939.9903979168821,
+        "delta": -1.2226295534384235,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Channeler's Ring",
+        "id": 272406,
+        "dps": 939.6098707841072,
+        "delta": -1.6031566862133104,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 8,
+        "item": "Cutthroat's Signet",
+        "id": 272408,
+        "dps": 938.3408639980722,
+        "delta": -2.872163472248303,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 9,
+        "item": "Rune Band of Wizardry",
+        "id": 22339,
+        "dps": 937.4408357756018,
+        "delta": -3.7721916947186855,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings"
+        ],
+        "slot": "rings",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 10,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 936.7117742892234,
+        "delta": -4.501253181097127,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 11,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 936.3917251378006,
+        "delta": -4.821302332519963,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 12,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 936.2378288694973,
+        "delta": -4.975198600823205,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 13,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 935.6946746134364,
+        "delta": -5.518352856884121,
+        "hit": 20,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 14,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 935.4054363993807,
+        "delta": -5.807591070939793,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Pendant of Celerity",
+        "id": 22340,
+        "dps": 935.2151698743515,
+        "delta": -5.997857595968981,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 16,
+        "item": "Stalwart Cloak",
+        "id": 272415,
+        "dps": 934.2953848785974,
+        "delta": -6.917642591723165,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 17,
+        "item": "Cloak of Flames",
+        "id": 3475,
+        "dps": 934.2953848785974,
+        "delta": -6.917642591723165,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "back",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 18,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 934.175356716843,
+        "delta": -7.037670753477528,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 19,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 933.1180022243575,
+        "delta": -8.09502524596303,
+        "hit": 10,
+        "swaps": [
+          "Soulforge Gauntlets -\u003e Bloodmail Gauntlets",
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "set": "2 Bloodmail Regalia pieces worn; 2-piece bonus active; this piece completes the 2-piece",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 20,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 931.9397966093379,
+        "delta": -9.273230860982608,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 21,
+        "item": "Windreaver Greaves",
+        "id": 13967,
+        "dps": 931.1658402449015,
+        "delta": -10.047187225419066,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 22,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 930.9464367419363,
+        "delta": -10.266590728384244,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 23,
+        "item": "Marksman's Girdle",
+        "id": 22232,
+        "dps": 930.695982466574,
+        "delta": -10.517045003746489,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 24,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 930.4642356251235,
+        "delta": -10.748791845197047,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 25,
+        "item": "Brigam Girdle",
+        "id": 13142,
+        "dps": 930.2718885468007,
+        "delta": -10.941138923519816,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 26,
+        "item": "Storm Gauntlets",
+        "id": 12632,
+        "dps": 930.2220088472852,
+        "delta": -10.991018623035302,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking; Crafted: Blacksmithing"
+      },
+      {
+        "rank": 27,
+        "item": "Eye of Rend",
+        "id": 12587,
+        "dps": 929.6534829029988,
+        "delta": -11.559544567321723,
+        "hit": 5,
+        "swaps": [
+          "Cape of the Black Baron -\u003e Arcanoweave Cloak",
+          "Magni's Will -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 28,
+        "item": "Slashclaw Bracers",
+        "id": 13211,
+        "dps": 929.6103581971923,
+        "delta": -11.602669273128186,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 29,
+        "item": "Blackmist Armguards",
+        "id": 12966,
+        "dps": 929.4126696235239,
+        "delta": -11.8003578467966,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 30,
+        "item": "Kayser's Boots of Precision",
+        "id": 22231,
+        "dps": 928.5415345575136,
+        "delta": -12.671492912806912,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 31,
+        "item": "Clutch of Andros",
+        "id": 13956,
+        "dps": 927.9738582444465,
+        "delta": -13.23916922587398,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 32,
+        "item": "Scarlet Executioner's Guise",
+        "id": 284086,
+        "dps": 927.6706820332604,
+        "delta": -13.542345437060135,
+        "hit": 15,
+        "swaps": [
+          "Cape of the Black Baron -\u003e Arcanoweave Cloak",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "head",
+        "source": "Drop: Western Plaguelands"
+      },
+      {
+        "rank": 33,
+        "item": "Blademaster Leggings",
+        "id": 12963,
+        "dps": 927.6662443314428,
+        "delta": -13.546783138877686,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "legs",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 34,
+        "item": "Blue Dragonscale Helm",
+        "id": 252604,
+        "dps": 927.368780314019,
+        "delta": -13.844247156301549,
+        "hit": 10,
+        "swaps": [
+          "Cape of the Black Baron -\u003e Arcanoweave Cloak",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 35,
+        "item": "Time-Forgotten Bindings",
+        "id": 287041,
+        "dps": 926.9825134456386,
+        "delta": -14.230514024681952,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: The Shaper's Terrace"
+      },
+      {
+        "rank": 36,
+        "item": "Stormshroud Gloves",
+        "id": 21278,
+        "dps": 926.7491904150903,
+        "delta": -14.463837055230215,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "set": "1 Stormshroud Armor pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 37,
+        "item": "Plaguehound Leggings",
+        "id": 18736,
+        "dps": 926.5750174007915,
+        "delta": -14.63801006952906,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "legs",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 38,
+        "item": "Spellweaver's Turban",
+        "id": 22267,
+        "dps": 925.4344044766005,
+        "delta": -15.778622993719978,
+        "hit": 10,
+        "swaps": [
+          "Cape of the Black Baron -\u003e Arcanoweave Cloak",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 39,
+        "item": "Gauntlets of Accuracy",
+        "id": 18349,
+        "dps": 924.8383112793932,
+        "delta": -16.374716190927302,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "hands",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 40,
+        "item": "Voone's Vice Grips",
+        "id": 13963,
+        "dps": 923.9544376234853,
+        "delta": -17.258589846835207,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "hands",
+        "source": "Quest: Warlord's Command; Quest: Maxwell's Mission"
+      },
+      {
+        "rank": 41,
+        "item": "Defias Enforcer's Legguards",
+        "id": 276746,
+        "dps": 922.8997464889964,
+        "delta": -18.31328098132417,
+        "hit": 10,
+        "swaps": [
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "set": "1 Defias Enforcer's Garb pieces worn, no bonus active",
+        "slot": "legs",
+        "source": "Dungeon: Alcaz Prison"
+      },
+      {
+        "rank": 42,
+        "item": "Truestrike Shoulders",
+        "id": 12927,
+        "dps": 921.0598696688413,
+        "delta": -20.15315780147921,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 43,
+        "item": "Soulstealer Mantle",
+        "id": 13374,
+        "dps": 920.6342515542611,
+        "delta": -20.578775916059385,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 44,
+        "item": "Savage Gladiator Shoulders",
+        "id": 277117,
+        "dps": 920.3472115157527,
+        "delta": -20.86581595456778,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "set": "1 The Gladiator pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 45,
+        "item": "Robes of Dark Summons",
+        "id": 280057,
+        "dps": 919.5343910102316,
+        "delta": -21.67863646008891,
+        "hit": 18,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 46,
+        "item": "Furbolg Rib Protector",
+        "id": 280084,
+        "dps": 919.4488883443735,
+        "delta": -21.764139125947054,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 47,
+        "item": "Burnished Pridescales",
+        "id": 280073,
+        "dps": 919.2599259478252,
+        "delta": -21.95310152249533,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 48,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 902.9683791626628,
+        "delta": -38.24464830765771,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 49,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 882.9799645141321,
+        "delta": -58.233062956188405,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Magni's Will -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 50,
+        "item": "Enchanted Battlehammer",
+        "id": 12776,
+        "dps": 870.72115440641,
+        "delta": -70.49187306391048,
+        "hit": 20,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Pristine Scorpid Leggings",
+          "Don Julio's Band -\u003e Don Mauricio's Band of Domination"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ]
+  }
+}

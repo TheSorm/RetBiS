@@ -1,4 +1,4 @@
 # Built tool
 bin/
-# page/make_data.js writes this from runs/; the page and docs/retribution_t1_bis.json are built from it
+# page/make_data.js writes this from runs/; the site and the results files in docs/ are built from it
 page/bisdata.json

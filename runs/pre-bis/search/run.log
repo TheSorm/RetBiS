@@ -1,0 +1,28 @@
+12:36:10 zone: none
+12:36:10 [all] 0 raid items in the pool; 43 items ranked as source unconfirmed
+12:37:40 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.49 DPS per rating below it
+12:37:41 [all] start 968.4 DPS: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Pristine Scorpid Leggings, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Channeler's Ring, trinket1=Heart of Wyrmthalak, trinket2=Adaptive Combat Assistant, main_hand=Destiny, ranged=Libram of Fervor
+12:37:54 [all] pass 1 head: Lionheart Helm -> Black Dragonscale Helm (968.4 -> 971.4)
+12:38:29 [all] pass 1 back: Arcanoweave Cloak -> Heliotrope Cloak (971.4 -> 973.6)
+12:40:00 [all] pass 1 finger1: Don Julio's Band -> Don Mauricio's Band of Domination (973.6 -> 975.0)
+12:40:15 [all] pass 1 finger2: Channeler's Ring -> Engraved Band (975.0 -> 978.1)
+12:40:46 [all] pass 1 trinket2: Adaptive Combat Assistant -> Highborne Research Tablet (978.1 -> 979.9)
+13:25:38 [all] round 1: 209 proposals, best 973.0 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Champion's Legplates, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Heart of Wyrmthalak, trinket2=Highborne Research Tablet, main_hand=Destiny, ranged=Libram of Fervor
+13:25:38 [all]   set The Gladiator x2: 945.6 DPS
+13:25:38 [all]   set The Highlander's Resolve x2: 966.1 DPS
+13:25:38 [all]   set The Highlander's Resolve x3: 959.3 DPS
+13:25:38 [all]   set The Highlander's Resolution x2: 957.3 DPS
+13:25:38 [all]   set Bloodmail Regalia x2: 960.7 DPS
+14:03:57 [all] round 2: 198 proposals, best 973.0 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Champion's Legplates, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Heart of Wyrmthalak, trinket2=Highborne Research Tablet, main_hand=Destiny, ranged=Libram of Fervor
+14:03:57 [all]   set The Highlander's Resolution x2: 957.3 DPS
+14:03:57 [all]   set The Highlander's Resolve x2: 966.1 DPS
+14:03:57 [all]   set The Highlander's Resolve x3: 959.3 DPS
+14:03:57 [all]   set Bloodmail Regalia x2: 960.7 DPS
+14:38:54 [all] tie break best: 972.41 DPS (±0.010%, 1327900 iterations; 973.0 at the search's ±): as is
+14:38:54 [all] tie break forced Amulet of the Darkmoon: 971.60 DPS (±0.010%, 1329500 iterations; 972.2 at the search's ±): neck=Amulet of the Darkmoon
+14:38:54 [all] tie break forced Pristine Scorpid Leggings: 972.41 DPS (±0.010%, 1327900 iterations; 973.0 at the search's ±): legs=Pristine Scorpid Leggings
+14:38:54 [all] tie break forced Darkmoon Card: Maelstrom (wins): 972.92 DPS (±0.010%, 1337600 iterations; 973.0 at the search's ±): trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak
+14:38:54 [all] tie break forced Adaptive Combat Assistant: 971.90 DPS (±0.010%, 1296800 iterations; 972.6 at the search's ±): trinket2=Adaptive Combat Assistant
+14:38:54 [all] tie break: 5 gears within 1.0 DPS, simmed to ±0.010% in 34m57s
+14:38:54 [all] best 973.0 DPS (hit 50, cap 50) after 2h2m44s: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Arcanoweave Cloak, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Champion's Legplates, feet=Soulforge Warboots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+14:38:54 wrote runs/prebis_t05_search

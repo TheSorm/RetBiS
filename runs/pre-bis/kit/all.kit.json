@@ -1,0 +1,72 @@
+{
+	"how_to_read": "The gear with raid buffs, consumables and enchants each on or off, all 8 ways. Off is each value page's none: no raid buffs or debuffs, no consumables, no enchants. mana_gain_per_s counts every source, consumables' own mana included; full_mana_use_per_s is the mana spent per second with all three on.",
+	"gear": "head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor",
+	"full_mana_use_per_s": 79.93982195402114,
+	"target_error_pct": 0.1,
+	"combos": [
+		{
+			"raid_buffs": false,
+			"consumables": false,
+			"enchants": false,
+			"dps": 309.5861132594498,
+			"mana_gain_per_s": 16.196763456751967,
+			"error_pct": 0.09988485709421606
+		},
+		{
+			"raid_buffs": true,
+			"consumables": false,
+			"enchants": false,
+			"dps": 719.7130296343772,
+			"mana_gain_per_s": 57.32905150580406,
+			"error_pct": 0.09996953012613166
+		},
+		{
+			"raid_buffs": false,
+			"consumables": true,
+			"enchants": false,
+			"dps": 490.16090984065096,
+			"mana_gain_per_s": 44.55004884129764,
+			"error_pct": 0.09984066019908625
+		},
+		{
+			"raid_buffs": true,
+			"consumables": true,
+			"enchants": false,
+			"dps": 881.5313260979672,
+			"mana_gain_per_s": 68.57295619853457,
+			"error_pct": 0.09985836863430013
+		},
+		{
+			"raid_buffs": false,
+			"consumables": false,
+			"enchants": true,
+			"dps": 329.07839632424964,
+			"mana_gain_per_s": 15.929884566631422,
+			"error_pct": 0.09990536647306276
+		},
+		{
+			"raid_buffs": true,
+			"consumables": false,
+			"enchants": true,
+			"dps": 774.7880813835917,
+			"mana_gain_per_s": 57.78516758883184,
+			"error_pct": 0.09976270503631057
+		},
+		{
+			"raid_buffs": false,
+			"consumables": true,
+			"enchants": true,
+			"dps": 521.1983954531227,
+			"mana_gain_per_s": 44.586384396560206,
+			"error_pct": 0.09976987162156976
+		},
+		{
+			"raid_buffs": true,
+			"consumables": true,
+			"enchants": true,
+			"dps": 941.2130274703205,
+			"mana_gain_per_s": 68.9833296167187,
+			"error_pct": 0.09991512205236965
+		}
+	]
+}

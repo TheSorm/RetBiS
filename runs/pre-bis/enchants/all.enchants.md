@@ -1,0 +1,358 @@
+# Enchant values
+
+Gear: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+
+Gear's enchants: 941.2 DPS. No enchants: 881.5 DPS (the enchants are worth 59.7).
+
+Every sim to ±0.1% (error bound 0.94 DPS, shown as ~0.0); tie breaks to ±0.02% (bound 0.19).
+
+## Head (Lionheart Helm)
+
+None: 934.6 DPS.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Arcanum of Rapidity | 941.21 | +6.6 | 0.100% | on the gear |
+| Arcanum of Focus | 937.21 | +2.6 | 0.100% |  |
+| Arcanum of Protection | 934.63 | ~0.0 | 0.100% |  |
+
+## Neck (Mark of Fordring)
+
+None: 938.3 DPS. Tie break: Enchant Necklace - Strength, Enchant Necklace - Agility, Enchant Necklace - Spell Power.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Necklace - Strength | 940.73 | +2.5 | 0.020% | tie break, on the gear |
+| Enchant Necklace - Spell Power | 940.22 | +1.9 | 0.020% | tie break |
+| Enchant Necklace - Agility | 939.97 | +1.7 | 0.020% | tie break |
+| Enchant Necklace - Healing Power | 940.05 | +1.3 | 0.100% |  |
+
+## Back (Cape of the Black Baron)
+
+None: 939.2 DPS.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Cloak - Agility | 941.21 | +2.0 | 0.100% | on the gear |
+| Enchant Cloak - Minor Agility | 940.54 | +1.3 | 0.100% |  |
+| Enchant Cloak - Lesser Agility | 940.54 | +1.3 | 0.100% |  |
+
+## Chest (Soulforge Breastplate)
+
+None: 936.9 DPS.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Chest - Greater Stats | 941.21 | +4.3 | 0.100% | on the gear |
+| Enchant Chest - Stats | 940.05 | +3.2 | 0.100% |  |
+| Enchant Chest - Major Intellect | 939.31 | +2.4 | 0.100% |  |
+| Enchant Chest - Lesser Stats | 939.14 | +2.3 | 0.100% |  |
+| Forceful Rugged Armor Kit | 938.91 | +2.0 | 0.100% |  |
+| Mystic Rugged Armor Kit | 938.80 | +1.9 | 0.100% |  |
+| Enchant Chest - Superior Intellect | 938.70 | +1.8 | 0.100% |  |
+| Forceful Thick Armor Kit | 938.50 | +1.6 | 0.100% |  |
+| Mystic Thick Armor Kit | 938.48 | +1.6 | 0.100% |  |
+| Enchant Chest - Greater Intellect | 938.29 | +1.4 | 0.100% |  |
+| Mystic Heavy Armor Kit | 938.16 | +1.3 | 0.100% |  |
+| Forceful Heavy Armor Kit | 938.09 | +1.2 | 0.100% |  |
+| Enchant Chest - Intellect | 937.88 | +1.0 | 0.100% |  |
+| Enchant Chest - Minor Stats | 937.76 | ~0.0 | 0.100% |  |
+| Forceful Medium Armor Kit | 937.68 | ~0.0 | 0.100% |  |
+| Mystic Medium Armor Kit | 937.51 | ~0.0 | 0.100% |  |
+| Enchant Chest - Lesser Intellect | 937.48 | ~0.0 | 0.100% |  |
+| Enchant Chest - Minor Intellect | 937.27 | ~0.0 | 0.100% |  |
+
+## Wrist (Soulforge Bracers)
+
+None: 935.5 DPS. Tie break: Enchant Bracer - Superior Strength, Enchant Bracer - Greater Spellpower.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Bracer - Greater Spellpower | 940.73 | +5.2 | 0.020% | tie break, on the gear |
+| Enchant Bracer - Superior Strength | 940.03 | +4.5 | 0.020% | tie break |
+| Enchant Bracer - Superior Agility | 939.44 | +3.4 | 0.100% |  |
+| Enchant Bracer - Greater Strength | 939.34 | +3.3 | 0.100% |  |
+| Enchant Bracer - Greater Agility | 938.78 | +2.7 | 0.100% |  |
+| Enchant Bracer - Healing Power | 938.65 | +2.6 | 0.100% |  |
+| Enchant Bracer - Strength | 938.52 | +2.5 | 0.100% |  |
+| Enchant Bracer - Superior Intellect | 938.31 | +2.2 | 0.100% |  |
+| Enchant Bracer - Lesser Strength | 938.11 | +2.0 | 0.100% |  |
+| Enchant Bracer - Lesser Healing Power | 938.01 | +1.9 | 0.100% |  |
+| Enchant Bracer - Agility | 937.77 | +1.7 | 0.100% |  |
+| Enchant Bracer - Minor Strength | 937.70 | +1.6 | 0.100% |  |
+| Enchant Bracer - Greater Intellect | 937.70 | +1.6 | 0.100% |  |
+| Enchant Bracer - Lesser Agility | 937.44 | +1.4 | 0.100% |  |
+| Enchant Bracer - Intellect | 937.29 | +1.2 | 0.100% |  |
+| Enchant Bracer - Minor Agility | 937.09 | +1.0 | 0.100% |  |
+| Enchant Bracer - Minor Healing Power | 937.04 | +1.0 | 0.100% |  |
+| Enchant Bracer - Minor Intellect | 936.68 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Lesser Intellect | 936.68 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Lesser Spirit | 936.13 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Minor Spirit | 936.10 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Spirit | 936.09 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Mana Regeneration | 936.07 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Greater Spirit | 936.05 | ~0.0 | 0.100% |  |
+| Enchant Bracer - Superior Spirit | 936.04 | ~0.0 | 0.100% |  |
+
+## Hands (Soulforge Gauntlets)
+
+None: 933.4 DPS. Tie break: Enchant Gloves - Superior Strength, Enchant Gloves - Holy Power.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Gloves - Superior Strength | 940.73 | +7.4 | 0.020% | tie break, on the gear |
+| Enchant Gloves - Holy Power | 939.84 | +6.5 | 0.020% | tie break |
+| Enchant Gloves - Greater Strength | 938.75 | +4.9 | 0.100% |  |
+| Enchant Gloves - Minor Haste | 938.11 | +4.3 | 0.100% |  |
+| Enchant Gloves - Greater Agility | 937.53 | +3.7 | 0.100% |  |
+| Enchant Gloves - Strength | 937.12 | +3.3 | 0.100% |  |
+| Enchant Gloves - Agility | 936.56 | +2.7 | 0.100% |  |
+| Forceful Rugged Armor Kit | 935.89 | +2.0 | 0.100% |  |
+| Mystic Rugged Armor Kit | 935.81 | +2.0 | 0.100% |  |
+| Mystic Thick Armor Kit | 935.49 | +1.7 | 0.100% |  |
+| Forceful Thick Armor Kit | 935.48 | +1.6 | 0.100% |  |
+| Mystic Heavy Armor Kit | 935.13 | +1.3 | 0.100% |  |
+| Forceful Heavy Armor Kit | 935.07 | +1.2 | 0.100% |  |
+| Forceful Medium Armor Kit | 934.66 | ~0.0 | 0.100% |  |
+| Mystic Medium Armor Kit | 934.49 | ~0.0 | 0.100% |  |
+| Enchant Gloves - Arcane Power | 933.84 | ~0.0 | 0.100% |  |
+| Enchant Gloves - Natural Power | 933.84 | ~0.0 | 0.100% |  |
+
+## Legs (Sentinel's Lamellar Legguards)
+
+None: 934.6 DPS.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Arcanum of Rapidity | 941.21 | +6.6 | 0.100% | on the gear |
+| Arcanum of Focus | 937.21 | +2.6 | 0.100% |  |
+| Forceful Rugged Armor Kit | 936.65 | +2.0 | 0.100% |  |
+| Mystic Rugged Armor Kit | 936.56 | +1.9 | 0.100% |  |
+| Forceful Thick Armor Kit | 936.25 | +1.6 | 0.100% |  |
+| Mystic Thick Armor Kit | 936.24 | +1.6 | 0.100% |  |
+| Mystic Heavy Armor Kit | 935.92 | +1.3 | 0.100% |  |
+| Forceful Heavy Armor Kit | 935.84 | +1.2 | 0.100% |  |
+| Forceful Medium Armor Kit | 935.44 | ~0.0 | 0.100% |  |
+| Mystic Medium Armor Kit | 935.27 | ~0.0 | 0.100% |  |
+| Arcanum of Protection | 934.63 | ~0.0 | 0.100% |  |
+
+## Feet (Soulforge Warboots)
+
+None: 938.0 DPS. Tie break: Enchant Boots - Greater Agility, Forceful Rugged Armor Kit, Mystic Rugged Armor Kit.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Boots - Greater Agility | 940.73 | +2.7 | 0.020% | tie break, on the gear |
+| Forceful Rugged Armor Kit | 940.03 | +2.0 | 0.020% | tie break |
+| Enchant Boots - Agility | 940.54 | +2.0 | 0.100% |  |
+| Mystic Rugged Armor Kit | 939.93 | +1.9 | 0.020% | tie break |
+| Enchant Boots - Lesser Agility | 940.19 | +1.7 | 0.100% |  |
+| Forceful Thick Armor Kit | 940.15 | +1.6 | 0.100% |  |
+| Mystic Thick Armor Kit | 940.13 | +1.6 | 0.100% |  |
+| Enchant Boots - Minor Agility | 939.87 | +1.4 | 0.100% |  |
+| Mystic Heavy Armor Kit | 939.81 | +1.3 | 0.100% |  |
+| Forceful Heavy Armor Kit | 939.74 | +1.2 | 0.100% |  |
+| Forceful Medium Armor Kit | 939.33 | ~0.0 | 0.100% |  |
+| Mystic Medium Armor Kit | 939.16 | ~0.0 | 0.100% |  |
+| Enchant Boots - Minor Speed | 938.68 | ~0.0 | 0.100% |  |
+| Enchant Boots - Lesser Spirit | 938.58 | ~0.0 | 0.100% |  |
+| Enchant Boots - Spirit | 938.54 | ~0.0 | 0.100% |  |
+| Enchant Boots - Speed | 938.54 | ~0.0 | 0.100% |  |
+
+## Weapon (Destiny)
+
+None: 914.2 DPS.
+
+| Enchant | DPS | vs none | ± | Note |
+|---|---|---|---|---|
+| Enchant Weapon - Crusader | 941.21 | +27.0 | 0.100% | on the gear |
+| Enchant 2H Weapon - Spellblasting | 935.29 | +21.1 | 0.100% |  |
+| Enchant 2H Weapon - Mighty Spell Power | 932.04 | +17.8 | 0.100% |  |
+| Enchant Weapon - Fiery Weapon | 929.77 | +15.6 | 0.100% |  |
+| Weapon Counterweight | 927.53 | +13.3 | 0.100% |  |
+| Enchant 2H Weapon - Strength | 926.43 | +12.2 | 0.100% |  |
+| Enchant 2H Weapon - Mighty Healing Power | 925.24 | +11.1 | 0.100% |  |
+| Enchant Weapon - Spell Power | 923.95 | +9.8 | 0.100% |  |
+| Enchant 2H Weapon - Agility | 923.04 | +8.9 | 0.100% |  |
+| Enchant Weapon - Revelation | 922.50 | +8.3 | 0.100% |  |
+| Enchant Weapon - Strength | 921.56 | +7.4 | 0.100% |  |
+| Enchant 2H Weapon - Superior Impact | 921.43 | +7.2 | 0.100% |  |
+| Enchant Weapon - Lifestealing | 921.24 | +7.1 | 0.100% |  |
+| Enchant Weapon - Healing Power | 920.39 | +6.2 | 0.100% |  |
+| Enchant 2H Weapon - Greater Impact | 919.82 | +5.6 | 0.100% |  |
+| Enchant Weapon - Mighty Intellect | 919.54 | +5.3 | 0.100% |  |
+| Enchant Weapon - Agility | 919.45 | +5.3 | 0.100% |  |
+| Enchant 2H Weapon - Impact | 919.02 | +4.8 | 0.100% |  |
+| Enchant 2H Weapon - Lesser Impact | 918.21 | +4.0 | 0.100% |  |
+| Enchant 2H Weapon - Lesser Agility | 917.47 | +3.3 | 0.100% |  |
+| Enchant 2H Weapon - Minor Impact | 917.41 | +3.2 | 0.100% |  |
+| Enchant Weapon - Striking | 916.60 | +2.4 | 0.100% |  |
+| Enchant 2H Weapon - Major Intellect | 916.48 | +2.3 | 0.100% |  |
+| Enchant Weapon - Lesser Striking | 915.80 | +1.6 | 0.100% |  |
+| Enchant 2H Weapon - Lesser Intellect | 915.41 | +1.2 | 0.100% |  |
+| Enchant: Fiery Blaze | 915.11 | ~0.0 | 0.100% |  |
+| Enchant Weapon - Minor Striking | 915.00 | ~0.0 | 0.100% |  |
+| Enchant Weapon - Recovery | 914.46 | ~0.0 | 0.100% |  |
+| Enchant Weapon - Insight | 914.34 | ~0.0 | 0.100% |  |
+| Enchant Weapon - Mighty Spirit | 914.17 | ~0.0 | 0.100% |  |
+| Enchant 2H Weapon - Major Spirit | 914.17 | ~0.0 | 0.100% |  |
+| Enchant 2H Weapon - Lesser Spirit | 914.16 | ~0.0 | 0.100% |  |
+| Enchant Weapon - Icy Chill | 913.94 | ~0.0 | 0.100% |  |
+
+## Left out
+
+- Arcane Mantle of the Dawn (2485, Shoulder): defensive stats only
+- Arcanum of Binding (8726, Weapon): phase 2
+- Chromatic Mantle of the Dawn (2488, Shoulder): defensive stats only
+- Core Armor Kit (2503, Chest): phase 2
+- Core Armor Kit (2503, Feet): phase 2
+- Core Armor Kit (2503, Hands): phase 2
+- Core Armor Kit (2503, Legs): phase 2
+- Enchant 2H Weapon - Grand Arcanist (7941, Weapon): phase 2
+- Enchant 2H Weapon - Grand Inquisitor (7943, Weapon): phase 2
+- Enchant Boots - Greater Stamina (929, Feet): defensive stats only
+- Enchant Boots - Lesser Stamina (254, Feet): defensive stats only
+- Enchant Boots - Minor Stamina (66, Feet): defensive stats only
+- Enchant Boots - Stamina (852, Feet): defensive stats only
+- Enchant Bracer - Deflection (923, Wrist): defensive stats only
+- Enchant Bracer - Greater Stamina (929, Wrist): defensive stats only
+- Enchant Bracer - Inferior Stamina (41, Wrist): defensive stats only
+- Enchant Bracer - Lesser Deflection (925, Wrist): defensive stats only
+- Enchant Bracer - Lesser Stamina (254, Wrist): defensive stats only
+- Enchant Bracer - Minor Deflect (924, Wrist): defensive stats only
+- Enchant Bracer - Minor Stamina (66, Wrist): defensive stats only
+- Enchant Bracer - Spell Power (7655, Wrist): phase 2
+- Enchant Bracer - Stamina (852, Wrist): defensive stats only
+- Enchant Bracer - Superior Deflection (8214, Wrist): defensive stats only
+- Enchant Bracer - Superior Stamina (1886, Wrist): defensive stats only
+- Enchant Chest - Absorption (8220, Chest): changes neither DPS nor mana
+- Enchant Chest - Greater Stamina (850, Chest): defensive stats only
+- Enchant Chest - Inferior Stamina (41, Chest): defensive stats only
+- Enchant Chest - Lesser Absorption (63, Chest): changes neither DPS nor mana
+- Enchant Chest - Lesser Stamina (242, Chest): defensive stats only
+- Enchant Chest - Living Stats (7645, Chest): phase 2
+- Enchant Chest - Major Stamina (1892, Chest): defensive stats only
+- Enchant Chest - Minor Absorption (44, Chest): changes neither DPS nor mana
+- Enchant Chest - Retricutioner (7223, Chest): phase 2
+- Enchant Chest - Stamina (254, Chest): defensive stats only
+- Enchant Chest - Superior Stamina (908, Chest): defensive stats only
+- Enchant Cloak - Defense (848, Back): defensive stats only
+- Enchant Cloak - Dodge (2622, Back): phase 2
+- Enchant Cloak - Fire Resistance (2463, Back): defensive stats only
+- Enchant Cloak - Greater Defense (884, Back): defensive stats only
+- Enchant Cloak - Greater Fire Resistance (2619, Back): defensive stats only
+- Enchant Cloak - Greater Nature Resistance (2620, Back): defensive stats only
+- Enchant Cloak - Greater Resistance (1888, Back): defensive stats only
+- Enchant Cloak - Lesser Fire Resistance (256, Back): defensive stats only
+- Enchant Cloak - Lesser Protection (744, Back): defensive stats only
+- Enchant Cloak - Lesser Shadow Resistance (804, Back): defensive stats only
+- Enchant Cloak - Minor Protection (783, Back): defensive stats only
+- Enchant Cloak - Minor Resistance (65, Back): defensive stats only
+- Enchant Cloak - Resistance (903, Back): defensive stats only
+- Enchant Cloak - Stealth (910, Back): phase 2
+- Enchant Cloak - Subtlety (2621, Back): phase 2
+- Enchant Cloak - Superior Defense (1889, Back): defensive stats only
+- Enchant Gloves - Advanced Herbalism (909, Hands): changes neither DPS nor mana
+- Enchant Gloves - Advanced Mining (906, Hands): changes neither DPS nor mana
+- Enchant Gloves - Advanced Skinning (8210, Hands): changes neither DPS nor mana
+- Enchant Gloves - Fire Power (2616, Hands): phase 2
+- Enchant Gloves - Fishing (846, Hands): changes neither DPS nor mana
+- Enchant Gloves - Frost Power (2615, Hands): phase 2
+- Enchant Gloves - Healing Power (2617, Hands): phase 2
+- Enchant Gloves - Herbalism (845, Hands): changes neither DPS nor mana
+- Enchant Gloves - Lotus Claw (8695, Hands): changes neither DPS nor mana
+- Enchant Gloves - Mining (844, Hands): changes neither DPS nor mana
+- Enchant Gloves - Riding Skill (930, Hands): changes neither DPS nor mana
+- Enchant Gloves - Shadow Power (2614, Hands): phase 2
+- Enchant Gloves - Skinning (865, Hands): changes neither DPS nor mana
+- Enchant Gloves - Superior Agility (2564, Hands): phase 2
+- Enchant Gloves - Threat (2613, Hands): phase 2
+- Enchant Necklace - Deflection (925, Neck): defensive stats only
+- Enchant Weapon - Demonslaying (912, Weapon): changes neither DPS nor mana
+- Enchant Weapon - Dismantle (7210, Weapon): phase 2
+- Enchant Weapon - Grand Crusader (7940, Weapon): phase 2
+- Enchant Weapon - Grand Sorcerer (7942, Weapon): phase 2
+- Enchant Weapon - Lesser Beastslayer (853, Weapon): changes neither DPS nor mana
+- Enchant Weapon - Lesser Elemental Slayer (854, Weapon): changes neither DPS nor mana
+- Enchant Weapon - Minor Beastslayer (249, Weapon): changes neither DPS nor mana
+- Enchant Weapon - Unholy Weapon (1899, Weapon): changes neither DPS nor mana
+- Enchant Weapon - Winter's Might (2443, Weapon): phase 2
+- Eternium Fishing Line (2603, Weapon): changes neither DPS nor mana
+- Flame Mantle of the Dawn (2483, Shoulder): defensive stats only
+- Fortitude of the Scourge (2716, Shoulder): phase 2
+- Frost Mantle of the Dawn (2484, Shoulder): defensive stats only
+- Greater Arcane Amalgamation (1523, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1524, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1525, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1526, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1527, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1528, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1529, Legs): left out by the user (2026-12-22)
+- Greater Arcane Amalgamation (1530, Legs): left out by the user (2026-12-22)
+- Heavy Armor Kit (8484, Chest): defensive stats only
+- Heavy Armor Kit (8484, Feet): defensive stats only
+- Heavy Armor Kit (8484, Hands): defensive stats only
+- Heavy Armor Kit (8484, Legs): defensive stats only
+- Ice Guard (2682, Head): phase 2
+- Ice Guard (2682, Legs): phase 2
+- Legendary Arcane Amalgamation (1532, Legs): left out by the user (2026-12-22)
+- Legendary Arcane Amalgamation (1543, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1483, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1483, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1503, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1503, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1504, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1504, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1505, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1505, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1506, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1506, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1507, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1507, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1508, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1508, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1509, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1509, Legs): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1510, Head): left out by the user (2026-12-22)
+- Lesser Arcane Amalgamation (1510, Legs): left out by the user (2026-12-22)
+- Light Armor Kit (15, Chest): defensive stats only
+- Light Armor Kit (15, Feet): defensive stats only
+- Light Armor Kit (15, Hands): defensive stats only
+- Light Armor Kit (15, Legs): defensive stats only
+- Medium Armor Kit (8481, Chest): defensive stats only
+- Medium Armor Kit (8481, Feet): defensive stats only
+- Medium Armor Kit (8481, Hands): defensive stats only
+- Medium Armor Kit (8481, Legs): defensive stats only
+- Might of the Scourge (2717, Shoulder): phase 2
+- Mithril Spurs (464, Feet): changes neither DPS nor mana
+- Nature Mantle of the Dawn (2486, Shoulder): defensive stats only
+- Power of the Scourge (2721, Shoulder): phase 2
+- Resilience of the Scourge (2715, Shoulder): phase 2
+- Rugged Armor Kit (8490, Chest): defensive stats only
+- Rugged Armor Kit (8490, Feet): defensive stats only
+- Rugged Armor Kit (8490, Hands): defensive stats only
+- Rugged Armor Kit (8490, Legs): defensive stats only
+- Savage Guard (2681, Head): phase 2
+- Savage Guard (2681, Legs): phase 2
+- Shadow Guard (2683, Head): phase 2
+- Shadow Guard (2683, Legs): phase 2
+- Shadow Mantle of the Dawn (2487, Shoulder): defensive stats only
+- Sharpen Blade (1, Weapon): a shaman's spell, not an enchant (user, 2026-12-22)
+- Syncretist's Sigil (2584, Head): phase 2
+- Syncretist's Sigil (2584, Legs): phase 2
+- Thick Armor Kit (8487, Chest): defensive stats only
+- Thick Armor Kit (8487, Feet): defensive stats only
+- Thick Armor Kit (8487, Hands): defensive stats only
+- Thick Armor Kit (8487, Legs): defensive stats only
+- Warden's Signet of Brilliance (8692, Head): left out by the user (2026-12-22)
+- Warden's Signet of Caution (8693, Head): left out by the user (2026-12-22)
+- Warden's Signet of Ferocity (8691, Head): left out by the user (2026-12-22)
+- Warden's Signet of Recovery (8694, Head): left out by the user (2026-12-22)
+- Weapon Chain (37, Weapon): changes neither DPS nor mana
+- Wild Leather Armor Kit (8719, Chest): defensive stats only
+- Wild Leather Armor Kit (8719, Feet): defensive stats only
+- Wild Leather Armor Kit (8719, Hands): defensive stats only
+- Wild Leather Armor Kit (8719, Legs): defensive stats only
+- Zandalar Signet of Might (2606, Shoulder): phase 2
+- Zandalar Signet of Mojo (2605, Shoulder): phase 2
+- Zandalar Signet of Serenity (2604, Shoulder): phase 2

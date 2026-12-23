@@ -10,8 +10,12 @@ Needs Go, Node, and `FOREVER` set to a WoWSims Forever checkout.
 
 ```bash
 export FOREVER=/path/to/forever
-scripts/run_t1.sh          # every step (hours)
-scripts/run_t1.sh page     # rebuild docs/ from runs/
+scripts/run.sh t1-bis all           # every step of the tier 1 list (hours)
+scripts/run.sh pre-bis refine swap  # some steps of the pre-raid list
+scripts/run.sh page                 # rebuild docs/ from runs/
 ```
 
-`tools/prebis/README.md` describes the method.
+Both lists run the same steps (`scripts/run.sh` lists them) into `runs/<list>/<step>`. What sets a list apart, the gear
+it lets in and its setup (build, buffs, consumables, enchants, rotation, fight), is in `scripts/lists/<list>.sh`. A
+stopped run resumes when its step runs again; delete its folder in `runs/` to start it over.
+`tools/prebis/README.md` describes the method, and `page/README.md` describes how the site is built.

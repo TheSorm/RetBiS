@@ -1,0 +1,98 @@
+/* Layout: a top bar, a side menu of pages (a drawer under 900px), and one page at a time in the main column. */
+:root {
+  --bg: #11141b; --surface: #191d27; --raised: #212634; --fg: #e6e8ee; --muted: #98a0b2; --line: #2b3140;
+  --accent: #e0b24a; --accent-soft: #332918;
+  --gain: #5fcf93; --loss: #f08a7d;
+  --unc: #b9a3f2;
+  --q5: #ff8000; --q4: #b98af0; --q3: #6aa6f2; --q2: #6fd07f; --q1: #c9ced9;
+  --display: "Marcellus", "Trajan Pro", Georgia, serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --top: 52px; --side: 232px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--top) + 64px); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--body); }
+h1, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.1; }
+h3 { font-size: 20px; }
+p { margin: 0; }
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.num.gain { color: var(--gain); font-weight: 500; }
+.q5 { color: var(--q5); } .q4 { color: var(--q4); } .q3 { color: var(--q3); } .q2 { color: var(--q2); } .q1, .q0 { color: var(--q1); }
+
+/* Top bar and side menu */
+.topbar { position: sticky; top: 0; z-index: 40; height: calc(var(--top) + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) max(12px, env(safe-area-inset-right, 0px)) 0 max(12px, env(safe-area-inset-left, 0px));
+  display: flex; align-items: center; gap: 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.menu-btn { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); cursor: pointer; }
+.menu-btn:hover { border-color: var(--accent); }
+.brandwrap { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+/* The page's name stays on the site name's line, on its baseline, with the authors below both. */
+.brandline { display: flex; align-items: baseline; gap: 12px; min-width: 0; }
+.brand { font: 20px/1 var(--display); text-decoration: none; white-space: nowrap; }
+.brand b { color: var(--accent); font-weight: 400; }
+/* The authors, small under the site's name. */
+.byline { font-size: 11px; line-height: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.crumb { color: var(--muted); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.side { position: fixed; z-index: 35; top: calc(var(--top) + env(safe-area-inset-top, 0px)); bottom: 0; left: 0; width: var(--side);
+  padding: 16px 10px calc(16px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
+  background: var(--surface); border-right: 1px solid var(--line); overflow-y: auto; transition: transform .2s ease; }
+.side .group + .group { margin-top: 6px; }
+.side a { display: block; padding: 8px 10px; border-radius: 6px; text-decoration: none; font-size: 15px; }
+/* A group's name with its fold arrow; the pages under it show only while it is open. */
+.side .headrow { display: flex; align-items: center; border-radius: 6px; }
+.side .headrow:hover { background: var(--raised); }
+.side a.head { flex: 1; font-weight: 500; }
+.side a.head:hover { background: none; }
+.side .fold { display: grid; place-items: center; width: 32px; height: 32px; margin-right: 2px; border: 0; border-radius: 6px;
+  background: none; color: var(--muted); cursor: pointer; }
+.side .fold:hover { color: var(--fg); }
+.side .fold svg { transition: transform .15s ease; }
+.side .group:not(.open) .fold svg { transform: rotate(-90deg); }
+.side .group:not(.open) .subs { display: none; }
+/* A page inside a group: indented and gray. */
+.side a.sub { padding-left: 22px; margin-top: 1px; color: var(--muted); }
+.side a:hover { background: var(--raised); }
+.side a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+.scrim { position: fixed; inset: 0; z-index: 30; background: rgb(0 0 0 / .5); display: none; }
+main { margin-left: var(--side); transition: margin .2s ease; min-width: 0;
+  padding: 28px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); }
+body.side-closed .side { transform: translateX(-100%); }
+body.side-closed main { margin-left: 0; }
+@media (max-width: 899px) {
+  main { margin-left: 0; }
+  .side { transform: translateX(-100%); box-shadow: 0 0 40px rgb(0 0 0 / .5); }
+  body.side-open .side { transform: none; }
+  body.side-open .scrim { display: block; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .side, main { transition: none; } }
+@media (max-width: 640px) {
+  body { font-size: 14px; }
+  .crumb { display: none; }
+}
+
+/* Pages */
+.view { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px; }
+.view[hidden] { display: none; }
+.view:has(.sheet) { gap: 18px; }
+header.page { display: flex; flex-direction: column; gap: 12px; }
+header.titlebar { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.titlehead { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.soon { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+footer { font-size: 13px; color: var(--muted); }
+/* A toggle of two or more buttons, the pressed one lit. */
+.seg { display: inline-flex; gap: 2px; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 9px; }
+.seg button { border: 0; background: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; color: var(--muted); }
+.seg button:hover { color: var(--fg); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+/* A gear page's two toggles, its sets and Simple / Detailed, are the same size with equal halves (user, 2026-12-22). */
+.seg.sets, .seg.modes { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 168px; }
+.seg.sets button, .seg.modes button { padding: 6px 4px; text-align: center; white-space: nowrap; }

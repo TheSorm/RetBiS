@@ -1,0 +1,47 @@
+// A page's consumable values (prebis -consumable-values, runs/<run>/<pool>.consumes.json) in the shape the raid buff
+// values take (data/buffs.js), so the site draws both the same way:
+//   ref, none   DPS with the build's consumables and with none at all
+//   use, gain   the mana per second the rotation spends, and gains from every source, consumables included, with the
+//               build's consumables; noneGain the mana it gains with none
+//   te, tie     each sim's ± and the tie break's, in percent of DPS
+//   gear        the gear the consumables were simmed in
+//   slots       one per consumable slot: n its name, none its DPS with the slot cleared, tb whether it was tie broken,
+//               mana whether its consumables give mana, ob whether it has its own baseline (the mana potions, so not
+//               summed with the default consumables), sn a note on how it was simmed, and b its consumables (a raid buff
+//               that overwrites the slot's stat among them), each { n name, id item id, wh Wowhead
+//               path (item=…), g gain over none, d DPS, tb tie broken, ne no effect, k in the build's consumables, m mana
+//               per second over none (mana slots), tags its profession and world event, cv which of its stats the
+//               build already gives and by what ("Strength covered by Juju Power"), note a hand-written note
+//               (page/consumable_notes.json) }
+//   left        the consumables left out, each "name (id): why"
+const { r2 } = require("./game");
+const runs = require("./runs");
+const { readNotes } = require("./notes");
+
+// How a slot was simmed, when not like the rest: with the raid buff and the default consumables of other slots that
+// overwrite its stat off, or the mana potions' own baseline.
+const slotNote = s => {
+  const off = [s.raid_buff_off, ...(s.also_off || [])].filter(Boolean);
+  if (off.length) return `${off.join(" and ")} ${off.length > 1 ? "are" : "is"} off in this slot's sims, so each consumable is measured against ${off.length > 1 ? "them" : "it"}.`;
+  return s.other_baseline ? "No offensive potion in this slot's sims, and each mana potion is drunk on cooldown; its mana counts in full, over the cap too." : "";
+};
+
+function consumableValues(run, pool) {
+  const j = runs.json(run, `${pool}.consumes.json`);
+  if (!j) return null;
+  const notes = readNotes("consumable_notes.json", new Set(j.slots.flatMap(s => s.consumables.map(c => c.name))), "consumable");
+  return {
+    ref: r2(j.build_consumables_dps), none: r2(j.no_consumables_dps), use: r2(j.build_mana_use_per_s), gain: r2(j.build_mana_gain_per_s),
+    noneGain: r2(j.no_consumables_mana_gain_per_s), te: j.target_error_pct, tie: j.tie_error_pct, gear: j.gear,
+    slots: j.slots.map(s => ({
+      n: s.slot, none: r2(s.none_dps), tb: !!s.tie_break, ...(s.mana ? { mana: true } : {}), ...(s.other_baseline ? { ob: true } : {}),
+      ...(slotNote(s) ? { sn: slotNote(s) } : {}),
+      b: s.consumables.map(c => ({ n: c.name, id: c.id, wh: c.wowhead, g: r2(c.gain), d: r2(c.dps), tb: !!c.tie_break, ne: !!c.no_effect, k: !!c.in_build,
+        ...(c.mana_per_s != null ? { m: r2(c.mana_per_s) } : {}), ...(c.tags ? { tags: c.tags } : {}), ...(c.covered ? { cv: c.covered } : {}), ...(c.raid_buff ? { rb: true } : {}),
+        ...(notes[c.name] ? { note: notes[c.name] } : {}) })),
+    })),
+    left: j.left_out || [],
+  };
+}
+
+module.exports = { consumableValues };

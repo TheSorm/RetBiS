@@ -1,0 +1,12 @@
+/* The page's own hover texts, drawn in Wowhead's tooltip frame (its universal.css styles .wowhead-tooltip) */
+.owntip { position: fixed; z-index: 2147483646; pointer-events: none; visibility: hidden; }
+.owntip > table > tbody > tr > td { max-width: 360px; white-space: pre-line; }
+/* A tabbed run of hover text lines (fillTip): aligned cells with gray bars between them */
+.owntip .tipgrid { display: grid; column-gap: 6px; align-items: baseline; margin: 2px 0; }
+.owntip .tipgrid .tsep, .owntip .tipgrid .tlab { color: var(--muted); }
+.owntip .tipgrid .tnum { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.owntip .tipgrid .gain { color: var(--gain); }
+/* The "DPS vs BiS: …" line: a loss red, a gain green, the bar between the two numbers gray. A tier comment (the info
+   icon's hover text) is justified. */
+.owntip .tgain { color: var(--gain); } .owntip .tloss { color: var(--loss); } .owntip .tbar { color: var(--muted); }
+.owntip.tipjust > table > tbody > tr > td { text-align: justify; }

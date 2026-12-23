@@ -1,0 +1,57 @@
+<header class="topbar">
+  <button class="menu-btn" id="menu" type="button" aria-label="Menu" aria-controls="side" aria-expanded="true">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <div class="brandwrap">
+    <div class="brandline">
+      <a class="brand" href="#/t1-bis/gear">Retribution <b>BiS</b></a>
+      <span class="crumb" id="crumb"></span>
+    </div>
+    <span class="byline">by Sules, Pride, TheSorm, Baranor and Thorgeirr</span>
+  </div>
+</header>
+
+<nav class="side" id="side" aria-label="Pages">
+  <!-- A group's name opens its Gear page and unfolds it; the arrow folds and unfolds it without leaving the page. -->
+  <div class="group">
+    <div class="headrow">
+      <a class="head" href="#/pre-bis/gear">Pre BiS</a>
+      <button class="fold" type="button" aria-label="Pre BiS pages" aria-controls="subs-pre-bis" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="subs" id="subs-pre-bis">
+      <a class="sub" href="#/pre-bis/gear">Gear</a>
+      <a class="sub" href="#/pre-bis/enchants">Enchants</a>
+      <a class="sub" href="#/pre-bis/raid-buffs">Raid Buffs</a>
+      <a class="sub" href="#/pre-bis/consumables">Consumables</a>
+    </div>
+  </div>
+  <div class="group">
+    <div class="headrow">
+      <a class="head" href="#/t1-bis/gear">T1 BiS</a>
+      <button class="fold" type="button" aria-label="T1 BiS pages" aria-controls="subs-t1-bis" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="subs" id="subs-t1-bis">
+      <a class="sub" href="#/t1-bis/gear">Gear</a>
+      <a class="sub" href="#/t1-bis/enchants">Enchants</a>
+      <a class="sub" href="#/t1-bis/raid-buffs">Raid Buffs</a>
+      <a class="sub" href="#/t1-bis/consumables">Consumables</a>
+    </div>
+  </div>
+</nav>
+<div class="scrim" id="scrim"></div>
+
+<!-- A page is a view: the menu's link #/<data-view> shows it. Pre BiS and T1 BiS each have their own Gear,
+     Enchants, Raid Buffs and Consumables pages. A gear view is drawn from the page data under its data-page key
+     (pages.js), and says "Coming soon" while that page has no data. A raid buff view (data-buffs) is drawn from that
+     page's buff values the same way, a consumable view (data-consumes) from its consumable values, and an enchant view
+     (data-enchants) from its enchant values. -->
+<main>
+  <div class="view gear" data-view="pre-bis/gear" data-title="Pre BiS Gear" data-page="pre-bis" hidden></div>
+  <div class="view" data-view="pre-bis/enchants" data-title="Pre BiS Enchants" data-enchants="pre-bis" hidden></div>
+  <div class="view" data-view="pre-bis/raid-buffs" data-title="Pre BiS Raid Buffs" data-buffs="pre-bis" hidden></div>
+  <div class="view" data-view="pre-bis/consumables" data-title="Pre BiS Consumables" data-consumes="pre-bis" hidden></div>
+  <div class="view gear" data-view="t1-bis/gear" data-title="T1 BiS Gear" data-page="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/enchants" data-title="T1 BiS Enchants" data-enchants="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/raid-buffs" data-title="T1 BiS Raid Buffs" data-buffs="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/consumables" data-title="T1 BiS Consumables" data-consumes="t1-bis" hidden></div>
+</main>

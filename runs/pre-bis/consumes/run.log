@@ -1,0 +1,90 @@
+22:03:03 zone: none
+22:03:03 [all] consumable values in head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+22:03:04 [all] consumable values: 278 consumables in 37 slots, 122 left out, 287 sims at ±0.1%
+22:15:22 sim error for head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor: [USER_ERROR] Infinite loop detected, current action:
+IF = Current Time OpGe VarRef(Delay Major CDs)
+ACTION = Autocast Other Cooldowns
+Stack Trace:
+goroutine 312 [running]:
+runtime/debug.Stack()
+	C:/Program Files/Go/src/runtime/debug/stack.go:26 +0x5e
+github.com/wowsims/forever/sim/core.RecoveredError({0x7ff6ad2cdb18?, 0x2bbcb608e0e0?})
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:222 +0x4c
+github.com/wowsims/forever/sim/core.runIterations.func1()
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:167 +0x3d
+panic({0x7ff6ad2cdb18?, 0x2bbcb608e0e0?})
+	C:/Program Files/Go/src/runtime/panic.go:859 +0x125
+github.com/wowsims/forever/sim/core.(*APLRotation).DoNextAction(0x2bbcb572afc8, 0x2bbcafc6db80)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/apl.go:586 +0x84c
+github.com/wowsims/forever/sim/core.(*Character).initialize.func3(0x2bbcafc6db80)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/character.go:473 +0x8c
+github.com/wowsims/forever/sim/core.(*Simulation).Step(0x2bbcafc6db80)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:766 +0x1ac
+github.com/wowsims/forever/sim/core.(*Simulation).runPendingActions(...)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:710
+github.com/wowsims/forever/sim/core.(*Simulation).runOnce(0x2bbcafc6db80)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:599 +0x45
+github.com/wowsims/forever/sim/core.(*Simulation).run(0x2bbcafc6db80)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:524 +0xf6
+github.com/wowsims/forever/sim/core.runIterations(0x2bbcafb5fbc0, 0x0, 0x0, {{0x0?}}, 0x0, 0x2bbcaef82460)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:215 +0x2e6
+github.com/wowsims/forever/sim/core.RunLanes[...].func2(0x0, {{0x7ff6ad343158}}, 0x2bbcaef82460?)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/round_runner.go:115 +0x2a8
+github.com/wowsims/forever/sim/core/rounds.Run[...].func1.1(0x2bbcb7273f60?, 0x2bbcafb5fb60, {{0x0, 0x0?}, 0x2bbcad7db690?}, 0x7ff6acb47940?)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:109 +0xf0
+github.com/wowsims/forever/sim/core/rounds.Run[...].func1()
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:112 +0x191
+created by github.com/wowsims/forever/sim/core/rounds.Run[...] in goroutine 39
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:94 +0x245
+22:15:43 [all] build's consumables 941.2 DPS, none 774.8 DPS; error bound 0.94 DPS
+22:15:43 [all] consumable tie break Food: Lobster Stew, Smoked Desert Dumplings
+22:15:43 [all] consumable tie break Offensive potion: Major Spellblasting Potion, Major Frenzy Potion, Dragonfire Potion
+22:22:37 [all] consumable tie break: 6 sims to ±0.02% in 6m55s
+22:22:37 wrote runs/prebis_t05_refine_consumes/all.consumes.md
+22:22:37 [all] consumable values done after 19m34s
+22:59 resuming from runs/prebis_t05_refine_consumes/sims.cache
+22:59:42 zone: none
+22:59:42 cache: 292 sims from an earlier run in runs/prebis_t05_refine_consumes/sims.cache
+22:59:42 [all] consumable values in head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+22:59:43 [all] consumable values: 278 consumables in 37 slots, 122 left out, 288 sims at ±0.1%
+22:59:43 sim error for head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor: [USER_ERROR] Infinite loop detected, current action:
+IF = Current Time OpGe VarRef(Delay Major CDs)
+ACTION = Autocast Other Cooldowns
+Stack Trace:
+goroutine 66 [running]:
+runtime/debug.Stack()
+	C:/Program Files/Go/src/runtime/debug/stack.go:26 +0x5e
+github.com/wowsims/forever/sim/core.RecoveredError({0x7ff647f4eff8?, 0x2551f3509970?})
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:222 +0x4c
+github.com/wowsims/forever/sim/core.runIterations.func1()
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:167 +0x3d
+panic({0x7ff647f4eff8?, 0x2551f3509970?})
+	C:/Program Files/Go/src/runtime/panic.go:859 +0x125
+github.com/wowsims/forever/sim/core.(*APLRotation).DoNextAction(0x2551f17c5208, 0x2551f196a6e0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/apl.go:586 +0x84c
+github.com/wowsims/forever/sim/core.(*Character).initialize.func3(0x2551f196a6e0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/character.go:473 +0x8c
+github.com/wowsims/forever/sim/core.(*Simulation).Step(0x2551f196a6e0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:766 +0x1ac
+github.com/wowsims/forever/sim/core.(*Simulation).runPendingActions(...)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:710
+github.com/wowsims/forever/sim/core.(*Simulation).runOnce(0x2551f196a6e0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:599 +0x45
+github.com/wowsims/forever/sim/core.(*Simulation).run(0x2551f196a6e0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:524 +0xf6
+github.com/wowsims/forever/sim/core.runIterations(0x2551ee1440c0, 0x0, 0x0, {{0x0?}}, 0x0, 0x2551ed822be0)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/sim.go:215 +0x2e6
+github.com/wowsims/forever/sim/core.RunLanes[...].func2(0x0, {{0x7ff647fc45b8}}, 0x2551ed822be0?)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/round_runner.go:115 +0x2a8
+github.com/wowsims/forever/sim/core/rounds.Run[...].func1.1(0x2551f35eff60?, 0x2551ee144060, {{0x0, 0x0?}, 0x2551f2dd3010?}, 0x7ff6477c8a60?)
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:109 +0xf0
+github.com/wowsims/forever/sim/core/rounds.Run[...].func1()
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:112 +0x191
+created by github.com/wowsims/forever/sim/core/rounds.Run[...] in goroutine 37
+	C:/Users/Shadow/Documents/projects/forever/sim/core/rounds/run.go:94 +0x245
+22:59:53 [all] build's consumables 941.2 DPS, none 774.8 DPS; error bound 0.94 DPS
+22:59:53 [all] consumable tie break Food: Lobster Stew, Smoked Desert Dumplings
+22:59:53 [all] consumable tie break Offensive potion: Major Spellblasting Potion, Major Frenzy Potion, Dragonfire Potion
+22:59:53 [all] consumable tie break: 6 sims to ±0.02% in 0s
+22:59:53 wrote runs/prebis_t05_refine_consumes/all.consumes.md
+22:59:53 [all] consumable values done after 10s

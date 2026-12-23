@@ -1,0 +1,2555 @@
+{
+  "all": {
+    "back": [
+      {
+        "rank": 1,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Heliotrope Cloak",
+        "id": 18496,
+        "dps": 966.1795178480256,
+        "delta": -2.3497552435452462,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 3,
+        "item": "Cape of the Black Baron",
+        "id": 13340,
+        "dps": 965.2733806388834,
+        "delta": -3.255892452687476,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 4,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 964.9449707728895,
+        "delta": -3.5843023186813525,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Cloak of the Honor Guard",
+        "id": 20073,
+        "dps": 964.4250200744573,
+        "delta": -4.104253017113592,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Masterwork Cape of the Tiger",
+        "id": 10267,
+        "suffix": 12727,
+        "dps": 964.4021175260904,
+        "delta": -4.127155565480507,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 7,
+        "item": "Master's Cloak of the Tiger",
+        "id": 10249,
+        "suffix": 12727,
+        "dps": 964.4021175260904,
+        "delta": -4.127155565480507,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 8,
+        "item": "Supreme Cape of the Tiger",
+        "id": 15437,
+        "suffix": 12727,
+        "dps": 964.4021175260904,
+        "delta": -4.127155565480507,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 9,
+        "item": "Adventurer's Cape of the Tiger",
+        "id": 10258,
+        "suffix": 12727,
+        "dps": 964.4021175260904,
+        "delta": -4.127155565480507,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 10,
+        "item": "Hide of the Wild",
+        "id": 18510,
+        "dps": 964.2404206888181,
+        "delta": -4.288852402752809,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 11,
+        "item": "Regal Direhorn Drape",
+        "id": 280045,
+        "dps": 964.1460472501949,
+        "delta": -4.383225841375975,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Dungeon: The Shaper's Terrace"
+      },
+      {
+        "rank": 12,
+        "item": "Adventurer's Cape of the Gorilla",
+        "id": 10258,
+        "suffix": 12723,
+        "dps": 963.6303353007921,
+        "delta": -4.898937790778746,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 13,
+        "item": "Shroud of the Exile",
+        "id": 15421,
+        "dps": 963.43130262282,
+        "delta": -5.097970468750873,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Quest: In Dreams"
+      },
+      {
+        "rank": 14,
+        "item": "Stalwart Cloak",
+        "id": 272415,
+        "dps": 959.2500268579417,
+        "delta": -9.279246233629124,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Cloak of Flames",
+        "id": 3475,
+        "dps": 959.2500268579417,
+        "delta": -9.279246233629124,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "back",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      }
+    ],
+    "chest": [
+      {
+        "rank": 1,
+        "item": "Timbermaw Tunic",
+        "id": 252484,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Crafted: Leatherworking; recipe: Timbermaw Hold reputation",
+        "locked": "reputation"
+      },
+      {
+        "rank": 2,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 962.5819859119126,
+        "delta": -5.947287179658247,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 3,
+        "item": "Savage Gladiator Chain",
+        "id": 11726,
+        "dps": 961.4655353970041,
+        "delta": -7.063737694566726,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Gladiator pieces worn, no bonus active",
+        "slot": "chest",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 4,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 960.8185000888212,
+        "delta": -7.710773002749647,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 5,
+        "item": "Ogre Forged Hauberk",
+        "id": 18530,
+        "dps": 958.9623111311488,
+        "delta": -9.566961960422077,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 6,
+        "item": "Tombstone Breastplate",
+        "id": 13944,
+        "dps": 958.5355280139114,
+        "delta": -9.993745077659469,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 7,
+        "item": "Scales of the Devourer",
+        "id": 282027,
+        "dps": 956.2921007780612,
+        "delta": -12.237172313509632,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 8,
+        "item": "Plate of the Shaman King",
+        "id": 13168,
+        "dps": 954.9765745984672,
+        "delta": -13.552698493103662,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Tunic of the Crescent Moon",
+        "id": 22409,
+        "dps": 954.7288064342572,
+        "delta": -13.800466657313677,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 10,
+        "item": "Spitfire Breastplate",
+        "id": 20479,
+        "dps": 954.3703081283751,
+        "delta": -14.158964963195785,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 11,
+        "item": "Breastplate of the Chosen",
+        "id": 13090,
+        "dps": 953.8491544091772,
+        "delta": -14.68011868239364,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 12,
+        "item": "Bonebrace Hauberk",
+        "id": 14536,
+        "dps": 953.392244152833,
+        "delta": -15.137028938737899,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 13,
+        "item": "Robes of Dark Summons",
+        "id": 280057,
+        "dps": 950.7384211127562,
+        "delta": -17.790851978814658,
+        "hit": 18,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 14,
+        "item": "Furbolg Rib Protector",
+        "id": 280084,
+        "dps": 949.5843171605692,
+        "delta": -18.944955931001687,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 15,
+        "item": "Burnished Pridescales",
+        "id": 280073,
+        "dps": 949.4132633872416,
+        "delta": -19.116009704329258,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "chest",
+        "source": "Dungeon: Blackmaw Hold"
+      }
+    ],
+    "feet": [
+      {
+        "rank": 1,
+        "item": "Furbolg Berserker's Boots",
+        "id": 287033,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 2,
+        "item": "Highlander's Lamellar Greaves",
+        "id": 20049,
+        "dps": 965.2684354426564,
+        "delta": -3.260837648914503,
+        "hit": 0,
+        "swaps": [
+          "Belt of the Archmage -\u003e Highlander's Lamellar Girdle",
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "3 The Highlander's Resolve pieces worn; 2, 3-piece bonus active; this piece completes the 3-piece",
+        "slot": "feet",
+        "source": "Rep: The League of Arathor Revered; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 3,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 962.5302801263421,
+        "delta": -5.998992965228808,
+        "hit": 10,
+        "swaps": [
+          "Theramore Gauntlets -\u003e Bloodmail Gauntlets",
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "set": "2 Bloodmail Regalia pieces worn; 2-piece bonus active; this piece completes the 2-piece",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 4,
+        "item": "Depleted Thorium Sabatons",
+        "id": 279263,
+        "dps": 962.4963078396323,
+        "delta": -6.032965251938549,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 5,
+        "item": "Death Knight Sabatons",
+        "id": 18692,
+        "dps": 960.2104395560328,
+        "delta": -8.318833535538033,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 6,
+        "item": "Windreaver Greaves",
+        "id": 13967,
+        "dps": 960.005199858347,
+        "delta": -8.524073233223817,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 7,
+        "item": "Hippogryph Hide Boots",
+        "id": 260185,
+        "dps": 959.446128580977,
+        "delta": -9.083144510593911,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Quest: Blackmaw Counter-Offensive"
+      },
+      {
+        "rank": 8,
+        "item": "Triumphant Sabatons of the Tiger",
+        "id": 15678,
+        "suffix": 12727,
+        "dps": 959.3542135291631,
+        "delta": -9.175059562407796,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 9,
+        "item": "Masterwork Boots of the Tiger",
+        "id": 10270,
+        "suffix": 12727,
+        "dps": 959.3542135291631,
+        "delta": -9.175059562407796,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 10,
+        "item": "Exalted Sabatons of the Tiger",
+        "id": 14978,
+        "suffix": 12727,
+        "dps": 959.3542135291631,
+        "delta": -9.175059562407796,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 11,
+        "item": "Supreme Shoes of the Tiger",
+        "id": 15435,
+        "suffix": 12727,
+        "dps": 959.3542135291631,
+        "delta": -9.175059562407796,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 12,
+        "item": "Dragonrider Boots",
+        "id": 18102,
+        "dps": 959.2004080838724,
+        "delta": -9.328865007698482,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 13,
+        "item": "Battlechaser's Greaves",
+        "id": 12555,
+        "dps": 959.0177644794268,
+        "delta": -9.511508612144098,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 14,
+        "item": "Omnicast Boots",
+        "id": 11822,
+        "dps": 958.9897839014213,
+        "delta": -9.539489190149538,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 15,
+        "item": "Kayser's Boots of Precision",
+        "id": 22231,
+        "dps": 958.4794483746001,
+        "delta": -10.049824716970761,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ],
+    "hands": [
+      {
+        "rank": 1,
+        "item": "Theramore Gauntlets",
+        "id": 271940,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 2,
+        "item": "Heartflame Gauntlets",
+        "id": 280028,
+        "dps": 968.0210931048849,
+        "delta": -0.5081799866859456,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Dungeon: The Shaper's Terrace"
+      },
+      {
+        "rank": 3,
+        "item": "Bloodmail Gauntlets",
+        "id": 14615,
+        "dps": 966.6596290420706,
+        "delta": -1.8696440495002662,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 4,
+        "item": "Timbermaw Brawlers",
+        "id": 19049,
+        "dps": 966.1489100265162,
+        "delta": -2.3803630650546665,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking; recipe: Timbermaw Hold reputation",
+        "locked": "reputation"
+      },
+      {
+        "rank": 5,
+        "item": "Theramore Gloves",
+        "id": 271948,
+        "dps": 965.9518596141957,
+        "delta": -2.5774134773752166,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 6,
+        "item": "Storm Gauntlets",
+        "id": 12632,
+        "dps": 965.7355948589937,
+        "delta": -2.793678232577122,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking; Crafted: Blacksmithing"
+      },
+      {
+        "rank": 7,
+        "item": "Theramore Gauntlets",
+        "id": 271941,
+        "dps": 965.5911169750112,
+        "delta": -2.9381561165596395,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 8,
+        "item": "Gordok's Gauntlets",
+        "id": 18367,
+        "dps": 965.2892778802634,
+        "delta": -3.2399952113074733,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Quest: Unfinished Gordok Business"
+      },
+      {
+        "rank": 9,
+        "item": "Gordok's Gloves",
+        "id": 18368,
+        "dps": 964.2774769158889,
+        "delta": -4.251796175681989,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Quest: Unfinished Gordok Business"
+      },
+      {
+        "rank": 10,
+        "item": "Theramore Gloves",
+        "id": 271949,
+        "dps": 963.7892442812762,
+        "delta": -4.740028810294689,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 11,
+        "item": "Devilsaur Gauntlets",
+        "id": 15063,
+        "dps": 963.6726922514063,
+        "delta": -4.856580840164611,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 Devilsaur Armor pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 12,
+        "item": "Skirmisher's Mail Gauntlets",
+        "id": 252586,
+        "dps": 963.5501493907888,
+        "delta": -4.979123700782111,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 13,
+        "item": "Spitfire Gauntlets",
+        "id": 20480,
+        "dps": 962.9902768178185,
+        "delta": -5.538996273752332,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 14,
+        "item": "Stormshroud Gloves",
+        "id": 21278,
+        "dps": 961.7950561083238,
+        "delta": -6.734216983247052,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "set": "1 Stormshroud Armor pieces worn, no bonus active",
+        "slot": "hands",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 15,
+        "item": "Gauntlets of Accuracy",
+        "id": 18349,
+        "dps": 959.7576424649019,
+        "delta": -8.77163062666898,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "hands",
+        "source": "Dungeon: Dire Maul"
+      }
+    ],
+    "head": [
+      {
+        "rank": 1,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 2,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 965.018583767535,
+        "delta": -3.510689324035866,
+        "hit": 20,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 3,
+        "item": "Black Dragonscale Helm",
+        "id": 252605,
+        "dps": 962.3448520652721,
+        "delta": -6.1844210262987644,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 4,
+        "item": "Blue Dragonscale Helm",
+        "id": 252604,
+        "dps": 955.9662489176679,
+        "delta": -12.563024173902932,
+        "hit": 10,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 5,
+        "item": "Eye of Rend",
+        "id": 12587,
+        "dps": 954.7794807955988,
+        "delta": -13.749792295972043,
+        "hit": 5,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 6,
+        "item": "Outlaw's Collar",
+        "id": 279253,
+        "dps": 954.5070860067993,
+        "delta": -14.02218708477153,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 7,
+        "item": "Spellweaver's Turban",
+        "id": 22267,
+        "dps": 953.6400794115003,
+        "delta": -14.889193680070548,
+        "hit": 10,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 8,
+        "item": "Ragefury Eyepatch",
+        "id": 11735,
+        "dps": 953.4073902587422,
+        "delta": -15.121882832828646,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 9,
+        "item": "Backwood Helm",
+        "id": 18421,
+        "dps": 953.1662027433205,
+        "delta": -15.363070348250403,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Quest: The Treasure of the Shen'dralar"
+      },
+      {
+        "rank": 10,
+        "item": "Helm of Latent Power",
+        "id": 18807,
+        "dps": 952.98072030005,
+        "delta": -15.54855279152082,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 11,
+        "item": "Scarlet Executioner's Guise",
+        "id": 284086,
+        "dps": 952.9789216844111,
+        "delta": -15.550351407159724,
+        "hit": 15,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Drop: Western Plaguelands"
+      },
+      {
+        "rank": 12,
+        "item": "Hyperion Helm of the Tiger",
+        "id": 10388,
+        "suffix": 12727,
+        "dps": 952.2196165723823,
+        "delta": -16.309656519188593,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 13,
+        "item": "Masterwork Circlet of the Tiger",
+        "id": 10272,
+        "suffix": 12727,
+        "dps": 952.2196165723823,
+        "delta": -16.309656519188593,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 14,
+        "item": "Foreman's Head Protector",
+        "id": 22223,
+        "dps": 951.9068558228045,
+        "delta": -16.622417268766412,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 15,
+        "item": "Living Crown",
+        "id": 252561,
+        "dps": 951.1997722440965,
+        "delta": -17.329500847474378,
+        "hit": 0,
+        "swaps": [
+          "Berserker Bracers -\u003e Battleborn Armbraces",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      }
+    ],
+    "legs": [
+      {
+        "rank": 1,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Champion's Legplates",
+        "id": 250598,
+        "dps": 968.0210931048849,
+        "delta": -0.5081799866859456,
+        "hit": 0,
+        "swaps": [
+          "Theramore Gauntlets -\u003e Heartflame Gauntlets",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 3,
+        "item": "Pristine Scorpid Leggings",
+        "id": 252606,
+        "dps": 967.9759140491323,
+        "delta": -0.5533590424386148,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 4,
+        "item": "Ironfeather Leggings",
+        "id": 252486,
+        "dps": 964.5278871905924,
+        "delta": -4.001385900978448,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 5,
+        "item": "Sentinel's Lizardhide Pants",
+        "id": 22750,
+        "dps": 962.3863442188101,
+        "delta": -6.142928872760763,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 961.9798054881508,
+        "delta": -6.549467603420112,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 960.6433566111621,
+        "delta": -7.8859164804088095,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 8,
+        "item": "Handcrafted Mastersmith Leggings",
+        "id": 13498,
+        "dps": 959.7563827170595,
+        "delta": -8.772890374511348,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Warbear Woolies",
+        "id": 15065,
+        "dps": 957.3472286711735,
+        "delta": -11.182044420397347,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 10,
+        "item": "Cloudkeeper Legplates",
+        "id": 14554,
+        "dps": 957.1268465587018,
+        "delta": -11.402426532869072,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 11,
+        "item": "Azerothium Legplates",
+        "id": 279265,
+        "dps": 955.313172704493,
+        "delta": -13.216100387077859,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 12,
+        "item": "Legguards of the Chromatic Defier",
+        "id": 12903,
+        "dps": 954.6028055083449,
+        "delta": -13.926467583225985,
+        "hit": 0,
+        "swaps": [
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "legs",
+        "source": "Quest: Legplates of the Chromatic Defier"
+      },
+      {
+        "rank": 13,
+        "item": "Blademaster Leggings",
+        "id": 12963,
+        "dps": 952.9535115078925,
+        "delta": -15.5757615836784,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 14,
+        "item": "Plaguehound Leggings",
+        "id": 18736,
+        "dps": 951.6987199710652,
+        "delta": -16.83055312050567,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 15,
+        "item": "Defias Enforcer's Legguards",
+        "id": 276746,
+        "dps": 948.0184767570173,
+        "delta": -20.51079633455356,
+        "hit": 10,
+        "set": "1 Defias Enforcer's Garb pieces worn, no bonus active",
+        "slot": "legs",
+        "source": "Dungeon: Alcaz Prison"
+      }
+    ],
+    "main_hand": [
+      {
+        "rank": 1,
+        "item": "Destiny",
+        "id": 647,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme; Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 2,
+        "item": "The Blackrock Slicer",
+        "id": 13285,
+        "dps": 959.1845540762359,
+        "delta": -9.344719015334931,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 3,
+        "item": "Malown's Slam",
+        "id": 13393,
+        "dps": 950.8289779997086,
+        "delta": -17.700295091862245,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 4,
+        "item": "Blackblade of Shahram",
+        "id": 12592,
+        "dps": 949.8238122597874,
+        "delta": -18.705460831783512,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 5,
+        "item": "Demonshear",
+        "id": 13348,
+        "dps": 949.7601853886791,
+        "delta": -18.76908770289174,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 6,
+        "item": "The Unstoppable Force",
+        "id": 19323,
+        "dps": 949.1000590100248,
+        "delta": -19.429214081546093,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Arcanite Reaper",
+        "id": 12784,
+        "dps": 946.9675088996171,
+        "delta": -21.561764191953785,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 8,
+        "item": "Blackhand Doomsaw",
+        "id": 12583,
+        "dps": 946.4252440477819,
+        "delta": -22.104029043788955,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Brain Hacker",
+        "id": 1263,
+        "dps": 942.698682043254,
+        "delta": -25.83059104831682,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 10,
+        "item": "Hammer of the Titans",
+        "id": 12796,
+        "dps": 941.555912130683,
+        "delta": -26.973360960887817,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 11,
+        "item": "Stormcarver",
+        "id": 250617,
+        "dps": 938.1255463402136,
+        "delta": -30.403726751357226,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 12,
+        "item": "Tuskblade Halberd",
+        "id": 280059,
+        "dps": 936.06527739597,
+        "delta": -32.46399569560083,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 13,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 931.7775816915341,
+        "delta": -36.75169140003675,
+        "hit": 15,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 14,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 909.2193094831882,
+        "delta": -59.309963608382645,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 15,
+        "item": "Enchanted Battlehammer",
+        "id": 12776,
+        "dps": 899.2900142501543,
+        "delta": -69.23925884141659,
+        "hit": 20,
+        "swaps": [
+          "Arcanoweave Cloak -\u003e Heliotrope Cloak",
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ],
+    "neck": [
+      {
+        "rank": 1,
+        "item": "Mark of Fordring",
+        "id": 15411,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Quest: In Dreams"
+      },
+      {
+        "rank": 2,
+        "item": "Amulet of the Darkmoon",
+        "id": 19491,
+        "dps": 967.2400043910535,
+        "delta": -1.2892687005173684,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "Quest: 1200 Tickets - Amulet of the Darkmoon"
+      },
+      {
+        "rank": 3,
+        "item": "Lady Maye's Pendant",
+        "id": 14558,
+        "dps": 965.3547861288628,
+        "delta": -3.1744869627081016,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 4,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 965.2978068298513,
+        "delta": -3.231466261719561,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 5,
+        "item": "Tempest Talisman",
+        "id": 18317,
+        "dps": 965.2184054013908,
+        "delta": -3.310867690180089,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 6,
+        "item": "Emberfury Talisman",
+        "id": 12929,
+        "dps": 965.0715718448345,
+        "delta": -3.4577012467364057,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 7,
+        "item": "Prismatic Pendant of the Tiger",
+        "id": 12048,
+        "suffix": 12727,
+        "dps": 964.5955821829042,
+        "delta": -3.9336909086666765,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 8,
+        "item": "Beads of Ogre Mojo",
+        "id": 22149,
+        "dps": 964.1578632109721,
+        "delta": -4.371409880598776,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 9,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 964.1200131708914,
+        "delta": -4.40925992067946,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 10,
+        "item": "Orb of the Darkmoon",
+        "id": 19426,
+        "dps": 964.0098816042901,
+        "delta": -4.519391487280814,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "Quest: 1200 Tickets - Orb of the Darkmoon"
+      },
+      {
+        "rank": 11,
+        "item": "Jungle Necklace of the Tiger",
+        "id": 12046,
+        "suffix": 12727,
+        "dps": 963.8485802798674,
+        "delta": -4.680692811703466,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 12,
+        "item": "Granite Necklace of the Tiger",
+        "id": 12036,
+        "suffix": 12727,
+        "dps": 963.8485802798674,
+        "delta": -4.680692811703466,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 13,
+        "item": "Vermilion Necklace of the Tiger",
+        "id": 12027,
+        "suffix": 12727,
+        "dps": 963.8485802798674,
+        "delta": -4.680692811703466,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 14,
+        "item": "Prismatic Pendant of the Gorilla",
+        "id": 12048,
+        "suffix": 12723,
+        "dps": 963.8074006628693,
+        "delta": -4.721872428701545,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "neck",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 15,
+        "item": "Pendant of Celerity",
+        "id": 22340,
+        "dps": 962.9215870291035,
+        "delta": -5.607686062467337,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ],
+    "ranged": [
+      {
+        "rank": 1,
+        "item": "Libram of Fervor",
+        "id": 23203,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "ranged",
+        "source": "World drop / no source data",
+        "locked": "world drop"
+      },
+      {
+        "rank": 2,
+        "item": "Libram of Law",
+        "id": 272435,
+        "dps": 961.9994401468462,
+        "delta": -6.529832944724717,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "ranged",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      }
+    ],
+    "rings": [
+      {
+        "rank": 1,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Don Mauricio's Band of Domination",
+        "id": 22433,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 3,
+        "item": "Channeler's Ring",
+        "id": 272406,
+        "dps": 968.0210931048849,
+        "delta": -0.5081799866859456,
+        "hit": 10,
+        "swaps": [
+          "Theramore Gauntlets -\u003e Heartflame Gauntlets",
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 4,
+        "item": "Magni's Will",
+        "id": 12548,
+        "dps": 967.5069694174243,
+        "delta": -1.022303674146542,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Quest: The Princess's Surprise"
+      },
+      {
+        "rank": 5,
+        "item": "Engraved Band",
+        "id": 260219,
+        "dps": 967.3923241988431,
+        "delta": -1.136948892727787,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Quest: Blackmaw Reclamation"
+      },
+      {
+        "rank": 6,
+        "item": "Painweaver Band",
+        "id": 13098,
+        "dps": 966.6863972374008,
+        "delta": -1.8428758541700745,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 7,
+        "item": "Protector's Band",
+        "id": 19514,
+        "dps": 966.5660764213478,
+        "delta": -1.9631966702230557,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 8,
+        "item": "Rune Band of Wizardry",
+        "id": 22339,
+        "dps": 965.3108881347799,
+        "delta": -3.218384956790942,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "rings",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Cutthroat's Signet",
+        "id": 272408,
+        "dps": 965.2828951960885,
+        "delta": -3.2463778954823965,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      }
+    ],
+    "shoulder": [
+      {
+        "rank": 1,
+        "item": "Highlander's Lamellar Spaulders",
+        "id": 20058,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "set": "1 The Highlander's Resolve pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Mantle of the Timbermaw",
+        "id": 19050,
+        "dps": 967.772548546678,
+        "delta": -0.7567245448929043,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Crafted: Tailoring; recipe: Timbermaw Hold reputation",
+        "locked": "reputation"
+      },
+      {
+        "rank": 3,
+        "item": "Theramore Epaulets",
+        "id": 271956,
+        "dps": 967.1399022251935,
+        "delta": -1.3893708663773623,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 4,
+        "item": "Theramore Pauldrons",
+        "id": 271955,
+        "dps": 967.1399022251935,
+        "delta": -1.3893708663773623,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 5,
+        "item": "Highlander's Plate Spaulders",
+        "id": 20057,
+        "dps": 965.0005921704904,
+        "delta": -3.528680921080422,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Resolution pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Shroud of the Nathrezim",
+        "id": 18720,
+        "dps": 964.6215754714975,
+        "delta": -3.9076976200733498,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 7,
+        "item": "Theramore Shoulderguards",
+        "id": 272957,
+        "dps": 964.2359417621133,
+        "delta": -4.293331329457601,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 8,
+        "item": "Highlander's Lizardhide Shoulders",
+        "id": 20060,
+        "dps": 963.5853806610779,
+        "delta": -4.9438924304929515,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Will pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 9,
+        "item": "Highlander's Mail Pauldrons",
+        "id": 20056,
+        "dps": 963.4855410515353,
+        "delta": -5.043732040035593,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Fortitude pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 10,
+        "item": "Theramore Spaulders",
+        "id": 271959,
+        "dps": 963.185155322755,
+        "delta": -5.344117768815863,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 11,
+        "item": "Theramore Shoulders",
+        "id": 271954,
+        "dps": 962.6744558735005,
+        "delta": -5.854817218070366,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 12,
+        "item": "Theramore Shoulderpads",
+        "id": 271953,
+        "dps": 962.6744558735005,
+        "delta": -5.854817218070366,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 13,
+        "item": "Soulstealer Mantle",
+        "id": 13374,
+        "dps": 960.3814327306546,
+        "delta": -8.147840360916234,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "shoulder",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 14,
+        "item": "Hermit's Pauldron",
+        "id": 275737,
+        "dps": 959.3162892883997,
+        "delta": -9.212983803171142,
+        "hit": 13,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "shoulder",
+        "source": "Quest: Work Well Done"
+      },
+      {
+        "rank": 15,
+        "item": "Savage Gladiator Shoulders",
+        "id": 277117,
+        "dps": 958.8877424469912,
+        "delta": -9.641530644579689,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "set": "1 The Gladiator pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Dungeon: Blackrock Depths"
+      }
+    ],
+    "trinkets": [
+      {
+        "rank": 1,
+        "item": "Darkmoon Card: Maelstrom",
+        "id": 19289,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: Darkmoon Elementals Deck",
+        "locked": "world drop"
+      },
+      {
+        "rank": 2,
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 3,
+        "item": "Highborne Research Tablet",
+        "id": 260205,
+        "dps": 967.1396511516444,
+        "delta": -1.3896219399264282,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "trinkets",
+        "source": "Quest: Your Final Reward"
+      },
+      {
+        "rank": 4,
+        "item": "Adaptive Combat Assistant",
+        "id": 272437,
+        "dps": 966.9312483733621,
+        "delta": -1.5980247182087624,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "trinkets",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Hand of Justice",
+        "id": 11815,
+        "dps": 966.5773305664322,
+        "delta": -1.9519425251386338,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 6,
+        "item": "Blackhand's Breadth",
+        "id": 13965,
+        "dps": 965.9678026556811,
+        "delta": -2.5614704358897598,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "trinkets",
+        "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise"
+      },
+      {
+        "rank": 7,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 959.0044330818582,
+        "delta": -9.524840009712648,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ],
+    "waist": [
+      {
+        "rank": 1,
+        "item": "Belt of the Archmage",
+        "id": 18405,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Crafted: Tailoring"
+      },
+      {
+        "rank": 2,
+        "item": "Vindicator's Belt",
+        "id": 272404,
+        "dps": 966.0568086827683,
+        "delta": -2.47246440880258,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "waist",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 3,
+        "item": "Highlander's Lamellar Girdle",
+        "id": 20042,
+        "dps": 965.745674112348,
+        "delta": -2.7835989792229157,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "2 The Highlander's Resolve pieces worn; 2-piece bonus active; this piece completes the 2-piece",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 4,
+        "item": "Highlander's Plate Girdle",
+        "id": 20041,
+        "dps": 964.012626290786,
+        "delta": -4.5166468007848835,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Resolution pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Might of the Timbermaw",
+        "id": 19044,
+        "dps": 963.2473192929245,
+        "delta": -5.281953798646327,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "waist",
+        "source": "Crafted: Leatherworking; recipe: Timbermaw Hold reputation",
+        "locked": "reputation"
+      },
+      {
+        "rank": 6,
+        "item": "Highlander's Cloth Girdle",
+        "id": 20047,
+        "dps": 962.6734154882118,
+        "delta": -5.855857603359027,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Intent pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Highlander's Chain Girdle",
+        "id": 20043,
+        "dps": 962.3854770173178,
+        "delta": -6.143796074253032,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Determination pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 8,
+        "item": "Highlander's Leather Girdle",
+        "id": 20045,
+        "dps": 962.3854770173178,
+        "delta": -6.143796074253032,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 The Highlander's Purpose pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 9,
+        "item": "Omokk's Girth Restrainer",
+        "id": 13959,
+        "dps": 962.3854770173178,
+        "delta": -6.143796074253032,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "waist",
+        "source": "Quest: Warlord's Command; Quest: Maxwell's Mission"
+      },
+      {
+        "rank": 10,
+        "item": "Warpwood Binding",
+        "id": 18393,
+        "dps": 961.8810902772311,
+        "delta": -6.648182814339748,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 11,
+        "item": "Den Champion's Binding",
+        "id": 287032,
+        "dps": 961.2704731018428,
+        "delta": -7.258799989728118,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "waist",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 12,
+        "item": "Lightforge Belt",
+        "id": 16723,
+        "dps": 960.7621278162559,
+        "delta": -7.767145275314988,
+        "hit": 5,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "set": "1 Lightforge Armor pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 13,
+        "item": "Marksman's Girdle",
+        "id": 22232,
+        "dps": 959.5438877061208,
+        "delta": -8.985385385450058,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 14,
+        "item": "Brigam Girdle",
+        "id": 13142,
+        "dps": 958.8858320810394,
+        "delta": -9.643441010531433,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 15,
+        "item": "Clutch of Andros",
+        "id": 13956,
+        "dps": 957.7219031241768,
+        "delta": -10.807369967394038,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "waist",
+        "source": "Dungeon: Scholomance"
+      }
+    ],
+    "wrist": [
+      {
+        "rank": 1,
+        "item": "Berserker Bracers",
+        "id": 19578,
+        "dps": 968.5292730915709,
+        "delta": -0,
+        "hit": 0,
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 2,
+        "item": "Forest Stalker's Bracers",
+        "id": 19587,
+        "dps": 967.9571251493477,
+        "delta": -0.5721479422231823,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 3,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 966.9095757043771,
+        "delta": -1.6196973871938098,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 4,
+        "item": "Berserker Bracers",
+        "id": 19580,
+        "dps": 966.8108881677924,
+        "delta": -1.7183849237784443,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Dryad's Wrist Bindings",
+        "id": 19595,
+        "dps": 966.7664016390258,
+        "delta": -1.7628714525450278,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Forest Stalker's Bracers",
+        "id": 19589,
+        "dps": 966.4502847754395,
+        "delta": -2.0789883161313583,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Tranquil Wristguards",
+        "id": 279256,
+        "dps": 966.3358802137933,
+        "delta": -2.193392877777569,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 8,
+        "item": "Vambraces of the Sadist",
+        "id": 13400,
+        "dps": 966.2625659837587,
+        "delta": -2.2667071078121808,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 9,
+        "item": "Windtalker's Wristguards",
+        "id": 19582,
+        "dps": 965.8422980401339,
+        "delta": -2.6869750514370025,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 10,
+        "item": "Dryad's Wrist Bindings",
+        "id": 19596,
+        "dps": 965.2092798472052,
+        "delta": -3.319993244365719,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 11,
+        "item": "Spitfire Bracers",
+        "id": 20481,
+        "dps": 964.8571890230783,
+        "delta": -3.672084068492609,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 12,
+        "item": "Blackmaw Bindings",
+        "id": 287030,
+        "dps": 964.5627961552743,
+        "delta": -3.9664769362965444,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 13,
+        "item": "Windtalker's Wristguards",
+        "id": 19583,
+        "dps": 964.2583063924566,
+        "delta": -4.270966699114297,
+        "hit": 0,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates",
+          "Don Mauricio's Band of Domination -\u003e Channeler's Ring"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 14,
+        "item": "Slashclaw Bracers",
+        "id": 13211,
+        "dps": 962.2118615348634,
+        "delta": -6.317411556707498,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 15,
+        "item": "Blackmist Armguards",
+        "id": 12966,
+        "dps": 961.9803233281639,
+        "delta": -6.548949763406995,
+        "hit": 10,
+        "swaps": [
+          "Sentinel's Lamellar Legguards -\u003e Champion's Legplates"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ]
+  }
+}

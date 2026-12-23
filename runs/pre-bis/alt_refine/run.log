@@ -1,0 +1,23 @@
+17:24:43 zone: none
+17:24:43 [all] 0 raid items in the pool; 22 items ranked as source unconfirmed
+17:25:58 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.43 DPS per rating below it
+17:43:25 [all] round 1: 200 proposals, best 945.4 DPS at 50 hit: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+17:43:25 [all]   set The Highlander's Resolve x3: 943.8 DPS
+17:43:25 [all]   set The Highlander's Resolution x2: 940.6 DPS
+17:43:25 [all]   set The Highlander's Purpose x2: 936.8 DPS
+17:43:25 [all]   set Bloodmail Regalia x2: 940.0 DPS
+17:43:25 [all]   set Bloodmail Regalia x3: 935.5 DPS
+17:43:25 [all]   set The Gladiator x2: 929.5 DPS
+18:35:12 [all] tie break best (wins): 945.09 DPS (±0.010%, 1478500 iterations; 945.4 at the search's ±): as is
+18:35:12 [all] tie break forced Amulet of the Darkmoon: 944.51 DPS (±0.010%, 1479700 iterations; 944.8 at the search's ±): neck=Amulet of the Darkmoon
+18:35:12 [all] tie break forced Theramore Epaulets: 944.23 DPS (±0.010%, 1477200 iterations; 944.6 at the search's ±): shoulder=Theramore Epaulets
+18:35:12 [all] tie break forced Theramore Pauldrons: 944.23 DPS (±0.010%, 1477200 iterations; 944.6 at the search's ±): shoulder=Theramore Pauldrons
+18:35:12 [all] tie break forced Forest Stalker's Bracers: 944.95 DPS (±0.010%, 1476400 iterations; 945.3 at the search's ±): wrist=Forest Stalker's Bracers
+18:35:12 [all] tie break forced Vindicator's Belt: 944.55 DPS (±0.010%, 1495700 iterations; 945.0 at the search's ±): waist=Vindicator's Belt
+18:35:12 [all] tie break forced Highlander's Lamellar Girdle: 944.57 DPS (±0.010%, 1494100 iterations; 944.9 at the search's ±): waist=Highlander's Lamellar Girdle
+18:35:12 [all] tie break forced Engraved Band: 944.92 DPS (±0.010%, 1487200 iterations; 945.3 at the search's ±): finger2=Engraved Band
+18:35:12 [all] tie break forced Magni's Will: 944.81 DPS (±0.010%, 1485100 iterations; 945.2 at the search's ±): finger1=Magni's Will, finger2=Don Julio's Band
+18:35:12 [all] tie break forced Protector's Band: 944.11 DPS (±0.010%, 1487300 iterations; 944.5 at the search's ±): finger2=Protector's Band
+18:35:12 [all] tie break: 10 gears within 0.9 DPS, simmed to ±0.010% in 51m47s
+18:35:12 [all] best 945.4 DPS (hit 50, cap 50) after 1h9m14s: head=Lionheart Helm, neck=Mark of Fordring, shoulder=Highlander's Lamellar Spaulders, back=Arcanoweave Cloak, chest=Timbermaw Tunic, wrist=Berserker Bracers, hands=Theramore Gauntlets, waist=Belt of the Archmage, legs=Sentinel's Lamellar Legguards, feet=Furbolg Berserker's Boots, finger1=Don Julio's Band, finger2=Don Mauricio's Band of Domination, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+18:35:12 wrote runs/prebis_alt_refine

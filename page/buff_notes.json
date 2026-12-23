@@ -1,0 +1,13 @@
+{
+  "how_to": "A buff's note shows in its row's hover text on the Raid Buffs pages and in the results file. Keys are buff names as the buff run writes them (runs/<run>/all.buffs.json); a name no run has stops the build.",
+  "Judgement of the Crusader": "Against no Judgement of the Crusader on the target.",
+  "Judgement of the Crusader (Libram of Fervor)": "Against no Judgement of the Crusader on the target. Libram of Fervor adds 33 to its Holy damage bonus.",
+  "Sunder Armor": "Takes the same 2,250 armor as Expose Armor at five stacks. The sim stacks the raid's Sunder Armor over the first five global cooldowns; this shows Expose Armor's number, as if both were up from the pull.",
+  "Trueshot Aura": "Adds nothing: the sim gives it ranged attack power only.",
+  "Hunter's Mark": "Adds nothing: the sim gives it ranged attack power only.",
+  "Leader of the Pack": "The sim gives it the same crit as Moonkin Aura, so both sim the same.",
+  "Moonkin Aura": "The sim gives it the same crit as Leader of the Pack, so both sim the same.",
+  "Flametongue Totem": "Does nothing while Windfury Totem stands; its number is without Windfury Totem.",
+  "Prayer of Spirit": "Spirit regenerates mana only outside the five-second rule, and Ret casts nearly all fight.",
+  "Faction Banner": "Spirit regenerates mana only outside the five-second rule, and Ret casts nearly all fight."
+}

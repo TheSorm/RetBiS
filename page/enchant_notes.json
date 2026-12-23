@@ -1,0 +1,3 @@
+{
+  "how_to": "An enchant's note shows in its row's hover text on the Enchants pages and in the results file. Keys are enchant names as the enchant run writes them (runs/<run>/all.enchants.json); a name no run has stops the build."
+}

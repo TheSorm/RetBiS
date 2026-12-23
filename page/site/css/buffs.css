@@ -1,0 +1,54 @@
+/* Raid buff pages: the totals at the top, then one window per buff slot, four to a row */
+/* The DPS sum and the mana sum are two rows of one grid, so each sign and number sits under the one above it; every
+   cell lines up on its number's baseline */
+.bsum { display: grid; grid-template-columns: repeat(11, auto); justify-content: start; align-items: last baseline;
+  gap: 0 18px; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.bline { grid-column: 1 / -1; align-self: stretch; margin: 16px 0; border-top: 1px solid var(--line); }
+.bop { font: 400 26px/1 var(--mono); color: var(--muted); }
+/* Mana used stands apart from the mana sum, in purple */
+.bgap { width: 1px; align-self: stretch; background: var(--line); }
+.bused { color: #c084fc; }
+/* On a phone the numbers shrink so both sums fit the width; Mana used goes below them */
+@media (max-width: 520px) {
+  .bsum { grid-template-columns: repeat(9, auto); column-gap: 4px; padding: 14px 10px; }
+  .bsum .bval { font-size: 16px; }
+  .bsum .blabel { font-size: 9px; letter-spacing: 0; }
+  .bop { font-size: 15px; }
+  .bfill, .bgap { display: none; }
+  .buse { grid-column: 1 / span 4; margin-top: 14px; }
+}
+.bstat { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+/* A part that loses DPS is red */
+.bval.loss { color: var(--loss); }
+/* The page's own part of the box: its name in the accent colour */
+.bstat.bcur .blabel { color: var(--accent); }
+.bstat[title], .bstat[data-tip] { cursor: help; }
+.blabel { font-size: 11.5px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.bval { font-size: 28px; line-height: 1.15; }
+
+/* Windows in a row stretch to the tallest, so the rows line up */
+.bgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@container (max-width: 1000px) { .bgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (max-width: 740px) { .bgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 480px) { .bgrid { grid-template-columns: 1fr; } }
+.swin.bwin .slist { height: auto; }
+/* The column label always sits on its own line under the window's name, at the right, so every window's header looks
+   the same whatever its name's length (user, 2026-12-22) */
+.swin.bwin .shead { flex-basis: 100%; }
+/* Consumable windows: five rows tall, the rest scrolls */
+.swin.bwin.cwin .slist { height: calc(5 * 50px); }
+.swin.bwin .srow:last-child { border-bottom: 0; }
+/* The stand-alone buffs: one window the grid's width, its rows four to a line like the windows above */
+.bwrap { display: flex; flex-direction: column; gap: 12px; }
+/* Each row draws the line on its right; the window clips the last column's. */
+.swin.bwide .slist { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.swin.bwide .srow { border-bottom: 1px solid var(--line); box-shadow: 1px 0 0 var(--line); }
+@container (max-width: 1000px) { .swin.bwide .slist { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (max-width: 740px) { .swin.bwide .slist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 480px) { .swin.bwide .slist { grid-template-columns: 1fr; } }
+.gicon.bicon { color: var(--line); }
+.btag { font-weight: 600; letter-spacing: .02em; }
+.btag.none { color: var(--loss); }
+/* Mana per second, and the "Mana/s" in a window's header: blue */
+.bmana { color: #6fb0ff; }
+.schg.bmana { font-weight: 500; }
