@@ -52,7 +52,7 @@
 	{ "item": "Lionheart Helm", "tier": "A", "comment": "Lionheart Helm is a crafted item, which makes it significantly easier to get than other items here. Its amazing +2% hit on top of that makes gearing very easy. We recommend that you craft it ASAP if you have the gold for it, and not pay too much attention to your head slot until Crown of the Wild King drops.", "hit": true, "expensive": true },
 	{ "item": "Helm of the Empty Vessel", "tier": "A", "exp": true, "ret": true},
 	{ "item": "Hood of Fractured Halls", "tier": "B", "hit": true},
-	{ "item": "Stalwart Helm", "tier": "B", "hit": true},
+	{ "item": "Stalwart Helm", "tier": "B", "hit": true, "expensive": true},
 	{ "item": "Helm of the Unbreakable", "tier": "B", "tank": true, "exp": true},
 	{ "item": "Black Dragonscale Helm", "tier": "B"},
 	{ "item": "Tempestwing Circlet", "tier": "B", "caster": true},
@@ -74,7 +74,7 @@
 	{ "item": "Mark of Fordring", "tier": "B"},
 	{ "item": "Shockseed Amulet", "tier": "B", "caster": true},
 	{ "item": "Amulet of the Darkmoon", "tier": "B", "not_worth": true},
-	{ "item": "Eskhandar's Collar", "tier": "B"},
+	{ "item": "Eskhandar's Collar", "tier": "B", "melee": true, "comment": "Leave this one to classes that want the set, like rogues."},
 
 
 	{ "item": "Mantle of Desire", "tier": "S", "ret": true, "comment": "Amazing item that sadly gets overshadowed by the great hit options in this slot."},
