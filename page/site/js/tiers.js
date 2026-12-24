@@ -1,8 +1,9 @@
 // The Simple view's hand-set tiers (P.tiers, by rowKey: [tier, comment, hit, at, role, marks, exp], at the entry's place in
-// its list, role "tank", "caster", "healer", "melee" (melee and hunters) or "", and marks "not_worth", "expensive" and "budget" where set).
+// its list, role "tank", "caster", "healer", "melee" (melee and hunters) or "", and marks "not_worth", "expensive", "budget" and "ret" where set).
 // The box's hover text is the item's DPS change. A box with a comment has a "!" icon left of it whose hover text is
 // the comment, a hit item's box shows HIT under its tier and an expertise item's EXP (both: HIT, then EXP). An expensive item shows the game's gold coin, a budget
-// option its copper coin and an item not worth getting a red X in place of the "!", commented or not, each with the
+// option its copper coin, an item not worth getting a red X and an item few others want the Retribution icon ("ret",
+// user, 2026-12-24) in place of the "!", commented or not, each with the
 // comment (or MARK_NOTE) as its hover text. A tank item has a shield left of those, a caster item the mage's class
 // icon, a healer item Flash Heal's icon, a melee item (melee and hunters) the game's melee damage icon. That icon's hover text asks to pass the item to
 // that role (ROLE_NOTE), or is the comment when there is one (user, 2026-12-23): the role icon then holds the comment
@@ -34,7 +35,8 @@ const ROLE_NOTE = {
   melee: "A good item, but pass it to melee or hunters if they need it.",
 };
 // A mark's hover text when the entry has no comment.
-const MARK_NOTE = { expensive: "Expensive.", not_worth: "Not worth getting.", budget: "A budget option." };
+const MARK_NOTE = { expensive: "Expensive.", not_worth: "Not worth getting.", budget: "A budget option.",
+  ret: "Very little competition on this item." };
 function tierBox(r, tip = dpsTip(r)) {
   const [t, c, hit, , role, marks = [], exp] = tierOf(r);
   const box = `<span class="tier tq${TIER_QUALITY[tierLetter(t)] ?? 0}${hit ? " thit" : ""}${exp ? " texp" : ""}" title="${esc(tip)}">${esc(t)}</span>`;

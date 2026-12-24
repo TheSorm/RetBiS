@@ -14,7 +14,7 @@ const path = require("path");
 const PAGES = require("./pages");
 // The same key as site/js/tiers.js rowKey: one item can show with several suffixes.
 const rowKey = r => r.sx ? `${r.id}:${r.sx}` : String(r.id);
-const MARKS = ["not_worth", "expensive", "budget"];
+const MARKS = ["not_worth", "expensive", "budget", "ret"];
 const ROLES = ["tank", "caster", "healer", "melee"];
 const FLAGS = ["hit", "exp", ...ROLES, ...MARKS];
 

@@ -30,6 +30,8 @@
 .tinfo.texpensive { background-image: url(https://wow.zamimg.com/images/icons/money-gold.gif); }
 .tinfo.tbudget { background-image: url(https://wow.zamimg.com/images/icons/money-copper.gif); }
 .tinfo.tnot_worth { background-image: url(https://wow.zamimg.com/images/icons/delete.gif); }
+/* "ret": the Retribution talent tree's icon (Aura of Light), a full spell icon drawn like the role icons. */
+.tinfo.tret { border-radius: 3px; background-size: cover; background-image: url(https://wow.zamimg.com/images/wow/icons/medium/spell_holy_auraoflight.jpg); }
 .trole { width: 18px; height: 18px; border-radius: 3px; background: no-repeat center / cover; cursor: help; }
 .trole.ttank { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/inv_shield_06.jpg); }
 .trole.tcaster { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/classicon_mage.jpg); }
