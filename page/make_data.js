@@ -30,7 +30,8 @@ const INPUTS = path.join(__dirname, "..", "inputs");
 const LOOKS = [{ slot: "shirt", id: 221316, n: "Premo's Poise-Demanding Uniform", i: 55 }, { slot: "tabard", id: 5976, n: "Guild Tabard", i: 1 }];
 
 function buildPage(cfg) {
-  const sets = cfg.sets.map(s => { const g = runs.searchGear(s.search, cfg.pool); return g && { label: s.label, ...g }; }).filter(Boolean);
+  const found = cfg.sets.map(s => { const g = runs.searchGear(s.search, cfg.pool); return g && { label: s.label, ...g }; });
+  const sets = found.filter(Boolean);
   if (!sets.length) { console.log(cfg.key + ": no gear search has run"); return null; }
   for (const s of sets) for (const g of LOOKS) if (!s.gear.some(x => x.slot === g.slot)) s.gear.push({ ...g, q: 1, h: 0, s: "", e: "" });
   for (const s of sets.slice(1)) s.vs = r1(s.dps - sets[0].dps);
@@ -38,7 +39,8 @@ function buildPage(cfg) {
 
   const j = cfg.swap && runs.swap(cfg.swap, cfg.pool);
   const settings = JSON.parse(fs.readFileSync(path.join(INPUTS, cfg.export.settings), "utf8"));
-  const p = { sets, forever: settings.forever_commit, file: cfg.export.file };
+  // The set the page opens on, or the first while that set's search has not run.
+  const p = { sets, open: Math.max(0, sets.indexOf(found[cfg.open || 0])), forever: settings.forever_commit, file: cfg.export.file };
   if (cfg.buffs) p.buffs = buffValues(cfg.buffs, cfg.pool) || undefined;
   if (cfg.consumes) p.consumes = consumableValues(cfg.consumes, cfg.pool) || undefined;
   if (cfg.enchants) p.enchants = enchantValues(cfg.enchants, cfg.pool) || undefined;

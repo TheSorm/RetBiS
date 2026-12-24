@@ -5,6 +5,7 @@
 // step; the list's own file in scripts/lists/ holds only what it lets in. A page shows a section once its run exists:
 //   sets     the gear sets the page's toggle switches between, first set first: refine and alt_refine, the searches'
 //            best gear refined
+//   open     the set the page opens on, by its place in sets (0 when left out)
 //   swap     the ranking of every item swapped into the first set, the page's slot lists
 //   extra    side rankings whose items join the slot lists: items the search's level filter kept out (lowlevel), and
 //            zone and mob-type items measured with no zone or target
@@ -23,7 +24,7 @@ const RAIDS = [
   { name: "The Barrow Deeps", step: "barrow", areas: [7, 8] },
 ];
 
-function gearPage({ key, pool, first, export: exp }) {
+function gearPage({ key, pool, first, open = 0, export: exp }) {
   const run = step => `${key}/${step}`;
   return {
     key, pool,
@@ -31,6 +32,7 @@ function gearPage({ key, pool, first, export: exp }) {
       { label: first, search: run("refine") },
       { label: "Alternative", search: run("alt_refine") },
     ],
+    open,
     swap: run("swap"),
     extra: [run("lowlevel"), run("zone_none"), run("mob_none")],
     zones: { none: run("zone_none"), raids: RAIDS.map(z => ({ name: z.name, run: run("zone_" + z.step), areas: z.areas })) },
@@ -45,7 +47,8 @@ function gearPage({ key, pool, first, export: exp }) {
 
 module.exports = [
   gearPage({
-    key: "t1-bis", pool: "raid", first: "Tier 1",
+    // T1 BiS opens on the Alternative (user, 2026-12-24).
+    key: "t1-bis", pool: "raid", first: "Tier 1", open: 1,
     export: { file: "retribution_t1_bis.json", title: "Retribution Paladin tier 1 best in slot, WoW Forever", settings: "run_info.json" },
   }),
   gearPage({
