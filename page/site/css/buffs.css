@@ -37,6 +37,8 @@
 .swin.bwin .shead { flex-basis: 100%; }
 /* Consumable windows: five rows tall, the rest scrolls */
 .swin.bwin.cwin .slist { height: calc(5 * 50px); }
+/* Raid buff slot windows: three rows tall, the rest scrolls; the stand-alone window keeps its full height */
+.swin.bwin.rwin:not(.bwide) .slist { height: calc(3 * 50px); }
 /* A one-line row (an enchant with no second line): shorter, with a smaller icon. A window whose rows are all one line
    is five of them tall. */
 .swin.bwin .srow.one { height: 36px; }

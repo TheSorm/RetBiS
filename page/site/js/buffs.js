@@ -26,9 +26,10 @@ const manaNum = m => `<span class="schg num bmana">${Math.abs(m) < 0.05 ? "~0.0"
 const MANA = '<span class="bmana">Mana/s</span>';
 
 // What the raid buff page says where the consumable and enchant pages say otherwise (CONSUME_TEXT, ENCHANT_TEXT). group
-// is the page's part of the box at the top (kitBox).
+// is the page's part of the box at the top (kitBox). Its slot windows are three rows tall and scroll (rwin, user
+// 2026-12-24).
 const BUFF_TEXT = {
-  group: "buffs", alone: "Stand-alone buffs", inKit: "In the default raid buffs",
+  group: "buffs", cls: "rwin", alone: "Stand-alone buffs", inKit: "In the default raid buffs",
   name: buffName,
   meta: b => esc(buffRank(b)),
 };

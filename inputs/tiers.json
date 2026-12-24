@@ -103,7 +103,7 @@
 	{ "item": "Cloak of Wild Majesty", "tier": "B", "caster":true},
 	{ "item": "Phantom Commander Cloak", "tier": "B"},
 
-	{ "item": "Warplate of Burden", "tier": "S+", "comment": "Very odd item: it is BiS even without the bonus, especially if you are already close to the 6.5% expertise cap. Better stuff your bags and get that extra bonus."},
+	{ "item": "Warplate of Burden", "tier": "S+", "comment": "Very odd item: it is BiS even without the bonus, especially if you are already close to the 6.5% expertise cap. Better stuff your bags and get that extra bonus (around 4-6 DPS)."},
 	{ "item": "Convergence Plate", "tier": "S", "ret": true, "exp": true},
 	{ "item": "Justice Breastplate", "tier": "S", "comment": "Very strong item even without the set bonus.", "exp": true},
 	{ "item": "Scarletfang Vest", "tier": "A", "hit": true, "comment": "Great hit option, but other slots are better places to get hit.", "exp": true},
