@@ -1,0 +1,18 @@
+18:57:36 zone: none
+18:57:36 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:57:36 [raid] -swap-items: 1 of 1 ids are in the pool
+18:57:36 [raid] swap ranking, hit ignored: 6 sims
+18:57:49 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:57:49 [raid] swap ranking, full impact: 0 sims
+18:57:49 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/family_Furbolg/sims.cache
+23:16:43 zone: none
+23:16:43 cache: 6 sims from an earlier run in runs/t1-bis/family_Furbolg/sims.cache
+23:16:43 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:43 [raid] -swap-items: 1 of 1 ids are in the pool
+23:16:43 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:43 [raid] swap ranking, hit ignored: 6 sims
+23:16:43 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:43 [raid] swap ranking, full impact: 0 sims
+23:16:43 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:43 [raid] wrote the swap ranking

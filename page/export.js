@@ -153,6 +153,7 @@ function exportPage(cfg, p) {
       } : {}),
     },
     sets: p.sets.map((s, i) => ({ name: s.label, dps: s.dps, ...(i ? { dps_against_bis: s.vs } : {}), gear_hit_rating: s.hit, hit_cap_rating: s.cap,
+      ...(s.expCap != null ? { gear_expertise_rating: r1(s.exp), expertise_cap_rating: r1(s.expCap) } : {}),
       gear: s.gear.map(g => ({ slot: g.slot, ...item(g), enchant: g.e || null, set: g.set || null,
         ...(i ? { also_in_bis: firstIds.has(g.id) } : { slot_worth_dps: L?.empty[slotKey(g.slot)] == null ? null : r1(L.bestCap - L.empty[slotKey(g.slot)]) }),
         source: source(g) })),

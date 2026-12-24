@@ -30,13 +30,18 @@ type swapRow struct {
 	loss     float64        // ref - dps
 	fullDps  float64        // for an item with hit: the swapped gear, the rest 5% under the cap and the item's hit on top
 	fullRef  float64        // the best gear the same way, its own piece's hit on top
-	worn     bool
-	setNote  string
-	g        gear
-	bonus    int32    // for a set piece's extra row: the piece count its set's bonus is switched on at
-	ownSet   int32    // the set's piece count, when the item's own piece is what switches a bonus on (-own-bonus)
-	setLoss  float64  // with ownSet: the loss with the item counted as its set's piece
-	places   []*place // a ring or trinket: the item in place of each worn one, legal ones only
+	fullRefP *float64       // where fullRef's sim puts its DPS
+	expFull  bool           // the swap took the gear past the expertise cap: dps and ref are its expertise full impact
+	// For a worn set piece measured without its own bonus, in a slot with a swap past the expertise cap: that loss, and
+	// for a piece with hit its hit full impact, on the expertise base (each sim's DPS and its reference's).
+	expBase [4]*float64
+	worn    bool
+	setNote string
+	g       gear
+	bonus   int32    // for a set piece's extra row: the piece count its set's bonus is switched on at
+	ownSet  int32    // the set's piece count, when the item's own piece is what switches a bonus on (-own-bonus)
+	setLoss float64  // with ownSet: the loss with the item counted as its set's piece
+	places  []*place // a ring or trinket: the item in place of each worn one, legal ones only
 }
 
 // A ring or trinket in place of one of the best gear's two: the plain swap, its hit held at the cap, and for an item
@@ -50,6 +55,8 @@ type place struct {
 	ref      float64 // the best gear, its hit held at the cap
 	fullDps  float64
 	fullRef  float64
+	fullRefP *float64
+	expFull  bool
 }
 
 // The hit rating 5% of hit chance takes: the full-impact base sits this far under the cap.
@@ -60,6 +67,12 @@ const fullImpactGap = 5 * core.HitRatingPerHitPercent
 // the hit-ignored loss, which orders every list. An item with hit also gets its full impact: the gear without the
 // slot sits 5% of hit under the cap and the item's own hit goes on top, against the best gear's own piece on the same
 // base. Rings and trinkets go in place of whichever worn item gives more DPS, hit ignored.
+//
+// A swap that takes the gear past the expertise cap is measured by its expertise full impact alone (user, 2026-12-23):
+// the gear without the slot sits 5% of expertise under the expertise cap and the item's own expertise goes on top,
+// against the best gear's own piece on the same base, hit held at the cap as in every swap. Its hit full impact, for
+// an item with hit, sits on that expertise base too. A swap that stays at or under the cap keeps its plain number,
+// since all of its expertise counts there already.
 func swapRanking(run *poolRun) {
 	setCapBasis(run.settings, run.enchants)
 	saved := compensate
@@ -70,6 +83,10 @@ func swapRanking(run *poolRun) {
 	iters := *finalIters
 	atCap := func(g gear) float64 { return capFor(g) - gearHit(g, enchants) }
 	underCap := func(g gear, own float64) float64 { return capFor(g) - fullImpactGap - (gearHit(g, enchants) - own) }
+	expCap := expCapFor(best)
+	overExp := func(g gear) bool { return gearExp(g, enchants) > expCap+0.01 }
+	expBase := func(g gear, own float64) float64 { return expCap - fullImpactExpGap - (gearExp(g, enchants) - own) }
+	log.Printf("[%s] expertise: the best gear has %.0f rating against a cap of %.0f", run.name, gearExp(best, enchants), expCap)
 
 	var jobs []job
 	var bestDps, refIgn float64
@@ -93,8 +110,6 @@ func swapRanking(run *poolRun) {
 		log.Printf("[%s] wrote the set bonus values", run.name)
 		return
 	}
-
-	offHand := bestOffHand(run, settings, enchants, best, iters)
 
 	// Each slot's candidates: the pool's screened items and the ranked-only ones that fit.
 	candidatesFor := func(key proto.ItemSlot) []*candidate {
@@ -146,6 +161,14 @@ func swapRanking(run *poolRun) {
 		if p, ok := pairOf[key]; ok {
 			slots = p[:]
 		}
+		// One-handed weapons are not ranked: Retribution wears a two-hander (user, 2026-12-23).
+		cands := slices.DeleteFunc(candidatesFor(key), func(c *candidate) bool {
+			return key == proto.ItemSlot_ItemSlotMainHand && !c.twoHand
+		})
+		// Under -swap-items a slot none of the items fits is not simmed at all, its empty slot included.
+		if *swapItems != "" && len(cands) == 0 {
+			continue
+		}
 		// The slot left empty (for a pair, either one of its two), its hit held at the cap.
 		emptyDps[key] = make([]float64, len(slots))
 		for i, s := range slots {
@@ -156,7 +179,7 @@ func swapRanking(run *poolRun) {
 			}
 			jobs = append(jobs, job{g: gg, iters: iters, out: &emptyDps[key][i], bonusHit: atCap(gg)})
 		}
-		for _, c := range candidatesFor(key) {
+		for _, c := range cands {
 			r := &swapRow{c: c, key: key, hit: c.hit}
 			t := &trial{row: r}
 			for _, s := range slots {
@@ -166,24 +189,13 @@ func swapRanking(run *poolRun) {
 				}
 				gg[s] = c
 				if s == proto.ItemSlot_ItemSlotMainHand {
-					if c.twoHand {
-						gg[proto.ItemSlot_ItemSlotOffHand] = nil
-					} else {
-						if offHand == nil {
-							continue
-						}
-						gg[proto.ItemSlot_ItemSlotOffHand] = offHand
-						r.other = offHand
-					}
+					gg[proto.ItemSlot_ItemSlotOffHand] = nil
 				}
 				if !legal(gg) {
 					continue
 				}
 				t.gs = append(t.gs, gg)
 				t.slots = append(t.slots, s)
-			}
-			if r.other != nil {
-				r.hit += r.other.hit
 			}
 			if r.worn {
 				r.g = best
@@ -214,8 +226,40 @@ func swapRanking(run *poolRun) {
 		}
 		return h
 	}
-	fullRefs := map[int]*float64{}
+	// The expertise of the best gear's pieces in the place a swap took.
+	ownExp := func(s proto.ItemSlot) float64 {
+		e := 0.0
+		if best[s] != nil {
+			e += best[s].exp
+		}
+		if s == proto.ItemSlot_ItemSlotMainHand && best[proto.ItemSlot_ItemSlotOffHand] != nil {
+			e += best[proto.ItemSlot_ItemSlotOffHand].exp
+		}
+		return e
+	}
+	// Queues the hit full impact of gear g, the item in place s carrying hit h and expertise e, into out, and returns
+	// where the best gear's sim it is measured against puts its DPS. That sim is shared by every place with the same
+	// own hit, and past the expertise cap the same own expertise.
+	fullRefs := map[string]*float64{}
 	var fullJobs []job
+	addFull := func(out *float64, g gear, h, e float64, s proto.ItemSlot) *float64 {
+		oh := ownHit(s)
+		j := job{g: g, iters: iters, out: out, bonusHit: underCap(g, h)}
+		ref := job{g: best, iters: iters, bonusHit: underCap(best, oh)}
+		key := fmt.Sprint(int(math.Round(oh)))
+		if overExp(g) {
+			oe := ownExp(s)
+			j.bonusExp, ref.bonusExp = expBase(g, e), expBase(best, oe)
+			key += fmt.Sprintf("/exp%d", int(math.Round(oe)))
+		}
+		fullJobs = append(fullJobs, j)
+		if fullRefs[key] == nil {
+			fullRefs[key] = new(float64)
+			ref.out = fullRefs[key]
+			fullJobs = append(fullJobs, ref)
+		}
+		return fullRefs[key]
+	}
 	bySlot := map[proto.ItemSlot][]*swapRow{}
 	for _, t := range trials {
 		r := t.row
@@ -276,25 +320,13 @@ func swapRanking(run *poolRun) {
 	for _, t := range trials {
 		r := t.row
 		if hasFull(r) {
-			fullJobs = append(fullJobs, job{g: r.g, iters: iters, out: &r.fullDps, bonusHit: underCap(r.g, r.hit)})
-			h := ownHit(r.slot)
-			k := int(math.Round(h))
-			if fullRefs[k] == nil {
-				fullRefs[k] = new(float64)
-				fullJobs = append(fullJobs, job{g: best, iters: iters, out: fullRefs[k], bonusHit: underCap(best, h)})
-			}
+			r.fullRefP = addFull(&r.fullDps, r.g, r.hit, r.c.exp, r.slot)
 			// A ring's or trinket's other place, on that place's own base.
 			for _, p := range r.places {
 				if p.slot == r.slot {
 					continue
 				}
-				fullJobs = append(fullJobs, job{g: p.g, iters: iters, out: &p.fullDps, bonusHit: underCap(p.g, r.hit)})
-				h := ownHit(p.slot)
-				k := int(math.Round(h))
-				if fullRefs[k] == nil {
-					fullRefs[k] = new(float64)
-					fullJobs = append(fullJobs, job{g: best, iters: iters, out: fullRefs[k], bonusHit: underCap(best, h)})
-				}
+				p.fullRefP = addFull(&p.fullDps, p.g, r.hit, r.c.exp, p.slot)
 			}
 		}
 	}
@@ -314,13 +346,7 @@ func swapRanking(run *poolRun) {
 			r.loss = r.ref - r.dps
 			r.setNote = setNote(r.c, r.g)
 			if r.hit > 0 {
-				fullJobs = append(fullJobs, job{g: r.g, iters: iters, out: &r.fullDps, bonusHit: underCap(r.g, r.hit)})
-				h := ownHit(r.slot)
-				k := int(math.Round(h))
-				if fullRefs[k] == nil {
-					fullRefs[k] = new(float64)
-					fullJobs = append(fullJobs, job{g: best, iters: iters, out: fullRefs[k], bonusHit: underCap(best, h)})
-				}
+				r.fullRefP = addFull(&r.fullDps, r.g, r.hit, r.c.exp, r.slot)
 			}
 			bySlot[r.key] = append(bySlot[r.key], r)
 			trials = append(trials, &trial{row: r})
@@ -330,20 +356,99 @@ func swapRanking(run *poolRun) {
 	simAll(settings, enchants, fullJobs)
 	for _, t := range trials {
 		if r := t.row; hasFull(r) {
-			r.fullRef = *fullRefs[int(math.Round(ownHit(r.slot)))]
+			r.fullRef = *r.fullRefP
 			for _, p := range r.places {
 				if p.slot != r.slot {
-					p.fullRef = *fullRefs[int(math.Round(ownHit(p.slot)))]
+					p.fullRef = *p.fullRefP
 				}
 			}
 		}
 	}
 
+	// Every swap past the expertise cap, a ring's or trinket's in each place it takes, again by its expertise full
+	// impact, against the best gear on the same base: one reference sim per own piece's expertise.
+	expRefs := map[int]*float64{}
+	var expJobs []job
+	expRef := func(s proto.ItemSlot) *float64 {
+		oe := ownExp(s)
+		k := int(math.Round(oe))
+		if expRefs[k] == nil {
+			expRefs[k] = new(float64)
+			expJobs = append(expJobs, job{g: best, iters: iters, out: expRefs[k], bonusHit: atCap(best), bonusExp: expBase(best, oe)})
+		}
+		return expRefs[k]
+	}
+	// Each one's sims land in fresh floats first and are copied into the row or place once all have run.
+	type expSwap struct{ dps, ref, simDps, simRef *float64 }
+	var expSwaps []expSwap
+	addExp := func(g gear, e float64, s proto.ItemSlot, dps, ref *float64) {
+		d := new(float64)
+		expJobs = append(expJobs, job{g: g, iters: iters, out: d, bonusHit: atCap(g), bonusExp: expBase(g, e)})
+		expSwaps = append(expSwaps, expSwap{dps: dps, ref: ref, simDps: d, simRef: expRef(s)})
+	}
+	for _, t := range trials {
+		r := t.row
+		if r.worn {
+			continue
+		}
+		if len(r.places) > 0 {
+			for _, p := range r.places {
+				if !overExp(p.g) {
+					continue
+				}
+				p.expFull = true
+				addExp(p.g, r.c.exp, p.slot, &p.dps, &p.ref)
+				if p.slot == r.slot {
+					r.expFull = true
+					addExp(r.g, r.c.exp, r.slot, &r.dps, &r.ref)
+				}
+			}
+		} else if overExp(r.g) {
+			r.expFull = true
+			addExp(r.g, r.c.exp, r.slot, &r.dps, &r.ref)
+		}
+	}
+	// A worn set piece measured without its own bonus is the page's zero in its slot. Where a swap in that slot went past
+	// the expertise cap, the piece is measured on the expertise base too, so those swaps meet a zero on their own base:
+	// the set bonus a swap breaks is worth less there, with more attacks dodged.
+	for _, t := range trials {
+		r := t.row
+		if !r.worn || r.ownSet == 0 || !slices.ContainsFunc(bySlot[r.key], func(x *swapRow) bool { return x.expFull }) {
+			continue
+		}
+		oh, oe := ownHit(r.slot), ownExp(r.slot)
+		d, fd := new(float64), new(float64)
+		expJobs = append(expJobs, job{g: r.g, iters: iters, out: d, bonusHit: atCap(r.g), bonusExp: expBase(r.g, r.c.exp)},
+			job{g: r.g, iters: iters, out: fd, bonusHit: underCap(r.g, r.hit), bonusExp: expBase(r.g, r.c.exp)})
+		key := fmt.Sprintf("%d/exp%d", int(math.Round(oh)), int(math.Round(oe)))
+		fr := fullRefs[key]
+		if fr == nil {
+			fr = new(float64)
+			fullRefs[key] = fr
+			expJobs = append(expJobs, job{g: best, iters: iters, out: fr, bonusHit: underCap(best, oh), bonusExp: expBase(best, oe)})
+		}
+		r.expBase = [4]*float64{d, expRef(r.slot), fd, fr}
+	}
+	log.Printf("[%s] swap ranking, past the expertise cap: %d sims", run.name, len(expJobs))
+	simAll(settings, enchants, expJobs)
+	for _, x := range expSwaps {
+		*x.dps, *x.ref = *x.simDps, *x.simRef
+	}
+	for _, t := range trials {
+		if r := t.row; r.expFull {
+			r.loss = r.ref - r.dps
+		}
+	}
+
 	out := &swapResults{Pool: run.name, BestDps: bestDps, RefAtCap: refIgn, Cutoff: refIgn * cutoffShare, GearHit: gearHit(best, enchants),
-		Cap: capFor(best), Iterations: iters, TargetErrorPct: *targetError, Seed: *seed, Slots: map[string][]swapJSON{},
+		Cap: capFor(best), GearExp: gearExp(best, enchants), ExpCap: expCap, Iterations: iters, TargetErrorPct: *targetError, Seed: *seed, Slots: map[string][]swapJSON{},
 		Notes: map[string]string{}, Empty: map[string]float64{}}
 	var hitRows []*swapRow
 	for _, key := range keys {
+		if len(emptyDps[key]) == 0 {
+			out.Notes[rankName(key)] = "No item of this run fits the slot."
+			continue
+		}
 		emptyBest := slices.Max(emptyDps[key])
 		emptyLoss := refIgn - emptyBest
 		out.Empty[rankName(key)] = emptyBest
@@ -412,26 +517,32 @@ func btoi(b bool) int {
 }
 
 type swapJSON struct {
-	Item        string   `json:"item"`
-	ID          int32    `json:"id"`
-	With        string   `json:"with,omitempty"`
-	Slot        string   `json:"slot"`
-	Replaces    string   `json:"replaces,omitempty"`
-	Hit         float64  `json:"hit"`
-	DPS         float64  `json:"dps"`
-	Ref         float64  `json:"ref"`
-	Loss        float64  `json:"loss"`
-	FullLoss    *float64 `json:"full_loss,omitempty"` // for an item with hit: the loss with its hit counted in full, 5% under the cap
-	Worn        bool     `json:"worn,omitempty"`
-	Set         string   `json:"set,omitempty"`
-	Source      string   `json:"source"`
-	Raid        bool     `json:"raid,omitempty"`
-	Unconfirmed bool     `json:"unconfirmed,omitempty"`
-	Rank14      bool     `json:"rank14,omitempty"`
-	RankOnly    bool     `json:"rank_only,omitempty"`
-	Bonus       int32    `json:"bonus,omitempty"`    // a set piece's extra row: the piece count its set's bonus is switched on at
-	OwnSet      int32    `json:"own_set,omitempty"`  // the loss is without the bonus the item's own piece switches on at this count
-	SetLoss     *float64 `json:"set_loss,omitempty"` // with own_set: the loss with that bonus on
+	Item     string   `json:"item"`
+	ID       int32    `json:"id"`
+	With     string   `json:"with,omitempty"`
+	Slot     string   `json:"slot"`
+	Replaces string   `json:"replaces,omitempty"`
+	Hit      float64  `json:"hit"`
+	DPS      float64  `json:"dps"`
+	Ref      float64  `json:"ref"`
+	Loss     float64  `json:"loss"`
+	FullLoss *float64 `json:"full_loss,omitempty"` // for an item with hit: the loss with its hit counted in full, 5% under the cap
+	// A worn set piece measured without its own bonus, in a slot with a swap past the expertise cap: that loss and its
+	// full impact on the expertise base, the zero the page sets those swaps against.
+	ExpBaseLoss     *float64 `json:"exp_base_loss,omitempty"`
+	ExpBaseFullLoss *float64 `json:"exp_base_full_loss,omitempty"`
+	Exp             float64  `json:"exp,omitempty"`
+	ExpFull         bool     `json:"exp_full,omitempty"` // the swap went past the expertise cap: loss and full_loss count its expertise in full, 5% under that cap
+	Worn            bool     `json:"worn,omitempty"`
+	Set             string   `json:"set,omitempty"`
+	Source          string   `json:"source"`
+	Raid            bool     `json:"raid,omitempty"`
+	Unconfirmed     bool     `json:"unconfirmed,omitempty"`
+	Rank14          bool     `json:"rank14,omitempty"`
+	RankOnly        bool     `json:"rank_only,omitempty"`
+	Bonus           int32    `json:"bonus,omitempty"`    // a set piece's extra row: the piece count its set's bonus is switched on at
+	OwnSet          int32    `json:"own_set,omitempty"`  // the loss is without the bonus the item's own piece switches on at this count
+	SetLoss         *float64 `json:"set_loss,omitempty"` // with own_set: the loss with that bonus on
 	// A ring or trinket in place of each of the best gear's two, by slot: a worn one has only its own slot.
 	Places []placeJSON `json:"places,omitempty"`
 }
@@ -441,6 +552,7 @@ type placeJSON struct {
 	Replaces string   `json:"replaces,omitempty"`
 	Loss     float64  `json:"loss"`
 	FullLoss *float64 `json:"full_loss,omitempty"`
+	ExpFull  bool     `json:"exp_full,omitempty"`
 }
 
 type bestJSON struct {
@@ -460,6 +572,8 @@ type swapResults struct {
 	TargetErrorPct float64               `json:"target_error_pct"`
 	GearHit        float64               `json:"gear_hit"`
 	Cap            float64               `json:"cap"`
+	GearExp        float64               `json:"gear_exp"`
+	ExpCap         float64               `json:"exp_cap"` // the gear expertise rating at which dodge (and parry, from the front) is gone
 	Cutoff         float64               `json:"cutoff"`
 	Iterations     int                   `json:"iterations"`
 	Seed           int64                 `json:"seed"`
@@ -473,12 +587,20 @@ type swapResults struct {
 
 func toSwapJSON(r *swapRow) swapJSON {
 	s := swapJSON{Item: r.c.name, ID: r.c.id, Slot: rankName(r.key), Hit: r.hit, DPS: r.dps, Ref: r.ref, Loss: r.loss, Worn: r.worn,
-		Set: r.setNote, Source: r.c.src.label, Raid: r.c.src.raid, Unconfirmed: r.c.src.unconfirmed, Rank14: r.c.src.rank14, RankOnly: rankOnlyIDs()[r.c.id], Bonus: r.bonus}
+		Set: r.setNote, Source: r.c.src.label, Raid: r.c.src.raid, Unconfirmed: r.c.src.unconfirmed, Rank14: r.c.src.rank14, RankOnly: rankOnlyIDs()[r.c.id], Bonus: r.bonus,
+		Exp: r.c.exp, ExpFull: r.expFull}
 	if r.other != nil {
 		s.With = r.other.name
 	}
 	if r.ownSet > 0 {
 		s.OwnSet, s.SetLoss = r.ownSet, &r.setLoss
+	}
+	if b := r.expBase; b[0] != nil {
+		l, f := *b[1]-*b[0], *b[3]-*b[2]
+		s.ExpBaseLoss = &l
+		if r.hit > 0 {
+			s.ExpBaseFullLoss = &f
+		}
 	}
 	if hasFull(r) {
 		f := fullLoss(r)
@@ -489,10 +611,10 @@ func toSwapJSON(r *swapRow) swapJSON {
 	}
 	if r.bonus == 0 && (r.key == proto.ItemSlot_ItemSlotFinger1 || r.key == proto.ItemSlot_ItemSlotTrinket1) {
 		if r.worn {
-			s.Places = []placeJSON{{Slot: slotNames[r.slot], Loss: s.Loss, FullLoss: s.FullLoss}}
+			s.Places = []placeJSON{{Slot: slotNames[r.slot], Loss: s.Loss, FullLoss: s.FullLoss, ExpFull: s.ExpFull}}
 		}
 		for _, p := range r.places {
-			pj := placeJSON{Slot: slotNames[p.slot], Replaces: p.replaces.name}
+			pj := placeJSON{Slot: slotNames[p.slot], Replaces: p.replaces.name, ExpFull: p.expFull}
 			if p.slot == r.slot {
 				pj.Loss, pj.FullLoss = s.Loss, s.FullLoss
 			} else {
@@ -512,8 +634,9 @@ func writeSwap(run *poolRun, out *swapResults) {
 	var b strings.Builder
 	fmt.Fprintf(&b, "# Best gear and swap losses: pool `%s`\n\n", run.name)
 	fmt.Fprintf(&b, "Best gear %.1f DPS (%.1f with its hit held at the cap), gear hit %.0f against a cap of %.0f. Seed %d, target error %.2f%%. "+
-		"Loss: hit held at the cap. Full impact: the rest 5%% under the cap, the item's hit on top. A negative loss is a gain.\n\n",
-		out.BestDps, out.RefAtCap, out.GearHit, out.Cap, out.Seed, out.TargetErrorPct)
+		"Loss: hit held at the cap. Full impact: the rest 5%% under the cap, the item's hit on top. A negative loss is a gain. "+
+		"Gear expertise %.0f against a cap of %.0f: a swap past it is measured by its expertise full impact, the rest 5%% under that cap.\n\n",
+		out.BestDps, out.RefAtCap, out.GearHit, out.Cap, out.Seed, out.TargetErrorPct, out.GearExp, out.ExpCap)
 	b.WriteString("| Slot | Item | ID | Hit | Set | Source |\n|---|---|---|---|---|---|\n")
 	for _, r := range out.Best {
 		fmt.Fprintf(&b, "| %s | %s | %d | %.0f | %s | %s |\n", r.Slot, r.Item, r.ID, r.Hit, r.Set, r.Source)
@@ -535,6 +658,9 @@ func writeSwap(run *poolRun, out *swapResults) {
 			}
 			if r.Bonus > 0 {
 				name += fmt.Sprintf(" (%d-piece bonus on)", r.Bonus)
+			}
+			if r.ExpFull {
+				name += " (expertise full impact)"
 			}
 			full := ""
 			if r.FullLoss != nil {

@@ -193,6 +193,7 @@ type candidate struct {
 	weaponSpeed float64
 	weaponType  proto.WeaponType
 	hit         float64 // hit rating on the item
+	exp         float64 // expertise rating on the item
 	limitCat    int32   // the equip limit category, 0 for none
 	limitQty    int32   // how many of limitCat may be worn
 }
@@ -787,6 +788,7 @@ func buildCandidates(db *proto.UIDatabase, player *proto.Player) []*candidate {
 			}
 			c.ep = ep(full, slots)
 			c.hit = core.ItemEquipmentBaseStats(full)[stats.HitRating]
+			c.exp = core.ItemEquipmentBaseStats(full)[stats.ExpertiseRating]
 			c.weaponType = it.WeaponType
 			if full.SwingSpeed > 0 {
 				c.weaponSpeed = full.SwingSpeed
@@ -877,7 +879,9 @@ func jobBonusHit(j job, enchants map[proto.ItemSlot]int32) float64 {
 // The request for the settings with gear g.
 func request(settings *proto.IndividualSimSettings, j job, enchants map[proto.ItemSlot]int32) *proto.RaidSimRequest {
 	bonusHit := jobBonusHit(j, enchants)
-	return &proto.RaidSimRequest{Raid: raidFor(settings, j.g, enchants, bonusHit), Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
+	raid := raidFor(settings, j.g, enchants, bonusHit)
+	addBonusExp(raid, j.bonusExp)
+	return &proto.RaidSimRequest{Raid: raid, Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
 		SimOptions: simOptions(j)}
 }
 
@@ -944,6 +948,7 @@ type job struct {
 	iters    int
 	out      *float64
 	bonusHit float64 // hit rating added to the gear
+	bonusExp float64 // expertise rating added to the gear (an expertise full-impact sim); 0 for any other sim
 	target   float64 // a tie-break sim's 95% ± in percent of the mean; 0 for the usual stop
 	// Where a tie-break sim reports the iterations it ran and the ± it reached; nil for any other sim.
 	done    *int32

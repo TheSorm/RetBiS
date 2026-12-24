@@ -1,0 +1,33 @@
+18:19:17 zone: none
+18:19:17 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:19:17 [raid] -swap-items: 3 of 3 ids are in the pool
+18:45 resuming from runs/t1-bis/mob_Mechanical/sims.cache
+18:45:27 zone: none
+18:45:27 cache: 32 sims from an earlier run in runs/t1-bis/mob_Mechanical/sims.cache
+18:45:27 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:45:27 [raid] -swap-items: 3 of 3 ids are in the pool
+18:46:06 [raid] swap ranking, hit ignored: 22 sims
+18:46:50 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:46:50 [raid] swap ranking, full impact: 0 sims
+18:46:50 [raid] set bonus values: 26 sets, 97 sims
+18:49:28 [raid] wrote the swap ranking
+18:54 resuming from runs/t1-bis/mob_Mechanical/sims.cache
+18:54:18 zone: none
+18:54:18 cache: 148 sims from an earlier run in runs/t1-bis/mob_Mechanical/sims.cache
+18:54:18 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:54:18 [raid] -swap-items: 3 of 3 ids are in the pool
+18:54:18 [raid] swap ranking, hit ignored: 6 sims
+18:54:18 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:54:18 [raid] swap ranking, full impact: 0 sims
+18:54:18 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/mob_Mechanical/sims.cache
+23:16:32 zone: none
+23:16:32 cache: 148 sims from an earlier run in runs/t1-bis/mob_Mechanical/sims.cache
+23:16:32 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:32 [raid] -swap-items: 3 of 3 ids are in the pool
+23:16:32 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:32 [raid] swap ranking, hit ignored: 6 sims
+23:16:32 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:32 [raid] swap ranking, full impact: 0 sims
+23:16:32 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:32 [raid] wrote the swap ranking

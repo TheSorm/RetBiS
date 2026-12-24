@@ -1,0 +1,490 @@
+{
+  "pool": "raid",
+  "best_dps": 1085.6843898497946,
+  "ref_at_cap": 1087.527615213102,
+  "target_error_pct": 0.1,
+  "gear_hit": 49,
+  "cap": 50,
+  "gear_exp": 62,
+  "exp_cap": 65,
+  "cutoff": 108.75276152131022,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Locket of Forbidden Love",
+      "id": 279498,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Darlissa",
+      "enchant": "856"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Hyjal Summit, Kathris",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2563"
+    },
+    {
+      "slot": "waist",
+      "item": "Worldbreaker Belt",
+      "id": 278989,
+      "hit": 0,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World Drop"
+    }
+  ],
+  "slots": {
+    "back": [
+      {
+        "item": "Wolfmaster Cape",
+        "id": 6314,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1064.5489441764612,
+        "ref": 1087.527615213102,
+        "loss": 22.97867103664089,
+        "source": "Dungeon: Shadowfang Keep"
+      }
+    ],
+    "chest": [
+      {
+        "item": "Wildfang Chainmail",
+        "id": 278544,
+        "slot": "chest",
+        "hit": 10,
+        "dps": 1054.6408421979231,
+        "ref": 1087.527615213102,
+        "loss": 32.88677301517896,
+        "full_loss": 12.192152839239384,
+        "source": "Raid: Hyjal Summit, Elder Minderel",
+        "raid": true
+      },
+      {
+        "item": "Shaper's Robe",
+        "id": 287037,
+        "slot": "chest",
+        "hit": 0,
+        "dps": 1047.4727959131608,
+        "ref": 1087.527615213102,
+        "loss": 40.0548192999413,
+        "source": "Dungeon: The Shaper's Terrace"
+      }
+    ],
+    "hands": [
+      {
+        "item": "Great-Horn Gauntlets",
+        "id": 278537,
+        "slot": "hands",
+        "hit": 11,
+        "dps": 1078.6533713280714,
+        "ref": 1087.527615213102,
+        "loss": 8.874243885030637,
+        "full_loss": 3.342303322744783,
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+        "raid": true
+      },
+      {
+        "item": "Godhunter Grips",
+        "id": 278390,
+        "slot": "hands",
+        "hit": 5,
+        "dps": 1075.4537271803165,
+        "ref": 1087.527615213102,
+        "loss": 12.07388803278559,
+        "full_loss": 15.771204540579106,
+        "source": "Raid: Hyjal Summit, Tracker Stillwind",
+        "raid": true
+      },
+      {
+        "item": "Dog Training Gloves",
+        "id": 7756,
+        "slot": "hands",
+        "hit": 0,
+        "dps": 1062.3346354417372,
+        "ref": 1087.527615213102,
+        "loss": 25.19297977136489,
+        "source": "Dungeon: Scarlet Monastery"
+      }
+    ],
+    "head": [
+      {
+        "item": "Crown of the Blackmaw",
+        "id": 278960,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1071.2791214014417,
+        "ref": 1087.527615213102,
+        "loss": 16.24849381166041,
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw",
+        "raid": true
+      },
+      {
+        "item": "Death Howl's Guise",
+        "id": 284199,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1053.0456493074391,
+        "ref": 1087.527615213102,
+        "loss": 34.481965905662946,
+        "source": "Drop: Felwood"
+      }
+    ],
+    "main_hand": [
+      {
+        "item": "Huntsman's Harpoon",
+        "id": 22314,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1012.8886329327082,
+        "ref": 1087.527615213102,
+        "loss": 74.63898228039386,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Beastslayer's Trident",
+        "id": 279910,
+        "slot": "main_hand",
+        "hit": 16,
+        "dps": 980.3863992872987,
+        "ref": 1087.527615213102,
+        "loss": 107.14121592580341,
+        "full_loss": 70.47120678733404,
+        "source": "Quest: Mapping the Way Forward"
+      },
+      {
+        "item": "Beastslayer",
+        "id": 11907,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 947.0078805328102,
+        "ref": 1087.527615213102,
+        "loss": 140.5197346802919,
+        "source": "Quest: The Mighty U'cha"
+      }
+    ],
+    "neck": [
+      {
+        "item": "Blisterpaw Bones",
+        "id": 286568,
+        "slot": "neck",
+        "hit": 0,
+        "dps": 1061.6856903435516,
+        "ref": 1087.527615213102,
+        "loss": 25.84192486955044,
+        "source": "Drop: Tanaris"
+      }
+    ],
+    "ranged": [
+      {
+        "item": "Libram of the Wild Sky",
+        "id": 278278,
+        "slot": "ranged",
+        "hit": 0,
+        "dps": 1090.5512248409561,
+        "ref": 1087.527615213102,
+        "loss": -3.023609627854057,
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+        "raid": true
+      }
+    ],
+    "rings": [
+      {
+        "item": "Predaceous Band",
+        "id": 287043,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1077.2853104585688,
+        "ref": 1087.527615213102,
+        "loss": 10.24230475453328,
+        "source": "Dungeon: The Shaper's Terrace",
+        "places": [
+          {
+            "slot": "finger1",
+            "replaces": "Ring of Violet Diamonds",
+            "loss": 24.537236466730747
+          },
+          {
+            "slot": "finger2",
+            "replaces": "Band of Fallen Ambition",
+            "loss": 10.24230475453328
+          }
+        ]
+      }
+    ],
+    "shoulder": [
+      {
+        "item": "Spaulders of the King's Hunt",
+        "id": 278410,
+        "slot": "shoulder",
+        "hit": 11,
+        "dps": 1070.3016132927892,
+        "ref": 1087.527615213102,
+        "loss": 17.22600192031291,
+        "full_loss": 11.180084790130763,
+        "source": "Raid: Hyjal Summit, Tracker Stillwind",
+        "raid": true
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Wild God's Favor",
+        "id": 278487,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1094.0550934868907,
+        "ref": 1087.527615213102,
+        "loss": -6.527478273788574,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true,
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": -6.527478273788574
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": -4.6413068700103395
+          }
+        ]
+      },
+      {
+        "item": "Wild God's Blessing",
+        "id": 291869,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1090.613529489186,
+        "ref": 1087.527615213102,
+        "loss": -3.0859142760839404,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true,
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": -3.0859142760839404
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": -1.1592676126631432
+          }
+        ]
+      }
+    ],
+    "waist": [
+      {
+        "item": "Webwoven Sash",
+        "id": 278659,
+        "slot": "waist",
+        "hit": 10,
+        "dps": 1080.110676701249,
+        "ref": 1087.527615213102,
+        "loss": 7.4169385118530045,
+        "full_loss": -7.892535106766104,
+        "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner",
+        "raid": true
+      }
+    ]
+  },
+  "empty": {
+    "back": 1057.9693196381604,
+    "chest": 1025.0195277778037,
+    "hands": 1043.8598818384755,
+    "head": 1031.1203898528042,
+    "main_hand": 549.1823507139886,
+    "neck": 1054.5823746512356,
+    "ranged": 1076.935245737823,
+    "rings": 1073.1794020788982,
+    "shoulder": 1051.6891180247417,
+    "trinkets": 1073.3450748156156,
+    "waist": 1062.366498308429
+  },
+  "notes": {
+    "feet": "No item of this run fits the slot.",
+    "legs": "No item of this run fits the slot.",
+    "wrist": "No item of this run fits the slot."
+  },
+  "hit_items": [
+    {
+      "item": "Webwoven Sash",
+      "id": 278659,
+      "slot": "waist",
+      "hit": 10,
+      "dps": 1080.110676701249,
+      "ref": 1087.527615213102,
+      "loss": 7.4169385118530045,
+      "full_loss": -7.892535106766104,
+      "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner",
+      "raid": true
+    },
+    {
+      "item": "Great-Horn Gauntlets",
+      "id": 278537,
+      "slot": "hands",
+      "hit": 11,
+      "dps": 1078.6533713280714,
+      "ref": 1087.527615213102,
+      "loss": 8.874243885030637,
+      "full_loss": 3.342303322744783,
+      "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+      "raid": true
+    },
+    {
+      "item": "Spaulders of the King's Hunt",
+      "id": 278410,
+      "slot": "shoulder",
+      "hit": 11,
+      "dps": 1070.3016132927892,
+      "ref": 1087.527615213102,
+      "loss": 17.22600192031291,
+      "full_loss": 11.180084790130763,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "raid": true
+    },
+    {
+      "item": "Wildfang Chainmail",
+      "id": 278544,
+      "slot": "chest",
+      "hit": 10,
+      "dps": 1054.6408421979231,
+      "ref": 1087.527615213102,
+      "loss": 32.88677301517896,
+      "full_loss": 12.192152839239384,
+      "source": "Raid: Hyjal Summit, Elder Minderel",
+      "raid": true
+    },
+    {
+      "item": "Godhunter Grips",
+      "id": 278390,
+      "slot": "hands",
+      "hit": 5,
+      "dps": 1075.4537271803165,
+      "ref": 1087.527615213102,
+      "loss": 12.07388803278559,
+      "full_loss": 15.771204540579106,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "raid": true
+    },
+    {
+      "item": "Beastslayer's Trident",
+      "id": 279910,
+      "slot": "main_hand",
+      "hit": 16,
+      "dps": 980.3863992872987,
+      "ref": 1087.527615213102,
+      "loss": 107.14121592580341,
+      "full_loss": 70.47120678733404,
+      "source": "Quest: Mapping the Way Forward"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+10:38 t1-bis/search
+12:10 t1-bis/alt_search
+t1-bis/alt_search failed, see runs/t1-bis/alt_search/run.log
+12:18 t1-bis/refine
+--- 12:2x restart: Tier 1 forced to Justice Battlegear:5, unforced search kept as alt_search
+12:19 t1-bis/search
+--- 13:05 resumed after the session ended
+13:05 t1-bis/search
+14:05 t1-bis/refine
+14:58 t1-bis/alt_refine
+15:40 t1-bis/swap
+16:31 t1-bis/lowlevel
+17:14 t1-bis/zone_hyjal
+17:20 t1-bis/zone_barrow
+17:27 t1-bis/zone_none
+17:34 t1-bis/mob_none
+17:45 t1-bis/mob_Beast
+17:51 t1-bis/mob_Demon
+17:57 t1-bis/mob_Dragonkin
+18:02 t1-bis/mob_Elemental
+18:07 t1-bis/mob_Giant
+18:12 t1-bis/mob_Humanoid
+18:19 t1-bis/mob_Mechanical
+--- 18:45 resumed in a terminal tab after the session ended
+18:45 t1-bis/zone_hyjal
+18:45 t1-bis/zone_barrow
+18:45 t1-bis/zone_none
+18:45 t1-bis/mob_none
+18:45 t1-bis/mob_Beast
+18:45 t1-bis/mob_Demon
+18:45 t1-bis/mob_Dragonkin
+18:45 t1-bis/mob_Elemental
+18:45 t1-bis/mob_Giant
+18:45 t1-bis/mob_Humanoid
+18:45 t1-bis/mob_Mechanical
+18:49 t1-bis/mob_Undead
+t1-bis/mob_Undead failed, see runs/t1-bis/mob_Undead/run.log
+18:52 t1-bis/family_Plant
+--- 18:54 restarted: no one-handers in swap rankings, side runs without set values or unused slots
+18:54 t1-bis/swap
+18:54 t1-bis/lowlevel
+18:54 t1-bis/zone_hyjal
+18:54 t1-bis/zone_barrow
+18:54 t1-bis/zone_none
+18:54 t1-bis/mob_none
+18:54 t1-bis/mob_Beast
+18:54 t1-bis/mob_Demon
+18:54 t1-bis/mob_Dragonkin
+18:54 t1-bis/mob_Elemental
+18:54 t1-bis/mob_Giant
+18:54 t1-bis/mob_Humanoid
+18:54 t1-bis/mob_Mechanical
+18:54 t1-bis/mob_Undead
+18:54 t1-bis/family_Plant
+18:54 t1-bis/family_EarthElemental
+18:55 t1-bis/family_FireElemental
+18:55 t1-bis/family_MountainGiant
+18:55 t1-bis/family_Troll
+18:55 t1-bis/family_Aquatic
+18:55 t1-bis/family_Swine
+18:56 t1-bis/family_Orc
+18:56 t1-bis/family_Dwarf
+18:56 t1-bis/family_Ogre
+18:56 t1-bis/family_Naga
+18:57 t1-bis/family_Satyr
+18:57 t1-bis/family_Wolf
+18:57 t1-bis/family_Worgen
+18:57 t1-bis/family_Furbolg
+18:57 t1-bis/family_Murloc
+18:58 t1-bis/family_Serpentine
+18:58 t1-bis/family_Elf
+18:58 t1-bis/family_Winged
+18:58 t1-bis/family_Dinosaur
+18:59 t1-bis/buffs
+19:01 t1-bis/consumes
+19:18 t1-bis/enchants
+19:45 t1-bis/kit
+t1-bis: Tier 1 1085.7, Alternative 1099.2
+search tie break of t1-bis/refine: Hand of Justice -0.47 against Darkmoon Card: Maelstrom, Highborne Research Tablet -0.79 against Darkmoon Card: Maelstrom
+sets 24 · bonuses out of a paladin's reach: Spirit of Eskhandar 1
+bonuses with another set's number: none
+added to slot lists 445
+random-suffix rows merged into one with the same stats: 13
+slot list rows 968 · hit items 175 · tie break rows 2
+zone rows Hyjal Summit 12, The Barrow Deeps 5
+target rows 118 in 21 targets
+pre-bis: Tier 0.5 941.2, Alternative 945.4
+search tie break of pre-bis/refine: Amulet of the Darkmoon -0.17 against Mark of Fordring, Heliotrope Cloak -0.10 against Cape of the Black Baron, Masterwork Cape of the Tiger -0.81 against Cape of the Black Baron, Master's Cloak of the Tiger -0.81 against Cape of the Black Baron, Supreme Cape of the Tiger -0.81 against Cape of the Black Baron, Adventurer's Cape of the Tiger -0.81 against Cape of the Black Baron, Don Mauricio's Band of Domination -0.13 against Magni's Will, Engraved Band -0.40 against Magni's Will, Protector's Band -0.79 against Magni's Will, Arcanite Dragonling 0.75 against Darkmoon Card: Maelstrom, Arcanite Dragonling -0.66 against Heart of Wyrmthalak, Highborne Research Tablet -0.61 against Darkmoon Card: Maelstrom, Highborne Research Tablet -2.01 against Heart of Wyrmthalak
+sets 26 · bonuses out of a paladin's reach: none
+bonuses with another set's number: Lightforge Armor (5) from Soulforge Armor (4), Lightforge Armor (6) from Soulforge Armor (3)
+missing pre-bis/zone_none
+missing pre-bis/mob_none
+added to slot lists 432
+random-suffix rows merged into one with the same stats: 50
+slot list rows 938 · hit items 94 · tie break rows 5
+sources from sources.json · 32 rows changed
+left out as unobtainable 22385
+source categories Raid 242, Unknown 5, Quest 204, Dungeon 260, BoE 225, Vendor 15, PvP 71, Crafted 156, Drop 27, Reputation 27 · unlinked 184
+items 1241 with icon 1241 · buffs 398 with icon 398
+tiers t1-bis: 12
+tiers pre-bis: 135
+ok 0.71MB
+exported retribution_t1_bis.json: Tier 1 1085.7, Alternative 1099.2 · 968 slot rows, 24 sets
+exported retribution_pre_bis.json: Tier 0.5 941.2, Alternative 945.4 · 938 slot rows, 26 sets
+19:45 done

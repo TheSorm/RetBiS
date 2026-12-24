@@ -1,0 +1,38 @@
+17:20:32 zone: The Barrow Deeps, areas [AreaTypeHaunted AreaTypeCavernous]
+17:20:32 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+17:20:32 [raid] -swap-items: 22 of 24 ids are in the pool
+17:22:03 [raid] swap ranking, hit ignored: 54 sims
+17:24:17 [raid] swap ranking, set pieces without their own bonus: 0 sims
+17:24:17 [raid] swap ranking, full impact: 6 sims
+17:24:36 [raid] set bonus values: 26 sets, 97 sims
+17:27:11 [raid] wrote the swap ranking
+18:45 resuming from runs/t1-bis/zone_barrow/sims.cache
+18:45:16 zone: The Barrow Deeps, areas [AreaTypeHaunted AreaTypeCavernous]
+18:45:17 cache: 186 sims from an earlier run in runs/t1-bis/zone_barrow/sims.cache
+18:45:17 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:45:17 [raid] -swap-items: 22 of 24 ids are in the pool
+18:45:17 [raid] swap ranking, hit ignored: 54 sims
+18:45:17 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:45:17 [raid] swap ranking, full impact: 6 sims
+18:45:17 [raid] set bonus values: 26 sets, 97 sims
+18:45:17 [raid] wrote the swap ranking
+18:54 resuming from runs/t1-bis/zone_barrow/sims.cache
+18:54:11 zone: The Barrow Deeps, areas [AreaTypeHaunted AreaTypeCavernous]
+18:54:11 cache: 186 sims from an earlier run in runs/t1-bis/zone_barrow/sims.cache
+18:54:11 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:54:11 [raid] -swap-items: 22 of 24 ids are in the pool
+18:54:11 [raid] swap ranking, hit ignored: 48 sims
+18:54:11 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:54:11 [raid] swap ranking, full impact: 6 sims
+18:54:11 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/zone_barrow/sims.cache
+23:16:01 zone: The Barrow Deeps, areas [AreaTypeHaunted AreaTypeCavernous]
+23:16:01 cache: 186 sims from an earlier run in runs/t1-bis/zone_barrow/sims.cache
+23:16:01 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:01 [raid] -swap-items: 22 of 24 ids are in the pool
+23:16:01 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:01 [raid] swap ranking, hit ignored: 48 sims
+23:16:01 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:01 [raid] swap ranking, full impact: 6 sims
+23:16:01 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:01 [raid] wrote the swap ranking

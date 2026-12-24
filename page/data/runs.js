@@ -32,11 +32,13 @@ function searchGear(run, pool) {
 }
 
 // The gear's character sheet and WoWSims link (prebis -sheet, the run scripts' sheets step), for the sheet's middle box:
-// st is each stat row, [group, name, value, percent, school spell damage]; nothing when the step has not run.
+// st is each stat row, [group, name, value, percent, school spell damage], exp and expCap the gear's expertise rating and
+// its cap; nothing when the step has not run.
 function sheet(run, pool) {
   if (!has(run, pool + ".sheet.json")) return {};
   const s = JSON.parse(read(run, pool + ".sheet.json"));
-  return { st: s.stats.map(x => [x.group, x.name, x.value, x.percent ? 1 : 0, x.school || 0]), link: s.link };
+  return { st: s.stats.map(x => [x.group, x.name, x.value, x.percent ? 1 : 0, x.school || 0]), link: s.link,
+    ...(s.exp_cap != null ? { exp: s.gear_exp, expCap: s.exp_cap } : {}) };
 }
 
 // The gear search's tie break, from its run.log: each gear it simmed again to -tie-error, the winner the best gear. Two

@@ -82,6 +82,8 @@ need_list() { [ -n "$LIST" ] || { echo "step $1 needs a list: scripts/run.sh <li
 # The gear every step after the refinement works in, and what the rankings leave out.
 SET="$R/$LIST/refine"
 RANK_X="$EXCLUDE${RANK_EXCLUDE:+,$RANK_EXCLUDE}"
+# The lowlevel and side runs measure no set bonus values: the page reads them from swap alone.
+SIDE="-set-values=false"
 
 for step in $STEPS; do
 	case $step in
@@ -104,17 +106,17 @@ for step in $STEPS; do
 	swap)
 		run swap -swap-from "$SET" -exclude "$RANK_X" $SWAP_INCLUDE ;;
 	lowlevel)
-		run lowlevel -swap-from "$SET" -exclude "$RANK_X" -swap-items "$(list nolevel_ids.txt),$(list lowlevel_ids.txt)" ;;
+		run lowlevel -swap-from "$SET" -exclude "$RANK_X" $SIDE -swap-items "$(list nolevel_ids.txt),$(list lowlevel_ids.txt)" ;;
 	side)
 		for z in hyjal:16597 barrow:16871 none:none; do
-			run "zone_${z%%:*}" -swap-from "$SET" -exclude "$RANK_X" -swap-items "$(list zone_ids.txt)" -zone "${z#*:}"
+			run "zone_${z%%:*}" -swap-from "$SET" -exclude "$RANK_X" $SIDE -swap-items "$(list zone_ids.txt)" -zone "${z#*:}"
 		done
-		run mob_none -swap-from "$SET" -exclude "$RANK_X" -swap-items "$(list mob_all_ids.txt)" -mob-type none
+		run mob_none -swap-from "$SET" -exclude "$RANK_X" $SIDE -swap-items "$(list mob_all_ids.txt)" -mob-type none
 		for t in 1:Beast 2:Demon 3:Dragonkin 4:Elemental 5:Giant 6:Humanoid 7:Mechanical 8:Undead; do
-			run "mob_${t#*:}" -swap-from "$SET" -exclude "$RANK_X" -swap-items "$(ids mob_ids.json "${t%%:*}")" -mob-type "${t#*:}"
+			run "mob_${t#*:}" -swap-from "$SET" -exclude "$RANK_X" $SIDE -swap-items "$(ids mob_ids.json "${t%%:*}")" -mob-type "${t#*:}"
 		done
 		for f in $(node -e "console.log(Object.keys(require(process.argv[1])).join(' '))" "$ROOT/inputs/fam_ids.json"); do
-			run "family_$f" -swap-from "$SET" -exclude "$RANK_X" -swap-items "$(ids fam_ids.json "$f")" -creature-family "$f"
+			run "family_$f" -swap-from "$SET" -exclude "$RANK_X" $SIDE -swap-items "$(ids fam_ids.json "$f")" -creature-family "$f"
 		done ;;
 	buffs)
 		run buffs -swap-from "$SET" -buff-values ;;

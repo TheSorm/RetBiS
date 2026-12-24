@@ -82,9 +82,11 @@ function drawValueView(view, page, B, T) {
       b.sa ? `Same effect as ${b.sa}, so the same number` : "", b.k ? T.inKit : "",
       ...(b.cv || []), b.note || "", s?.sn || ""].filter(Boolean).join("\n");
     const both = b.m != null && T.manaDps;
-    return `<li class="srow${b.k ? " worn" : ""}"${tipAttr(tip)}>${buffIcon(b)}<div class="sbody"><div class="sline1">` +
+    // With T.oneLine a row with nothing for its second line leaves it out and is shorter (srow.one).
+    const one = T.oneLine && !meta && !both;
+    return `<li class="srow${b.k ? " worn" : ""}${one ? " one" : ""}"${tipAttr(tip)}>${buffIcon(b)}<div class="sbody"><div class="sline1">` +
       `<a class="sname" href="${WOWHEAD}${b.wh}" ${LINK}>${esc(T.name(b))}</a>${b.m != null ? manaNum(b.m) : buffNum(b.g, bound(b))}</div>` +
-      `<div class="sline2"><span class="smeta">${meta}</span>${both ? buffNum(b.g, bound(b)) : ""}</div></div></li>`;
+      (one ? "" : `<div class="sline2"><span class="smeta">${meta}</span>${both ? buffNum(b.g, bound(b)) : ""}</div>`) + `</div></li>`;
   };
   const head = text => `<span class="shead">${text}</span>`;
   const manaHead = T.manaDps ? `${MANA} | DPS vs none` : `${MANA} vs none`;

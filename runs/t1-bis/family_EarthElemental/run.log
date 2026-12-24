@@ -1,0 +1,18 @@
+18:54:50 zone: none
+18:54:50 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:54:50 [raid] -swap-items: 4 of 5 ids are in the pool
+18:54:50 [raid] swap ranking, hit ignored: 5 sims
+18:55:02 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:55:02 [raid] swap ranking, full impact: 0 sims
+18:55:02 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/family_EarthElemental/sims.cache
+23:16:34 zone: none
+23:16:34 cache: 5 sims from an earlier run in runs/t1-bis/family_EarthElemental/sims.cache
+23:16:34 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:34 [raid] -swap-items: 4 of 5 ids are in the pool
+23:16:34 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:34 [raid] swap ranking, hit ignored: 5 sims
+23:16:34 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:34 [raid] swap ranking, full impact: 0 sims
+23:16:34 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:34 [raid] wrote the swap ranking

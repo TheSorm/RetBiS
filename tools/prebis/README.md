@@ -201,6 +201,16 @@ Since the best gear meets the cap with hit from some slots, an item with no hit 
 piece with hit ignored; the full impact shows what that hit is worth. The swap report ends with every hit item
 pooled across slots and sorted by full impact.
 
+**Expertise** has only one number (user, 2026-12-23). A swap that keeps the gear at or under the expertise cap keeps
+its plain number, since all of its expertise counts. A swap that takes the gear past the cap is simmed again by its
+**expertise full impact**, which replaces that number: everything except the slot sits 5% of expertise (50 rating)
+under the cap and the item's own expertise goes on top, against the best gear's own piece on the same base, hit held
+at the cap as in every swap. A hit item past the cap gets its hit full impact on that expertise base too. A ring or
+trinket is judged this way in each place that takes the gear past the cap. The cap is the character sheet's
+remaining dodge and parry with the gear's expertise taken away (`expCapFor`): 65 rating against a level 63 boss from
+behind. The swap JSON marks these rows and places `exp_full`, and the page says so in their hover texts ("Expertise
+Not Capped"). The T1 gear came within 3 rating of the cap; the pre-raid gear never got close.
+
 The ranking also measures what each bonus of every set in the lists is worth in the best gear (`set_bonuses` in the
 swap JSON; the user's ask, 2026-12-19): the DPS with the set counted at the bonus's piece count, less the DPS at the
 count of the bonus below it, hit held at the cap. That is how much more DPS an upgrade must bring to justify breaking

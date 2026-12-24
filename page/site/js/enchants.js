@@ -1,11 +1,13 @@
 // An enchant page: drawn like the consumable page (buffs.js, consumes.js), one window per gear slot, five rows tall.
-// A row's second line names the profession an enchant needs; its hover text names the item it was simmed on.
+// A row's second line names the profession an enchant needs, and a row with nothing there is one line (oneLine); its
+// hover text names the item it was simmed on.
 const ENCHANT_TEXT = {
-  group: "enchants", cls: "cwin",
+  group: "enchants", cls: "cwin", oneLine: true,
   alone: "Stand-alone enchants", inKit: "On the gear",
-  // The window names the slot, so "Enchant Gloves - Holy Power" shows as "Holy Power"; a 2H-only enchant says so below.
+  // The window names the slot, so "Enchant Gloves - Holy Power" shows as "Holy Power"; a two-hand enchant is not
+  // marked (user, 2026-12-23).
   name: b => b.n.replace(/^Enchant [^-]+ - /, ""),
-  meta: b => [/^Enchant 2H /.test(b.n) ? "2H" : "", ...(b.tags || [])].filter(Boolean).map(esc).join(" · "),
+  meta: b => (b.tags || []).map(esc).join(" · "),
 };
 
 const drawEnchantView = (view, page) => drawValueView(view, page, page.enchants, ENCHANT_TEXT);

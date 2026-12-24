@@ -6,7 +6,7 @@
 function hitSection() {
   return nestWin("Hit items", ORDER.map(k => {
     const rows = P.lists.hitItems.filter(r => r.sl === k).map(r => listRow(r, {
-      top: r.w ? '<span class="schg bis">BiS</span>' : num(r.f, dpsTip(r)),
+      top: r.w ? BIS_MARK({}) : num(r.f, dpsTip(r)),
       meta: [`<span class="num">${pct(r.h)}</span> hit`, ...tagsOf(r)], tip: itemTip(r),
     })).join("");
     return rows ? win(SLOT_LABEL[k], rows, "mobwin", `<span class="shead">DPS vs. BiS<small>non hit capped</small></span>`) : "";
@@ -32,8 +32,8 @@ function zoneSection() {
   return nestWin("Zone items", P.zone.raids.map(z => {
     const rows = z.rows.map(r => {
       // An item with hit has its change with its hit counted too, in its number's hover text.
-      const top = num(r.l, r.f != null ? dpsTip({ l: r.l, f: r.f, h: 1 }, "BiS in " + z.name) : "");
-      const below = r.no ? plainNum(r.no.l, dpsTip({ l: r.no.l }, "BiS with no zone")) : "";
+      const top = num(r.l, r.f != null || r.x ? dpsTip({ l: r.l, f: r.f, h: r.f != null, x: r.x }, "BiS in " + z.name) : "");
+      const below = r.no ? plainNum(r.no.l, dpsTip({ l: r.no.l, x: r.no.x }, "BiS with no zone")) : "";
       const tip = [`${r.a}: ${r.e}`, r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
       return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });
     }).join("");
@@ -49,8 +49,8 @@ function mobSection() {
     const head = `<span class="shead"${g.ex ? ' title="Includes Exorcism, which the rotation casts only on Undead and Demons."' : ""}>` +
       `BiS ${plus(g.gain)}<small>over no ${g.fam ? "creature family" : "mob type"}</small></span>`;
     const rows = g.rows.map(r => {
-      const top = r.w ? '<span class="schg bis">BiS</span>' : num(r.lt);
-      const below = r.no && !r.w ? plainNum(r.no.l, dpsTip({ l: r.no.l }, "BiS with no mob type or family")) : "";
+      const top = r.w ? BIS_MARK({}) : num(r.lt, r.x ? dpsTip({ l: r.lt, x: 1 }, "BiS on " + g.name) : "");
+      const below = r.no && !r.w ? plainNum(r.no.l, dpsTip({ l: r.no.l, x: r.no.x }, "BiS with no mob type or family")) : "";
       const replaces = (r.vs || r.no || {}).r;
       const tip = [r.e, replaces ? `Replaces ${replaces}` : ""].filter(Boolean).join("\n");
       return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });

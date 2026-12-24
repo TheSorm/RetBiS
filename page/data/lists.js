@@ -39,15 +39,20 @@ function setValues(values) {
 }
 
 // One ranking row: the item, its hit (h), its change hit held at the cap (l) and with its hit counted (f), its source
-// (s), and st, the index of its set in sets.
+// (s), and st, the index of its set in sets. x marks a swap past the expertise cap, whose l and f count its expertise in
+// full (prebis exp_full).
 function rowOf(setIndex) {
   return r => {
     const o = { ...itemBase(r.id, r.item), h: r.hit, l: r1(r.loss), s: r.source || "" };
     if (r.full_loss != null) o.f = r1(r.full_loss);
+    if (r.exp_full) o.x = 1;
     if (r.worn) { o.w = 1; if (r.hit > 0 && o.f == null) o.f = 0; }
     // A set piece whose own piece switches a bonus on is measured without it (prebis -own-bonus); os is that piece
     // count and ob the loss with the bonus on.
     if (r.own_set) { o.os = r.own_set; o.ob = r1(r.set_loss); }
+    // The same piece on the expertise base, the zero a swap past the expertise cap in its slot is set against.
+    if (r.exp_base_loss != null) o.lx = r.exp_base_loss;
+    if (r.exp_base_full_loss != null) o.fx = r.exp_base_full_loss;
     if (r.unconfirmed) o.u = 1;
     if (r.rank14) o.k = 1;
     if (r.rank_only) o.c = 1;
@@ -64,6 +69,7 @@ function rowOf(setIndex) {
         const c = { l: r1(p.loss) };
         if (p.full_loss != null) c.f = r1(p.full_loss);
         else if (r.worn && r.hit > 0) c.f = 0;
+        if (p.exp_full) c.x = 1;
         o.p[p.slot] = c;
       }
     }
@@ -99,11 +105,12 @@ function slotLists(j, extra, ties) {
 
   // A tie-break number replaces the row's own change (l) with the tie break's, to 0.01, its ± in percent (te) and the
   // BiS piece it was set against (tv). A ring or trinket takes it in the place of that piece, and as its own change when
-  // that is the piece it replaces. Both items must carry the same hit, since the search sims the gear's real hit.
+  // that is the piece it replaces. Both items must carry the same hit, since the search sims the gear's real hit, and
+  // the row must not be past the expertise cap, since its number counts expertise the search's gear could not.
   for (const t of ties || []) {
     const list = slots[t.key] || [];
     const r = list.find(x => x.n === t.n), vs = list.find(x => x.n === t.vs && x.w);
-    if (!r || !vs || (r.h || 0) !== (vs.h || 0)) { console.log("search tie break not used:", t.n, "against", t.vs); continue; }
+    if (!r || !vs || (r.h || 0) !== (vs.h || 0) || r.x || (t.place && r.p?.[t.place]?.x)) { console.log("search tie break not used:", t.n, "against", t.vs); continue; }
     const c = { l: r2(t.l), te: t.te, tv: t.vs };
     if (t.place && r.p?.[t.place]) Object.assign(r.p[t.place], c);
     if (!t.place || !r.p || r.r === t.vs) Object.assign(r, c);
@@ -111,16 +118,18 @@ function slotLists(j, extra, ties) {
 
   // A slot whose BiS piece is measured without its own bonus is measured against that: every row's change is against
   // the BiS piece with the bonus counted out, so the piece reads 0.0 and the bonus stands beside it like any other set's.
+  // A swap past the expertise cap is set against the piece measured on its own expertise base (lx, fx).
   const base = {};
   for (const [k, l] of Object.entries(slots)) {
     const w = l.find(r => r.w && r.os);
     if (!w) continue;
-    const sl = w.l, sf = w.f;
+    const sl = w.l, sf = w.f, slx = w.lx ?? sl, sfx = w.fx ?? sf;
     base[k] = { n: w.n, p: w.os, l: sl, f: sf };
     for (const r of l) {
-      r.l = r.te ? r2(r.l - sl) : r1(r.l - sl);
-      if (r.ob != null) r.ob = r1(r.ob - sl);
-      if (r.f != null) r.f = sf != null ? r1(r.f - sf) : undefined;
+      const rl = r.x ? slx : sl, rf = r.x ? sfx : sf;
+      r.l = r.te ? r2(r.l - rl) : r1(r.l - rl);
+      if (r.ob != null) r.ob = r1(r.ob - rl);
+      if (r.f != null) r.f = rf != null ? r1(r.f - rf) : undefined;
       if (r.w && !r.h) delete r.f;
     }
   }

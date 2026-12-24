@@ -1,0 +1,14 @@
+14:58:43 zone: none
+14:58:43 [raid] 329 raid items in the pool; 1 items ranked as source unconfirmed
+15:00:11 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 50.0; 1.57 DPS per rating below it
+15:22:01 [raid] round 1: 202 proposals, best 1099.2 DPS at 54 hit: head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Pauldrons of Shattered Summits, back=Cloak of the Verdant Conclave, chest=Warplate of Burden, wrist=Destructive Bindings, hands=Talons of the Iron Raven, waist=Worldbreaker Belt, legs=Undertow Legplates, feet=Direclaw Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Hand of Justice, trinket2=Heart of Wyrmthalak, main_hand=Drazhuul, Harvester of Empires, ranged=Libram of Fervor
+15:22:01 [raid]   set Soulforge Armor x2: 1068.9 DPS
+15:22:01 [raid]   set Soulforge Armor x3: 1047.5 DPS
+15:22:01 [raid]   set Spirit of Eskhandar x2: 1074.3 DPS
+15:22:01 [raid]   set The Highlander's Resolve x2: 1079.6 DPS
+15:22:01 [raid]   set The Highlander's Resolve x3: 1069.9 DPS
+15:40:04 [raid] tie break best (wins): 1099.15 DPS (±0.010%, 1191400 iterations; 1099.2 at the search's ±): as is
+15:40:04 [raid] tie break forced Darkmoon Card: Maelstrom: 1097.60 DPS (±0.010%, 1200300 iterations; 1098.6 at the search's ±): trinket2=Darkmoon Card: Maelstrom
+15:40:04 [raid] tie break: 2 gears within 1.1 DPS, simmed to ±0.010% in 18m3s
+15:40:04 [raid] best 1099.2 DPS (hit 54, cap 50) after 39m53s: head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Pauldrons of Shattered Summits, back=Cloak of the Verdant Conclave, chest=Warplate of Burden, wrist=Destructive Bindings, hands=Talons of the Iron Raven, waist=Worldbreaker Belt, legs=Undertow Legplates, feet=Direclaw Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Hand of Justice, trinket2=Heart of Wyrmthalak, main_hand=Drazhuul, Harvester of Empires, ranged=Libram of Fervor
+15:40:05 wrote runs/t1-bis/alt_refine

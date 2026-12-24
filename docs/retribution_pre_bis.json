@@ -32,6 +32,8 @@
    "dps": 941.2,
    "gear_hit_rating": 50,
    "hit_cap_rating": 50,
+   "gear_expertise_rating": 10,
+   "expertise_cap_rating": 65,
    "gear": [
     {
      "slot": "head",
@@ -270,7 +272,7 @@
      "enchant": null,
      "set": null,
      "slot_worth_dps": 9.8,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "slot": "shirt",
@@ -331,6 +333,8 @@
    "dps_against_bis": 4.2,
    "gear_hit_rating": 50,
    "hit_cap_rating": 50,
+   "gear_expertise_rating": 10,
+   "expertise_cap_rating": 65,
    "gear": [
     {
      "slot": "head",
@@ -476,11 +480,10 @@
      "item_level": 58,
      "hit_rating": 0,
      "source_category": "BoE",
-     "source_link": "https://www.wowhead.com/forever/zone=16554",
      "enchant": "Greater Agility",
      "set": null,
      "also_in_bis": false,
-     "source": "Dungeon: Blackmaw Hold"
+     "source": "World Drop"
     },
     {
      "slot": "finger1",
@@ -569,7 +572,7 @@
      "enchant": null,
      "set": null,
      "also_in_bis": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "slot": "shirt",
@@ -718,28 +721,28 @@
      "tie_break_error_pct": 0.01,
      "tie_break_against": "Cape of the Black Baron",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Master's Cloak of the Tiger",
        "id": 10249,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10249?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Supreme Cape of the Tiger",
        "id": 15437,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15437?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Adventurer's Cape of the Tiger",
        "id": 10258,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10258?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -781,35 +784,35 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Mercurial Cloak of the Tiger",
        "id": 10159,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10159?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Eternal Cloak of the Tiger",
        "id": 14331,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=14331?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Mighty Cloak of the Tiger",
        "id": 10148,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10148?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "High Councillor's Cloak of the Tiger",
        "id": 10138,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10138?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -825,28 +828,28 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Grand Cloak of the Tiger",
        "id": 15190,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15190?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Resplendent Cloak of the Tiger",
        "id": 14321,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=14321?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Engraved Cape of the Tiger",
        "id": 10231,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10231?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -862,14 +865,14 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Nightshade Cloak of the Tiger",
        "id": 10224,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10224?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -898,28 +901,28 @@
      "dps_change": -2.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Adventurer's Cape of the Gorilla",
        "id": 10258,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=10258?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Supreme Cape of the Gorilla",
        "id": 15437,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=15437?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Master's Cloak of the Gorilla",
        "id": 10249,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=10249?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -1028,28 +1031,28 @@
      "dps_change": -3.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Supreme Cape of the Falcon",
        "id": 15437,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=15437?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Master's Cloak of the Falcon",
        "id": 10249,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=10249?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Adventurer's Cape of the Falcon",
        "id": 10258,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=10258?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -1131,7 +1134,7 @@
      "dps_change": -4.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Uncle's Heroism",
@@ -1197,7 +1200,7 @@
      "dps_change": -5.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Serpentskin Cloak",
@@ -1210,7 +1213,7 @@
      "dps_change": -5.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Wisdom of Ursol",
@@ -1303,7 +1306,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Darktide Cape",
@@ -1396,7 +1399,7 @@
      "full_impact_change": 4.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Grovekeeper's Drape",
@@ -1596,7 +1599,7 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Exalted Harness of the Tiger",
@@ -1610,14 +1613,14 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Hyperion Armor of the Tiger",
        "id": 10384,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10384?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -1633,14 +1636,14 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Supreme Breastplate of the Tiger",
        "id": 15442,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15442?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -1656,7 +1659,7 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Nightshade Tunic of the Tiger",
@@ -1670,7 +1673,7 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Triumphant Chestpiece of the Tiger",
@@ -1684,14 +1687,14 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Masterwork Breastplate of the Tiger",
        "id": 10266,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10266?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -1707,7 +1710,7 @@
      "dps_change": -8.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Breastplate of the Chosen",
@@ -1859,7 +1862,7 @@
      "dps_change": -11,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Adventurer's Tunic of the Gorilla",
@@ -1873,7 +1876,7 @@
      "dps_change": -11,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Energized Chestplate",
@@ -2040,7 +2043,7 @@
      "dps_change": -15.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Shadowcraft Tunic",
@@ -2096,7 +2099,7 @@
      "dps_change": -16,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Silithid Hauberk",
@@ -2597,7 +2600,7 @@
      "dps_change": -23.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Keeper's Armor",
@@ -2610,7 +2613,7 @@
      "dps_change": -23.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Heraldic Breastplate",
@@ -2623,7 +2626,7 @@
      "dps_change": -23.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hakkari Breastplate",
@@ -2661,11 +2664,10 @@
      "item_level": 58,
      "hit_rating": 0,
      "source_category": "BoE",
-     "source_link": "https://www.wowhead.com/forever/zone=16554",
      "dps_change": 5.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "Dungeon: Blackmaw Hold"
+     "source": "World Drop"
     },
     {
      "item": "Soulforge Warboots",
@@ -2712,7 +2714,7 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Masterwork Boots of the Tiger",
@@ -2726,14 +2728,14 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Triumphant Sabatons of the Tiger",
        "id": 15678,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15678?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -2749,7 +2751,7 @@
      "dps_change": -1.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Death Knight Sabatons",
@@ -2818,7 +2820,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Nightshade Boots of the Tiger",
@@ -2832,7 +2834,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Heroic Greaves of the Tiger",
@@ -2846,7 +2848,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Grand Boots of the Tiger",
@@ -2860,7 +2862,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Peerless Boots of the Tiger",
@@ -2874,7 +2876,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hyperion Greaves of the Tiger",
@@ -2888,7 +2890,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Commander's Boots of the Tiger",
@@ -2902,7 +2904,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Magnificent Greaves of the Tiger",
@@ -2916,7 +2918,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Impenetrable Sabatons of the Tiger",
@@ -2930,7 +2932,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Mercurial Greaves of the Tiger",
@@ -2944,7 +2946,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Adventurer's Boots of the Tiger",
@@ -2958,7 +2960,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Mighty Boots of the Tiger",
@@ -2972,7 +2974,7 @@
      "dps_change": -2.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Apprentice's Protective Treads",
@@ -3064,14 +3066,14 @@
      "dps_change": -3.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Triumphant Sabatons of the Gorilla",
        "id": 15678,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=15678?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -3087,7 +3089,7 @@
      "dps_change": -3.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Exalted Sabatons of the Gorilla",
@@ -3101,7 +3103,7 @@
      "dps_change": -3.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Skulker's Leather Boots",
@@ -3278,7 +3280,7 @@
      "dps_change": -5.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Blessed Plate Boots",
@@ -3417,7 +3419,7 @@
      "dps_change": -6.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Albino Crocscale Boots",
@@ -3536,7 +3538,7 @@
      "dps_change": -7.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Highlander's Leather Boots",
@@ -3589,7 +3591,7 @@
      "dps_change": -7.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Sentinel's Sabatons",
@@ -3642,7 +3644,7 @@
      "dps_change": -7.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Kayser's Boots of Precision",
@@ -3828,7 +3830,7 @@
      "dps_change": -8.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Warder's Sabatons",
@@ -3854,7 +3856,7 @@
      "dps_change": -9.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Highlander's Cloth Boots",
@@ -4026,7 +4028,7 @@
      "dps_change": -12.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hazecover Boots",
@@ -4052,7 +4054,7 @@
      "dps_change": -12.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Goblin Rocket Boots",
@@ -4341,14 +4343,14 @@
      "dps_change": -5.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Adventurer's Gloves of the Tiger",
        "id": 10260,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10260?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -4364,14 +4366,14 @@
      "dps_change": -5.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Triumphant Gauntlets of the Tiger",
        "id": 15682,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15682?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -4547,7 +4549,7 @@
      "dps_change": -7.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Feardred's Gauntlets",
@@ -4603,7 +4605,7 @@
      "dps_change": -7.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Theramore Handwraps",
@@ -4821,7 +4823,7 @@
      "dps_change": -10,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Atal'ai Gloves of Magic",
@@ -4943,7 +4945,7 @@
      "dps_change": -11.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Gauntlets of Accuracy",
@@ -5160,7 +5162,7 @@
      "dps_change": -13.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Compound Gloves",
@@ -5298,7 +5300,7 @@
      "dps_change": -15.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Clutchmother's Guards",
@@ -5466,7 +5468,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Supreme Crown of the Tiger",
@@ -5480,7 +5482,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hyperion Helm of the Tiger",
@@ -5494,7 +5496,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Exalted Helmet of the Tiger",
@@ -5508,7 +5510,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Masterwork Circlet of the Tiger",
@@ -5522,7 +5524,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Adventurer's Bandana of the Tiger",
@@ -5536,7 +5538,7 @@
      "dps_change": -7.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Defias Enforcer's Mask",
@@ -5566,7 +5568,7 @@
      "dps_change": -7.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Mighty Helmet of the Tiger",
@@ -5580,14 +5582,14 @@
      "dps_change": -7.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Grand Crown of the Tiger",
        "id": 15193,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15193?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -5603,7 +5605,7 @@
      "dps_change": -7.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Magnificent Helmet of the Tiger",
@@ -5617,7 +5619,7 @@
      "dps_change": -7.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Soulforge Crown",
@@ -5659,7 +5661,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Triumphant Skullcap of the Gorilla",
@@ -5673,7 +5675,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hyperion Helm of the Gorilla",
@@ -5687,7 +5689,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Masterwork Circlet of the Gorilla",
@@ -5701,7 +5703,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Adventurer's Bandana of the Gorilla",
@@ -5715,7 +5717,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Supreme Crown of the Gorilla",
@@ -5729,7 +5731,7 @@
      "dps_change": -9.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Insightful Hood",
@@ -5894,7 +5896,7 @@
      "dps_change": -13.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Shapeshifter's Helm",
@@ -6199,7 +6201,7 @@
      "dps_change": -18.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Gemburst Circlet",
@@ -6240,7 +6242,7 @@
      "dps_change": -18.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Drakefire Headguard",
@@ -6558,7 +6560,7 @@
      "dps_change": -5.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Warbear Woolies",
@@ -6653,14 +6655,14 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Supreme Leggings of the Tiger",
        "id": 15440,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15440?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -6676,7 +6678,7 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Masterwork Legplates of the Tiger",
@@ -6690,7 +6692,7 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Triumphant Legplates of the Tiger",
@@ -6704,14 +6706,14 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Mercurial Legguards of the Tiger",
        "id": 10162,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10162?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -6727,7 +6729,7 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Exalted Legplates of the Tiger",
@@ -6741,7 +6743,7 @@
      "dps_change": -9.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Soulforge Legplates",
@@ -6933,7 +6935,7 @@
      "dps_change": -13.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Blademaster Leggings",
@@ -7028,7 +7030,7 @@
      "dps_change": -15.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Dragonscale Pants",
@@ -7121,7 +7123,7 @@
      "dps_change": -16.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Supple Scorpid Leggings",
@@ -7215,7 +7217,7 @@
      "dps_change": -18.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Windshear Leggings",
@@ -7364,7 +7366,7 @@
      "dps_change": -20.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Beggar's Leggings",
@@ -7513,7 +7515,7 @@
      "dps_change": -18.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Blackblade of Shahram",
@@ -7578,7 +7580,7 @@
      "dps_change": -25.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hammer of the Titans",
@@ -7736,7 +7738,7 @@
      "dps_change": -43,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Warblade of Caer Darrow",
@@ -7788,7 +7790,7 @@
      "dps_change": -47.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Reforged Atal'ai Spear",
@@ -8035,7 +8037,7 @@
      "dps_change": -62.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Thorium Poleaxe",
@@ -8062,7 +8064,7 @@
      "dps_change": -64.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Rebels' Rugged Reaper",
@@ -8102,7 +8104,7 @@
      "dps_change": -67.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Frightskull Shaft",
@@ -8216,10 +8218,11 @@
      "item_level": 59,
      "hit_rating": 0,
      "source_category": "BoE",
+     "source_link": "https://www.wowhead.com/forever/zone=139",
      "dps_change": -69.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "Drop: Eastern Plaguelands"
     },
     {
      "item": "Corruption",
@@ -8269,9 +8272,10 @@
      "item_level": 50,
      "hit_rating": 0,
      "source_category": "Drop",
+     "source_link": "https://www.wowhead.com/forever/zone=8",
      "dps_change": -76.8,
      "within_error": false,
-     "source": "World drop / no source data"
+     "source": "Drop: Swamp of Sorrows"
     },
     {
      "item": "Fierce Mauler of the Tiger",
@@ -8285,7 +8289,7 @@
      "dps_change": -78.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Thorium Greatsword",
@@ -8350,7 +8354,7 @@
      "dps_change": -80.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Unyielding Maul",
@@ -8377,7 +8381,7 @@
      "dps_change": -80.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Reforged Spear",
@@ -8404,7 +8408,7 @@
      "dps_change": -82.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Gatorbite Axe",
@@ -8430,7 +8434,7 @@
      "dps_change": -84.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Skullcracking Mace",
@@ -8509,7 +8513,7 @@
      "dps_change": -89.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Rebels' Rugged Reaper",
@@ -8593,7 +8597,7 @@
      "dps_change": -3.2,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Emberfury Talisman",
@@ -8620,21 +8624,21 @@
      "dps_change": -4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Granite Necklace of the Tiger",
        "id": 12036,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12036?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Vermilion Necklace of the Tiger",
        "id": 12027,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12027?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -8663,7 +8667,7 @@
      "dps_change": -4.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Quicksilver Pendant of the Tiger",
@@ -8677,21 +8681,21 @@
      "dps_change": -4.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Obsidian Pendant of the Tiger",
        "id": 12035,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12035?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Swamp Pendant of the Tiger",
        "id": 12045,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12045?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -8720,21 +8724,21 @@
      "dps_change": -5.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Granite Necklace of the Gorilla",
        "id": 12036,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12036?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Vermilion Necklace of the Gorilla",
        "id": 12027,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12027?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -8776,7 +8780,7 @@
      "dps_change": -5.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Quicksilver Pendant of the Gorilla",
@@ -8790,21 +8794,21 @@
      "dps_change": -5.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Obsidian Pendant of the Gorilla",
        "id": 12035,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12035?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Swamp Pendant of the Gorilla",
        "id": 12045,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12045?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -8845,7 +8849,7 @@
      "dps_change": -6.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Vermilion Necklace of the Falcon",
@@ -8859,21 +8863,21 @@
      "dps_change": -6.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Granite Necklace of the Falcon",
        "id": 12036,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=12036?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Jungle Necklace of the Falcon",
        "id": 12046,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=12046?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -8902,14 +8906,14 @@
      "dps_change": -6.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Swamp Pendant of the Falcon",
        "id": 12045,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=12045?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -9040,10 +9044,11 @@
      "quality": "rare",
      "item_level": 43,
      "hit_rating": 0,
-     "source_category": "Drop",
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=16842",
      "dps_change": -8.8,
      "within_error": false,
-     "source": "World drop / no source data"
+     "source": "Dungeon: Krol'dok Stronghold"
     },
     {
      "item": "Pendant of Celerity",
@@ -9312,7 +9317,7 @@
      "dps_change": -12.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     }
    ],
    "ranged": [
@@ -9328,7 +9333,7 @@
      "within_error": true,
      "bis": true,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Libram of Law",
@@ -9443,14 +9448,14 @@
      "within_error": true,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Prismatic Band of the Tiger",
        "id": 12017,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12017?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -9481,28 +9486,28 @@
      "within_error": false,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Peridot Circle of the Tiger",
        "id": 11979,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=11979?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Granite Ring of the Tiger",
        "id": 12005,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=12005?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Vermilion Band of the Tiger",
        "id": 11992,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=11992?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -9548,14 +9553,14 @@
      "within_error": false,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Prismatic Band of the Gorilla",
        "id": 12017,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12017?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -9630,7 +9635,7 @@
      "within_error": false,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Songstone of Ironforge",
@@ -9659,28 +9664,28 @@
      "within_error": false,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Granite Ring of the Gorilla",
        "id": 12005,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12005?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Jungle Ring of the Gorilla",
        "id": 12016,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=12016?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       },
       {
        "item": "Vermilion Band of the Gorilla",
        "id": 11992,
        "random_suffix_bonus_id": 12723,
        "wowhead": "https://www.wowhead.com/forever/item=11992?bonus=12723",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -9706,13 +9711,14 @@
      "item_level": 62,
      "hit_rating": 5,
      "source_category": "Drop",
+     "source_link": "https://www.wowhead.com/forever/zone=139",
      "dps_change": -3.3,
      "full_impact_change": -10,
      "within_error": false,
      "replaces": "Don Julio's Band",
      "set": "Rider of the Plaguelands",
      "set_pieces_worn": "1 Rider of the Plaguelands pieces worn, no bonus active",
-     "source": "World drop / no source data"
+     "source": "Drop: Eastern Plaguelands"
     },
     {
      "item": "Chivalrous Signet",
@@ -9757,14 +9763,14 @@
      "within_error": false,
      "replaces": "Don Julio's Band",
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Opal Ring of the Falcon",
        "id": 11980,
        "random_suffix_bonus_id": 12724,
        "wowhead": "https://www.wowhead.com/forever/item=11980?bonus=12724",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -10339,14 +10345,14 @@
      "dps_change": -9.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Adventurer's Shoulders of the Tiger",
        "id": 10263,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10263?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -10362,14 +10368,14 @@
      "dps_change": -9.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Masterwork Pauldrons of the Tiger",
        "id": 10274,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=10274?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -10385,7 +10391,7 @@
      "dps_change": -9.8,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Dark Warder's Pauldrons",
@@ -10612,7 +10618,7 @@
      "dps_change": -13,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Wyrmslayer Spaulders",
@@ -10625,7 +10631,7 @@
      "dps_change": -13,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Lightforge Spaulders",
@@ -11015,7 +11021,7 @@
      "dps_change": -16.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Truestrike Shoulders",
@@ -11121,7 +11127,7 @@
      "dps_change": -19.9,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Dank Shoulderpads",
@@ -11474,10 +11480,11 @@
      "item_level": 53,
      "hit_rating": 0,
      "source_category": "Drop",
+     "source_link": "https://www.wowhead.com/forever/zone=440",
      "dps_change": -9.8,
      "within_error": false,
      "replaces": "Darkmoon Card: Maelstrom",
-     "source": "World drop / no source data"
+     "source": "Drop: Tanaris"
     },
     {
      "item": "Everlook Pathcarver",
@@ -11590,7 +11597,7 @@
      "within_error": false,
      "replaces": "Darkmoon Card: Maelstrom",
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Everlook Delivery Bot",
@@ -12037,7 +12044,7 @@
      "dps_change": 0.9,
      "within_error": true,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Lightforge Belt",
@@ -12121,7 +12128,7 @@
      "dps_change": -0.3,
      "within_error": true,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Beaststalker's Belt",
@@ -12369,7 +12376,7 @@
      "dps_change": -3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Soulforge Waistguard",
@@ -12488,10 +12495,11 @@
      "quality": "rare",
      "item_level": 40,
      "hit_rating": 0,
-     "source_category": "Drop",
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=16550",
      "dps_change": -4.4,
      "within_error": false,
-     "source": "World drop / no source data"
+     "source": "Dungeon: The Drowned City"
     },
     {
      "item": "Tooled Leather Belt",
@@ -12517,7 +12525,7 @@
      "dps_change": -4.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Girdle of Reprisal",
@@ -12635,7 +12643,7 @@
      "dps_change": -5.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Clutch of Andros",
@@ -12715,7 +12723,7 @@
      "dps_change": -6.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Earthenweave Cord",
@@ -12866,7 +12874,7 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Masterwork Bracers of the Tiger",
@@ -12880,7 +12888,7 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Bracers of the Eclipse",
@@ -12907,7 +12915,7 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Warpwood Bracers",
@@ -12934,7 +12942,7 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Hyperion Vambraces of the Tiger",
@@ -12948,7 +12956,7 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Mighty Armsplints of the Tiger",
@@ -12962,14 +12970,14 @@
      "dps_change": -1.1,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data",
+     "source": "World Drop",
      "same_stats": [
       {
        "item": "Supreme Bracers of the Tiger",
        "id": 15436,
        "random_suffix_bonus_id": 12727,
        "wowhead": "https://www.wowhead.com/forever/item=15436?bonus=12727",
-       "source": "World drop / no source data"
+       "source": "World Drop"
       }
      ]
     },
@@ -13049,7 +13057,7 @@
      "dps_change": -1.7,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Dryad's Wrist Bindings",
@@ -13105,7 +13113,7 @@
      "dps_change": -2.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Adventurer's Bracers of the Gorilla",
@@ -13119,7 +13127,7 @@
      "dps_change": -2.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Supreme Bracers of the Gorilla",
@@ -13133,7 +13141,7 @@
      "dps_change": -2.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Mardenholde Armbands",
@@ -13183,10 +13191,11 @@
      "item_level": 50,
      "hit_rating": 0,
      "source_category": "BoE",
+     "source_link": "https://www.wowhead.com/forever/zone=33",
      "dps_change": -2.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "Drop: Stranglethorn Vale"
     },
     {
      "item": "Wildheart Bracers",
@@ -13294,7 +13303,7 @@
      "dps_change": -3.5,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Projectile Redirectors",
@@ -13369,10 +13378,11 @@
      "item_level": 50,
      "hit_rating": 0,
      "source_category": "BoE",
+     "source_link": "https://www.wowhead.com/forever/zone=33",
      "dps_change": -4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "Drop: Stranglethorn Vale"
     },
     {
      "item": "Arathi Armbands",
@@ -13546,7 +13556,7 @@
      "dps_change": -5.6,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Wicked Leather Bracers",
@@ -13757,10 +13767,11 @@
      "item_level": 50,
      "hit_rating": 0,
      "source_category": "BoE",
+     "source_link": "https://www.wowhead.com/forever/zone=33",
      "dps_change": -7.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "Drop: Stranglethorn Vale"
     },
     {
      "item": "Alabaster Plate Vambraces",
@@ -13773,7 +13784,7 @@
      "dps_change": -7.4,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Warder's Wristguards",
@@ -13799,7 +13810,7 @@
      "dps_change": -8.3,
      "within_error": false,
      "bind_on_equip": true,
-     "source": "World drop / no source data"
+     "source": "World Drop"
     },
     {
      "item": "Freebooter's Armband",
@@ -17196,7 +17207,7 @@
       "consumable": "Oil of Immolation",
       "id": 8956,
       "wowhead": "https://www.wowhead.com/forever/item=8956",
-      "gain_dps": 18,
+      "gain_dps": -32.9,
       "within_error": false
      }
     ]

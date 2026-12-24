@@ -22,11 +22,26 @@ const bonusNum = b => b.v == null ? "n/a" : plus(b.v);
 const num = (v, tip = "") => `<span class="schg num${v < -EB ? " gain" : ""}"${tipAttr(tip)}>${sg(v)}</span>`;
 const plainNum = (v, tip = "") => `<span class="schg num"${tipAttr(tip)}>${sg(v)}</span>`;
 const rowNum = (r, tip = "") => `<span class="schg num${gainRow(r) ? " gain" : ""}"${tipAttr(tip)}>${sgRow(r)}</span>`;
-const BIS_MARK = r => `<span class="schg bis">${r.h ? "BiS hit" : "BiS"}</span>`;
+// What a page calls its first set's items and its second set's (user, 2026-12-23: "T1 BiS" and "Alt BiS"). A page
+// here marks its second set's items in its windows too, in silver (inAlt, listRow); any other page calls its first
+// set's items "BiS" and marks no second set. Both marks sit at the row's right.
+const BIS_NAMES = { "t1-bis": ["T1 BiS", "Alt BiS"] };
+const bisWord = r => (BIS_NAMES[P.key]?.[0] || "BiS") + (r.h ? " hit" : "");
+const BIS_MARK = r => `<span class="schg bis">${bisWord(r)}</span>`;
+// Whether a row's item is in the page's second set. The sets' gear carries no suffix, so a random-suffix item matches
+// by its id.
+function inAlt(r) {
+  if (!BIS_NAMES[P.key]?.[1] || !P.sets[1]) return false;
+  P.altIds ??= new Set(P.sets[1].gear.map(g => g.id));
+  return P.altIds.has(r.id);
+}
+const ALT_MARK = () => `<span class="schg salt">${BIS_NAMES[P.key][1]}</span>`;
 
 // Links. Every item, set and source opens on Wowhead Forever.
 const WOWHEAD = "https://www.wowhead.com/forever/";
-const LINK = 'target="_blank" rel="noopener"';
+// Wowhead's tooltips.js pins its tooltip at the right edge of a link that is not display: inline, so a name link
+// stretched across its row put it far from the name; cursor mode makes it follow the pointer instead.
+const LINK = 'target="_blank" rel="noopener" data-tooltip-mode="cursor"';
 const iconUrl = (name, size = "medium") => `https://wow.zamimg.com/images/wow/icons/${size}/${name}.jpg`;
 // An item's link: a random-suffix item opens with its suffix (bonus=, the suffix's item bonus list), so Wowhead's page
 // and tooltip show the stats the sim used. pcs lists the worn pieces of a set piece's set, so the tooltip lights the
@@ -58,12 +73,14 @@ function srcCat(r) {
 
 // Hover texts (tooltip.js draws them). A line with tabs between its cells shows as a table row, the cells split by gray
 // bars. Every DPS change's hover text is one line in this form, "DPS vs <what>: ", then a hit item's change with hit
-// held at the cap and with its hit counted, else the one number; a BiS item shows its BiS mark. fillTip colours the
-// numbers.
+// held at the cap and with its hit counted, else the one number; a BiS item shows its BiS mark. A swap past the
+// expertise cap (x) says its number counts its expertise in full. fillTip colours the numbers.
 const TAB = "\t";
 const DPS_LINE = "DPS vs ";
-const dpsTip = (r, vs = "BiS") => r.w ? (r.h ? "BiS hit" : "BiS") :
-  `${DPS_LINE}${vs}: ` + (r.h && r.f != null ? `${sgRow(r)} (Hit Capped) | ${sg(r.f)} (Not Capped)` : sgRow(r));
+const EXP_FULL = "Expertise Not Capped";
+const dpsTip = (r, vs = "BiS") => r.w ? bisWord(r) : `${DPS_LINE}${vs}: ` + (r.h && r.f != null
+  ? `${sgRow(r)} (Hit Capped${r.x ? ", " + EXP_FULL : ""}) | ${sg(r.f)} (Not Capped${r.x ? ", " + EXP_FULL : ""})`
+  : sgRow(r) + (r.x ? ` (${EXP_FULL})` : ""));
 // The item's set in a hover text: its name, then each bonus and what it is worth.
 function setTip(r) {
   const v = r.st == null ? null : P.lists.sets[r.st];

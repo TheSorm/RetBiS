@@ -1,0 +1,38 @@
+12:19:05 zone: none
+12:19:05 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+12:20:45 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 49.5; 1.59 DPS per rating below it
+12:20:47 [raid] start 1050.4 DPS: head=Justice Crown, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Hand of Justice, trinket2=Heart of Wyrmthalak, main_hand=Drazhuul, Harvester of Empires, ranged=Libram of Fervor
+12:20:59 [raid] pass 1 head: Justice Crown -> Thaloruun, Crown of the Wild King (1050.4 -> 1074.0)
+12:21:37 [raid] pass 1 wrist: Destructive Bindings -> Bracers of Borrowed Power (1074.0 -> 1078.0)
+12:22:12 [raid] pass 1 finger2: Band of Fallen Ambition -> Loop of Lingering Echoes (1078.0 -> 1082.5)
+12:22:26 [raid] pass 1 trinket1: Hand of Justice -> Highborne Research Tablet (1082.5 -> 1084.9)
+12:23:45 [raid] pass 1 main_hand: Drazhuul, Harvester of Empires -> Wyr'raendor, the Rotcleaver (1084.9 -> 1091.6)
+12:24:55 [raid] pass 2 wrist: Bracers of Borrowed Power -> Destructive Bindings (1091.6 -> 1093.7)
+12:26:00 [raid] pass 2 trinket1: Highborne Research Tablet -> Darkmoon Card: Maelstrom (1093.7 -> 1095.2)
+13:05 resuming from runs/t1-bis/search/sims.cache
+13:05:28 zone: none
+13:05:28 cache: 2551 sims from an earlier run in runs/t1-bis/search/sims.cache
+13:05:28 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+13:05:28 hit: the character sheet puts the cap at 50.0 gear hit rating; the DPS curve bends at 49.5; 1.59 DPS per rating below it
+13:05:28 [raid] start 1050.4 DPS: head=Justice Crown, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Hand of Justice, trinket2=Heart of Wyrmthalak, main_hand=Drazhuul, Harvester of Empires, ranged=Libram of Fervor
+13:05:28 [raid] pass 1 head: Justice Crown -> Thaloruun, Crown of the Wild King (1050.4 -> 1074.0)
+13:05:28 [raid] pass 1 wrist: Destructive Bindings -> Bracers of Borrowed Power (1074.0 -> 1078.0)
+13:05:28 [raid] pass 1 finger2: Band of Fallen Ambition -> Loop of Lingering Echoes (1078.0 -> 1082.5)
+13:05:29 [raid] pass 1 trinket1: Hand of Justice -> Highborne Research Tablet (1082.5 -> 1084.9)
+13:05:29 [raid] pass 1 main_hand: Drazhuul, Harvester of Empires -> Wyr'raendor, the Rotcleaver (1084.9 -> 1091.6)
+13:05:29 [raid] pass 2 wrist: Bracers of Borrowed Power -> Destructive Bindings (1091.6 -> 1093.7)
+13:05:29 [raid] pass 2 trinket1: Highborne Research Tablet -> Darkmoon Card: Maelstrom (1093.7 -> 1095.2)
+13:26:42 [raid] round 1: 205 proposals, best 1085.7 DPS at 49 hit: head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+13:26:42 [raid]   set Soulforge Armor x2: 1050.6 DPS
+13:26:42 [raid]   set Spirit of Eskhandar x2: 1056.7 DPS
+13:26:42 [raid]   set The Highlander's Resolve x2: 1044.9 DPS
+13:42:52 [raid] round 2: 199 proposals, best 1085.7 DPS at 49 hit: head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+13:42:52 [raid]   set Spirit of Eskhandar x2: 1056.7 DPS
+13:42:52 [raid]   set The Highlander's Resolve x2: 1045.2 DPS
+13:42:52 [raid]   set Soulforge Armor x2: 1035.3 DPS
+14:05:25 [raid] tie break best (wins): 1086.11 DPS (±0.010%, 1108200 iterations; 1085.7 at the search's ±): as is
+14:05:25 [raid] tie break forced Hand of Justice: 1085.64 DPS (±0.010%, 1136300 iterations; 1085.6 at the search's ±): trinket1=Hand of Justice
+14:05:25 [raid] tie break forced Highborne Research Tablet: 1085.32 DPS (±0.010%, 1102700 iterations; 1085.3 at the search's ±): trinket1=Heart of Wyrmthalak, trinket2=Highborne Research Tablet
+14:05:25 [raid] tie break: 3 gears within 1.1 DPS, simmed to ±0.010% in 22m33s
+14:05:25 [raid] best 1085.7 DPS (hit 49, cap 50) after 59m57s: head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+14:05:25 wrote runs/t1-bis/search

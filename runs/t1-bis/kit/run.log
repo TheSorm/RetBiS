@@ -1,0 +1,11 @@
+19:45:03 zone: none
+19:45:03 [raid] kit values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+19:45:18 [raid] buffs false consumables false enchants false 339.4 DPS, 13.1 mana/s
+19:45:18 [raid] buffs true  consumables false enchants false 834.5 DPS, 57.6 mana/s
+19:45:18 [raid] buffs false consumables true  enchants false 556.1 DPS, 42.9 mana/s
+19:45:18 [raid] buffs true  consumables true  enchants false 1012.4 DPS, 68.9 mana/s
+19:45:18 [raid] buffs false consumables false enchants true  363.8 DPS, 13.3 mana/s
+19:45:18 [raid] buffs true  consumables false enchants true  901.9 DPS, 57.9 mana/s
+19:45:18 [raid] buffs false consumables true  enchants true  591.5 DPS, 42.8 mana/s
+19:45:18 [raid] buffs true  consumables true  enchants true  1085.7 DPS, 69.3 mana/s
+19:45:18 wrote runs/t1-bis/kit/raid.kit.json

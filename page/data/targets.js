@@ -10,7 +10,8 @@ const rowBase = (r, k, e) => {
   return o;
 };
 // A change against a ranking's BiS: with hit held at the cap (l), with the item's hit counted (f), and what it replaces.
-const cell = r => r ? { l: r1(r.loss), ...(r.full_loss != null ? { f: r1(r.full_loss) } : {}), r: r.replaces || "" } : null;
+// x marks a swap past the expertise cap, its expertise counted in full.
+const cell = r => r ? { l: r1(r.loss), ...(r.full_loss != null ? { f: r1(r.full_loss) } : {}), ...(r.exp_full ? { x: 1 } : {}), r: r.replaces || "" } : null;
 
 // One window per raid: what BiS gains there over no zone, and each item whose area types count there, against BiS in
 // that raid (l, f, r), with its change with no zone (no), best first.
@@ -70,9 +71,13 @@ function targets(cfg, noneRuns, pool, cutoff, eb) {
     const rows = [];
     for (const [k, l] of Object.entries(x.slots)) for (const r of l) {
       const no = r.worn ? null : noneOf.get(r.id);
-      const o = { ...rowBase(r, k, t.effect(byId.get(r.id))), lt: r1(x.ref_at_cap - r.dps), vs: { l: r1(none.ref_at_cap - r.dps), r: r.replaces || "" },
-        no: r.worn ? { l: 0 } : no ? { l: r1(no.loss), r: no.replaces || "" } : null };
+      // A row's own BiS (ref) is the ranking's, but for a swap past the expertise cap BiS on that swap's expertise base;
+      // against BiS with no target it takes what BiS gains on the target from that.
+      const ref = r.ref ?? x.ref_at_cap;
+      const o = { ...rowBase(r, k, t.effect(byId.get(r.id))), lt: r1(ref - r.dps), vs: { l: r1(none.ref_at_cap - x.ref_at_cap + ref - r.dps), r: r.replaces || "" },
+        no: r.worn ? { l: 0 } : no ? { l: r1(no.loss), r: no.replaces || "", ...(no.exp_full ? { x: 1 } : {}) } : null };
       if (r.worn) o.w = 1;
+      if (r.exp_full) o.x = 1;
       // The bonus changes nothing in the sim when the item gains no more against its target than against none.
       if (no && Math.abs(r.loss - no.loss) < 1) o.nm = 1;
       if (r.worn || o.vs.l <= cutoff) rows.push(o);

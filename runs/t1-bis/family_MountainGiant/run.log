@@ -1,0 +1,18 @@
+18:55:14 zone: none
+18:55:14 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:55:14 [raid] -swap-items: 1 of 1 ids are in the pool
+18:55:14 [raid] swap ranking, hit ignored: 2 sims
+18:55:23 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:55:23 [raid] swap ranking, full impact: 0 sims
+18:55:23 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/family_MountainGiant/sims.cache
+23:16:36 zone: none
+23:16:36 cache: 2 sims from an earlier run in runs/t1-bis/family_MountainGiant/sims.cache
+23:16:36 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:36 [raid] -swap-items: 1 of 1 ids are in the pool
+23:16:36 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:36 [raid] swap ranking, hit ignored: 2 sims
+23:16:36 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:36 [raid] swap ranking, full impact: 0 sims
+23:16:36 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:36 [raid] wrote the swap ranking

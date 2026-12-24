@@ -1,0 +1,2037 @@
+{
+  "raid": {
+    "back": [
+      {
+        "rank": 1,
+        "item": "Cloak of the Verdant Conclave",
+        "id": 278446,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 2,
+        "item": "Drape of the Black March",
+        "id": 278917,
+        "dps": 1091.48276174055,
+        "delta": -7.7117926945375075,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 3,
+        "item": "Drape of the Black Thorn",
+        "id": 278215,
+        "dps": 1089.5702028531377,
+        "delta": -9.624351581949668,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 4,
+        "item": "Cloak of the Unerring",
+        "id": 278412,
+        "dps": 1089.3288125057675,
+        "delta": -9.865741929319938,
+        "hit": 10,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Tracker Stillwind"
+      },
+      {
+        "rank": 5,
+        "item": "Eskhandar's Pelt",
+        "id": 18204,
+        "dps": 1089.1880917984565,
+        "delta": -10.006462636630886,
+        "hit": 10,
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 6,
+        "item": "Shroud of Bygone Thrones",
+        "id": 278514,
+        "dps": 1088.4806595116363,
+        "delta": -10.713894923451107,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 7,
+        "item": "Astral Veil",
+        "id": 278539,
+        "dps": 1088.028860361886,
+        "delta": -11.165694073201394,
+        "hit": 11,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 8,
+        "item": "Omenfur Pelt",
+        "id": 278962,
+        "dps": 1088.0146829115306,
+        "delta": -11.179871523556812,
+        "hit": 13,
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 9,
+        "item": "Sapphiron Drape",
+        "id": 17078,
+        "dps": 1087.913410099452,
+        "delta": -11.281144335635418,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 10,
+        "item": "Phantom Commander Cloak",
+        "id": 278259,
+        "dps": 1086.6812553181526,
+        "delta": -12.513299116934832,
+        "hit": 0,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 11,
+        "item": "Cape of the Black Baron",
+        "id": 13340,
+        "dps": 1086.036789495694,
+        "delta": -13.157764939393473,
+        "hit": 0,
+        "slot": "back",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 12,
+        "item": "Heliotrope Cloak",
+        "id": 18496,
+        "dps": 1085.433190637771,
+        "delta": -13.761363797316335,
+        "hit": 0,
+        "slot": "back",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 13,
+        "item": "Cloak of the Honor Guard",
+        "id": 20073,
+        "dps": 1085.2239854355437,
+        "delta": -13.97056899954373,
+        "hit": 0,
+        "slot": "back",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 14,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 1085.0563194621918,
+        "delta": -14.138234972895589,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 1083.9268019437309,
+        "delta": -15.267752491356532,
+        "hit": 10,
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      }
+    ],
+    "chest": [
+      {
+        "rank": 1,
+        "item": "Warplate of Burden",
+        "id": 278452,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 2,
+        "item": "Vest of the Lightless Sky",
+        "id": 278509,
+        "dps": 1094.672698777069,
+        "delta": -4.521855658018467,
+        "hit": 10,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 3,
+        "item": "Timbermaw Tunic",
+        "id": 252484,
+        "dps": 1094.286154219017,
+        "delta": -4.908400216070504,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Crafted: Leatherworking; recipe: Timbermaw Hold reputation",
+        "locked": "reputation"
+      },
+      {
+        "rank": 4,
+        "item": "Chain of the Dark Elder",
+        "id": 278314,
+        "dps": 1094.0200325468752,
+        "delta": -5.174521888212212,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 5,
+        "item": "Dynastic Breastplate",
+        "id": 279486,
+        "dps": 1091.2617664167608,
+        "delta": -7.932788018326619,
+        "hit": 13,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 6,
+        "item": "Cuirass of the Broken Oath",
+        "id": 278275,
+        "dps": 1087.4844933414872,
+        "delta": -11.710061093600189,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 7,
+        "item": "Soulforge Breastplate",
+        "id": 226973,
+        "dps": 1087.0173348425237,
+        "delta": -12.177219592563688,
+        "hit": 0,
+        "set": "1 Soulforge Armor pieces worn, no bonus active",
+        "slot": "chest",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 8,
+        "item": "Breastplate of the Drowned Moon",
+        "id": 278931,
+        "dps": 1086.9552522354134,
+        "delta": -12.239302199674057,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 9,
+        "item": "Convergence Plate",
+        "id": 278500,
+        "dps": 1086.4464345534916,
+        "delta": -12.748119881595812,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 10,
+        "item": "Savage Gladiator Chain",
+        "id": 11726,
+        "dps": 1086.1962920525891,
+        "delta": -12.998262382498297,
+        "hit": 0,
+        "set": "1 The Gladiator pieces worn, no bonus active",
+        "slot": "chest",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 11,
+        "item": "Ritualforged Breastplate",
+        "id": 280210,
+        "dps": 1085.639531301894,
+        "delta": -13.555023133193345,
+        "hit": 10,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 12,
+        "item": "Starshaper Vestments",
+        "id": 278307,
+        "dps": 1085.302084855196,
+        "delta": -13.89246957989144,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 13,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 1085.1709414368609,
+        "delta": -14.023612998226554,
+        "hit": 10,
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 14,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 1083.7834322738663,
+        "delta": -15.411122161221101,
+        "hit": 10,
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 15,
+        "item": "Dreambound Husk",
+        "id": 278429,
+        "dps": 1083.7638608888674,
+        "delta": -15.430693546220027,
+        "hit": 0,
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      }
+    ],
+    "feet": [
+      {
+        "rank": 1,
+        "item": "Direclaw Greaves",
+        "id": 278459,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 2,
+        "item": "Boots of Emerald Lightning",
+        "id": 278444,
+        "dps": 1086.2678028180087,
+        "delta": -12.926751617078708,
+        "hit": 12,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 3,
+        "item": "Stillwater Striders",
+        "id": 278930,
+        "dps": 1085.262748664019,
+        "delta": -13.931805771068412,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 4,
+        "item": "Pulsewalker Boots",
+        "id": 278919,
+        "dps": 1084.53767692053,
+        "delta": -14.656877514557436,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 5,
+        "item": "Flickerstep Treads",
+        "id": 278937,
+        "dps": 1083.690365543056,
+        "delta": -15.50418889203138,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 6,
+        "item": "Footpads of Secret Trysts",
+        "id": 278966,
+        "dps": 1083.6032886280734,
+        "delta": -15.591265807013997,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 7,
+        "item": "Foreststalker Treads",
+        "id": 278480,
+        "dps": 1083.0295336884703,
+        "delta": -16.165020746617074,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 8,
+        "item": "Rootbreaker Boots",
+        "id": 278214,
+        "dps": 1082.6229517149936,
+        "delta": -16.57160272009378,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 9,
+        "item": "Grovewalker Treads",
+        "id": 278211,
+        "dps": 1082.6110331361854,
+        "delta": -16.583521298902042,
+        "hit": 10,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 10,
+        "item": "Legionstriders",
+        "id": 278266,
+        "dps": 1081.6806404601045,
+        "delta": -17.51391397498287,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 11,
+        "item": "Ashleaf Treads",
+        "id": 278409,
+        "dps": 1081.5735287466593,
+        "delta": -17.621025688428062,
+        "hit": 12,
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 12,
+        "item": "Depleted Thorium Sabatons",
+        "id": 279263,
+        "dps": 1081.3743398501447,
+        "delta": -17.820214584942732,
+        "hit": 0,
+        "slot": "feet",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 13,
+        "item": "Highlander's Lamellar Greaves",
+        "id": 20049,
+        "dps": 1081.2494845948468,
+        "delta": -17.94506984024065,
+        "hit": 0,
+        "set": "1 The Highlander's Resolve pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Rep: The League of Arathor Revered; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 14,
+        "item": "Soulforge Warboots",
+        "id": 226974,
+        "dps": 1080.8315656681953,
+        "delta": -18.36298876689216,
+        "hit": 0,
+        "set": "1 Soulforge Armor pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 15,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 1079.9062462366717,
+        "delta": -19.288308198415734,
+        "hit": 10,
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      }
+    ],
+    "hands": [
+      {
+        "rank": 1,
+        "item": "Talons of the Iron Raven",
+        "id": 279503,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 2,
+        "item": "Huntmaster's Gauntlets",
+        "id": 278277,
+        "dps": 1094.102870644774,
+        "delta": -5.091683790313482,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 3,
+        "item": "Grips of Fading Life",
+        "id": 278239,
+        "dps": 1086.7854610320426,
+        "delta": -12.409093403044835,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 4,
+        "item": "Gloves of Distant Self",
+        "id": 278971,
+        "dps": 1084.831250269094,
+        "delta": -14.36330416599344,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 5,
+        "item": "Starbreaker Gauntlets",
+        "id": 278496,
+        "dps": 1084.7475875935586,
+        "delta": -14.44696684152882,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 6,
+        "item": "Gloves of Bitter Service",
+        "id": 278464,
+        "dps": 1084.4754347323806,
+        "delta": -14.719119702706848,
+        "hit": 11,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 7,
+        "item": "Great-Horn Gauntlets",
+        "id": 278537,
+        "dps": 1084.4252841750395,
+        "delta": -14.76927026004796,
+        "hit": 11,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 8,
+        "item": "Gloves of Stolen Divinity",
+        "id": 280209,
+        "dps": 1084.2218084169222,
+        "delta": -14.972746018165253,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 9,
+        "item": "Longwatch Handguards",
+        "id": 278205,
+        "dps": 1082.7112225888784,
+        "delta": -16.483331846209012,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 10,
+        "item": "Grips of Tortured Worlds",
+        "id": 278923,
+        "dps": 1081.9487876350402,
+        "delta": -17.24576680004725,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 11,
+        "item": "Legionmaster's Handgrips",
+        "id": 278988,
+        "dps": 1081.4939029607062,
+        "delta": -17.700651474381175,
+        "hit": 12,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 12,
+        "item": "Songwood Grasps",
+        "id": 278941,
+        "dps": 1081.2316108861025,
+        "delta": -17.962943548984867,
+        "hit": 19,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 13,
+        "item": "Gemcutter's Grips",
+        "id": 278918,
+        "dps": 1079.9677884144041,
+        "delta": -19.22676602068327,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 14,
+        "item": "Theramore Gauntlets",
+        "id": 271940,
+        "dps": 1079.8296700689168,
+        "delta": -19.3648843661706,
+        "hit": 0,
+        "slot": "hands",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 15,
+        "item": "Thunderwake Handguards",
+        "id": 278510,
+        "dps": 1075.307850700054,
+        "delta": -23.886703735033507,
+        "hit": 14,
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      }
+    ],
+    "head": [
+      {
+        "rank": 1,
+        "item": "Thaloruun, Crown of the Wild King",
+        "id": 278488,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 2,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 1086.1514667201832,
+        "delta": -13.043087714904232,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 3,
+        "item": "Helm of the Empty Vessel",
+        "id": 278432,
+        "dps": 1083.1127994384588,
+        "delta": -16.08175499662866,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 4,
+        "item": "Hood of Fractured Halls",
+        "id": 278972,
+        "dps": 1082.3399432324636,
+        "delta": -16.8546112026238,
+        "hit": 17,
+        "slot": "head",
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+      },
+      {
+        "rank": 5,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 1078.9146688166106,
+        "delta": -20.279885618476783,
+        "hit": 20,
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 6,
+        "item": "Black Dragonscale Helm",
+        "id": 252605,
+        "dps": 1078.3350554423016,
+        "delta": -20.859498992785802,
+        "hit": 0,
+        "slot": "head",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 7,
+        "item": "Tempestwing Circlet",
+        "id": 278280,
+        "dps": 1077.8841048719225,
+        "delta": -21.310449563164866,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 8,
+        "item": "Soulforge Greathelm",
+        "id": 226976,
+        "dps": 1077.3334977716697,
+        "delta": -21.861056663417685,
+        "hit": 0,
+        "set": "1 Soulforge Armor pieces worn, no bonus active",
+        "slot": "head",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 9,
+        "item": "Hood of Twisted Renewal",
+        "id": 278247,
+        "dps": 1076.8913338580073,
+        "delta": -22.303220577080083,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 10,
+        "item": "Crown of the Crescent Hunt",
+        "id": 278302,
+        "dps": 1075.1813076352983,
+        "delta": -24.013246799789158,
+        "hit": 13,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 11,
+        "item": "Roostkeeper's Visage",
+        "id": 278273,
+        "dps": 1074.993723636998,
+        "delta": -24.200830798089328,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 12,
+        "item": "Mask of Festering Madness",
+        "id": 278237,
+        "dps": 1074.6834372488122,
+        "delta": -24.511117186275214,
+        "hit": 12,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 13,
+        "item": "Greathelm of the Colossus",
+        "id": 278258,
+        "dps": 1072.6366788678474,
+        "delta": -26.55787556723999,
+        "hit": 10,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 14,
+        "item": "Helm of the Unbreakable",
+        "id": 278315,
+        "dps": 1072.6207838634461,
+        "delta": -26.573770571641262,
+        "hit": 0,
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 15,
+        "item": "Scarlet Executioner's Guise",
+        "id": 284086,
+        "dps": 1071.5695056125958,
+        "delta": -27.625048822491635,
+        "hit": 15,
+        "slot": "head",
+        "source": "Drop: Western Plaguelands"
+      }
+    ],
+    "legs": [
+      {
+        "rank": 1,
+        "item": "Undertow Legplates",
+        "id": 278932,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 2,
+        "item": "Miststalker Leggings",
+        "id": 278414,
+        "dps": 1090.2422684253984,
+        "delta": -8.952286009689033,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 3,
+        "item": "Pristine Scorpid Leggings",
+        "id": 252606,
+        "dps": 1090.1756634741039,
+        "delta": -9.018890960983526,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 4,
+        "item": "Champion's Legplates",
+        "id": 250598,
+        "dps": 1090.1756634741039,
+        "delta": -9.018890960983526,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 5,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 1089.6642474855992,
+        "delta": -9.53030694948825,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Mortal King Legguards",
+        "id": 278486,
+        "dps": 1088.187335051999,
+        "delta": -11.00721938308834,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 7,
+        "item": "Legplates of Predatory Instinct",
+        "id": 278411,
+        "dps": 1087.6069850267397,
+        "delta": -11.58756940834769,
+        "hit": 15,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 8,
+        "item": "Leggings of the White Summit",
+        "id": 278319,
+        "dps": 1085.2441403707473,
+        "delta": -13.950414064340066,
+        "hit": 13,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 9,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 1085.2308806680212,
+        "delta": -13.963673767066211,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 10,
+        "item": "Sentinel's Lizardhide Pants",
+        "id": 22750,
+        "dps": 1085.1656480870588,
+        "delta": -14.028906348028613,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 11,
+        "item": "Leggings of Borrowed Flesh",
+        "id": 278436,
+        "dps": 1085.1486926415232,
+        "delta": -14.0458617935642,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 12,
+        "item": "Leggings of Ancient Council",
+        "id": 278443,
+        "dps": 1084.9597849135946,
+        "delta": -14.234769521492808,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 13,
+        "item": "Ironfeather Leggings",
+        "id": 252486,
+        "dps": 1084.4130530321522,
+        "delta": -14.781501402935191,
+        "hit": 0,
+        "slot": "legs",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 14,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 1083.577902324076,
+        "delta": -15.61665211101149,
+        "hit": 10,
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Dreadspun Legwraps",
+        "id": 278934,
+        "dps": 1082.9796868110618,
+        "delta": -16.2148676240256,
+        "hit": 15,
+        "slot": "legs",
+        "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner"
+      }
+    ],
+    "main_hand": [
+      {
+        "rank": 1,
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 16,
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 2,
+        "item": "Wyr'raendor, the Rotcleaver",
+        "id": 278217,
+        "dps": 1096.8689507898478,
+        "delta": -2.325603645239653,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 3,
+        "item": "Abysswalker Greathammer",
+        "id": 280206,
+        "dps": 1087.5209231016354,
+        "delta": -11.673631333452022,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 4,
+        "item": "Strataspike",
+        "id": 278614,
+        "dps": 1075.5443508534718,
+        "delta": -23.650203581615642,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 5,
+        "item": "Worldspine Maul",
+        "id": 278427,
+        "dps": 1068.1508920687045,
+        "delta": -31.043662366382932,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 6,
+        "item": "Hexcalibur",
+        "id": 278661,
+        "dps": 1067.8050614127537,
+        "delta": -31.38949302233368,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 7,
+        "item": "Destiny",
+        "id": 647,
+        "dps": 1067.7790677537898,
+        "delta": -31.41548668129758,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme; Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 8,
+        "item": "The Blackrock Slicer",
+        "id": 13285,
+        "dps": 1063.3137848088497,
+        "delta": -35.88076962623768,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Temerabor, Greatsword of Reckoning",
+        "id": 278478,
+        "dps": 1061.7952424703788,
+        "delta": -37.39931196470866,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 10,
+        "item": "Malown's Slam",
+        "id": 13393,
+        "dps": 1052.1901533760458,
+        "delta": -47.004401059041584,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 11,
+        "item": "Demonshear",
+        "id": 13348,
+        "dps": 1046.3397470333543,
+        "delta": -52.85480740173307,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 12,
+        "item": "Blackblade of Shahram",
+        "id": 12592,
+        "dps": 1043.4134666381167,
+        "delta": -55.78108779697072,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 13,
+        "item": "Blackmaw Chopper",
+        "id": 278669,
+        "dps": 1039.709485688388,
+        "delta": -59.485068746699426,
+        "hit": 15,
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 14,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 1025.0978459149496,
+        "delta": -74.09670852013778,
+        "hit": 15,
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 15,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 997.832762922135,
+        "delta": -101.36179151295244,
+        "hit": 10,
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ],
+    "neck": [
+      {
+        "rank": 1,
+        "item": "Locket of Forbidden Love",
+        "id": 279498,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 2,
+        "item": "Gorget of Remorse",
+        "id": 278475,
+        "dps": 1094.6857705962789,
+        "delta": -4.50878383880854,
+        "hit": 5,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 3,
+        "item": "Seed of Unreason",
+        "id": 278271,
+        "dps": 1090.9270265031955,
+        "delta": -8.267527931891891,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 4,
+        "item": "Riptide Pendant",
+        "id": 278933,
+        "dps": 1089.4913622229355,
+        "delta": -9.703192212151862,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 5,
+        "item": "Great Bear's Mark",
+        "id": 278323,
+        "dps": 1089.2995669880029,
+        "delta": -9.894987447084532,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 6,
+        "item": "King's Covenant",
+        "id": 278495,
+        "dps": 1086.8037206914498,
+        "delta": -12.390833743637586,
+        "hit": 11,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 7,
+        "item": "Mark of Fordring",
+        "id": 15411,
+        "dps": 1086.1685037475165,
+        "delta": -13.026050687570887,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Quest: In Dreams"
+      },
+      {
+        "rank": 8,
+        "item": "Amulet of the Darkmoon",
+        "id": 19491,
+        "dps": 1085.6359784148929,
+        "delta": -13.55857602019455,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Quest: 1200 Tickets - Amulet of the Darkmoon"
+      },
+      {
+        "rank": 9,
+        "item": "Onyxia Tooth Pendant",
+        "id": 18404,
+        "dps": 1085.3086777359038,
+        "delta": -13.885876699183655,
+        "hit": 10,
+        "slot": "neck",
+        "source": "Raid quest: For All To See; Raid quest: Celebrating Good Times"
+      },
+      {
+        "rank": 10,
+        "item": "Eskhandar's Collar",
+        "id": 18205,
+        "dps": 1085.2191156116826,
+        "delta": -13.97543882340483,
+        "hit": 0,
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "slot": "neck",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 11,
+        "item": "Shockseed Amulet",
+        "id": 278546,
+        "dps": 1085.135589591985,
+        "delta": -14.05896484310233,
+        "hit": 0,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 12,
+        "item": "Skywarden Pendant",
+        "id": 278298,
+        "dps": 1083.5461289448363,
+        "delta": -15.648425490251157,
+        "hit": 10,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 13,
+        "item": "Hunter's Trophy",
+        "id": 278980,
+        "dps": 1083.5063078067187,
+        "delta": -15.688246628368688,
+        "hit": 16,
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 14,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 1079.672193647082,
+        "delta": -19.52236078800547,
+        "hit": 10,
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 15,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 1079.3535881206305,
+        "delta": -19.840966314456864,
+        "hit": 10,
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      }
+    ],
+    "ranged": [
+      {
+        "rank": 1,
+        "item": "Libram of Fervor",
+        "id": 23203,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "ranged",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 2,
+        "item": "Libram of Law",
+        "id": 272435,
+        "dps": 1092.2932475336474,
+        "delta": -6.901306901439966,
+        "hit": 0,
+        "slot": "ranged",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      }
+    ],
+    "rings": [
+      {
+        "rank": 1,
+        "item": "Ring of Violet Diamonds",
+        "id": 278921,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 2,
+        "item": "Band of Fallen Ambition",
+        "id": 280212,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 16,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 3,
+        "item": "Loop of Lingering Echoes",
+        "id": 278433,
+        "dps": 1094.9703833680533,
+        "delta": -4.224171067034149,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 4,
+        "item": "Ring of Last Light",
+        "id": 278311,
+        "dps": 1094.17505966795,
+        "delta": -5.019494767137303,
+        "hit": 8,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 5,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 1091.584778482317,
+        "delta": -7.609775952770406,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Nighthunt Signet",
+        "id": 278547,
+        "dps": 1091.4792313655998,
+        "delta": -7.715323069487567,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 7,
+        "item": "Signet of Darkhallow",
+        "id": 278981,
+        "dps": 1091.3009314634303,
+        "delta": -7.893622971657123,
+        "hit": 12,
+        "slot": "rings",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 8,
+        "item": "Ring of Feral Hunger",
+        "id": 279512,
+        "dps": 1089.7176927578791,
+        "delta": -9.476861677208262,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 9,
+        "item": "Warden's Signet of Ferocity",
+        "id": 275981,
+        "dps": 1088.5064827923572,
+        "delta": -10.688071642730165,
+        "hit": 10,
+        "slot": "rings",
+        "source": "Rep: The Watchers Exalted",
+        "locked": "reputation"
+      }
+    ],
+    "shoulder": [
+      {
+        "rank": 1,
+        "item": "Pauldrons of Shattered Summits",
+        "id": 278915,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 11,
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 2,
+        "item": "Mantle of Desire",
+        "id": 278968,
+        "dps": 1097.4304715434391,
+        "delta": -1.764082891648286,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 3,
+        "item": "Deepburn Mantle",
+        "id": 278946,
+        "dps": 1092.5216692459055,
+        "delta": -6.672885189181898,
+        "hit": 15,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 4,
+        "item": "Mantle of Malignant Ascension",
+        "id": 279482,
+        "dps": 1090.1888082497403,
+        "delta": -9.005746185347107,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 5,
+        "item": "Twin Fang Mantle",
+        "id": 278660,
+        "dps": 1089.8447926439735,
+        "delta": -9.349761791113906,
+        "hit": 5,
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner"
+      },
+      {
+        "rank": 6,
+        "item": "Highlander's Lamellar Spaulders",
+        "id": 20058,
+        "dps": 1088.6478780185375,
+        "delta": -10.546676416549872,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "set": "1 The Highlander's Resolve pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 7,
+        "item": "Pauldrons of Zin-Azshari",
+        "id": 278526,
+        "dps": 1088.6140349846044,
+        "delta": -10.580519450483052,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 8,
+        "item": "Thundercrest Pauldrons",
+        "id": 278297,
+        "dps": 1088.1556700925892,
+        "delta": -11.03888434249825,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 9,
+        "item": "Dreamless Sky Epaulets",
+        "id": 278441,
+        "dps": 1087.5611047705236,
+        "delta": -11.633449664563841,
+        "hit": 14,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 10,
+        "item": "Theramore Epaulets",
+        "id": 271956,
+        "dps": 1087.3863238882632,
+        "delta": -11.808230546824234,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 11,
+        "item": "Theramore Pauldrons",
+        "id": 271955,
+        "dps": 1087.3863238882632,
+        "delta": -11.808230546824234,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Rep: Theramore Expeditionary Force Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 12,
+        "item": "Spritewing Mantle",
+        "id": 278263,
+        "dps": 1086.8325989649084,
+        "delta": -12.361955470179055,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 13,
+        "item": "Drake Root Pauldrons",
+        "id": 278394,
+        "dps": 1086.0984989538206,
+        "delta": -13.09605548126683,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 14,
+        "item": "Highlander's Plate Spaulders",
+        "id": 20057,
+        "dps": 1085.9898900266473,
+        "delta": -13.204664408440067,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "set": "1 The Highlander's Resolution pieces worn, no bonus active",
+        "slot": "shoulder",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Skyhowl Spaulder",
+        "id": 278959,
+        "dps": 1085.9260433740492,
+        "delta": -13.268511061038225,
+        "hit": 10,
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      }
+    ],
+    "trinkets": [
+      {
+        "rank": 1,
+        "item": "Hand of Justice",
+        "id": 11815,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 2,
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 3,
+        "item": "Darkmoon Card: Maelstrom",
+        "id": 19289,
+        "dps": 1098.6128703296954,
+        "delta": -0.5816841053920143,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: Darkmoon Elementals Deck",
+        "locked": "world drop"
+      },
+      {
+        "rank": 4,
+        "item": "Highborne Research Tablet",
+        "id": 260205,
+        "dps": 1098.054466736915,
+        "delta": -1.140087698172465,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: Your Final Reward"
+      },
+      {
+        "rank": 5,
+        "item": "Blackhand's Breadth",
+        "id": 13965,
+        "dps": 1095.883003856303,
+        "delta": -3.311550578784363,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise"
+      },
+      {
+        "rank": 6,
+        "item": "Behemoth Bones",
+        "id": 280065,
+        "dps": 1092.1044117686479,
+        "delta": -7.090142666439533,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 7,
+        "item": "Prism of Duality",
+        "id": 278304,
+        "dps": 1090.0977978902797,
+        "delta": -9.096756544807704,
+        "hit": 12,
+        "slot": "trinkets",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 8,
+        "item": "Left Tusk of Umbrinoth",
+        "id": 278990,
+        "dps": 1089.0432490090147,
+        "delta": -10.151305426072668,
+        "hit": 11,
+        "slot": "trinkets",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 9,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 1087.3065102233984,
+        "delta": -11.88804421168902,
+        "hit": 10,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ],
+    "waist": [
+      {
+        "rank": 1,
+        "item": "Worldbreaker Belt",
+        "id": 278989,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+      },
+      {
+        "rank": 2,
+        "item": "Moonsplitter Cord",
+        "id": 278308,
+        "dps": 1097.4304715434391,
+        "delta": -1.764082891648286,
+        "hit": 10,
+        "swaps": [
+          "Pauldrons of Shattered Summits -\u003e Mantle of Desire"
+        ],
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 3,
+        "item": "Warbelt of the Wildlord",
+        "id": 279497,
+        "dps": 1096.9871460665272,
+        "delta": -2.207408368560209,
+        "hit": 8,
+        "swaps": [
+          "Pauldrons of Shattered Summits -\u003e Mantle of Desire"
+        ],
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 4,
+        "item": "Belt of Faded Steps",
+        "id": 278416,
+        "dps": 1094.9420797256817,
+        "delta": -4.25247470940576,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 5,
+        "item": "Frost Giant Belt",
+        "id": 279517,
+        "dps": 1094.5894677896267,
+        "delta": -4.605086645460688,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 6,
+        "item": "Waistguard of Hidden Splendor",
+        "id": 278916,
+        "dps": 1094.3182400283442,
+        "delta": -4.876314406743177,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 7,
+        "item": "Lover's Guile",
+        "id": 278965,
+        "dps": 1094.071430388077,
+        "delta": -5.1231240470103785,
+        "hit": 12,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 8,
+        "item": "Darklash Girdle",
+        "id": 278951,
+        "dps": 1093.4262796171013,
+        "delta": -5.768274817986139,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 9,
+        "item": "Girdle of the Drowned",
+        "id": 278424,
+        "dps": 1092.6205308563858,
+        "delta": -6.574023578701599,
+        "hit": 10,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 10,
+        "item": "Vindicator's Belt",
+        "id": 272404,
+        "dps": 1092.0562660082755,
+        "delta": -7.138288426811869,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 11,
+        "item": "Highlander's Lamellar Girdle",
+        "id": 20042,
+        "dps": 1091.886875989727,
+        "delta": -7.307678445360352,
+        "hit": 0,
+        "set": "1 The Highlander's Resolve pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 12,
+        "item": "Belt of the Archmage",
+        "id": 18405,
+        "dps": 1091.8861770965605,
+        "delta": -7.308377338526952,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Crafted: Tailoring"
+      },
+      {
+        "rank": 13,
+        "item": "Winterhide Cinch",
+        "id": 278616,
+        "dps": 1091.756783162904,
+        "delta": -7.437771272183454,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 14,
+        "item": "Girdle of Living Granite",
+        "id": 278268,
+        "dps": 1090.5581841955104,
+        "delta": -8.63637023957699,
+        "hit": 0,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 15,
+        "item": "Wildkeeper's Cord",
+        "id": 278204,
+        "dps": 1087.8941872182954,
+        "delta": -11.300367216791983,
+        "hit": 15,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      }
+    ],
+    "wrist": [
+      {
+        "rank": 1,
+        "item": "Destructive Bindings",
+        "id": 278948,
+        "dps": 1099.1945544350874,
+        "delta": -0,
+        "hit": 11,
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 2,
+        "item": "Bracers of Borrowed Power",
+        "id": 280211,
+        "dps": 1096.435282384981,
+        "delta": -2.759272050106347,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 3,
+        "item": "Vambraces of Echoing Stone",
+        "id": 279494,
+        "dps": 1094.3152839835475,
+        "delta": -4.879270451539924,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 4,
+        "item": "Bearclaw Bracers",
+        "id": 278322,
+        "dps": 1092.6512439074043,
+        "delta": -6.543310527683161,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 5,
+        "item": "Kindred Bands",
+        "id": 278499,
+        "dps": 1092.0647026990298,
+        "delta": -7.129851736057617,
+        "hit": 10,
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 6,
+        "item": "Bracers of Natural Order",
+        "id": 278458,
+        "dps": 1091.5971054109975,
+        "delta": -7.597449024089883,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 7,
+        "item": "Bracers of Royal Authority",
+        "id": 278549,
+        "dps": 1091.2354599538064,
+        "delta": -7.959094481280999,
+        "hit": 5,
+        "slot": "wrist",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 8,
+        "item": "Berserker Bracers",
+        "id": 19578,
+        "dps": 1090.9225432771473,
+        "delta": -8.272011157940142,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 9,
+        "item": "Forest Stalker's Bracers",
+        "id": 19587,
+        "dps": 1090.6320353084045,
+        "delta": -8.5625191266829,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 10,
+        "item": "Nightwarden Bindings",
+        "id": 278977,
+        "dps": 1090.1697399505504,
+        "delta": -9.024814484537046,
+        "hit": 15,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 11,
+        "item": "Bracers of Unending Watch",
+        "id": 278978,
+        "dps": 1089.7939140795154,
+        "delta": -9.400640355572023,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 12,
+        "item": "Armplates of Dominion",
+        "id": 278685,
+        "dps": 1089.3988434176679,
+        "delta": -9.795711017419535,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 13,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 1089.28694541285,
+        "delta": -9.907609022237466,
+        "hit": 10,
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 14,
+        "item": "Berserker Bracers",
+        "id": 19580,
+        "dps": 1089.0787111696882,
+        "delta": -10.115843265399235,
+        "hit": 0,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); Vendor: Kelm Hargunth (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Dreamsap Wristguards",
+        "id": 278542,
+        "dps": 1087.9251344216666,
+        "delta": -11.269420013420813,
+        "hit": 10,
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      }
+    ]
+  }
+}

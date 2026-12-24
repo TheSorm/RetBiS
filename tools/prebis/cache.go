@@ -88,6 +88,10 @@ func cacheKey(settings *proto.IndividualSimSettings, j job, enchants map[proto.I
 	}
 	opts := simOptions(j)
 	fmt.Fprintf(&b, "|hit=%.4f|it=%d|seed=%d|%v", bonusHit, opts.Iterations, opts.RandomSeed, opts.Precision)
+	// Only a sim with expertise added says so, so every other sim keeps the key it had before expertise could be.
+	if j.bonusExp != 0 {
+		fmt.Fprintf(&b, "|exp=%.4f", j.bonusExp)
+	}
 	// Its mana is manaGain's, not manaRate's.
 	if j.manaItems {
 		b.WriteString("|mana-items")

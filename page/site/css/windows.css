@@ -21,6 +21,9 @@
 /* A two-line row: the icon, the name and a number, then small text with a second number */
 .srow { display: flex; align-items: center; gap: 9px; height: 50px; padding: 0 10px; border-bottom: 1px solid var(--line); }
 .srow.worn { background: var(--accent-soft); }
+/* An item of the page's second set (Alternative): silver, with its mark at the right like the first set's */
+.srow.alt { background: var(--alt-soft); }
+.schg.salt { font: 600 11px/1 var(--body); letter-spacing: .08em; color: var(--alt); cursor: default; }
 .srow .gicon { width: 32px; height: 32px; border-width: 1.5px; border-radius: 5px; }
 .sbody { flex: 1; min-width: 0; }
 .sline1 { display: flex; align-items: baseline; gap: 8px; }
@@ -35,9 +38,9 @@
 .smeta { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sline2 .schg { font-size: 12px; }
 /* Rings and trinkets: the second line's change is a change of the same kind as the first, so it looks the same */
-.pairwin .sline2 .schg:not(.bis) { font-size: 13px; color: var(--fg); }
+.pairwin .sline2 .schg:not(.bis):not(.salt) { font-size: 13px; color: var(--fg); }
 .pairwin .sline2 .num.gain { color: var(--gain); }
-.pairwin .sline2 .schg.bis { font-size: 11px; }
+.pairwin .sline2 .schg.bis, .pairwin .sline2 .schg.salt { font-size: 11px; }
 /* A hit item's two changes, "full impact | hit at the cap" */
 .sfull { font-size: 13px; }
 .sfull:not(.gain) { color: var(--fg); }

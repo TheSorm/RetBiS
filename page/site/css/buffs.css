@@ -37,6 +37,11 @@
 .swin.bwin .shead { flex-basis: 100%; }
 /* Consumable windows: five rows tall, the rest scrolls */
 .swin.bwin.cwin .slist { height: calc(5 * 50px); }
+/* A one-line row (an enchant with no second line): shorter, with a smaller icon. A window whose rows are all one line
+   is five of them tall. */
+.swin.bwin .srow.one { height: 36px; }
+.swin.bwin .srow.one .gicon { width: 24px; height: 24px; border-radius: 4px; }
+.swin.bwin.cwin .slist:not(:has(.srow:not(.one))) { height: calc(5 * 36px); }
 .swin.bwin .srow:last-child { border-bottom: 0; }
 /* The stand-alone buffs: one window the grid's width, its rows four to a line like the windows above */
 .bwrap { display: flex; flex-direction: column; gap: 12px; }

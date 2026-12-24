@@ -2,8 +2,9 @@
   "spec": "Retribution Paladin, Unsealed Wrath build, default rotation",
   "character": "Human with Engineering and Blacksmithing, the build's enchants and consumables",
   "target": "the spec's raid target (level 63), 180 s, no mob type and no zone outside their own sections",
-  "pool": "phase 1 raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source outside them; Band of the Better Half left out; rank-14 PvP weapons and items with an hour's cooldown ranked but kept out of BiS; items new in 1.60.1 with no known source searched as raid loot",
-  "forever_commit": "449e873fc9 (v1.0.108)",
-  "runs": "2026-12-20",
-  "sources_commit": "449e873fc9"
+  "pool": "phase 1 raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source outside them; Band of the Better Half left out; rank-14 PvP weapons and items with an hour's cooldown ranked but kept out of BiS; items new in 1.60.1 with no known source searched as raid loot; one-handed weapons not ranked",
+  "sets": "Tier 1: the best gear with all five Justice Battlegear pieces. Alternative: the best gear with no Justice piece.",
+  "forever_commit": "eaf5abb481 (after v1.0.131)",
+  "runs": "2026-12-23",
+  "sources_commit": "eaf5abb481"
 }

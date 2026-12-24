@@ -1,25 +1,40 @@
 /* A tier box in the game's item quality colours by the tier's first letter: S legendary, A epic, B rare, C uncommon,
    D common, any other poor; each 15% darker than the game's (#ff8000, #a335ee, #0070dd, #1eff00, #ffffff, #9d9d9d),
-   and the uncommon green darker and duller still, since the game's glares. White letters. A square as far from the
+   and the uncommon green darker and duller still, since the game's glares; common is a dark gray instead, so its white
+   letter reads (user, 2026-12-23). White letters. A square as far from the
    row's top, right and bottom edges as the row's side padding: (49px row - 29px) / 2 = 10px. A longer tier widens it.
-   A hit item's box (tiers.json "hit") has a small bold gray HIT under its letter, the two lines centered together.
-   Every box keeps the same size. */
+   A hit item's box (tiers.json "hit") has a small bold gray HIT under its letter, the two lines centered together, and
+   an expertise item's (tiers.json "exp") EXP the same way. A box with both stacks HIT over EXP, with 1px gaps so the
+   three lines fit the box: 13 + 1 + 7 + 1 + 7 = 29px. Every box keeps the same size. */
 .tier { flex: none; min-width: 29px; height: 29px; padding: 0 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 4px; font: 700 13px/1 var(--body); color: #fff; }
 .tier[title], .tier[data-tip] { cursor: help; }
 .tier.tq5 { background: #d96d00; } .tier.tq4 { background: #8b2dca; } .tier.tq3 { background: #005fbc; }
-.tier.tq2 { background: #33a02c; } .tier.tq1 { background: #d9d9d9; } .tier.tq0 { background: #868686; }
-.tier.thit::after { content: "HIT"; margin-top: 2px; font: 700 7px/1 var(--body); letter-spacing: .04em; color: #c4c4c4; }
+.tier.tq2 { background: #33a02c; } .tier.tq1 { background: #6b6b6b; } .tier.tq0 { background: #868686; }
+.tier.thit::after, .tier.texp::before { margin-top: 2px; font: 700 7px/1 var(--body); letter-spacing: .04em; color: #c4c4c4; }
+.tier.thit::after { content: "HIT"; }
+/* ::before would sit above the letter; order moves it below, after HIT. */
+.tier.texp::before { content: "EXP"; order: 2; }
+.tier.thit.texp::after, .tier.thit.texp::before { margin-top: 1px; }
 /* A tier comment is an info icon left of the box; a tank item (tiers.json "tank") has a shield icon left of those, a
-   caster item the mage's class icon. */
+   caster item the mage's class icon, a healer item Flash Heal's icon, a melee item ("melee": melee and hunters) the game's melee damage icon. */
 .tside { flex: none; display: flex; align-items: center; gap: 6px; }
 /* The comment icon: a square with rounded corners like the role icons', with a "!" cut out of it (an even-odd path),
    so the row shows through the mark. Half-transparent white, a dim gray on the row, so it stands out less. */
 .tinfo { width: 18px; height: 18px; cursor: help; opacity: .5; background: no-repeat center / contain
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath fill='white' fill-rule='evenodd' d='M3 0h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3zM7.7 3.6h2.6l-.4 7.6h-1.8zM9 12.5a1.45 1.45 0 1 0 0 2.9a1.45 1.45 0 1 0 0-2.9z'/%3E%3C/svg%3E"); }
 .tinfo:hover { opacity: .85; }
+/* The marks that take the "!" icon's place (tiers.json "expensive", "budget", "not_worth"): the game's gold and copper
+   coins from the bags (UI-GoldIcon, UI-CopperIcon, 13 px) and a red X, all from Wowhead's images at their own size, in
+   full colour. */
+.tinfo.tmark { opacity: 1; background-size: auto; }
+.tinfo.texpensive { background-image: url(https://wow.zamimg.com/images/icons/money-gold.gif); }
+.tinfo.tbudget { background-image: url(https://wow.zamimg.com/images/icons/money-copper.gif); }
+.tinfo.tnot_worth { background-image: url(https://wow.zamimg.com/images/icons/delete.gif); }
 .trole { width: 18px; height: 18px; border-radius: 3px; background: no-repeat center / cover; cursor: help; }
 .trole.ttank { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/inv_shield_06.jpg); }
 .trole.tcaster { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/classicon_mage.jpg); }
+.trole.thealer { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/spell_holy_flashheal.jpg); }
+.trole.tmelee { background-image: url(https://wow.zamimg.com/images/wow/icons/medium/ability_meleedamage.jpg); }
 /* The Simple view's "Tier" header, centered over the boxes: a box wide, its right edge on the boxes' (rows pad 10px,
    the header 12px), and further left by the scrollbar's width (--sbw) when the list scrolls. */
 .shead.ttierhead { flex: none; width: 29px; text-align: center; margin-right: -2px; }

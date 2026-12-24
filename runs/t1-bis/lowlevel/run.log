@@ -1,0 +1,28 @@
+16:31:37 zone: none
+16:31:38 [raid] 347 raid items in the pool; 2 items ranked as source unconfirmed
+16:31:38 [raid] -swap-items: 554 of 715 ids are in the pool
+16:33:24 [raid] swap ranking, hit ignored: 593 sims
+17:08:02 [raid] swap ranking, set pieces without their own bonus: 0 sims
+17:08:02 [raid] swap ranking, full impact: 23 sims
+17:10:17 [raid] set bonus values: 25 sets, 94 sims
+17:14:02 [raid] wrote the swap ranking
+18:54 resuming from runs/t1-bis/lowlevel/sims.cache
+18:54:09 zone: none
+18:54:09 cache: 745 sims from an earlier run in runs/t1-bis/lowlevel/sims.cache
+18:54:09 [raid] 347 raid items in the pool; 2 items ranked as source unconfirmed
+18:54:09 [raid] -swap-items: 554 of 715 ids are in the pool
+18:54:10 [raid] swap ranking, hit ignored: 552 sims
+18:54:10 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:54:10 [raid] swap ranking, full impact: 21 sims
+18:54:10 [raid] wrote the swap ranking
+23:15 resuming from runs/t1-bis/lowlevel/sims.cache
+23:15:48 zone: none
+23:15:48 cache: 745 sims from an earlier run in runs/t1-bis/lowlevel/sims.cache
+23:15:48 [raid] 347 raid items in the pool; 2 items ranked as source unconfirmed
+23:15:48 [raid] -swap-items: 554 of 715 ids are in the pool
+23:15:48 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:15:49 [raid] swap ranking, hit ignored: 552 sims
+23:15:49 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:15:49 [raid] swap ranking, full impact: 21 sims
+23:15:49 [raid] swap ranking, past the expertise cap: 2 sims
+23:15:59 [raid] wrote the swap ranking

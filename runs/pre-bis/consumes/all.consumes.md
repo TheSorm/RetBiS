@@ -484,7 +484,7 @@ None: 941.2 DPS. In the build: nothing.
 
 | Consumable | DPS | vs none | ± | Note |
 |---|---|---|---|---|
-| Oil of Immolation | 959.16 | +17.9 | 0.100% |  |
+| Oil of Immolation | 908.34 | -32.9 | 0.100% |  |
 
 ## Manual Crowd Pummeler swap
 

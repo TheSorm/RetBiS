@@ -1,17 +1,18 @@
-// The slot windows: one per slot, each item with its DPS change against BiS (Detailed) or its tier (Simple).
-const ORDER = ["head", "neck", "shoulder", "back", "chest", "wrist", "hands", "waist", "legs", "feet", "rings", "trinkets", "main_hand", "ranged"];
+// The slot windows: one per slot, each item with its DPS change against BiS (Detailed) or its tier (Simple). The weapon,
+// libram, rings and trinkets come first (user, 2026-12-23), then the armour from head to feet.
+const ORDER = ["main_hand", "ranged", "rings", "trinkets", "head", "neck", "shoulder", "back", "chest", "wrist", "hands", "waist", "legs", "feet"];
 // What a slot window's numbers are, beside its title: against BiS with the item's own set bonus out, and for an item
 // with hit, the change with the gear under the hit cap (its hit counts), then with hit held at the cap.
 const SLOT_HEAD = `<span class="shead">DPS vs. BiS<small>no set bonus</small><small>non hit capped | hit capped</small></span>`;
 
 // The DPS change. An item with hit shows its full impact, then the hit-ignored change, on one line: "+6.8 | −2.1",
 // with both in its hover text. vs names what the change is against when that is not the window's BiS; then a plain
-// number gets a hover text too.
+// number gets a hover text too, as does a swap past the expertise cap, to say so.
 function changeNums(r, vs) {
   if (r.w) return BIS_MARK(r);
   if (r.h && r.f != null) return `<span class="schg spair" title="${esc(dpsTip(r, vs))}"><span class="sfull num${r.f < -EB ? " gain" : ""}">${sg(r.f)}</span>` +
     `<span class="ssep">|</span>${rowNum(r)}</span>`;
-  return rowNum(r, vs ? dpsTip(r, vs) : "");
+  return rowNum(r, vs || r.x ? dpsTip(r, vs) : "");
 }
 
 // One slot as a window. The Simple view shows each item's tier instead and lists the best tier first, each tier in
@@ -29,7 +30,7 @@ function renderSlot(k) {
   const names = pair && wornNames(k, rows);
   const changeTip = r => pair ? pairTip(k, r, names) : dpsTip(r);
   return win(SLOT_LABEL[k], rows.map(r => listRow(r, {
-    ...(simple ? tierNums(r, changeTip(r)) : { top: changeNums(r) }), meta: tagsOf(r),
+    ...(simple ? tierNums(r, changeTip(r)) : { top: changeNums(r) }), meta: tagsOf(r), marks: !simple || !tierOf(r),
     tip: simple ? [changeTip(r), itemTip(pair ? { ...r, r: "" } : r)].filter(Boolean).join("\n") : itemTip(r),
   })).join(""), simple && rows.length > 10 ? "scrolls" : "", simple ? `<span class="shead ttierhead">Tier</span>` : SLOT_HEAD);
 }
@@ -42,7 +43,7 @@ const PAIR = { rings: ["finger1", "finger2"], trinkets: ["trinket1", "trinket2"]
 function placeRow(r, s) {
   const p = r.p?.[s];
   if (!p) return null;
-  const o = { ...r, l: p.l, f: p.f };
+  const o = { ...r, l: p.l, f: p.f, x: p.x };
   if (p.te != null) o.te = p.te; else delete o.te;
   return o;
 }

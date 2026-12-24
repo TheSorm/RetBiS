@@ -6,9 +6,11 @@
 POOL=raid
 # Left out of every run: Band of the Better Half, and the items in inputs/unobtainable.txt.
 EXCLUDE="284716,$(list unobtainable.txt)"
-# The first set, Tier 1: the best gear, with no rule on what it wears.
-MIN_SET=""
-# The alternative: the best gear with no Justice piece (inputs/no_tier1_exclude.txt).
+# The first set, Tier 1: the best gear wearing all five Justice pieces (user, 2026-12-23: on Forever eaf5abb481 the best
+# gear wears none).
+MIN_SET="Justice Battlegear:5"
+# The alternative: the best gear with no Justice piece (inputs/no_tier1_exclude.txt). On eaf5abb481 the unforced search
+# already found it, so runs/t1-bis/alt_search holds that search and `alt` need not run again (user, 2026-12-23).
 ALT_EXCLUDE=$(list no_tier1_exclude.txt)
 # Left out of the rankings besides EXCLUDE: nothing.
 RANK_EXCLUDE=""

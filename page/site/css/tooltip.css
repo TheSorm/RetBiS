@@ -7,6 +7,6 @@
 .owntip .tipgrid .tnum { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .owntip .tipgrid .gain { color: var(--gain); }
 /* The "DPS vs BiS: …" line: a loss red, a gain green, the bar between the two numbers gray. A tier comment (the info
-   icon's hover text) is justified. */
+   icon's or a mark's hover text) is justified, at the width fitTip picks. */
 .owntip .tgain { color: var(--gain); } .owntip .tloss { color: var(--loss); } .owntip .tbar { color: var(--muted); }
 .owntip.tipjust > table > tbody > tr > td { text-align: justify; }

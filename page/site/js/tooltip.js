@@ -47,6 +47,24 @@ function placeTip(x, y) {
   if (top < pad) top = Math.min(y + 20, innerHeight - h - pad);
   tip.style.left = left + "px"; tip.style.top = top + "px";
 }
+// A justified comment that wraps fills its widest width (the td's max-width), so its lines stretch and its last line
+// can be a word or two. It gets the narrowest width that keeps the same number of lines instead, so every line is
+// about as full and the box fits the text. The tip is measured at the window's top left corner, since left where it last
+// showed, near the right edge, it would wrap early.
+function fitTip() {
+  tipText.style.width = "";
+  tip.style.left = tip.style.top = "0px";
+  if (!tip.classList.contains("tipjust")) return;
+  // The natural width rounded up, since a cell pinned at a width rounded down wraps a line.
+  const h = tipText.offsetHeight;
+  let lo = 120, hi = Math.ceil(tipText.getBoundingClientRect().width) + 1;
+  while (hi - lo > 2) {
+    const mid = (lo + hi) >> 1;
+    tipText.style.width = mid + "px";
+    if (tipText.offsetHeight > h) lo = mid; else hi = mid;
+  }
+  tipText.style.width = hi + "px";
+}
 function hideTip() { tipFor = null; tip.style.visibility = "hidden"; armed = null; }
 // On touch a source category works as Wowhead's links do: the first tap shows its hover text, the second opens it.
 let armed = null, touch = false;
@@ -66,15 +84,16 @@ document.addEventListener("pointerover", e => {
     // The tip's numbers are coloured against the error bound of the page it is on.
     const page = PAGES[el.closest(".view")?.dataset.page];
     if (page) use(page);
-    tipFor = el; fillTip(el.dataset.tip); tip.classList.toggle("tipjust", el.classList.contains("tinfo"));
+    tipFor = el; fillTip(el.dataset.tip); tip.classList.toggle("tipjust", el.matches(".tinfo, .tnote"));
+    fitTip();
   }
   tip.style.visibility = "visible";
   moveTip(e);
 });
-// A tier box's tip and its comment icon's tip open from the element's top right corner, so they stay put while the
-// pointer moves over it; every other tip follows the pointer.
+// A tier box's tip and its comment's tip (on the "!" icon, or on a role icon that holds the comment, .tnote) open from
+// the element's top right corner, so they stay put while the pointer moves over it; every other tip follows the pointer.
 function moveTip(e) {
-  if (!tipFor.matches(".tier, .tinfo")) return placeTip(e.clientX, e.clientY);
+  if (!tipFor.matches(".tier, .tinfo, .tnote")) return placeTip(e.clientX, e.clientY);
   const r = tipFor.getBoundingClientRect(), inset = Math.round(r.width * 0.38);
   placeTip(r.right - inset, r.top + inset);
 }

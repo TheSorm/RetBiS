@@ -1,0 +1,1003 @@
+{
+  "raid": {
+    "cutoff": 108.56843898497947,
+    "empty": {
+      "back": 1056.2497688200299,
+      "chest": 1015.6085825106022,
+      "feet": 1032.6457757376627,
+      "hands": 1030.896256052061,
+      "head": 1029.506408749175,
+      "legs": 1025.271332983042,
+      "neck": 1053.2126405004012,
+      "ranged": 1075.0695575813224,
+      "rings": 1059.466180049534,
+      "shoulder": 1038.7349251396354,
+      "trinkets": 1071.2572393277462,
+      "waist": 1060.4568455074395,
+      "wrist": 1054.6346378803107
+    },
+    "notes": {},
+    "hit_items": [
+      {
+        "rank": 1,
+        "item": "Band of Fallen Ambition",
+        "id": 280212,
+        "dps": 1085.6843898497946,
+        "delta": -0,
+        "hit": 16,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 2,
+        "item": "Justice Spaulders",
+        "id": 280929,
+        "dps": 1085.6843898497946,
+        "delta": -0,
+        "hit": 11,
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Kathris"
+      },
+      {
+        "rank": 3,
+        "item": "Destructive Bindings",
+        "id": 278948,
+        "dps": 1085.6843898497946,
+        "delta": -0,
+        "hit": 11,
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 4,
+        "item": "Justice Gauntlets",
+        "id": 280925,
+        "dps": 1085.6843898497946,
+        "delta": -0,
+        "hit": 11,
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps, Ravus"
+      },
+      {
+        "rank": 5,
+        "item": "Warbelt of the Wildlord",
+        "id": 279497,
+        "dps": 1083.9075772456688,
+        "delta": -1.7768126041257801,
+        "hit": 8,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 6,
+        "item": "Ring of Last Light",
+        "id": 278311,
+        "dps": 1083.8188005221969,
+        "delta": -1.8655893275977178,
+        "hit": 8,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 7,
+        "item": "Moonsplitter Cord",
+        "id": 278308,
+        "dps": 1083.8188005221969,
+        "delta": -1.8655893275977178,
+        "hit": 10,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Ring of Last Light"
+        ],
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 8,
+        "item": "Gorget of Remorse",
+        "id": 278475,
+        "dps": 1082.4314501167987,
+        "delta": -3.2529397329958556,
+        "hit": 5,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 9,
+        "item": "Justice Spaulders",
+        "id": 273910,
+        "dps": 1082.2878948552354,
+        "delta": -3.3964949945591343,
+        "hit": 9,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "slot": "shoulder",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 10,
+        "item": "Justice Gauntlets",
+        "id": 273909,
+        "dps": 1082.2878948552354,
+        "delta": -3.3964949945591343,
+        "hit": 9,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "slot": "hands",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 11,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 1080.476832932049,
+        "delta": -5.207556917745478,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 12,
+        "item": "Shattering Star Girdle",
+        "id": 278303,
+        "dps": 1080.0319839163146,
+        "delta": -5.65240593347994,
+        "hit": 5,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 13,
+        "item": "Girdle of the Drowned",
+        "id": 278424,
+        "dps": 1079.5196625740182,
+        "delta": -6.164727275776386,
+        "hit": 10,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Ring of Last Light"
+        ],
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 14,
+        "item": "Lover's Guile",
+        "id": 278965,
+        "dps": 1077.6376551961232,
+        "delta": -8.046734653671365,
+        "hit": 12,
+        "swaps": [
+          "Destructive Bindings -\u003e Bracers of Borrowed Power"
+        ],
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 15,
+        "item": "Warden's Signet of Ferocity",
+        "id": 275981,
+        "dps": 1077.138346754777,
+        "delta": -8.546043095017467,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "rings",
+        "source": "Rep: The Watchers Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 16,
+        "item": "Bracers of Royal Authority",
+        "id": 278549,
+        "dps": 1077.1328223531498,
+        "delta": -8.551567496644793,
+        "hit": 5,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 17,
+        "item": "Nightwarden Bindings",
+        "id": 278977,
+        "dps": 1076.6441212125712,
+        "delta": -9.040268637223335,
+        "hit": 15,
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 18,
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "dps": 1075.7373090216888,
+        "delta": -9.947080828105754,
+        "hit": 16,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 19,
+        "item": "Kindred Bands",
+        "id": 278499,
+        "dps": 1075.3373066380377,
+        "delta": -10.347083211756853,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Ring of Last Light"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 20,
+        "item": "Prism of Duality",
+        "id": 278304,
+        "dps": 1074.5867802592054,
+        "delta": -11.097609590589173,
+        "hit": 12,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 21,
+        "item": "Left Tusk of Umbrinoth",
+        "id": 278990,
+        "dps": 1074.4236391189788,
+        "delta": -11.260750730815744,
+        "hit": 11,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 22,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 1074.033974482258,
+        "delta": -11.650415367536652,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 23,
+        "item": "Cloak of the Unerring",
+        "id": 278412,
+        "dps": 1073.911962177421,
+        "delta": -11.772427672373624,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Tracker Stillwind"
+      },
+      {
+        "rank": 24,
+        "item": "Soulforge Belt",
+        "id": 226971,
+        "dps": 1073.791085107566,
+        "delta": -11.893304742228565,
+        "hit": 10,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Ring of Last Light"
+        ],
+        "set": "1 Soulforge Armor pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 25,
+        "item": "Eskhandar's Pelt",
+        "id": 18204,
+        "dps": 1073.57659338589,
+        "delta": -12.107796463904606,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 26,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 1072.4526992049502,
+        "delta": -13.23169064484432,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Ring of Last Light"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 27,
+        "item": "Astral Veil",
+        "id": 278539,
+        "dps": 1071.1925362173117,
+        "delta": -14.491853632482844,
+        "hit": 11,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 28,
+        "item": "King's Covenant",
+        "id": 278495,
+        "dps": 1069.8884508482374,
+        "delta": -15.795939001557144,
+        "hit": 11,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 29,
+        "item": "Onyxia Tooth Pendant",
+        "id": 18404,
+        "dps": 1069.773121444105,
+        "delta": -15.911268405689498,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Raid quest: For All To See; Raid quest: Celebrating Good Times"
+      },
+      {
+        "rank": 30,
+        "item": "Omenfur Pelt",
+        "id": 278962,
+        "dps": 1069.6611949126846,
+        "delta": -16.02319493711002,
+        "hit": 13,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 31,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 1069.5899815276628,
+        "delta": -16.094408322131812,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 32,
+        "item": "Lionheart Helm",
+        "id": 12640,
+        "dps": 1069.58411870922,
+        "delta": -16.100271140574478,
+        "hit": 20,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 33,
+        "item": "Pauldrons of Shattered Summits",
+        "id": 278915,
+        "dps": 1068.817539788823,
+        "delta": -16.8668500609715,
+        "hit": 11,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 34,
+        "item": "Skywarden Pendant",
+        "id": 278298,
+        "dps": 1068.000383816447,
+        "delta": -17.684006033347487,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 35,
+        "item": "Hood of Fractured Halls",
+        "id": 278972,
+        "dps": 1065.9936831474804,
+        "delta": -19.690706702314174,
+        "hit": 17,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+      },
+      {
+        "rank": 36,
+        "item": "Hunter's Trophy",
+        "id": 278980,
+        "dps": 1065.60975813434,
+        "delta": -20.074631715454643,
+        "hit": 16,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 37,
+        "item": "Gloves of Bitter Service",
+        "id": 278464,
+        "dps": 1065.1699932636275,
+        "delta": -20.514396586167095,
+        "hit": 11,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 38,
+        "item": "Great-Horn Gauntlets",
+        "id": 278537,
+        "dps": 1065.0970361833176,
+        "delta": -20.58735366647693,
+        "hit": 11,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 39,
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "dps": 1064.135172595506,
+        "delta": -21.54921725428858,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Quest: Falrin's Vendetta"
+      },
+      {
+        "rank": 40,
+        "item": "Nacreous Shell Necklace",
+        "id": 22403,
+        "dps": 1064.0349992707127,
+        "delta": -21.64939057908191,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 41,
+        "item": "Deepburn Mantle",
+        "id": 278946,
+        "dps": 1063.1313574206376,
+        "delta": -22.55303242915693,
+        "hit": 15,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 42,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 1063.0527779916918,
+        "delta": -22.631611858102815,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 43,
+        "item": "Stalwart Helm",
+        "id": 250599,
+        "dps": 1062.922906609171,
+        "delta": -22.761483240623647,
+        "hit": 20,
+        "swaps": [
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "rank": 44,
+        "item": "Legionmaster's Handgrips",
+        "id": 278988,
+        "dps": 1062.501479438392,
+        "delta": -23.182910411402645,
+        "hit": 12,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 45,
+        "item": "Twin Fang Mantle",
+        "id": 278660,
+        "dps": 1061.6992795910892,
+        "delta": -23.98511025870539,
+        "hit": 5,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner"
+      },
+      {
+        "rank": 46,
+        "item": "Songwood Grasps",
+        "id": 278941,
+        "dps": 1060.4936239565145,
+        "delta": -25.19076589328006,
+        "hit": 19,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 47,
+        "item": "Eye of Rend",
+        "id": 12587,
+        "dps": 1059.537589820659,
+        "delta": -26.146800029135647,
+        "hit": 5,
+        "slot": "head",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 48,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 1058.516628770006,
+        "delta": -27.167761079788534,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 49,
+        "item": "Auroral Epaulets",
+        "id": 278607,
+        "dps": 1058.3725661817218,
+        "delta": -27.311823668072748,
+        "hit": 21,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 50,
+        "item": "Dreamless Sky Epaulets",
+        "id": 278441,
+        "dps": 1058.0802460193113,
+        "delta": -27.60414383048328,
+        "hit": 14,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 51,
+        "item": "Legplates of Predatory Instinct",
+        "id": 278411,
+        "dps": 1057.9583565429862,
+        "delta": -27.726033306808404,
+        "hit": 15,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 52,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 1057.3258382458598,
+        "delta": -28.358551603934757,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 53,
+        "item": "Greathelm of the Colossus",
+        "id": 278258,
+        "dps": 1057.2173526459546,
+        "delta": -28.467037203839936,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 54,
+        "item": "Scarletfang Vest",
+        "id": 278935,
+        "dps": 1057.0426934587952,
+        "delta": -28.641696390999414,
+        "hit": 20,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "chest",
+        "source": "Raid: The Barrow Deeps, Khalith the Dreadspinner"
+      },
+      {
+        "rank": 55,
+        "item": "Crown of the Crescent Hunt",
+        "id": 278302,
+        "dps": 1056.1590471880177,
+        "delta": -29.525342661776904,
+        "hit": 13,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 56,
+        "item": "Thunderwake Handguards",
+        "id": 278510,
+        "dps": 1056.1299783370328,
+        "delta": -29.554411512761817,
+        "hit": 14,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 57,
+        "item": "Mask of Festering Madness",
+        "id": 278237,
+        "dps": 1055.7950737919125,
+        "delta": -29.88931605788207,
+        "hit": 12,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 58,
+        "item": "Leggings of the White Summit",
+        "id": 278319,
+        "dps": 1055.1563145890816,
+        "delta": -30.528075260712967,
+        "hit": 13,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 59,
+        "item": "Vest of the Lightless Sky",
+        "id": 278509,
+        "dps": 1054.8329191473545,
+        "delta": -30.85147070244011,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 60,
+        "item": "Boots of Emerald Lightning",
+        "id": 278444,
+        "dps": 1053.186041272675,
+        "delta": -32.498348577119486,
+        "hit": 12,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 61,
+        "item": "Moonscribe Trousers",
+        "id": 278520,
+        "dps": 1052.4991463053104,
+        "delta": -33.18524354448414,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 62,
+        "item": "Grovewalker Treads",
+        "id": 278211,
+        "dps": 1052.3962013421876,
+        "delta": -33.28818850760695,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 63,
+        "item": "Summitrider Footpads",
+        "id": 278274,
+        "dps": 1050.903362554445,
+        "delta": -34.78102729534953,
+        "hit": 19,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 64,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 1049.6383022725888,
+        "delta": -36.04608757720575,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 65,
+        "item": "Dynastic Breastplate",
+        "id": 279486,
+        "dps": 1048.9665459173184,
+        "delta": -36.71784393247617,
+        "hit": 13,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 66,
+        "item": "Windreaver Greaves",
+        "id": 13967,
+        "dps": 1048.0845041026646,
+        "delta": -37.599885747129974,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 67,
+        "item": "Monolith Sabatons",
+        "id": 278439,
+        "dps": 1047.7256254006682,
+        "delta": -37.95876444912642,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 68,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 1045.9115583842672,
+        "delta": -39.77283146552736,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 69,
+        "item": "Ritualforged Breastplate",
+        "id": 280210,
+        "dps": 1045.6974528700061,
+        "delta": -39.986936979788425,
+        "hit": 10,
+        "swaps": [
+          "Thaloruun, Crown of the Wild King -\u003e Justice Crown",
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 70,
+        "item": "Blackmaw Chopper",
+        "id": 278669,
+        "dps": 1023.6702038315362,
+        "delta": -62.01418601825833,
+        "hit": 15,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 71,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 1008.2923145366689,
+        "delta": -77.3920753131257,
+        "hit": 15,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 72,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 980.5716419536506,
+        "delta": -105.11274789614401,
+        "hit": 10,
+        "swaps": [
+          "Worldbreaker Belt -\u003e Moonsplitter Cord",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ]
+  }
+}

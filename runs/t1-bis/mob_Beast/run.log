@@ -1,0 +1,38 @@
+17:45:45 zone: none
+17:45:45 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+17:45:45 [raid] -swap-items: 21 of 37 ids are in the pool
+17:47:14 [raid] swap ranking, hit ignored: 42 sims
+17:48:45 [raid] swap ranking, set pieces without their own bonus: 0 sims
+17:48:45 [raid] swap ranking, full impact: 8 sims
+17:49:06 [raid] set bonus values: 26 sets, 97 sims
+17:51:37 [raid] wrote the swap ranking
+18:45 resuming from runs/t1-bis/mob_Beast/sims.cache
+18:45:20 zone: none
+18:45:20 cache: 176 sims from an earlier run in runs/t1-bis/mob_Beast/sims.cache
+18:45:20 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:45:20 [raid] -swap-items: 21 of 37 ids are in the pool
+18:45:20 [raid] swap ranking, hit ignored: 42 sims
+18:45:20 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:45:20 [raid] swap ranking, full impact: 8 sims
+18:45:20 [raid] set bonus values: 26 sets, 97 sims
+18:45:21 [raid] wrote the swap ranking
+18:54 resuming from runs/t1-bis/mob_Beast/sims.cache
+18:54:14 zone: none
+18:54:14 cache: 176 sims from an earlier run in runs/t1-bis/mob_Beast/sims.cache
+18:54:14 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+18:54:14 [raid] -swap-items: 21 of 37 ids are in the pool
+18:54:14 [raid] swap ranking, hit ignored: 37 sims
+18:54:14 [raid] swap ranking, set pieces without their own bonus: 0 sims
+18:54:14 [raid] swap ranking, full impact: 8 sims
+18:54:14 [raid] wrote the swap ranking
+23:16 resuming from runs/t1-bis/mob_Beast/sims.cache
+23:16:16 zone: none
+23:16:16 cache: 176 sims from an earlier run in runs/t1-bis/mob_Beast/sims.cache
+23:16:16 [raid] 347 raid items in the pool; 1 items ranked as source unconfirmed
+23:16:16 [raid] -swap-items: 21 of 37 ids are in the pool
+23:16:16 [raid] expertise: the best gear has 62 rating against a cap of 65
+23:16:16 [raid] swap ranking, hit ignored: 37 sims
+23:16:16 [raid] swap ranking, set pieces without their own bonus: 0 sims
+23:16:16 [raid] swap ranking, full impact: 8 sims
+23:16:16 [raid] swap ranking, past the expertise cap: 0 sims
+23:16:16 [raid] wrote the swap ranking

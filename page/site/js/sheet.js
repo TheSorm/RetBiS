@@ -18,7 +18,7 @@ function gslot(slot, g, side, pcs) {
 }
 
 // The middle box (user, 2026-12-22): the set's DPS centred on top, labelled after the number, then the character stats in the sim's own groups,
-// rows and formats (prebis -sheet), the melee hit row with its cap, then a link that opens the set in the sim. Without
+// rows and formats (prebis -sheet), the melee hit and expertise rows with their caps, then a link that opens the set in the sim. Without
 // a sheet it shows the gear's hit and cap alone.
 const cstat = ([, n, v, pc, school]) => pc ? v.toFixed(2) + "%" : Math.round(v) + (school ? ` (+${Math.round(school)})` : "");
 function centerBox(s) {
@@ -33,10 +33,11 @@ function centerBox(s) {
   for (const r of s.st) {
     if (r[0] !== grp) rows += `<div class="cgrp">${esc(grp = r[0])}</div>`;
     // The melee hit that stops misses: the sheet's hit plus the gear hit rating the gear still lacks. The hit is green
-    // at or over the cap and orange under it (user, 2026-12-22).
-    const hitRow = r[1] === "Melee Hit";
-    const cap = hitRow ? `<i> / ${(r[2] + (s.cap - s.hit) / 10).toFixed(2)}%</i>` : "";
-    const val = hitRow ? `<span class="${s.hit >= s.cap ? "hcap" : "hunder"}">${cstat(r)}</span>` : cstat(r);
+    // at or over the cap and orange under it (user, 2026-12-22). Expertise shows its dodge cap the same way (user,
+    // 2026-12-23). 10 rating is 1% of either.
+    const capped = r[1] === "Melee Hit" ? [s.hit, s.cap] : r[1] === "Expertise" && s.expCap != null ? [s.exp, s.expCap] : null;
+    const cap = capped ? `<i> / ${(r[2] + (capped[1] - capped[0]) / 10).toFixed(2)}%</i>` : "";
+    const val = capped ? `<span class="${capped[0] >= capped[1] - 0.01 ? "hcap" : "hunder"}">${cstat(r)}</span>` : cstat(r);
     rows += `<div class="crow"><span>${esc(r[1])}</span><b>${val}${cap}</b></div>`;
   }
   return head + `<div class="cstats">${rows}</div>` +

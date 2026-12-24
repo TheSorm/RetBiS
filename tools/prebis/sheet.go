@@ -40,6 +40,9 @@ type sheetOut struct {
 	// The gear's own hit rating and the rating at which the main hand stops missing, as the reports give them.
 	GearHit float64 `json:"gear_hit"`
 	HitCap  float64 `json:"hit_cap"`
+	// The gear's own expertise rating and the rating at which the main hand stops being dodged (expCapFor).
+	GearExp float64 `json:"gear_exp"`
+	ExpCap  float64 `json:"exp_cap"`
 	Link    string  `json:"link"`
 }
 
@@ -90,7 +93,7 @@ func sheetValues(base *proto.IndividualSimSettings) {
 	res := core.ComputeStats(&proto.ComputeStatsRequest{Raid: raidFor(settings, g, enchants, 0), Encounter: settings.Encounter})
 	final := res.RaidStats.Parties[0].Players[0].FinalStats
 
-	out := sheetOut{GearHit: gearHit(g, enchants), HitCap: capFor(g)}
+	out := sheetOut{GearHit: gearHit(g, enchants), HitCap: capFor(g), GearExp: gearExp(g, enchants), ExpCap: expCapFor(g)}
 	for _, r := range sheetRows {
 		s := sheetStat{Group: r.group, Name: r.name}
 		if r.stat < 0 {

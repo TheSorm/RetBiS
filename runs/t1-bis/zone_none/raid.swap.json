@@ -1,0 +1,505 @@
+{
+  "pool": "raid",
+  "best_dps": 1085.6843898497946,
+  "ref_at_cap": 1087.527615213102,
+  "target_error_pct": 0.1,
+  "gear_hit": 49,
+  "cap": 50,
+  "gear_exp": 62,
+  "exp_cap": 65,
+  "cutoff": 108.75276152131022,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Locket of Forbidden Love",
+      "id": 279498,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Darlissa",
+      "enchant": "856"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Hyjal Summit, Kathris",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2563"
+    },
+    {
+      "slot": "waist",
+      "item": "Worldbreaker Belt",
+      "id": 278989,
+      "hit": 0,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World Drop"
+    }
+  ],
+  "slots": {
+    "back": [
+      {
+        "item": "Guidance of Ursoc",
+        "id": 279891,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1065.6669967526225,
+        "ref": 1087.527615213102,
+        "loss": 21.8606184604796,
+        "source": "Quest: The Twin Bears"
+      },
+      {
+        "item": "Wisdom of Ursol",
+        "id": 279892,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1064.5817642189,
+        "ref": 1087.527615213102,
+        "loss": 22.945850994202146,
+        "source": "Quest: The Twin Bears"
+      }
+    ],
+    "feet": [
+      {
+        "item": "Foreststalker Treads",
+        "id": 278480,
+        "slot": "feet",
+        "hit": 0,
+        "dps": 1059.8348033599789,
+        "ref": 1087.527615213102,
+        "loss": 27.692811853123203,
+        "source": "Raid: Hyjal Summit, Elder Minderel",
+        "raid": true
+      },
+      {
+        "item": "Grovewalker Treads",
+        "id": 278211,
+        "slot": "feet",
+        "hit": 10,
+        "dps": 1056.870553868659,
+        "ref": 1087.527615213102,
+        "loss": 30.657061344443036,
+        "full_loss": 9.360753125625592,
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian",
+        "raid": true
+      }
+    ],
+    "head": [
+      {
+        "item": "Phantomspeaker Mask",
+        "id": 278450,
+        "slot": "head",
+        "hit": 0,
+        "dps": 1056.7242569293471,
+        "ref": 1087.527615213102,
+        "loss": 30.80335828375496,
+        "source": "Raid: Hyjal Summit, Kathris",
+        "raid": true
+      }
+    ],
+    "legs": [
+      {
+        "item": "Talusguard Legplates",
+        "id": 278920,
+        "slot": "legs",
+        "hit": 0,
+        "dps": 1053.2285796668705,
+        "ref": 1087.527615213102,
+        "loss": 34.29903554623161,
+        "source": "Raid: The Barrow Deeps, Amethrax",
+        "raid": true
+      }
+    ],
+    "rings": [
+      {
+        "item": "Loop of Lingering Echoes",
+        "id": 278433,
+        "slot": "rings",
+        "replaces": "Band of Fallen Ambition",
+        "hit": 0,
+        "dps": 1092.5039663514674,
+        "ref": 1087.527615213102,
+        "loss": -4.976351138365317,
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+        "raid": true,
+        "places": [
+          {
+            "slot": "finger1",
+            "replaces": "Ring of Violet Diamonds",
+            "loss": 9.2772656683876
+          },
+          {
+            "slot": "finger2",
+            "replaces": "Band of Fallen Ambition",
+            "loss": -4.976351138365317
+          }
+        ]
+      }
+    ],
+    "shoulder": [
+      {
+        "item": "Pauldrons of Shattered Summits",
+        "id": 278915,
+        "slot": "shoulder",
+        "hit": 11,
+        "dps": 1076.700284140337,
+        "ref": 1087.527615213102,
+        "loss": 10.827331072764991,
+        "full_loss": 5.124735453377866,
+        "source": "Raid: The Barrow Deeps, Umbrinoth",
+        "raid": true
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Cleansed Vilebranch Icon",
+        "id": 270276,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1080.3767185043534,
+        "ref": 1087.527615213102,
+        "loss": 7.150896708748633,
+        "source": "Quest: Saving Sharpbeak",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 7.150896708748633
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 9.000986472677823
+          }
+        ]
+      },
+      {
+        "item": "Sanctified Orb",
+        "id": 20512,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1078.5984010906807,
+        "ref": 1087.527615213102,
+        "loss": 8.9292141224214,
+        "source": "Quest: Forging the Mightstone",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 8.9292141224214
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 10.598403720067608
+          }
+        ]
+      },
+      {
+        "item": "Cleansed Vilebranch Medallion",
+        "id": 270275,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 7,
+        "dps": 1076.5571949385205,
+        "ref": 1087.527615213102,
+        "loss": 10.970420274581556,
+        "full_loss": 0.2934353564414778,
+        "source": "Quest: Saving Sharpbeak",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 10.970420274581556,
+            "full_loss": 0.2934353564414778
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 12.78173197822457,
+            "full_loss": 1.8123731888305201
+          }
+        ]
+      },
+      {
+        "item": "Royal Seal of Eldre'Thalas",
+        "id": 18472,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1075.777914619007,
+        "ref": 1087.527615213102,
+        "loss": 11.749700594094975,
+        "source": "Quest: The Light and How To Swing It",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 11.749700594094975
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 13.563558239867916
+          }
+        ]
+      },
+      {
+        "item": "Uther's Strength",
+        "id": 11302,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1075.4303660756657,
+        "ref": 1087.527615213102,
+        "loss": 12.097249137436393,
+        "source": "World Drop",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 12.097249137436393
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 13.910757253200472
+          }
+        ]
+      },
+      {
+        "item": "Golden Banana",
+        "id": 270226,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1075.1512455890504,
+        "ref": 1087.527615213102,
+        "loss": 12.376369624051677,
+        "source": "Quest: Message in a Bottle",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 12.376369624051677
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 14.234202521776751
+          }
+        ]
+      },
+      {
+        "item": "Second Wind",
+        "id": 11819,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1075.0976964806587,
+        "ref": 1087.527615213102,
+        "loss": 12.429918732443411,
+        "source": "Dungeon: Blackrock Depths",
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 12.429918732443411
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 14.008488017626178
+          }
+        ]
+      }
+    ],
+    "waist": [
+      {
+        "item": "Girdle of Living Granite",
+        "id": 278268,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1080.3623805120958,
+        "ref": 1087.527615213102,
+        "loss": 7.165234701006284,
+        "source": "Raid: Hyjal Summit, Vaelorian",
+        "raid": true
+      }
+    ]
+  },
+  "empty": {
+    "back": 1057.9693196381604,
+    "feet": 1040.2448562812092,
+    "head": 1031.1203898528042,
+    "legs": 1034.2351135204756,
+    "rings": 1073.1794020788982,
+    "shoulder": 1051.6891180247417,
+    "trinkets": 1073.3450748156156,
+    "waist": 1062.366498308429
+  },
+  "notes": {
+    "chest": "No item of this run fits the slot.",
+    "hands": "No item of this run fits the slot.",
+    "main_hand": "No item of this run fits the slot.",
+    "neck": "No item of this run fits the slot.",
+    "ranged": "No item of this run fits the slot.",
+    "wrist": "No item of this run fits the slot."
+  },
+  "hit_items": [
+    {
+      "item": "Cleansed Vilebranch Medallion",
+      "id": 270275,
+      "slot": "trinkets",
+      "replaces": "Darkmoon Card: Maelstrom",
+      "hit": 7,
+      "dps": 1076.5571949385205,
+      "ref": 1087.527615213102,
+      "loss": 10.970420274581556,
+      "full_loss": 0.2934353564414778,
+      "source": "Quest: Saving Sharpbeak",
+      "places": [
+        {
+          "slot": "trinket1",
+          "replaces": "Darkmoon Card: Maelstrom",
+          "loss": 10.970420274581556,
+          "full_loss": 0.2934353564414778
+        },
+        {
+          "slot": "trinket2",
+          "replaces": "Heart of Wyrmthalak",
+          "loss": 12.78173197822457,
+          "full_loss": 1.8123731888305201
+        }
+      ]
+    },
+    {
+      "item": "Pauldrons of Shattered Summits",
+      "id": 278915,
+      "slot": "shoulder",
+      "hit": 11,
+      "dps": 1076.700284140337,
+      "ref": 1087.527615213102,
+      "loss": 10.827331072764991,
+      "full_loss": 5.124735453377866,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "raid": true
+    },
+    {
+      "item": "Grovewalker Treads",
+      "id": 278211,
+      "slot": "feet",
+      "hit": 10,
+      "dps": 1056.870553868659,
+      "ref": 1087.527615213102,
+      "loss": 30.657061344443036,
+      "full_loss": 9.360753125625592,
+      "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian",
+      "raid": true
+    }
+  ]
+}

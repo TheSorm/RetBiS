@@ -2,6 +2,7 @@
 :root {
   --bg: #11141b; --surface: #191d27; --raised: #212634; --fg: #e6e8ee; --muted: #98a0b2; --line: #2b3140;
   --accent: #e0b24a; --accent-soft: #332918;
+  --alt: #c8ced8; --alt-soft: #2b2f37;
   --gain: #5fcf93; --loss: #f08a7d;
   --unc: #b9a3f2;
   --q5: #ff8000; --q4: #b98af0; --q3: #6aa6f2; --q2: #6fd07f; --q1: #c9ced9;

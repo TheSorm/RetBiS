@@ -1,0 +1,72 @@
+{
+	"how_to_read": "The gear with raid buffs, consumables and enchants each on or off, all 8 ways. Off is each value page's none: no raid buffs or debuffs, no consumables, no enchants. mana_gain_per_s counts every source, consumables' own mana included; full_mana_use_per_s is the mana spent per second with all three on.",
+	"gear": "head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor",
+	"full_mana_use_per_s": 82.98712168141402,
+	"target_error_pct": 0.1,
+	"combos": [
+		{
+			"raid_buffs": false,
+			"consumables": false,
+			"enchants": false,
+			"dps": 339.3951564855008,
+			"mana_gain_per_s": 13.062705135179707,
+			"error_pct": 0.09980347081079718
+		},
+		{
+			"raid_buffs": true,
+			"consumables": false,
+			"enchants": false,
+			"dps": 834.4643320112531,
+			"mana_gain_per_s": 57.645498231296635,
+			"error_pct": 0.09985898765943287
+		},
+		{
+			"raid_buffs": false,
+			"consumables": true,
+			"enchants": false,
+			"dps": 556.1207732466174,
+			"mana_gain_per_s": 42.88813071231406,
+			"error_pct": 0.09955232893947917
+		},
+		{
+			"raid_buffs": true,
+			"consumables": true,
+			"enchants": false,
+			"dps": 1012.4296746662183,
+			"mana_gain_per_s": 68.93505779202543,
+			"error_pct": 0.09982518820812888
+		},
+		{
+			"raid_buffs": false,
+			"consumables": false,
+			"enchants": true,
+			"dps": 363.81950429512864,
+			"mana_gain_per_s": 13.31365731374059,
+			"error_pct": 0.09974484923651568
+		},
+		{
+			"raid_buffs": true,
+			"consumables": false,
+			"enchants": true,
+			"dps": 901.9186581786745,
+			"mana_gain_per_s": 57.93055644539648,
+			"error_pct": 0.09975585968069312
+		},
+		{
+			"raid_buffs": false,
+			"consumables": true,
+			"enchants": true,
+			"dps": 591.536516195945,
+			"mana_gain_per_s": 42.845477520192404,
+			"error_pct": 0.09977540802080292
+		},
+		{
+			"raid_buffs": true,
+			"consumables": true,
+			"enchants": true,
+			"dps": 1085.6843898497946,
+			"mana_gain_per_s": 69.26623163697296,
+			"error_pct": 0.09970913353459189
+		}
+	]
+}
