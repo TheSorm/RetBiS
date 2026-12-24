@@ -8,6 +8,12 @@ const ENCHANT_TEXT = {
   // marked (user, 2026-12-23).
   name: b => b.n.replace(/^Enchant [^-]+ - /, ""),
   meta: b => (b.tags || []).map(esc).join(" · "),
+  // Slots in the gear page's slot window order (ORDER, slots.js; user, 2026-12-24): weapon first, then head to feet.
+  order: (a, b) => enchantAt(a) - enchantAt(b),
+};
+const enchantAt = s => {
+  const i = ORDER.findIndex(k => SLOT_LABEL[k] === s.n);
+  return i < 0 ? ORDER.length : i;
 };
 
 const drawEnchantView = (view, page) => drawValueView(view, page, page.enchants, ENCHANT_TEXT);

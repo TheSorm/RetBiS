@@ -1,6 +1,8 @@
 // A raid buff page, and a consumable page (consumes.js) drawn the same way: what the whole default kit adds at the top,
 // then one window per slot, four to a row, each buff or consumable with what it adds over none in its slot. Slots with
-// one entry share a page-wide window below. Slots sort by their best entry.
+// one entry share a page-wide window below, sorted the same way. Slots sort by how long their buff lasts, longest first,
+// then by their best entry, with the mana slots last (user, 2026-12-24); the enchant page sorts its slots as the gear
+// page does (T.order).
 
 // A buff's gain as the page shows it: ~0.0 within its sim's bound, green past it.
 function buffNum(v, bound, tip = "") {
@@ -67,11 +69,14 @@ function kitBox(page, cur) {
 function drawValueView(view, page, B, T) {
   const bound = b => (b.tb ? B.tie : B.te) / 100 * B.ref;
   const dpsText = (b) => Math.abs(b.g) <= bound(b) ? "~0.0" : (b.g > 0 ? "+" : "−") + f1(Math.abs(b.g));
-  // An entry's sort key: mana per second in a mana slot, else DPS. Each slot's best entry sets the slots' order.
+  // An entry's sort key: mana per second in a mana slot, else DPS. Slots with the same time sort by their best entry's.
   const key = b => b.m ?? b.g;
-  const best = s => s.b.reduce((a, b) => b.g > a.g ? b : a);
-  const slots = B.slots.filter(s => s.b.length > 1).sort((a, b) => best(b).g - best(a).g);
-  const singles = B.slots.filter(s => s.b.length === 1).map(s => ({ ...s.b[0], slot: s.n })).sort((a, b) => b.g - a.g);
+  const best = s => Math.max(...s.b.map(key));
+  const time = s => s.t === "permanent" ? Infinity : s.t;
+  const byTime = (a, b) => !!a.mana - !!b.mana || (time(a) === time(b) ? best(b) - best(a) : time(b) - time(a));
+  const sorted = [...B.slots].sort(T.order || byTime);
+  const slots = sorted.filter(s => s.b.length > 1);
+  const singles = sorted.filter(s => s.b.length === 1).map(s => ({ ...s.b[0], slot: s.n }));
 
   // A mana entry's row shows mana/s on its first line; with T.manaDps its DPS change sits under it, on the second.
   // s.sn is a note on how the slot was simmed, in every row's hover text.

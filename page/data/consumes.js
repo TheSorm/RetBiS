@@ -5,7 +5,7 @@
 //               build's consumables; noneGain the mana it gains with none
 //   te, tie     each sim's ± and the tie break's, in percent of DPS
 //   gear        the gear the consumables were simmed in
-//   slots       one per consumable slot: n its name, none its DPS with the slot cleared, tb whether it was tie broken,
+//   slots       one per consumable slot: n its name, t how long its buff lasts (page/slot_times.json), none its DPS with the slot cleared, tb whether it was tie broken,
 //               mana whether its consumables give mana, ob whether it has its own baseline (the mana potions, so not
 //               summed with the default consumables), sn a note on how it was simmed, and b its consumables (a raid buff
 //               that overwrites the slot's stat among them), each { n name, id item id, wh Wowhead
@@ -16,7 +16,7 @@
 //   left        the consumables left out, each "name (id): why"
 const { r2 } = require("./game");
 const runs = require("./runs");
-const { readNotes } = require("./notes");
+const { readNotes, readSlotTimes } = require("./notes");
 
 // How a slot was simmed, when not like the rest: with the raid buff and the default consumables of other slots that
 // overwrite its stat off, or the mana potions' own baseline.
@@ -30,11 +30,12 @@ function consumableValues(run, pool) {
   const j = runs.json(run, `${pool}.consumes.json`);
   if (!j) return null;
   const notes = readNotes("consumable_notes.json", new Set(j.slots.flatMap(s => s.consumables.map(c => c.name))), "consumable");
+  const times = readSlotTimes("consumes", j.slots.map(s => s.slot));
   return {
     ref: r2(j.build_consumables_dps), none: r2(j.no_consumables_dps), use: r2(j.build_mana_use_per_s), gain: r2(j.build_mana_gain_per_s),
     noneGain: r2(j.no_consumables_mana_gain_per_s), te: j.target_error_pct, tie: j.tie_error_pct, gear: j.gear,
     slots: j.slots.map(s => ({
-      n: s.slot, none: r2(s.none_dps), tb: !!s.tie_break, ...(s.mana ? { mana: true } : {}), ...(s.other_baseline ? { ob: true } : {}),
+      n: s.slot, t: times[s.slot], none: r2(s.none_dps), tb: !!s.tie_break, ...(s.mana ? { mana: true } : {}), ...(s.other_baseline ? { ob: true } : {}),
       ...(slotNote(s) ? { sn: slotNote(s) } : {}),
       b: s.consumables.map(c => ({ n: c.name, id: c.id, wh: c.wowhead, g: r2(c.gain), d: r2(c.dps), tb: !!c.tie_break, ne: !!c.no_effect, k: !!c.in_build,
         ...(c.mana_per_s != null ? { m: r2(c.mana_per_s) } : {}), ...(c.tags ? { tags: c.tags } : {}), ...(c.covered ? { cv: c.covered } : {}), ...(c.raid_buff ? { rb: true } : {}),
