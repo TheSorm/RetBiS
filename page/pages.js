@@ -47,7 +47,7 @@ function gearPage({ key, pool, first, open = 0, export: exp }) {
 
 module.exports = [
   gearPage({
-    // T1 BiS opens on the Alternative (user, 2026-12-24).
+    // Phase 1 BiS opens on the Alternative (user, 2026-12-24).
     key: "t1-bis", pool: "raid", first: "Tier 1", open: 1,
     export: { file: "retribution_t1_bis.json", title: "Retribution Paladin tier 1 best in slot, WoW Forever", settings: "run_info.json" },
   }),

@@ -5,7 +5,7 @@
 # its setup (the build with its buffs, consumables and enchants, the rotation, the fight, the Pummeler swap set).
 #
 #   scripts/run.sh pre-bis refine swap   those steps of the pre-raid list (page Pre BiS)
-#   scripts/run.sh t1-bis all            every step of the tier 1 list (page T1 BiS), in order (hours)
+#   scripts/run.sh t1-bis all            every step of the tier 1 list (page Phase 1 BiS), in order (hours)
 #   scripts/run.sh build page            steps no list owns take no list
 #
 # Steps, in the order `all` runs them, with their time on the 2026-12 runs:

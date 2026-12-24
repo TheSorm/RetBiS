@@ -25,7 +25,7 @@ for (const group of document.querySelectorAll(".side .group")) {
 }
 
 // Pages by hash: #/t1-bis/gear and so on. A link from before the menu was grouped by list (#/gear/t1-bis) still
-// opens its gear page. The site opens on T1 BiS Gear, or on the first gear page with data while T1 BiS has none; the
+// opens its gear page. The site opens on Phase 1 BiS Gear, or on the first gear page with data while Phase 1 BiS has none; the
 // brand link goes there too.
 const DEFAULT = (PAGES["t1-bis"] ? "t1-bis" : Object.keys(PAGES)[0] || "t1-bis") + "/gear";
 document.querySelector(".brand").setAttribute("href", "#/" + DEFAULT);

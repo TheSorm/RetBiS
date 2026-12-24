@@ -406,8 +406,8 @@ a.scat { cursor: pointer; }
   </div>
   <div class="group">
     <div class="headrow">
-      <a class="head" href="#/t1-bis/gear">T1 BiS</a>
-      <button class="fold" type="button" aria-label="T1 BiS pages" aria-controls="subs-t1-bis" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <a class="head" href="#/t1-bis/gear">Phase 1 BiS</a>
+      <button class="fold" type="button" aria-label="Phase 1 BiS pages" aria-controls="subs-t1-bis" aria-expanded="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
     <div class="subs" id="subs-t1-bis">
       <a class="sub" href="#/t1-bis/gear">Gear</a>
@@ -419,7 +419,7 @@ a.scat { cursor: pointer; }
 </nav>
 <div class="scrim" id="scrim"></div>
 
-<!-- A page is a view: the menu's link #/<data-view> shows it. Pre BiS and T1 BiS each have their own Gear,
+<!-- A page is a view: the menu's link #/<data-view> shows it. Pre BiS and Phase 1 BiS each have their own Gear,
      Enchants, Raid Buffs and Consumables pages. A gear view is drawn from the page data under its data-page key
      (pages.js), and says "Coming soon" while that page has no data. A raid buff view (data-buffs) is drawn from that
      page's buff values the same way, a consumable view (data-consumes) from its consumable values, and an enchant view
@@ -429,10 +429,10 @@ a.scat { cursor: pointer; }
   <div class="view" data-view="pre-bis/enchants" data-title="Pre BiS Enchants" data-enchants="pre-bis" hidden></div>
   <div class="view" data-view="pre-bis/raid-buffs" data-title="Pre BiS Raid Buffs" data-buffs="pre-bis" hidden></div>
   <div class="view" data-view="pre-bis/consumables" data-title="Pre BiS Consumables" data-consumes="pre-bis" hidden></div>
-  <div class="view gear" data-view="t1-bis/gear" data-title="T1 BiS Gear" data-page="t1-bis" hidden></div>
-  <div class="view" data-view="t1-bis/enchants" data-title="T1 BiS Enchants" data-enchants="t1-bis" hidden></div>
-  <div class="view" data-view="t1-bis/raid-buffs" data-title="T1 BiS Raid Buffs" data-buffs="t1-bis" hidden></div>
-  <div class="view" data-view="t1-bis/consumables" data-title="T1 BiS Consumables" data-consumes="t1-bis" hidden></div>
+  <div class="view gear" data-view="t1-bis/gear" data-title="Phase 1 BiS Gear" data-page="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/enchants" data-title="Phase 1 BiS Enchants" data-enchants="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/raid-buffs" data-title="Phase 1 BiS Raid Buffs" data-buffs="t1-bis" hidden></div>
+  <div class="view" data-view="t1-bis/consumables" data-title="Phase 1 BiS Consumables" data-consumes="t1-bis" hidden></div>
 </main>
 <script>
 // The data build.js fills in: the page data (make_data.js), each item's icon name (fetch_icons.js) and the hand-set
@@ -1181,7 +1181,7 @@ for (const group of document.querySelectorAll(".side .group")) {
 }
 
 // Pages by hash: #/t1-bis/gear and so on. A link from before the menu was grouped by list (#/gear/t1-bis) still
-// opens its gear page. The site opens on T1 BiS Gear, or on the first gear page with data while T1 BiS has none; the
+// opens its gear page. The site opens on Phase 1 BiS Gear, or on the first gear page with data while Phase 1 BiS has none; the
 // brand link goes there too.
 const DEFAULT = (PAGES["t1-bis"] ? "t1-bis" : Object.keys(PAGES)[0] || "t1-bis") + "/gear";
 document.querySelector(".brand").setAttribute("href", "#/" + DEFAULT);

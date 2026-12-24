@@ -10,10 +10,10 @@ Each step needs `FOREVER` set to a WoWSims Forever checkout.
 | `build.js` | `site/`, `bisdata.json`, `icons_map.json`, `inputs/tiers.json` | `docs/index.html` |
 | `export.js` | `bisdata.json`, `inputs/*run_info.json`, `notes.json` | each page's results file in `docs/` |
 
-`pages.js` lists the gear pages (T1 BiS and Pre BiS); each reads `runs/<key>/<step>`, one folder per step of
+`pages.js` lists the gear pages (Phase 1 BiS and Pre BiS); each reads `runs/<key>/<step>`, one folder per step of
 `scripts/run.sh`. Both pages go through the same code, so a page shows a section whenever its runs exist. To add a
 page, add a list file in `scripts/lists/`, a `gearPage` entry in `pages.js` and a view in `site/body.html`. The site
-opens on T1 BiS Gear, or on the first page with data while T1 BiS has none.
+opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has none.
 
 ## Data (`data/`, used by `make_data.js`)
 

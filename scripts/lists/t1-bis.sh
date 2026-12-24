@@ -1,4 +1,4 @@
-# The tier 1 list (page T1 BiS): what sets scripts/run.sh t1-bis apart, the gear it lets in and its setup. Sourced by
+# The tier 1 list (page Phase 1 BiS): what sets scripts/run.sh t1-bis apart, the gear it lets in and its setup. Sourced by
 # run.sh after lib.sh.
 #
 # The gear it lets in. The pool is prebis's `raid`: the phase's raids (Hyjal Summit, The Barrow Deeps, Onyxia's Lair) and every source
