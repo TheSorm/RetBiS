@@ -31,7 +31,8 @@ TIE_ITEMS=260205,16022
 # buffs, party_buffs, raid_buffs, debuffs and the encounter. Empty takes the spec's unsealed_wrath build. Its rotation
 # does not count: APL names the rotation under the spec's apls/ (empty: default). SETUP holds more prebis flags for
 # every run (-duration, -targets, -phase, -min-level). SWAP_SET is the consumes step's item swap set row, with
-# SWAP_IMBUE the oil or stone on its main hand (empty: no such row).
+# SWAP_IMBUE the oil or stone on its main hand (empty: no such row). RAID_CONSUMABLES non-empty adds the consumables
+# whose stats count only in the phase's raids (the Natural flasks) to the consumes step.
 # The build (user, 2026-12-22): Strength on neck and gloves, no Dragonbreath Chili, Elemental Sharpening Stone.
 BUILD="$ROOT/inputs/prebis_build.siml"
 APL=""
@@ -40,3 +41,5 @@ SETUP=""
 # with Spellblasting) and Frost Oil (3829), run by the default rotation.
 SWAP_SET="$FOREVER/ui/specs/paladin/retribution/gear_sets/holy_shock_item_swap.gear.siml"
 SWAP_IMBUE=3829
+# Pre-raid gear: no raid consumables.
+RAID_CONSUMABLES=""

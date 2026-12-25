@@ -352,6 +352,14 @@ take, and a consumable with no stats of its own that changes no sheet stat and w
 none. A consumable of the build always shows. Engineering and world event consumables are tagged (user, 2026-12-22).
 The report's last section and the JSON's `left_out` name every one left out and why.
 
+With `-raid-consumables` (the t1-bis list, user 2026-12-25) the consumables whose stats count only in one of the
+phase's raids join their field's slot: the Natural flasks, whose bonus counts in Hyjal Summit and The Barrow Deeps. Each
+is tagged "Hyjal Summit / Barrow Deeps" and simmed, with a none of its own, in the first raid its zone stats name. The
+hit flask's and the expertise flask's sims hold the gear's hit or expertise 5% under its cap (`fullImpactGap`,
+`fullImpactExpGap`), so their whole 2% counts; the best gear sits within 2% of both caps. The tie break compares gains,
+since these rows have their own none. `-consumable-slots Flask` sims only the named slots, for a side run whose rows
+are merged into the step's results by hand.
+
 The tie break is the raid buffs': a slot is simmed again to `-buff-tie-error` when two or more of its consumables land
 within the error bound of its best and give different stats, unless nothing in the slot adds more than that bound.
 Mana slots (`consManaSlots`: mana potion, conjured, Mana Regeneration elixirs, Spirit elixirs and scrolls) are

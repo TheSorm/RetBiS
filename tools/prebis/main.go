@@ -82,10 +82,12 @@ var (
 	buffTieError = flag.Float64("buff-tie-error", 0.02, "with -buff-values, the ± (percent of the mean) a slot's close buffs of different stats are simmed again to")
 	consValsFlag = flag.Bool("consumable-values", false, "with -swap-from, measure every consumable slot in that gear (<pool>.consumes.json and .md) and stop; -buff-tie-error is its tie break's ±")
 	swapSetFlag  = flag.String("swap-set", "", "with -consumable-values, a .gear.siml by absolute path: the build with it as the item swap set is one more stand-alone row, against the build")
+	raidConsFlag = flag.Bool("raid-consumables", false, "with -consumable-values, also the consumables whose stats count only in one of the phase's raids (raidZones), each simmed in that raid")
+	consSlotFlag = flag.String("consumable-slots", "", "with -consumable-values, only these slots by name, comma separated (a side run whose rows are merged by hand); empty measures every slot")
 	swapImbue    = flag.Int("swap-imbue", 0, "with -swap-set, the oil or stone item id on the swapped main hand; 0 takes the build's own")
 	enchValsFlag = flag.Bool("enchant-values", false, "with -swap-from, measure every enchant each slot of that gear takes (<pool>.enchants.json and .md) and stop; -buff-tie-error is its tie break's ±")
 	sheetFlag    = flag.Bool("sheet", false, "with -swap-from, write that gear's character sheet (the sim's final stats) and a WoWSims link to it (<pool>.sheet.json) and stop; runs no sim")
-	kitValsFlag  = flag.Bool("kit-values", false,"with -swap-from, sim that gear with raid buffs, consumables and enchants each on or off, all 8 ways (<pool>.kit.json), and stop")
+	kitValsFlag  = flag.Bool("kit-values", false, "with -swap-from, sim that gear with raid buffs, consumables and enchants each on or off, all 8 ways (<pool>.kit.json), and stop")
 )
 
 // The -min-set rule, parsed in main: the item set's name and how many of its pieces every searched gear wears.

@@ -85,6 +85,8 @@ function consumables(B) {
       "stat off (that buff is a row of it, tagged Raid buff), or, for the mana potions (other_baseline, not in consumables_add_dps), with no " +
       "offensive potion and each mana potion drunk on cooldown. tags names the profession or world event a consumable needs, or marks a raid buff. " +
       "covered names the stats of an elixir, scroll or Juju that the default consumables or raid buffs already give, and by what; only the strongest of each counts. " +
+      "A consumable whose stats count only in a raid (tagged with the raids) is simmed in that raid against a none of its own, with the gear's hit or " +
+      "expertise 5% under its cap when its bonus is hit or expertise; its simmed_as says so. " +
       "mana_used_per_s is the mana the rotation spends per second with " +
       "the default consumables, mana_gained_per_s what it gains from every source, mana_gained_no_consumables_per_s the same with none. left_out " +
       "lists the consumables left out (defensive, no effect in the sim, or not taken by the weapon) and why.",
@@ -97,7 +99,7 @@ function consumables(B) {
         wowhead: `https://www.wowhead.com/forever/${b.wh}`, gain_dps: r1(b.g), ...(b.m != null ? { mana_per_s: Math.round(b.m * 100) / 100 } : {}),
         within_error: Math.abs(b.g) <= bound(b), ...(b.k ? { in_default_consumables: true } : {}), ...(b.tb ? { tie_break: true } : {}),
         ...(b.ne ? { no_effect: true } : {}), ...(b.tags ? { tags: b.tags } : {}), ...(b.cv ? { covered: b.cv } : {}),
-        ...(b.note ? { note: b.note } : {}) })) })),
+        ...(b.bs ? { simmed_as: b.bs } : {}), ...(b.note ? { note: b.note } : {}) })) })),
     left_out: B.left,
   };
 }

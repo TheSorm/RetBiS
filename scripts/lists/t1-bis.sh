@@ -29,3 +29,5 @@ SETUP=""
 # The Manual Crowd Pummeler row as in the pre-raid list.
 SWAP_SET="$FOREVER/ui/specs/paladin/retribution/gear_sets/holy_shock_item_swap.gear.siml"
 SWAP_IMBUE=3829
+# The Natural flasks, which count only in Hyjal Summit and The Barrow Deeps (user, 2026-12-25).
+RAID_CONSUMABLES=1

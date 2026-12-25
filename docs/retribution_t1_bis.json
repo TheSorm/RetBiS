@@ -18007,7 +18007,7 @@
   ]
  },
  "consumables": {
-  "how_to_read": "Simmed in the first set's gear with the default raid buffs. Each slot holds consumables only one of which counts; it is simmed with every default consumable and that slot cleared (none_dps), and each consumable is added back alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its consumables land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. In a mana slot (mana: true) mana_per_s is the mana per second the consumable adds over none, its own mana included, over the cap too; the page shows it above the DPS change. simmed_as says how a slot was simmed when not like the rest: with the raid buff that overwrites its stat off (that buff is a row of it, tagged Raid buff), or, for the mana potions (other_baseline, not in consumables_add_dps), with no offensive potion and each mana potion drunk on cooldown. tags names the profession or world event a consumable needs, or marks a raid buff. covered names the stats of an elixir, scroll or Juju that the default consumables or raid buffs already give, and by what; only the strongest of each counts. mana_used_per_s is the mana the rotation spends per second with the default consumables, mana_gained_per_s what it gains from every source, mana_gained_no_consumables_per_s the same with none. left_out lists the consumables left out (defensive, no effect in the sim, or not taken by the weapon) and why.",
+  "how_to_read": "Simmed in the first set's gear with the default raid buffs. Each slot holds consumables only one of which counts; it is simmed with every default consumable and that slot cleared (none_dps), and each consumable is added back alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its consumables land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. In a mana slot (mana: true) mana_per_s is the mana per second the consumable adds over none, its own mana included, over the cap too; the page shows it above the DPS change. simmed_as says how a slot was simmed when not like the rest: with the raid buff that overwrites its stat off (that buff is a row of it, tagged Raid buff), or, for the mana potions (other_baseline, not in consumables_add_dps), with no offensive potion and each mana potion drunk on cooldown. tags names the profession or world event a consumable needs, or marks a raid buff. covered names the stats of an elixir, scroll or Juju that the default consumables or raid buffs already give, and by what; only the strongest of each counts. A consumable whose stats count only in a raid (tagged with the raids) is simmed in that raid against a none of its own, with the gear's hit or expertise 5% under its cap when its bonus is hit or expertise; its simmed_as says so. mana_used_per_s is the mana the rotation spends per second with the default consumables, mana_gained_per_s what it gains from every source, mana_gained_no_consumables_per_s the same with none. left_out lists the consumables left out (defensive, no effect in the sim, or not taken by the weapon) and why.",
   "default_consumables_dps": 1085.68,
   "no_consumables_dps": 901.92,
   "consumables_add_dps": 183.8,
@@ -18996,6 +18996,52 @@
       "gain_dps": 52,
       "within_error": false,
       "in_default_consumables": true
+     },
+     {
+      "consumable": "Flask of Natural Accuracy",
+      "id": 274273,
+      "wowhead": "https://www.wowhead.com/forever/item=274273",
+      "gain_dps": 30.5,
+      "within_error": false,
+      "tags": [
+       "Hyjal Summit / Barrow Deeps"
+      ],
+      "simmed_as": "Simmed in Hyjal Summit with the gear's hit 5% under the cap, against none on the same basis.",
+      "note": "Only active in Hyjal Summit and the Barrow Deeps.\n! WARNING !\nOnly useful if you are below the hit cap. Don't use it with the BiS set, only with gear set up for it."
+     },
+     {
+      "consumable": "Flask of Natural Precision",
+      "id": 274275,
+      "wowhead": "https://www.wowhead.com/forever/item=274275",
+      "gain_dps": 24,
+      "within_error": false,
+      "tags": [
+       "Hyjal Summit / Barrow Deeps"
+      ],
+      "simmed_as": "Simmed in Hyjal Summit with the gear's expertise 5% under the cap, against none on the same basis.",
+      "note": "Only active in Hyjal Summit and the Barrow Deeps.\n! WARNING !\nOnly useful if you are below the expertise cap. Don't use it with the BiS set, only with gear set up for it."
+     },
+     {
+      "consumable": "Flask of Natural Aggression",
+      "id": 274274,
+      "wowhead": "https://www.wowhead.com/forever/item=274274",
+      "gain_dps": 15.8,
+      "within_error": false,
+      "tags": [
+       "Hyjal Summit / Barrow Deeps"
+      ],
+      "simmed_as": "Simmed in Hyjal Summit, against none on the same basis."
+     },
+     {
+      "consumable": "Flask of Natural Swiftness",
+      "id": 274276,
+      "wowhead": "https://www.wowhead.com/forever/item=274276",
+      "gain_dps": 10.4,
+      "within_error": false,
+      "tags": [
+       "Hyjal Summit / Barrow Deeps"
+      ],
+      "simmed_as": "Simmed in Hyjal Summit, against none on the same basis."
      },
      {
       "consumable": "Flask of Distilled Wisdom",
@@ -20202,10 +20248,6 @@
    "Fire Protection Potion (6049): defensive potion",
    "Flame Deflector (4376): changes neither DPS nor mana",
    "Flask of Chromatic Resistance (13513): defensive stats only",
-   "Flask of Natural Accuracy (274273): defensive stats only",
-   "Flask of Natural Aggression (274274): defensive stats only",
-   "Flask of Natural Precision (274275): defensive stats only",
-   "Flask of Natural Swiftness (274276): defensive stats only",
    "Flask of the Titans (13510): defensive stats only",
    "Frost Protection Potion (6050): defensive potion",
    "Giant Clam Scorcho (6038): defensive stats only",

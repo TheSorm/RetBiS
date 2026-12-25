@@ -236,6 +236,10 @@ None: 1033.7 DPS. In the build: Flask of Supreme Power.
 |---|---|---|---|---|
 | Flask of Supreme Power | 1085.68 | +52.0 | 0.100% | in build |
 | Flask of Distilled Wisdom | 1033.71 | ~0.0 | 0.100% |  |
+| Flask of Natural Accuracy | 987.37 | +30.5 | 0.100% | Hyjal Summit / Barrow Deeps, Simmed in Hyjal Summit with the gear's hit 5% under the cap, against none on the same basis., own none 956.84 |
+| Flask of Natural Precision | 999.29 | +24.0 | 0.100% | Hyjal Summit / Barrow Deeps, Simmed in Hyjal Summit with the gear's expertise 5% under the cap, against none on the same basis., own none 975.26 |
+| Flask of Natural Aggression | 1049.55 | +15.8 | 0.100% | Hyjal Summit / Barrow Deeps, Simmed in Hyjal Summit, against none on the same basis., own none 1033.71 |
+| Flask of Natural Swiftness | 1044.12 | +10.4 | 0.100% | Hyjal Summit / Barrow Deeps, Simmed in Hyjal Summit, against none on the same basis., own none 1033.71 |
 
 ## Food
 
@@ -530,10 +534,6 @@ None: 1085.7 DPS. In the build: nothing.
 - Fire Protection Potion (6049): defensive potion
 - Flame Deflector (4376): changes neither DPS nor mana
 - Flask of Chromatic Resistance (13513): defensive stats only
-- Flask of Natural Accuracy (274273): defensive stats only
-- Flask of Natural Aggression (274274): defensive stats only
-- Flask of Natural Precision (274275): defensive stats only
-- Flask of Natural Swiftness (274276): defensive stats only
 - Flask of the Titans (13510): defensive stats only
 - Frost Protection Potion (6050): defensive potion
 - Giant Clam Scorcho (6038): defensive stats only

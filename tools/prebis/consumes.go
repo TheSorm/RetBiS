@@ -39,6 +39,12 @@ import (
 // weapon oils and imbues the main hand does not take, and a consumable with no stats of its own that changes no sheet
 // stat and whose sim gives the very DPS and mana of none. Profession and world event consumables are tagged.
 //
+// A consumable whose stats only count in some zones (the Natural flasks, Forever ZoneStats) and that names one of the
+// phase's raids is a row of its field's slot, tagged with the raids (zoneTag). It and a none of its own are simmed with
+// the fight in its first raid zone. When its zone bonus is hit or expertise, both sims hold the gear's hit or expertise
+// 5% under its cap (fullImpactGap, fullImpactExpGap), so the whole bonus counts (user, 2026-12-25): the best gear sits
+// within the bonus of both caps.
+//
 // Every sim stops at -target-error. A slot is simmed again to -buff-tie-error when two or more of its consumables land
 // within the error bound of the slot's best and give different stats, unless its best is within the bound of none.
 
@@ -58,6 +64,9 @@ const (
 
 var consFieldName = map[consField]string{cfFlask: "Flask", cfFood: "Food", cfOffPot: "Offensive potion", cfResPot: "Mana potion",
 	cfConjured: "Conjured", cfExplosive: "Explosive", cfImbue: "Weapon oil or stone", cfWeaponImbue: "Weapon imbue"}
+
+// The subtext of a zone row, in the user's words (2026-12-25): the raids of the phase its bonus counts in.
+const zoneTag = "Hyjal Summit / Barrow Deeps"
 
 // Dragonbreath Chili is a food the settings offer beside the food (Forever DragonbreathChili).
 const dragonbreathChili = 12217
@@ -86,9 +95,12 @@ type consVar struct {
 	field  consField
 	elixir bool // in a list slot: picked into elixir_ids, else extra_ids
 	tags   []string
-	own    []float64 // its own stats, the temporary enchant's for an oil or stone
-	damage bool      // the database marks it as dealing damage
-	buff   *buffVar  // the raid buff a row of an overwritten slot stands for, with id 0
+	own    []float64     // its own stats, the temporary enchant's for an oil or stone
+	damage bool          // the database marks it as dealing damage
+	buff   *buffVar      // the raid buff a row of an overwritten slot stands for, with id 0
+	zone   *proto.UIZone // the raid its stats count in, for a zone row; nil for any other
+	hitGap bool          // a zone row whose bonus is hit: its sims hold the gear's hit under the cap
+	expGap bool          // a zone row whose bonus is expertise: its sims hold the gear's expertise under the cap
 }
 
 type consSlot struct {
@@ -203,6 +215,11 @@ type consRow struct {
 	delta    []float64 // sheet stats over none, nil when it changes none
 	covered  []string  // which of its stats something in the build already gives (coveredStats)
 	noEffect bool
+	// A zone row's own none: the slot's none in the row's zone, on the row's hit and expertise; nil for any other row.
+	none, noneTie *buffSim
+	noneSettings  *proto.IndividualSimSettings
+	bonusHit      float64 // hit rating added to the gear in the row's and its none's sims
+	bonusExp      float64 // expertise rating likewise
 }
 
 func (r *consRow) best() *buffSim {
@@ -222,10 +239,47 @@ type consRun struct {
 }
 
 func (s *consRun) noneBest(r *consRow) *buffSim {
+	if r.none != nil {
+		if r.tie != nil {
+			return r.noneTie
+		}
+		return r.none
+	}
 	if r.tie != nil {
 		return s.noneTie
 	}
 	return s.noneSim
+}
+
+// The sim a row's first sim is measured against: its own none, else the slot's.
+func (s *consRun) noneOf(r *consRow) *buffSim {
+	if r.none != nil {
+		return r.none
+	}
+	return s.noneSim
+}
+
+// How a row with its own none was simmed, as its hover text says it; empty for any other row.
+func (r *consRow) basis() string {
+	if r.v.zone == nil {
+		return ""
+	}
+	out := "Simmed in " + r.v.zone.Name
+	switch {
+	case r.v.hitGap:
+		out += " with the gear's hit 5% under the cap"
+	case r.v.expGap:
+		out += " with the gear's expertise 5% under the cap"
+	}
+	return out + ", against none on the same basis."
+}
+
+// Puts the fight in zone z, with its area types.
+func putInZone(s *proto.IndividualSimSettings, z *proto.UIZone) {
+	if s.Encounter == nil {
+		s.Encounter = &proto.Encounter{}
+	}
+	s.Encounter.ZoneId, s.Encounter.AreaTypes = z.Id, slices.Clone(z.AreaTypes)
 }
 
 func consSpec(s *proto.IndividualSimSettings) *proto.ConsumesSpec {
@@ -343,6 +397,8 @@ func consumableSlots(db *proto.UIDatabase, base *proto.IndividualSimSettings, g 
 			why = "the sim gives it no effect"
 		case (v.field == cfImbue || v.field == cfWeaponImbue) && !core.GetConsumableByID(pc.Id).TakesItem(proto.ItemSlot_ItemSlotMainHand, mh):
 			why = "the main hand does not take it"
+		case v.zone != nil:
+			// Its own stats are its Stamina alone; its zone bonus is what it is for.
 		default:
 			if changes, off := statKinds(v.own); changes && !off && !v.damage {
 				why = "defensive stats only"
@@ -371,6 +427,20 @@ func consumableSlots(db *proto.UIDatabase, base *proto.IndividualSimSettings, g 
 		}
 		if pc.Holiday != "" {
 			v.tags = append(v.tags, pc.Holiday)
+		}
+		if len(pc.ZoneStats) > 0 && !*raidConsFlag {
+			continue
+		}
+		if z := raidZoneOf(db, pc); z != nil {
+			v.zone = z
+			v.tags = append(v.tags, zoneTag)
+			for _, zs := range pc.ZoneStats {
+				// The zone bonus as ratings, as an item states them.
+				st := zs.GetUnitStats().GetStats()
+				at := func(s stats.Stat) bool { return int(s) < len(st) && st[s] > 0 }
+				v.hitGap = v.hitGap || at(stats.HitRating)
+				v.expGap = v.expGap || at(stats.ExpertiseRating)
+			}
 		}
 		alone := func() *consSlot { return slotOf(fmt.Sprint("id:", pc.Id), pc.Name, cfList) }
 		switch {
@@ -480,29 +550,58 @@ func consumableSlots(db *proto.UIDatabase, base *proto.IndividualSimSettings, g 
 	return slots, left
 }
 
+// The first of the phase's raids (raidZones) whose fights a consumable's zone stats count in, nil when none.
+func raidZoneOf(db *proto.UIDatabase, pc *proto.Consumable) *proto.UIZone {
+	for _, zs := range pc.ZoneStats {
+		for _, id := range zs.ZoneIds {
+			if !raidZones[id] {
+				continue
+			}
+			for _, z := range db.Zones {
+				if z.Id == id {
+					return z
+				}
+			}
+		}
+	}
+	return nil
+}
+
 func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 	start := time.Now()
 	pool := strings.Split(*poolsFlag, ",")[0]
 	g, enchants := loadGear(filepath.Join(*swapFrom, pool+".gear.json"))
 	log.Printf("[%s] consumable values in %s", pool, describe(g))
 	slots, left := consumableSlots(db, base, g)
+	if *consSlotFlag != "" {
+		only := strings.Split(*consSlotFlag, ",")
+		slots = slices.DeleteFunc(slots, func(s *consSlot) bool { return !slices.Contains(only, s.name) })
+		if len(slots) == 0 {
+			log.Fatalf("-consumable-slots %s names no slot", *consSlotFlag)
+		}
+	}
 
 	// One sim per distinct settings and stop: a stand-alone consumable's none is the build itself.
 	var jobs []job
 	uniq := map[string]*buffSim{}
-	want := func(s *proto.IndividualSimSettings, target float64) *buffSim {
+	wantOn := func(s *proto.IndividualSimSettings, target, bonusHit, bonusExp float64) *buffSim {
 		b, err := goproto.MarshalOptions{Deterministic: true}.Marshal(s)
 		must(err)
-		k := fmt.Sprintf("%x|%g", b, target)
+		k := fmt.Sprintf("%x|%g|%g|%g", b, target, bonusHit, bonusExp)
 		if out, ok := uniq[k]; ok {
 			return out
 		}
 		out := &buffSim{}
 		uniq[k] = out
 		jobs = append(jobs, job{g: g, iters: *finalIters, out: &out.dps, done: &out.iters, reached: &out.reached, target: target,
-			settings: s, mana: &out.mana, manaItems: true})
+			settings: s, mana: &out.mana, manaItems: true, bonusHit: bonusHit, bonusExp: bonusExp})
 		return out
 	}
+	want := func(s *proto.IndividualSimSettings, target float64) *buffSim { return wantOn(s, target, 0, 0) }
+	// The hit and expertise rating that put the gear 5% under each cap, for a zone row's sims.
+	setCapBasis(base, enchants)
+	hitUnder := capFor(g) - fullImpactGap - gearHit(g, enchants)
+	expUnder := expCapFor(g) - fullImpactExpGap - gearExp(g, enchants)
 
 	empty := goproto.Clone(base).(*proto.IndividualSimSettings)
 	empty.Player.Consumables = &proto.ConsumesSpec{}
@@ -518,17 +617,31 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		noneStats := sheetStats(sr.none, g, enchants)
 		for _, v := range slot.vars {
 			r := &consRow{v: v, settings: goproto.Clone(sr.none).(*proto.IndividualSimSettings)}
+			against, againstStats := sr.none, noneStats
+			if v.zone != nil {
+				r.noneSettings = goproto.Clone(sr.none).(*proto.IndividualSimSettings)
+				putInZone(r.noneSettings, v.zone)
+				putInZone(r.settings, v.zone)
+				if v.hitGap {
+					r.bonusHit = hitUnder
+				}
+				if v.expGap {
+					r.bonusExp = expUnder
+				}
+				against, againstStats = r.noneSettings, sheetStats(r.noneSettings, g, enchants)
+				r.none = wantOn(r.noneSettings, 0, r.bonusHit, r.bonusExp)
+			}
 			setConsVar(r.settings, v)
 			st := sheetStats(r.settings, g, enchants)
 			d := make([]float64, len(st))
 			for i := range st {
-				d[i] = st[i] - noneStats[i]
+				d[i] = st[i] - againstStats[i]
 			}
 			if nonZero(d) {
 				r.delta = d
 			}
-			r.covered = coveredStats(r, sr.none)
-			r.sim = want(r.settings, 0)
+			r.covered = coveredStats(r, against)
+			r.sim = wantOn(r.settings, 0, r.bonusHit, r.bonusExp)
 			sr.rows = append(sr.rows, r)
 		}
 		runs = append(runs, sr)
@@ -544,6 +657,7 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 	simAll(base, enchants, jobs)
 	eb := *targetError / 100 * ref.dps
 	log.Printf("[%s] build's consumables %.1f DPS, none %.1f DPS; error bound %.2f DPS", pool, ref.dps, emptySim.dps, eb)
+	log.Printf("[%s] zone rows: hit %+.0f rating or expertise %+.0f rating puts the gear 5%% under that cap", pool, hitUnder, expUnder)
 
 	// Rows that change nothing: no stats of their own, no sheet stat, and the very DPS and mana of none. A consumable
 	// of the build stays, marked.
@@ -560,7 +674,7 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			if changes, _ := statKinds(r.v.own); changes || r.v.damage || r.delta != nil {
 				return false
 			}
-			r.noEffect = r.sim.dps == sr.noneSim.dps && r.sim.mana == sr.noneSim.mana
+			r.noEffect = r.sim.dps == sr.noneOf(r).dps && r.sim.mana == sr.noneOf(r).mana
 			if r.noEffect && !consInBuild(base, r.v) {
 				left = append(left, leftLine(r.v, "changes neither DPS nor mana"))
 				return true
@@ -569,7 +683,8 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		})
 		// A sheet stat change that is all defensive is left out too (a consumable whose own stats are zero).
 		sr.rows = slices.DeleteFunc(sr.rows, func(r *consRow) bool {
-			if changes, off := statKinds(r.delta); changes && !off && !r.v.damage && !consInBuild(base, r.v) {
+			// A zone row's haste is no sheet stat.
+			if changes, off := statKinds(r.delta); changes && !off && !r.v.damage && r.v.zone == nil && !consInBuild(base, r.v) {
 				left = append(left, leftLine(r.v, "defensive stats only"))
 				return true
 			}
@@ -585,17 +700,19 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		if len(sr.rows) < 2 || consManaSlots[sr.slot.name] {
 			continue
 		}
+		// Gains, not DPS: a zone row is measured against its own none.
+		gain := func(r *consRow) float64 { return r.sim.dps - sr.noneOf(r).dps }
 		best := math.Inf(-1)
 		for _, r := range sr.rows {
-			best = max(best, r.sim.dps)
+			best = max(best, gain(r))
 		}
 		// Nothing in the slot adds more than one sim's error: there is no order to settle.
-		if best-sr.noneSim.dps <= eb {
+		if best <= eb {
 			continue
 		}
 		var close []*consRow
 		for _, r := range sr.rows {
-			if r.sim.dps >= best-eb && r.sim.dps != sr.noneSim.dps {
+			if gain(r) >= best-eb && gain(r) != 0 {
 				close = append(close, r)
 			}
 		}
@@ -626,9 +743,13 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		if len(open) < 2 {
 			continue
 		}
-		sr.noneTie = want(sr.none, *buffTieError)
 		for _, r := range open {
-			r.tie = want(r.settings, *buffTieError)
+			if r.none != nil {
+				r.noneTie = wantOn(r.noneSettings, *buffTieError, r.bonusHit, r.bonusExp)
+			} else {
+				sr.noneTie = want(sr.none, *buffTieError)
+			}
+			r.tie = wantOn(r.settings, *buffTieError, r.bonusHit, r.bonusExp)
 			sr.ties = append(sr.ties, r.v.name)
 		}
 		log.Printf("[%s] consumable tie break %s: %s", pool, sr.slot.name, strings.Join(sr.ties, ", "))
@@ -697,6 +818,9 @@ type consJSON struct {
 	Tags     []string `json:"tags,omitempty"`       // its profession and world event
 	RaidBuff bool     `json:"raid_buff,omitempty"`  // the row is the raid buff that overwrites the slot's stat, not a consumable
 	Covered  []string `json:"covered,omitempty"`    // its stats something in the build already gives (coveredStats)
+	// A zone row's own none and how both were simmed (consRow.basis); gain is against that none.
+	OwnNoneDPS *float64 `json:"own_none_dps,omitempty"`
+	Basis      string   `json:"basis,omitempty"`
 }
 
 type consSlotJSON struct {
@@ -719,9 +843,9 @@ type consumesJSON struct {
 	Gear          string         `json:"gear"`
 	BuildDPS      float64        `json:"build_consumables_dps"`
 	NoneDPS       float64        `json:"no_consumables_dps"`
-	ManaUse       float64        `json:"build_mana_use_per_s"`             // mana the rotation spends per second, with the build's consumables
-	ManaGain      float64        `json:"build_mana_gain_per_s"`            // mana it gains per second from every source, consumables included
-	NoneMana      float64        `json:"no_consumables_mana_gain_per_s"`   // the same with no consumables
+	ManaUse       float64        `json:"build_mana_use_per_s"`           // mana the rotation spends per second, with the build's consumables
+	ManaGain      float64        `json:"build_mana_gain_per_s"`          // mana it gains per second from every source, consumables included
+	NoneMana      float64        `json:"no_consumables_mana_gain_per_s"` // the same with no consumables
 	TargetError   float64        `json:"target_error_pct"`
 	TieError      float64        `json:"tie_error_pct"`
 	ErrorBoundDPS float64        `json:"error_bound_dps"`
@@ -736,8 +860,9 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			"consumables land within the error bound of its best and give different stats; those rows and that slot's none_dps come from the closer " +
 			"sims. In a mana slot mana_per_s is the mana per second it adds over none, its own mana included, over the cap too. A slot with " +
 			"raid_buff_off is simmed with that raid buff off, since it overwrites the slot's stat, and the buff is a row of it (raid_buff). The mana " +
-			"potion slot (other_baseline) is simmed with no offensive potion and each mana potion drunk on cooldown. left_out lists the consumables " +
-			"left out and why.",
+			"potion slot (other_baseline) is simmed with no offensive potion and each mana potion drunk on cooldown. A consumable whose stats count " +
+			"only in a raid is simmed in that raid against a none of its own (own_none_dps), with the gear's hit or expertise 5% under its cap when " +
+			"its bonus is hit or expertise (basis). left_out lists the consumables left out and why.",
 		Gear: describe(g), BuildDPS: ref.dps, NoneDPS: empty.dps, ManaUse: ref.use, ManaGain: ref.mana, NoneMana: empty.mana,
 		TargetError: *targetError, TieError: *buffTieError, ErrorBoundDPS: eb, LeftOut: left,
 	}
@@ -770,7 +895,7 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 		rows := slices.Clone(sr.rows)
 		key := func(r *consRow) float64 {
 			if mana {
-				return r.sim.mana - sr.noneSim.mana
+				return r.sim.mana - sr.noneOf(r).mana
 			}
 			return gain(r)
 		}
@@ -807,9 +932,12 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			if in {
 				notes = append(notes, "in build")
 			}
+			if b := r.basis(); b != "" {
+				notes = append(notes, b)
+			}
 			var m *float64
 			if mana {
-				x := r.sim.mana - sr.noneSim.mana
+				x := r.sim.mana - sr.noneOf(r).mana
 				m = &x
 				notes = append(notes, fmt.Sprintf("%+.2f mana/s", x))
 			}
@@ -820,7 +948,11 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			}
 			sj.Consumables = append(sj.Consumables, consJSON{Name: r.v.name, ID: r.v.id, Wowhead: wh, DPS: b.dps, Gain: gain(r),
 				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InBuild: in, ManaPerS: m, Tags: r.v.tags,
-				RaidBuff: r.v.buff != nil, Covered: r.covered})
+				RaidBuff: r.v.buff != nil, Covered: r.covered, Basis: r.basis()})
+			if r.none != nil {
+				x := sr.noneBest(r).dps
+				sj.Consumables[len(sj.Consumables)-1].OwnNoneDPS = &x
+			}
 		}
 		md.WriteString("\n")
 		out.Slots = append(out.Slots, sj)

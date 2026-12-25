@@ -81,12 +81,13 @@ function drawValueView(view, page, B, T) {
 
   // A mana entry's row shows mana/s on its first line; with T.manaDps its DPS change sits under it, on the second.
   // s.sn is a note on how the slot was simmed, in every row's hover text.
+  // A hand-written note takes the place of how a raid consumable was simmed (b.bs; user, 2026-12-25).
   const row = (b, vs, s) => {
     // A default entry's row is marked by its background alone (srow.worn).
     const meta = [T.meta(b), b.ne ? '<span class="btag none">no effect</span>' : ""].filter(Boolean).join(" · ");
     const tip = [b.m != null ? `Mana/s vs ${vs}: ${b.m >= 0 ? "+" : "−"}${Math.abs(b.m).toFixed(2)}` : "", `DPS vs ${vs}: ${dpsText(b)}`,
       b.sa ? `Same effect as ${b.sa}, so the same number` : "", b.k ? T.inKit : "",
-      ...(b.cv || []), b.note || "", s?.sn || ""].filter(Boolean).join("\n");
+      ...(b.cv || []), b.note || b.bs || "", s?.sn || ""].filter(Boolean).join("\n");
     const both = b.m != null && T.manaDps;
     // With T.oneLine a row with nothing for its second line leaves it out and is shorter (srow.one).
     const one = T.oneLine && !meta && !both;

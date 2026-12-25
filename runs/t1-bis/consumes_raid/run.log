@@ -1,0 +1,15 @@
+12:19:07 zone: none
+12:19:07 [raid] consumable values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+12:19:07 [raid] consumable values: 6 consumables in 1 slots, 118 left out, 9 sims at ±0.1%
+12:19:46 [raid] build's consumables 1085.7 DPS, none 901.9 DPS; error bound 1.09 DPS
+12:19:46 [raid] zone rows: hit -49 rating or expertise -47 rating puts the gear 5% under that cap
+12:19:46 wrote runs/t1-bis/consumes_raid/raid.consumes.md
+12:19:46 [raid] consumable values done after 39s
+12:20:28 zone: none
+12:20:28 cache: 9 sims from an earlier run in runs/t1-bis/consumes_raid/sims.cache
+12:20:28 [raid] consumable values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+12:20:28 [raid] consumable values: 6 consumables in 1 slots, 118 left out, 11 sims at ±0.1%
+12:20:44 [raid] build's consumables 1085.7 DPS, none 901.9 DPS; error bound 1.09 DPS
+12:20:44 [raid] zone rows: hit -49 rating or expertise -47 rating puts the gear 5% under that cap
+12:20:44 wrote runs/t1-bis/consumes_raid/raid.consumes.md
+12:20:44 [raid] consumable values done after 16s

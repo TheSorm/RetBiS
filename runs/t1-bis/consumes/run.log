@@ -42,3 +42,4 @@ created by github.com/wowsims/forever/sim/core/rounds.Run[...] in goroutine 52
 19:18:20 wrote runs/t1-bis/consumes/raid.consumes.md
 19:18:20 [raid] consumable values done after 17m15s
 20:09 Oil of Immolation simmed again on Forever 4226019690 with its none (user, 2026-12-23): gain 19.00 -> -40.54 (new none 1085.68, with Oil 1045.14)
+12:20 Natural flasks simmed on Forever 4226019690 in runs/t1-bis/consumes_raid (-raid-consumables -consumable-slots Flask; user, 2026-12-25), their rows merged into the Flask slot; Supreme Power and Distilled Wisdom gave the same DPS there as here

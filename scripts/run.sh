@@ -121,7 +121,7 @@ for step in $STEPS; do
 	buffs)
 		run buffs -swap-from "$SET" -buff-values ;;
 	consumes)
-		run consumes -swap-from "$SET" -consumable-values ${SWAP_SET:+-swap-set "$SWAP_SET" -swap-imbue "$SWAP_IMBUE"} ;;
+		run consumes -swap-from "$SET" -consumable-values ${SWAP_SET:+-swap-set "$SWAP_SET" -swap-imbue "$SWAP_IMBUE"} ${RAID_CONSUMABLES:+-raid-consumables} ;;
 	enchants)
 		run enchants -swap-from "$SET" -enchant-values ;;
 	kit)

@@ -1,4 +1,6 @@
 {
   "how_to": "A consumable's note shows in its row's hover text on the Consumables pages and in the results file. Keys are consumable names as the consumable run writes them (runs/<run>/all.consumes.json); a name no run has stops the build.",
-  "Manual Crowd Pummeler swap": "Set up as the sim's Holy Shock preset has it: the Pummeler with Spellblasting and Frost Oil. It goes on 30 s before the pull and is used once; through its 30 s of Haste the rotation twists Seal of Righteousness with Seal of Fury, then swaps the main hand back. The extra swings hit for less than the main hand's, so it adds about nothing."
+  "Manual Crowd Pummeler swap": "Set up as the sim's Holy Shock preset has it: the Pummeler with Spellblasting and Frost Oil. It goes on 30 s before the pull and is used once; through its 30 s of Haste the rotation twists Seal of Righteousness with Seal of Fury, then swaps the main hand back. The extra swings hit for less than the main hand's, so it adds about nothing.",
+  "Flask of Natural Accuracy": "Only active in Hyjal Summit and the Barrow Deeps.\n! WARNING !\nOnly useful if you are below the hit cap. Don't use it with the BiS set, only with gear set up for it.",
+  "Flask of Natural Precision": "Only active in Hyjal Summit and the Barrow Deeps.\n! WARNING !\nOnly useful if you are below the expertise cap. Don't use it with the BiS set, only with gear set up for it."
 }

@@ -11,9 +11,12 @@
 //               that overwrites the slot's stat among them), each { n name, id item id, wh Wowhead
 //               path (item=…), g gain over none, d DPS, tb tie broken, ne no effect, k in the build's consumables, m mana
 //               per second over none (mana slots), tags its profession and world event, cv which of its stats the
-//               build already gives and by what ("Strength covered by Juju Power"), note a hand-written note
+//               build already gives and by what ("Strength covered by Juju Power"), bs how a raid consumable was
+//               simmed (its raid, the gear under the hit or expertise cap), note a hand-written note
 //               (page/consumable_notes.json) }
 //   left        the consumables left out, each "name (id): why"
+const fs = require("fs");
+const path = require("path");
 const { r2 } = require("./game");
 const runs = require("./runs");
 const { readNotes, readSlotTimes } = require("./notes");
@@ -26,10 +29,14 @@ const slotNote = s => {
   return s.other_baseline ? "No offensive potion in this slot's sims, and each mana potion is drunk on cooldown; its mana counts in full, over the cap too." : "";
 };
 
+// Every consumable name any consumable run wrote: a note's name must be one of them, and a page shows the notes of its own.
+const allConsumableNames = () => new Set(fs.readdirSync(runs.DIR, { recursive: true }).filter(f => f.endsWith(".consumes.json"))
+  .flatMap(f => JSON.parse(fs.readFileSync(path.join(runs.DIR, f), "utf8")).slots.flatMap(s => s.consumables.map(c => c.name))));
+
 function consumableValues(run, pool) {
   const j = runs.json(run, `${pool}.consumes.json`);
   if (!j) return null;
-  const notes = readNotes("consumable_notes.json", new Set(j.slots.flatMap(s => s.consumables.map(c => c.name))), "consumable");
+  const notes = readNotes("consumable_notes.json", allConsumableNames(), "consumable");
   const times = readSlotTimes("consumes", j.slots.map(s => s.slot));
   return {
     ref: r2(j.build_consumables_dps), none: r2(j.no_consumables_dps), use: r2(j.build_mana_use_per_s), gain: r2(j.build_mana_gain_per_s),
@@ -39,6 +46,7 @@ function consumableValues(run, pool) {
       ...(slotNote(s) ? { sn: slotNote(s) } : {}),
       b: s.consumables.map(c => ({ n: c.name, id: c.id, wh: c.wowhead, g: r2(c.gain), d: r2(c.dps), tb: !!c.tie_break, ne: !!c.no_effect, k: !!c.in_build,
         ...(c.mana_per_s != null ? { m: r2(c.mana_per_s) } : {}), ...(c.tags ? { tags: c.tags } : {}), ...(c.covered ? { cv: c.covered } : {}), ...(c.raid_buff ? { rb: true } : {}),
+        ...(c.basis ? { bs: c.basis } : {}),
         ...(notes[c.name] ? { note: notes[c.name] } : {}) })),
     })),
     left: j.left_out || [],
