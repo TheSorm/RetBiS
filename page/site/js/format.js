@@ -87,8 +87,12 @@ function setTip(r) {
   if (!v) return [];
   return [v.n, ["Bonus", ...v.b.map(b => b.p)].join(TAB), ["DPS", ...v.b.map(bonusNum)].join(TAB)];
 }
+// A row simmed again in 180 ± 60 s fights (dn: weapons and haste) says so in its hover text, and nowhere else (user,
+// 2026-12-27).
+const D60_NOTE = "Simmed at 180 ± 60 s.";
+const d60Tip = r => r.dn ? D60_NOTE : "";
 // A row's hover text: its set, what it replaces, and, for a random-suffix row, the names of the items with the same
 // stats it stands for (same).
-const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : "", ...(r.same || []).map(s => s.n)].filter(Boolean).join("\n");
+const itemTip = r => [...setTip(r), r.r ? `Replaces ${r.r}` : "", ...(r.same || []).map(s => s.n), d60Tip(r)].filter(Boolean).join("\n");
 // An effect the sim lacks makes an item's number low.
 const tagsOf = r => r.nm ? ['<span class="stag">bonus not in sim</span>'] : [];

@@ -9,6 +9,10 @@ function buffNum(v, bound, tip = "") {
   const text = Math.abs(v) <= bound ? "~0.0" : (v > 0 ? "+" : "−") + f1(Math.abs(v));
   return `<span class="schg num${v > bound ? " gain" : ""}"${tipAttr(tip)}>${text}</span>`;
 }
+// A haste enchant's gain carries how far it moves with the gear's haste (b.hx; user, 2026-12-27): "±0.6" in gray
+// beside the gain, on the same line, short so the name keeps its room.
+const hastePm = b => b.hx != null ? `<span class="schg num bpm">±${f1(b.hx)}</span>` : "";
+const hasteTip = b => b.hx != null ? `± ${f1(b.hx)} with the gear's haste ± 1%.` : "";
 // A buff's icon and name, linked to its spell or item on Wowhead Forever. A name's part in brackets (its rank, its
 // set) goes on the row's second line.
 const buffImg = b => ICON_OF[b.wh] ? `<img src="${iconUrl(ICON_OF[b.wh])}" alt="" width="30" height="30" loading="lazy">` : "";
@@ -87,12 +91,12 @@ function drawValueView(view, page, B, T) {
     const meta = [T.meta(b), b.ne ? '<span class="btag none">no effect</span>' : ""].filter(Boolean).join(" · ");
     const tip = [b.m != null ? `Mana/s vs ${vs}: ${b.m >= 0 ? "+" : "−"}${Math.abs(b.m).toFixed(2)}` : "", `DPS vs ${vs}: ${dpsText(b)}`,
       b.sa ? `Same effect as ${b.sa}, so the same number` : "", b.k ? T.inKit : "",
-      ...(b.cv || []), b.note || b.bs || "", s?.sn || ""].filter(Boolean).join("\n");
+      ...(b.cv || []), b.note || b.bs || "", s?.sn || "", d60Tip(b), hasteTip(b)].filter(Boolean).join("\n");
     const both = b.m != null && T.manaDps;
     // With T.oneLine a row with nothing for its second line leaves it out and is shorter (srow.one).
     const one = T.oneLine && !meta && !both;
     return `<li class="srow${b.k ? " worn" : ""}${one ? " one" : ""}"${tipAttr(tip)}>${buffIcon(b)}<div class="sbody"><div class="sline1">` +
-      `<a class="sname" href="${WOWHEAD}${b.wh}" ${LINK}>${esc(T.name(b))}</a>${b.m != null ? manaNum(b.m) : buffNum(b.g, bound(b))}</div>` +
+      `<a class="sname" href="${WOWHEAD}${b.wh}" ${LINK}>${esc(T.name(b))}</a>${b.m != null ? manaNum(b.m) : buffNum(b.g, bound(b)) + hastePm(b)}</div>` +
       (one ? "" : `<div class="sline2"><span class="smeta">${meta}</span>${both ? buffNum(b.g, bound(b)) : ""}</div>`) + `</div></li>`;
   };
   const head = text => `<span class="shead">${text}</span>`;

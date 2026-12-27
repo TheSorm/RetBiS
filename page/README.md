@@ -19,7 +19,9 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
 
 - `game.js`: the Forever database and tooltips, and helpers for items, enchants and sets.
 - `runs.js`: reads any of a run's JSON files, a ranking, a search's best gear with its character stats and WoWSims
-  link (`<pool>.sheet.json`, `scripts/run.sh`'s `sheets` step), and a search's tie break from `run.log`.
+  link (`<pool>.sheet.json`, `scripts/run.sh`'s `sheets` step), and a search's tie break from `run.log`. A ranking,
+  enchant or consumable run takes its weapon and haste rows from the `haste` step's rerun in 180 ± 60 s fights
+  (`<step>_d60`; `swap_d60` for the rankings simmed in the swap's fight), and those rows' hover texts say so.
 - `notes.js`: reads a value page's hand-written notes (`buff_notes.json` and the like) and checks their names, and
   `slot_times.json`, how long each raid buff and consumable slot's buff lasts, which orders those pages' slots.
 - `lists.js`: a page's slot lists from its ranking, plus set bonus values and hit items. Random-suffix items with the

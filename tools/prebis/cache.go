@@ -92,6 +92,9 @@ func cacheKey(settings *proto.IndividualSimSettings, j job, enchants map[proto.I
 	if j.bonusExp != 0 {
 		fmt.Fprintf(&b, "|exp=%.4f", j.bonusExp)
 	}
+	if j.bonusHaste != 0 {
+		fmt.Fprintf(&b, "|haste=%.4f", j.bonusHaste)
+	}
 	// Its mana is manaGain's, not manaRate's.
 	if j.manaItems {
 		b.WriteString("|mana-items")

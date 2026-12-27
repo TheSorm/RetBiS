@@ -1,0 +1,1108 @@
+{
+  "pool": "raid",
+  "best_dps": 1084.1781946555766,
+  "ref_at_cap": 1086.136505517976,
+  "target_error_pct": 0.1,
+  "gear_hit": 49,
+  "cap": 50,
+  "gear_exp": 62,
+  "exp_cap": 65,
+  "cutoff": 108.6136505517976,
+  "iterations": 6000,
+  "seed": 4242,
+  "best": [
+    {
+      "slot": "head",
+      "item": "Thaloruun, Crown of the Wild King",
+      "id": 278488,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "enchant": "2543"
+    },
+    {
+      "slot": "neck",
+      "item": "Locket of Forbidden Love",
+      "id": 279498,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Darlissa",
+      "enchant": "856"
+    },
+    {
+      "slot": "shoulder",
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "hit": 11,
+      "source": "Raid: Hyjal Summit, Kathris",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece"
+    },
+    {
+      "slot": "back",
+      "item": "Cloak of the Verdant Conclave",
+      "id": 278446,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit",
+      "enchant": "7667"
+    },
+    {
+      "slot": "chest",
+      "item": "Justice Breastplate",
+      "id": 280928,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1891"
+    },
+    {
+      "slot": "wrist",
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "enchant": "7665"
+    },
+    {
+      "slot": "hands",
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "hit": 11,
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2563"
+    },
+    {
+      "slot": "waist",
+      "item": "Worldbreaker Belt",
+      "id": 278989,
+      "hit": 0,
+      "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead"
+    },
+    {
+      "slot": "legs",
+      "item": "Justice Leggings",
+      "id": 280927,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "2543"
+    },
+    {
+      "slot": "feet",
+      "item": "Justice Greaves",
+      "id": 280926,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Tracker Stillwind",
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "enchant": "1887"
+    },
+    {
+      "slot": "finger1",
+      "item": "Ring of Violet Diamonds",
+      "id": 278921,
+      "hit": 0,
+      "source": "Raid: The Barrow Deeps, Amethrax"
+    },
+    {
+      "slot": "finger2",
+      "item": "Band of Fallen Ambition",
+      "id": 280212,
+      "hit": 16,
+      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
+      "slot": "trinket1",
+      "item": "Darkmoon Card: Maelstrom",
+      "id": 19289,
+      "hit": 0,
+      "source": "Quest: Darkmoon Elementals Deck"
+    },
+    {
+      "slot": "trinket2",
+      "item": "Heart of Wyrmthalak",
+      "id": 22321,
+      "hit": 0,
+      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+      "slot": "main_hand",
+      "item": "Wyr'raendor, the Rotcleaver",
+      "id": 278217,
+      "hit": 0,
+      "source": "Raid: Hyjal Summit, Ancient of Decay",
+      "enchant": "1900"
+    },
+    {
+      "slot": "ranged",
+      "item": "Libram of Fervor",
+      "id": 23203,
+      "hit": 0,
+      "source": "World Drop"
+    }
+  ],
+  "slots": {
+    "back": [
+      {
+        "item": "Cloak of the Verdant Conclave",
+        "id": 278446,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "exp": 16,
+        "worn": true,
+        "source": "Raid: Hyjal Summit",
+        "raid": true
+      },
+      {
+        "item": "Cloak of Wild Majesty",
+        "id": 280205,
+        "slot": "back",
+        "hit": 0,
+        "dps": 1072.3998970961181,
+        "ref": 1086.136505517976,
+        "loss": 13.736608421857909,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true
+      }
+    ],
+    "hands": [
+      {
+        "item": "Songwood Grasps",
+        "id": 278941,
+        "slot": "hands",
+        "hit": 19,
+        "dps": 1069.275188566827,
+        "ref": 1086.136505517976,
+        "loss": 16.861316951149092,
+        "full_loss": -0.018428959873062922,
+        "source": "Raid: The Barrow Deeps",
+        "raid": true
+      },
+      {
+        "item": "Justice Gauntlets",
+        "id": 280925,
+        "slot": "hands",
+        "hit": 11,
+        "dps": 1068.0318521447864,
+        "ref": 1086.136505517976,
+        "loss": 18.10465337318965,
+        "full_loss": 12.631419968125442,
+        "worn": true,
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "source": "Raid: The Barrow Deeps, Ravus",
+        "raid": true,
+        "own_set": 5,
+        "set_loss": 0
+      }
+    ],
+    "main_hand": [
+      {
+        "item": "Wyr'raendor, the Rotcleaver",
+        "id": 278217,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "worn": true,
+        "source": "Raid: Hyjal Summit, Ancient of Decay",
+        "raid": true
+      },
+      {
+        "item": "Abysswalker Greathammer",
+        "id": 280206,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1076.2152591222064,
+        "ref": 1086.136505517976,
+        "loss": 9.921246395769685,
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+        "raid": true
+      },
+      {
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "slot": "main_hand",
+        "hit": 16,
+        "dps": 1073.7018007300846,
+        "ref": 1086.136505517976,
+        "loss": 12.434704787891405,
+        "full_loss": -13.61233350971338,
+        "source": "Raid: The Barrow Deeps, Umbrinoth",
+        "raid": true
+      },
+      {
+        "item": "Premier Grand Marshal's Demolisher",
+        "id": 272858,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1073.6359330771654,
+        "ref": 1086.136505517976,
+        "loss": 12.500572440810629,
+        "source": "PvP: rank 14",
+        "rank14": true
+      },
+      {
+        "item": "Premier Grand Marshal's Sunderer",
+        "id": 272840,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1070.3943128698604,
+        "ref": 1086.136505517976,
+        "loss": 15.742192648115633,
+        "source": "PvP: rank 14",
+        "rank14": true
+      },
+      {
+        "item": "Premier Grand Marshal's Battle Hammer",
+        "id": 272848,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1070.3943128698604,
+        "ref": 1086.136505517976,
+        "loss": 15.742192648115633,
+        "source": "PvP: rank 14",
+        "rank14": true
+      },
+      {
+        "item": "Premier Grand Marshal's Glaive",
+        "id": 272849,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1070.3943128698604,
+        "ref": 1086.136505517976,
+        "loss": 15.742192648115633,
+        "source": "PvP: rank 14",
+        "rank14": true
+      },
+      {
+        "item": "Premier Grand Marshal's Claymore",
+        "id": 272851,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1070.3943128698604,
+        "ref": 1086.136505517976,
+        "loss": 15.742192648115633,
+        "source": "PvP: rank 14",
+        "rank14": true
+      },
+      {
+        "item": "Strataspike",
+        "id": 278614,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1064.9762056057973,
+        "ref": 1086.136505517976,
+        "loss": 21.160299912178743,
+        "source": "Raid: The Barrow Deeps, Amethrax",
+        "raid": true
+      },
+      {
+        "item": "Destiny",
+        "id": 647,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1056.3513279711913,
+        "ref": 1086.136505517976,
+        "loss": 29.78517754678478,
+        "source": "Dungeon: Stratholme; Dungeon: Blackmaw Hold"
+      },
+      {
+        "item": "Worldspine Maul",
+        "id": 278427,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1054.6291048047724,
+        "ref": 1086.136505517976,
+        "loss": 31.50740071320365,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true
+      },
+      {
+        "item": "Hexcalibur",
+        "id": 278661,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1052.4441479350335,
+        "ref": 1086.136505517976,
+        "loss": 33.69235758294258,
+        "source": "Raid: The Barrow Deeps, Well of Sorrow",
+        "raid": true
+      },
+      {
+        "item": "Temerabor, Greatsword of Reckoning",
+        "id": 278478,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1048.2768419395227,
+        "ref": 1086.136505517976,
+        "loss": 37.859663578453365,
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+        "raid": true
+      },
+      {
+        "item": "The Blackrock Slicer",
+        "id": 13285,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1045.8908399579082,
+        "ref": 1086.136505517976,
+        "loss": 40.24566556006789,
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "item": "Malown's Slam",
+        "id": 13393,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1036.569557600022,
+        "ref": 1086.136505517976,
+        "loss": 49.56694791795394,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "Demonshear",
+        "id": 13348,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1034.6450988224137,
+        "ref": 1086.136505517976,
+        "loss": 51.49140669556232,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "The Unstoppable Force",
+        "id": 19323,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1032.284767113734,
+        "ref": 1086.136505517976,
+        "loss": 53.85173840424204,
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP"
+      },
+      {
+        "item": "Taran Icebreaker",
+        "id": 2915,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1031.6899225830439,
+        "ref": 1086.136505517976,
+        "loss": 54.44658293493217,
+        "source": "World Drop"
+      },
+      {
+        "item": "Arcanite Reaper",
+        "id": 12784,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1030.3387032364926,
+        "ref": 1086.136505517976,
+        "loss": 55.79780228148343,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Blackblade of Shahram",
+        "id": 12592,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1030.234023955404,
+        "ref": 1086.136505517976,
+        "loss": 55.90248156257212,
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "item": "Blackhand Doomsaw",
+        "id": 12583,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1027.4894492677897,
+        "ref": 1086.136505517976,
+        "loss": 58.647056250186324,
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "item": "Tuskblade Halberd",
+        "id": 280059,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 967.0419023523984,
+        "ref": 1026.054329301399,
+        "loss": 59.012426949000655,
+        "exp": 20,
+        "exp_full": true,
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "item": "Hammer of the Titans",
+        "id": 12796,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1024.3244042360716,
+        "ref": 1086.136505517976,
+        "loss": 61.81210128190446,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Blackmaw Chopper",
+        "id": 278669,
+        "slot": "main_hand",
+        "hit": 15,
+        "dps": 1022.1587847731003,
+        "ref": 1086.136505517976,
+        "loss": 63.977720744875796,
+        "full_loss": 31.571444264588877,
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw",
+        "raid": true
+      },
+      {
+        "item": "Brain Hacker",
+        "id": 1263,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1021.9809864618925,
+        "ref": 1086.136505517976,
+        "loss": 64.15551905608356,
+        "source": "World Drop"
+      },
+      {
+        "item": "Seeping Willow",
+        "id": 12969,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1018.4211799887087,
+        "ref": 1086.136505517976,
+        "loss": 67.71532552926737,
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "item": "Stormcarver",
+        "id": 250617,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1017.4596548038502,
+        "ref": 1086.136505517976,
+        "loss": 68.67685071412586,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Dreadforge Retaliator",
+        "id": 11931,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1017.0392737200715,
+        "ref": 1086.136505517976,
+        "loss": 69.09723179790456,
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "item": "Ecks'av's Tribal Guardian",
+        "id": 211940,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1016.2918399548071,
+        "ref": 1086.136505517976,
+        "loss": 69.84466556316897,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Runeblade of Baron Rivendare",
+        "id": 13505,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1016.061075477854,
+        "ref": 1086.136505517976,
+        "loss": 70.075430040122,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "Ragehammer",
+        "id": 10626,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1015.5756704299132,
+        "ref": 1086.136505517976,
+        "loss": 70.56083508806284,
+        "source": "Dungeon: The Temple of Atal'Hakkar"
+      },
+      {
+        "item": "Dreampiercer",
+        "id": 278202,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1013.9274439183677,
+        "ref": 1086.136505517976,
+        "loss": 72.20906159960839,
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian",
+        "raid": true
+      },
+      {
+        "item": "Ice Barbed Spear",
+        "id": 19106,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1013.8658519260416,
+        "ref": 1086.136505517976,
+        "loss": 72.27065359193443,
+        "source": "Quest: The Legend of Korrak; Quest: Korrak the Bloodrager; Quest: Hero of the Stormpike; Quest: Hero of the Frostwolf; PvP"
+      },
+      {
+        "item": "Arcanite Champion",
+        "id": 12790,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1009.9994933902578,
+        "ref": 1086.136505517976,
+        "loss": 76.13701212771821,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "slot": "main_hand",
+        "hit": 15,
+        "dps": 1007.9343677938467,
+        "ref": 1086.136505517976,
+        "loss": 78.20213772412933,
+        "full_loss": 47.14124924707846,
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "item": "Forest Defender's Axe",
+        "id": 279260,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1007.5554094608043,
+        "ref": 1086.136505517976,
+        "loss": 78.58109605717175,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Huntsman's Harpoon",
+        "id": 22314,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1004.7323892552438,
+        "ref": 1086.136505517976,
+        "loss": 81.40411626273226,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Ancient Verdict",
+        "id": 278991,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1002.5168706811842,
+        "ref": 1086.136505517976,
+        "loss": 83.61963483679187,
+        "source": "Raid: The Barrow Deeps",
+        "raid": true
+      },
+      {
+        "item": "Icesworn Decapitator",
+        "id": 284257,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 1001.6371317710141,
+        "ref": 1086.136505517976,
+        "loss": 84.49937374696196,
+        "source": "Drop: Winterspring"
+      },
+      {
+        "item": "Relentless Scythe",
+        "id": 13163,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 940.5153359268041,
+        "ref": 1026.054329301399,
+        "loss": 85.53899337459495,
+        "exp": 10,
+        "exp_full": true,
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "item": "Reforged Atal'ai Spear",
+        "id": 286645,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 999.9785923061361,
+        "ref": 1086.136505517976,
+        "loss": 86.15791321183997,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Warblade of Caer Darrow",
+        "id": 13982,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 999.5468933519246,
+        "ref": 1086.136505517976,
+        "loss": 86.58961216605144,
+        "source": "Quest: The Lich, Ras Frostwhisper"
+      },
+      {
+        "item": "Thorium Greatmace",
+        "id": 250613,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 997.1553865674698,
+        "ref": 1086.136505517976,
+        "loss": 88.98111895050624,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Scarlet Bonebreaker",
+        "id": 276403,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 995.5736230935345,
+        "ref": 1086.136505517976,
+        "loss": 90.56288242444157,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "Hand of the Zealous",
+        "id": 276397,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 995.249705894253,
+        "ref": 1086.136505517976,
+        "loss": 90.88679962372305,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "Dragonblood Greatsword",
+        "id": 282085,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 991.2965162306454,
+        "ref": 1086.136505517976,
+        "loss": 94.8399892873307,
+        "source": "Drop: Burning Steppes"
+      },
+      {
+        "item": "Blight",
+        "id": 7959,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 989.5837657300008,
+        "ref": 1086.136505517976,
+        "loss": 96.55273978797527,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Dark Iron Pulverizer",
+        "id": 11608,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 989.488061460011,
+        "ref": 1086.136505517976,
+        "loss": 96.6484440579651,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Peacemaker",
+        "id": 18725,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 986.8384873417345,
+        "ref": 1086.136505517976,
+        "loss": 99.2980181762415,
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "item": "Thunderstrike",
+        "id": 17223,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 985.9049143678869,
+        "ref": 1086.136505517976,
+        "loss": 100.23159115008912,
+        "source": "World drop / no source data"
+      },
+      {
+        "item": "Hammer of Thundering Hooves",
+        "id": 280018,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 985.611532929729,
+        "ref": 1086.136505517976,
+        "loss": 100.52497258824701,
+        "source": "Dungeon: The Shaper's Terrace"
+      },
+      {
+        "item": "Gravestone War Axe",
+        "id": 13983,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 984.6989293225383,
+        "ref": 1086.136505517976,
+        "loss": 101.43757619543771,
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "item": "Princess Theradras' Scepter",
+        "id": 17766,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 983.3483659873027,
+        "ref": 1086.136505517976,
+        "loss": 102.78813953067333,
+        "source": "Dungeon: Maraudon"
+      },
+      {
+        "item": "Shimmering Platinum Warhammer",
+        "id": 15418,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 982.9707765367511,
+        "ref": 1086.136505517976,
+        "loss": 103.1657289812249,
+        "source": "Quest: In Dreams"
+      },
+      {
+        "item": "Treant's Bane",
+        "id": 18538,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 982.7188128577708,
+        "ref": 1086.136505517976,
+        "loss": 103.41769266020526,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Lavastone Hammer",
+        "id": 22208,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 981.8637632278196,
+        "ref": 1086.136505517976,
+        "loss": 104.27274229015643,
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "item": "Barbarous Blade",
+        "id": 18520,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 981.3777112365133,
+        "ref": 1086.136505517976,
+        "loss": 104.75879428146277,
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "slot": "main_hand",
+        "hit": 10,
+        "dps": 981.053802921962,
+        "ref": 1086.136505517976,
+        "loss": 105.08270259601409,
+        "full_loss": 79.17224944833015,
+        "source": "Crafted: Blacksmithing"
+      },
+      {
+        "item": "Brutehammer of the Tiger",
+        "id": 15267,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 979.8877325272184,
+        "ref": 1086.136505517976,
+        "loss": 106.24877299075763,
+        "source": "World Drop"
+      },
+      {
+        "item": "Rusty Propeller Blade",
+        "id": 275729,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 978.9988398210234,
+        "ref": 1086.136505517976,
+        "loss": 107.1376656969527,
+        "source": "Quest: Contents Under Pressure"
+      },
+      {
+        "item": "Thorium Poleaxe",
+        "id": 250615,
+        "slot": "main_hand",
+        "hit": 0,
+        "dps": 978.8296946036994,
+        "ref": 1086.136505517976,
+        "loss": 107.30681091427664,
+        "source": "Crafted: Blacksmithing"
+      }
+    ],
+    "shoulder": [
+      {
+        "item": "Mantle of Desire",
+        "id": 278968,
+        "slot": "shoulder",
+        "hit": 0,
+        "dps": 1083.2635348671,
+        "ref": 1086.136505517976,
+        "loss": 2.872970650876141,
+        "source": "Raid: The Barrow Deeps, Darlissa",
+        "raid": true
+      },
+      {
+        "item": "Justice Spaulders",
+        "id": 280929,
+        "slot": "shoulder",
+        "hit": 11,
+        "dps": 1068.0318521447864,
+        "ref": 1086.136505517976,
+        "loss": 18.10465337318965,
+        "full_loss": 12.631419968125442,
+        "worn": true,
+        "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+        "source": "Raid: Hyjal Summit, Kathris",
+        "raid": true,
+        "own_set": 5,
+        "set_loss": 0
+      }
+    ],
+    "trinkets": [
+      {
+        "item": "Darkmoon Card: Maelstrom",
+        "id": 19289,
+        "slot": "trinkets",
+        "hit": 0,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "worn": true,
+        "source": "Quest: Darkmoon Elementals Deck",
+        "places": [
+          {
+            "slot": "trinket1",
+            "loss": 0
+          }
+        ]
+      },
+      {
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "slot": "trinkets",
+        "hit": 0,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "worn": true,
+        "source": "Dungeon: Blackrock Spire",
+        "places": [
+          {
+            "slot": "trinket2",
+            "loss": 0
+          }
+        ]
+      },
+      {
+        "item": "Inverted Stopwatch",
+        "id": 278975,
+        "slot": "trinkets",
+        "replaces": "Darkmoon Card: Maelstrom",
+        "hit": 0,
+        "dps": 1079.6814391704675,
+        "ref": 1086.136505517976,
+        "loss": 6.455066347508591,
+        "source": "Raid: The Barrow Deeps",
+        "raid": true,
+        "places": [
+          {
+            "slot": "trinket1",
+            "replaces": "Darkmoon Card: Maelstrom",
+            "loss": 6.455066347508591
+          },
+          {
+            "slot": "trinket2",
+            "replaces": "Heart of Wyrmthalak",
+            "loss": 9.30479188931622
+          }
+        ]
+      }
+    ],
+    "waist": [
+      {
+        "item": "Worldbreaker Belt",
+        "id": 278989,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "worn": true,
+        "source": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
+        "raid": true,
+        "unconfirmed": true
+      },
+      {
+        "item": "Girdle of Living Granite",
+        "id": 278268,
+        "slot": "waist",
+        "hit": 0,
+        "dps": 1079.915809407397,
+        "ref": 1086.136505517976,
+        "loss": 6.220696110578956,
+        "source": "Raid: Hyjal Summit, Vaelorian",
+        "raid": true
+      }
+    ],
+    "wrist": [
+      {
+        "item": "Destructive Bindings",
+        "id": 278948,
+        "slot": "wrist",
+        "hit": 11,
+        "dps": 1086.136505517976,
+        "ref": 1086.136505517976,
+        "loss": 0,
+        "worn": true,
+        "source": "Raid: The Barrow Deeps, Umbrinoth",
+        "raid": true
+      },
+      {
+        "item": "Bracers of Unending Watch",
+        "id": 278978,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1081.9561032036363,
+        "ref": 1086.136505517976,
+        "loss": 4.180402314339744,
+        "source": "Raid: The Barrow Deeps",
+        "raid": true
+      },
+      {
+        "item": "Deepwell Armguards",
+        "id": 278657,
+        "slot": "wrist",
+        "hit": 0,
+        "dps": 1081.5383368489356,
+        "ref": 1086.136505517976,
+        "loss": 4.598168669040433,
+        "source": "Raid: The Barrow Deeps, Chillhowl",
+        "raid": true
+      }
+    ]
+  },
+  "empty": {
+    "back": 1057.468121341019,
+    "hands": 1043.9005111759163,
+    "main_hand": 546.8562756629843,
+    "shoulder": 1051.7177634673928,
+    "trinkets": 1071.782930278093,
+    "waist": 1061.0251914514686,
+    "wrist": 1062.8284768515641
+  },
+  "notes": {
+    "chest": "No item of this run fits the slot.",
+    "feet": "No item of this run fits the slot.",
+    "head": "No item of this run fits the slot.",
+    "legs": "No item of this run fits the slot.",
+    "neck": "No item of this run fits the slot.",
+    "ranged": "No item of this run fits the slot.",
+    "rings": "No item of this run fits the slot."
+  },
+  "hit_items": [
+    {
+      "item": "Drazhuul, Harvester of Empires",
+      "id": 278678,
+      "slot": "main_hand",
+      "hit": 16,
+      "dps": 1073.7018007300846,
+      "ref": 1086.136505517976,
+      "loss": 12.434704787891405,
+      "full_loss": -13.61233350971338,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "raid": true
+    },
+    {
+      "item": "Songwood Grasps",
+      "id": 278941,
+      "slot": "hands",
+      "hit": 19,
+      "dps": 1069.275188566827,
+      "ref": 1086.136505517976,
+      "loss": 16.861316951149092,
+      "full_loss": -0.018428959873062922,
+      "source": "Raid: The Barrow Deeps",
+      "raid": true
+    },
+    {
+      "item": "Destructive Bindings",
+      "id": 278948,
+      "slot": "wrist",
+      "hit": 11,
+      "dps": 1086.136505517976,
+      "ref": 1086.136505517976,
+      "loss": 0,
+      "worn": true,
+      "source": "Raid: The Barrow Deeps, Umbrinoth",
+      "raid": true
+    },
+    {
+      "item": "Justice Spaulders",
+      "id": 280929,
+      "slot": "shoulder",
+      "hit": 11,
+      "dps": 1068.0318521447864,
+      "ref": 1086.136505517976,
+      "loss": 18.10465337318965,
+      "full_loss": 12.631419968125442,
+      "worn": true,
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "source": "Raid: Hyjal Summit, Kathris",
+      "raid": true,
+      "own_set": 5,
+      "set_loss": 0
+    },
+    {
+      "item": "Justice Gauntlets",
+      "id": 280925,
+      "slot": "hands",
+      "hit": 11,
+      "dps": 1068.0318521447864,
+      "ref": 1086.136505517976,
+      "loss": 18.10465337318965,
+      "full_loss": 12.631419968125442,
+      "worn": true,
+      "set": "5 Justice Battlegear pieces worn; 2, 3, 4, 5-piece bonus active; this piece completes the 5-piece",
+      "source": "Raid: The Barrow Deeps, Ravus",
+      "raid": true,
+      "own_set": 5,
+      "set_loss": 0
+    },
+    {
+      "item": "Blackmaw Chopper",
+      "id": 278669,
+      "slot": "main_hand",
+      "hit": 15,
+      "dps": 1022.1587847731003,
+      "ref": 1086.136505517976,
+      "loss": 63.977720744875796,
+      "full_loss": 31.571444264588877,
+      "source": "Raid: The Barrow Deeps, Elder Tangleclaw",
+      "raid": true
+    },
+    {
+      "item": "Flameslash Crescent",
+      "id": 280056,
+      "slot": "main_hand",
+      "hit": 15,
+      "dps": 1007.9343677938467,
+      "ref": 1086.136505517976,
+      "loss": 78.20213772412933,
+      "full_loss": 47.14124924707846,
+      "source": "Dungeon: Blackmaw Hold"
+    },
+    {
+      "item": "Legionite Glaive",
+      "id": 250619,
+      "slot": "main_hand",
+      "hit": 10,
+      "dps": 981.053802921962,
+      "ref": 1086.136505517976,
+      "loss": 105.08270259601409,
+      "full_loss": 79.17224944833015,
+      "source": "Crafted: Blacksmithing"
+    }
+  ]
+}

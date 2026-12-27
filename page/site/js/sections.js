@@ -34,7 +34,7 @@ function zoneSection() {
       // An item with hit has its change with its hit counted too, in its number's hover text.
       const top = num(r.l, r.f != null || r.x ? dpsTip({ l: r.l, f: r.f, h: r.f != null, x: r.x }, "BiS in " + z.name) : "");
       const below = r.no ? plainNum(r.no.l, dpsTip({ l: r.no.l, x: r.no.x }, "BiS with no zone")) : "";
-      const tip = [`${r.a}: ${r.e}`, r.r ? `Replaces ${r.r}` : ""].filter(Boolean).join("\n");
+      const tip = [`${r.a}: ${r.e}`, r.r ? `Replaces ${r.r}` : "", d60Tip(r)].filter(Boolean).join("\n");
       return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });
     }).join("");
     return win(z.name, rows, "mobwin zonewin", `<span class="shead">BiS ${plus(z.gain)}<small>over no zone</small></span>`);
@@ -52,7 +52,7 @@ function mobSection() {
       const top = r.w ? BIS_MARK({}) : num(r.lt, r.x ? dpsTip({ l: r.lt, x: 1 }, "BiS on " + g.name) : "");
       const below = r.no && !r.w ? plainNum(r.no.l, dpsTip({ l: r.no.l, x: r.no.x }, "BiS with no mob type or family")) : "";
       const replaces = (r.vs || r.no || {}).r;
-      const tip = [r.e, replaces ? `Replaces ${replaces}` : ""].filter(Boolean).join("\n");
+      const tip = [r.e, replaces ? `Replaces ${replaces}` : "", d60Tip(r)].filter(Boolean).join("\n");
       return listRow(r, { top, below, meta: [SLOT_LABEL[r.sl] || esc(r.sl), ...tagsOf(r)], tip });
     }).join("");
     return win(esc(g.name), rows, "mobwin", head);

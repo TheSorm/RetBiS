@@ -58,6 +58,7 @@ var (
 	baselineOnly = flag.Bool("baseline", false, "sim the build's own gear at the final iterations and stop")
 	numTargets   = flag.Int("targets", 1, "how many targets the encounter has, each a copy of the spec defaults' first target")
 	durationFlag = flag.Int("duration", 0, "the fight length in seconds; 0 keeps the spec defaults'")
+	durVarFlag   = flag.Float64("duration-variation", -1, "the fight length's ± in seconds; below 0 keeps the spec defaults'")
 	poolsFlag    = flag.String("pools", "all,open", "the pools to run: all (every source outside raids), open (no rep, PvP or profession-locked items), raid (all plus the phase's raids)")
 	excludeFlag  = flag.String("exclude", "284716", "item ids no pool may hold, comma-separated (Band of the Better Half by default)")
 	swapRank     = flag.Bool("swap", false, "after a pool's search, rank every item by a plain swap into its best gear, the swapped item's hit taken from the rest")
@@ -85,6 +86,10 @@ var (
 	swapSetFlag  = flag.String("swap-set", "", "with -consumable-values, a .gear.siml by absolute path: the build with it as the item swap set is one more stand-alone row, against the build")
 	raidConsFlag = flag.Bool("raid-consumables", false, "with -consumable-values, also the consumables whose stats count only in one of the phase's raids (raidZones), each simmed in that raid")
 	consSlotFlag = flag.String("consumable-slots", "", "with -consumable-values, only these slots by name, comma separated (a side run whose rows are merged by hand); empty measures every slot")
+	consIDsFlag  = flag.String("consumable-ids", "", "with -consumable-values, only these consumables by item id within the slots, comma separated (a side run whose rows the page merges); empty measures every one")
+	enchIDsFlag  = flag.String("enchant-ids", "", "with -enchant-values, only these enchants by effect id, comma separated (a side run whose rows the page merges); empty measures every one")
+	hasteBand    = flag.String("haste-band", "", "with -enchant-values, haste rating added to the gear, comma separated (\"-10,-5,0,5,10\"): each enchant and its slot's none are simmed again at each to -haste-band-error, and band holds the enchant's gain at each")
+	hasteBandErr = flag.Float64("haste-band-error", 0.05, "with -haste-band, the ± (percent of the mean) its sims run to")
 	swapImbue    = flag.Int("swap-imbue", 0, "with -swap-set, the oil or stone item id on the swapped main hand; 0 takes the build's own")
 	enchValsFlag = flag.Bool("enchant-values", false, "with -swap-from, measure every enchant each slot of that gear takes (<pool>.enchants.json and .md) and stop; -buff-tie-error is its tie break's ±")
 	sheetFlag    = flag.Bool("sheet", false, "with -swap-from, write that gear's character sheet (the sim's final stats) and a WoWSims link to it (<pool>.sheet.json) and stop; runs no sim")
@@ -464,6 +469,9 @@ func loadSettings() *proto.IndividualSimSettings {
 	}
 	if *durationFlag > 0 {
 		enc.Duration = float64(*durationFlag)
+	}
+	if *durVarFlag >= 0 {
+		enc.DurationVariation = *durVarFlag
 	}
 	// A creature family (Dwarf, Orc, Naga, ...) is what items like Hand of Justice count against. With no -mob-type the
 	// sim takes the family's own mob type for every versus check.
@@ -913,6 +921,7 @@ func request(settings *proto.IndividualSimSettings, j job, enchants map[proto.It
 	bonusHit := jobBonusHit(j, enchants)
 	raid := raidFor(settings, j.g, enchants, bonusHit)
 	addBonusExp(raid, j.bonusExp)
+	addBonusHaste(raid, j.bonusHaste)
 	return &proto.RaidSimRequest{Raid: raid, Encounter: settings.Encounter, Type: proto.SimType_SimTypeIndividual,
 		SimOptions: simOptions(j)}
 }
@@ -981,7 +990,9 @@ type job struct {
 	out      *float64
 	bonusHit float64 // hit rating added to the gear
 	bonusExp float64 // expertise rating added to the gear (an expertise full-impact sim); 0 for any other sim
-	target   float64 // a tie-break sim's 95% ± in percent of the mean; 0 for the usual stop
+	// haste rating added to the gear (an -enchant-values -haste-band sim); 0 for any other sim
+	bonusHaste float64
+	target     float64 // a tie-break sim's 95% ± in percent of the mean; 0 for the usual stop
 	// Where a tie-break sim reports the iterations it ran and the ± it reached; nil for any other sim.
 	done    *int32
 	reached *float64

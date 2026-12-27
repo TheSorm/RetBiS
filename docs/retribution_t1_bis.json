@@ -19,6 +19,7 @@
   "bis": "BiS is the first set, Tier 1. Every list measures against it.",
   "sets": "The page's gear sets, Tier 1 and Alternative, each the best gear of its own search. dps_against_bis is a set's DPS against BiS; also_in_bis marks its items BiS wears too. character_stats are the sim's final stats in that gear with the build's raid buffs and consumables, as the sim's Character Stats panel shows them; wowsims_link opens the sim with that gear, buffs, consumables, encounter and rotation.",
   "slot_worth_dps": "BiS DPS (hit at the cap) less the DPS with the slot left empty.",
+  "fight": "Weapons and items, enchants and consumables with haste are simmed in 180 ± 60 s fights, which average out where the swing timer falls against the 8 s cooldowns as the fight ends; everything else in the spec's 180 ± 5 s. Their rows say so.",
   "lists": "Every item swapped alone into BiS, by slot, best first.",
   "dps_change": "DPS against BiS with the gear's hit held at the hit cap, so an item's own hit plays no part; positive is a gain. Every list is sorted by it.",
   "full_impact_change": "For items with hit: everything else 5% under the cap and the item's own hit on top, against the BiS piece on the same base.",
@@ -716,6 +717,20 @@
      "source": "Raid: Hyjal Summit, Old Gloomlurker"
     },
     {
+     "item": "Cloak of Wild Majesty",
+     "id": 280205,
+     "wowhead": "https://www.wowhead.com/forever/item=280205",
+     "quality": "epic",
+     "item_level": 72,
+     "hit_rating": 0,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=250079",
+     "fight": "180 ± 60 s",
+     "dps_change": -13.7,
+     "within_error": false,
+     "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+    },
+    {
      "item": "Sapphiron Drape",
      "id": 17078,
      "wowhead": "https://www.wowhead.com/forever/item=17078",
@@ -741,19 +756,6 @@
      "full_impact_change": 1.9,
      "within_error": false,
      "source": "Raid: Hyjal Summit, Tracker Stillwind"
-    },
-    {
-     "item": "Cloak of Wild Majesty",
-     "id": 280205,
-     "wowhead": "https://www.wowhead.com/forever/item=280205",
-     "quality": "epic",
-     "item_level": 72,
-     "hit_rating": 0,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/npc=250079",
-     "dps_change": -15.4,
-     "within_error": false,
-     "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
     },
     {
      "item": "Eskhandar's Pelt",
@@ -4424,6 +4426,21 @@
      "source": "Crafted: Leatherworking; recipe: Timbermaw Hold reputation"
     },
     {
+     "item": "Songwood Grasps",
+     "id": 278941,
+     "wowhead": "https://www.wowhead.com/forever/item=278941",
+     "quality": "epic",
+     "item_level": 70,
+     "hit_rating": 19,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/zone=16871",
+     "fight": "180 ± 60 s",
+     "dps_change": 1.2,
+     "full_impact_change": 12.6,
+     "within_error": false,
+     "source": "Raid: The Barrow Deeps"
+    },
+    {
      "item": "Bloodmail Gauntlets",
      "id": 14615,
      "wowhead": "https://www.wowhead.com/forever/item=14615",
@@ -4484,20 +4501,6 @@
      "within_error": true,
      "bind_on_equip": true,
      "source": "Drop: Felwood; Dungeon: The Temple of Atal'Hakkar"
-    },
-    {
-     "item": "Songwood Grasps",
-     "id": 278941,
-     "wowhead": "https://www.wowhead.com/forever/item=278941",
-     "quality": "epic",
-     "item_level": 70,
-     "hit_rating": 19,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/zone=16871",
-     "dps_change": -0.4,
-     "full_impact_change": 11.4,
-     "within_error": true,
-     "source": "Raid: The Barrow Deeps"
     },
     {
      "item": "Vice Grips of the Tiger",
@@ -7669,22 +7672,10 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250075",
-     "dps_change": -11.4,
+     "fight": "180 ± 60 s",
+     "dps_change": -9.9,
      "within_error": false,
      "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
-    },
-    {
-     "item": "Premier Grand Marshal's Demolisher",
-     "id": 272858,
-     "wowhead": "https://www.wowhead.com/forever/item=272858",
-     "quality": "epic",
-     "item_level": 68,
-     "hit_rating": 0,
-     "source_category": "PvP",
-     "dps_change": -14.5,
-     "within_error": false,
-     "rank14_pvp_not_in_bis": true,
-     "source": "PvP: rank 14"
     },
     {
      "item": "Drazhuul, Harvester of Empires",
@@ -7695,10 +7686,25 @@
      "hit_rating": 16,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259913",
-     "dps_change": -14.7,
-     "full_impact_change": 11.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -12.4,
+     "full_impact_change": 13.6,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Umbrinoth"
+    },
+    {
+     "item": "Premier Grand Marshal's Demolisher",
+     "id": 272858,
+     "wowhead": "https://www.wowhead.com/forever/item=272858",
+     "quality": "epic",
+     "item_level": 68,
+     "hit_rating": 0,
+     "source_category": "PvP",
+     "fight": "180 ± 60 s",
+     "dps_change": -12.5,
+     "within_error": false,
+     "rank14_pvp_not_in_bis": true,
+     "source": "PvP: rank 14"
     },
     {
      "item": "Premier Grand Marshal's Sunderer",
@@ -7708,7 +7714,8 @@
      "item_level": 68,
      "hit_rating": 0,
      "source_category": "PvP",
-     "dps_change": -17.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -15.7,
      "within_error": false,
      "rank14_pvp_not_in_bis": true,
      "source": "PvP: rank 14"
@@ -7721,7 +7728,8 @@
      "item_level": 68,
      "hit_rating": 0,
      "source_category": "PvP",
-     "dps_change": -17.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -15.7,
      "within_error": false,
      "rank14_pvp_not_in_bis": true,
      "source": "PvP: rank 14"
@@ -7734,7 +7742,8 @@
      "item_level": 68,
      "hit_rating": 0,
      "source_category": "PvP",
-     "dps_change": -17.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -15.7,
      "within_error": false,
      "rank14_pvp_not_in_bis": true,
      "source": "PvP: rank 14"
@@ -7747,7 +7756,8 @@
      "item_level": 68,
      "hit_rating": 0,
      "source_category": "PvP",
-     "dps_change": -17.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -15.7,
      "within_error": false,
      "rank14_pvp_not_in_bis": true,
      "source": "PvP: rank 14"
@@ -7761,7 +7771,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259907",
-     "dps_change": -22.5,
+     "fight": "180 ± 60 s",
+     "dps_change": -21.2,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Amethrax"
     },
@@ -7774,7 +7785,8 @@
      "hit_rating": 0,
      "source_category": "BoE",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -30.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -29.8,
      "within_error": false,
      "bind_on_equip": true,
      "source": "Dungeon: Stratholme; Dungeon: Blackmaw Hold"
@@ -7788,7 +7800,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250079",
-     "dps_change": -32.5,
+     "fight": "180 ± 60 s",
+     "dps_change": -31.5,
      "within_error": false,
      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
     },
@@ -7801,7 +7814,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259866",
-     "dps_change": -34.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -33.7,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Well of Sorrow"
     },
@@ -7814,7 +7828,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250079",
-     "dps_change": -38.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -37.9,
      "within_error": false,
      "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
     },
@@ -7827,7 +7842,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1583",
-     "dps_change": -41.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -40.2,
      "within_error": false,
      "source": "Dungeon: Blackrock Spire"
     },
@@ -7840,7 +7856,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -51.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -49.6,
      "within_error": false,
      "source": "Dungeon: Stratholme"
     },
@@ -7853,7 +7870,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -54.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -51.5,
      "within_error": false,
      "source": "Dungeon: Stratholme"
     },
@@ -7866,7 +7884,8 @@
      "hit_rating": 0,
      "source_category": "PvP",
      "source_link": "https://www.wowhead.com/forever/npc=13216",
-     "dps_change": -55.2,
+     "fight": "180 ± 60 s",
+     "dps_change": -53.9,
      "within_error": false,
      "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP"
     },
@@ -7878,23 +7897,11 @@
      "item_level": 52,
      "hit_rating": 0,
      "source_category": "BoE",
-     "dps_change": -56.4,
+     "fight": "180 ± 60 s",
+     "dps_change": -54.4,
      "within_error": false,
      "bind_on_equip": true,
      "source": "World Drop"
-    },
-    {
-     "item": "Blackblade of Shahram",
-     "id": 12592,
-     "wowhead": "https://www.wowhead.com/forever/item=12592",
-     "quality": "epic",
-     "item_level": 63,
-     "hit_rating": 0,
-     "source_category": "Dungeon",
-     "source_link": "https://www.wowhead.com/forever/zone=1583",
-     "dps_change": -57.2,
-     "within_error": false,
-     "source": "Dungeon: Blackrock Spire"
     },
     {
      "item": "Arcanite Reaper",
@@ -7905,22 +7912,24 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=16994",
-     "dps_change": -57.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -55.8,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
     },
     {
-     "item": "Tuskblade Halberd",
-     "id": 280059,
-     "wowhead": "https://www.wowhead.com/forever/item=280059",
-     "quality": "rare",
-     "item_level": 60,
+     "item": "Blackblade of Shahram",
+     "id": 12592,
+     "wowhead": "https://www.wowhead.com/forever/item=12592",
+     "quality": "epic",
+     "item_level": 63,
      "hit_rating": 0,
      "source_category": "Dungeon",
-     "source_link": "https://www.wowhead.com/forever/zone=16554",
-     "dps_change": -60.7,
+     "source_link": "https://www.wowhead.com/forever/zone=1583",
+     "fight": "180 ± 60 s",
+     "dps_change": -55.9,
      "within_error": false,
-     "source": "Dungeon: Blackmaw Hold"
+     "source": "Dungeon: Blackrock Spire"
     },
     {
      "item": "Blackhand Doomsaw",
@@ -7931,9 +7940,24 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1583",
-     "dps_change": -60.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -58.6,
      "within_error": false,
      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+     "item": "Tuskblade Halberd",
+     "id": 280059,
+     "wowhead": "https://www.wowhead.com/forever/item=280059",
+     "quality": "rare",
+     "item_level": 60,
+     "hit_rating": 0,
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=16554",
+     "fight": "180 ± 60 s",
+     "dps_change": -59,
+     "within_error": false,
+     "source": "Dungeon: Blackmaw Hold"
     },
     {
      "item": "Hammer of the Titans",
@@ -7944,7 +7968,8 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=16988",
-     "dps_change": -63.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -61.8,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
     },
@@ -7957,8 +7982,9 @@
      "hit_rating": 15,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259904",
-     "dps_change": -65.1,
-     "full_impact_change": -31.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -64,
+     "full_impact_change": -31.6,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
     },
@@ -7970,7 +7996,8 @@
      "item_level": 60,
      "hit_rating": 0,
      "source_category": "BoE",
-     "dps_change": -66.2,
+     "fight": "180 ± 60 s",
+     "dps_change": -64.2,
      "within_error": false,
      "bind_on_equip": true,
      "source": "World Drop"
@@ -7984,22 +8011,10 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1583",
-     "dps_change": -69.3,
+     "fight": "180 ± 60 s",
+     "dps_change": -67.7,
      "within_error": false,
      "source": "Dungeon: Blackrock Spire"
-    },
-    {
-     "item": "Dreadforge Retaliator",
-     "id": 11931,
-     "wowhead": "https://www.wowhead.com/forever/item=11931",
-     "quality": "rare",
-     "item_level": 59,
-     "hit_rating": 0,
-     "source_category": "Dungeon",
-     "source_link": "https://www.wowhead.com/forever/zone=1584",
-     "dps_change": -69.9,
-     "within_error": false,
-     "source": "Dungeon: Blackrock Depths"
     },
     {
      "item": "Stormcarver",
@@ -8010,9 +8025,24 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=1252366",
-     "dps_change": -70.1,
+     "fight": "180 ± 60 s",
+     "dps_change": -68.7,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
+    },
+    {
+     "item": "Dreadforge Retaliator",
+     "id": 11931,
+     "wowhead": "https://www.wowhead.com/forever/item=11931",
+     "quality": "rare",
+     "item_level": 59,
+     "hit_rating": 0,
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=1584",
+     "fight": "180 ± 60 s",
+     "dps_change": -69.1,
+     "within_error": false,
+     "source": "Dungeon: Blackrock Depths"
     },
     {
      "item": "Ecks'av's Tribal Guardian",
@@ -8022,23 +8052,10 @@
      "item_level": 64,
      "hit_rating": 0,
      "source_category": "Drop",
-     "dps_change": -70.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -69.8,
      "within_error": false,
      "source": "World drop / no source data"
-    },
-    {
-     "item": "Ragehammer",
-     "id": 10626,
-     "wowhead": "https://www.wowhead.com/forever/item=10626",
-     "quality": "rare",
-     "item_level": 50,
-     "hit_rating": 0,
-     "source_category": "BoE",
-     "source_link": "https://www.wowhead.com/forever/zone=1477",
-     "dps_change": -71.2,
-     "within_error": false,
-     "bind_on_equip": true,
-     "source": "Dungeon: The Temple of Atal'Hakkar"
     },
     {
      "item": "Runeblade of Baron Rivendare",
@@ -8049,22 +8066,25 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -71.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -70.1,
      "within_error": false,
      "source": "Dungeon: Stratholme"
     },
     {
-     "item": "Ice Barbed Spear",
-     "id": 19106,
-     "wowhead": "https://www.wowhead.com/forever/item=19106",
+     "item": "Ragehammer",
+     "id": 10626,
+     "wowhead": "https://www.wowhead.com/forever/item=10626",
      "quality": "rare",
-     "item_level": 63,
+     "item_level": 50,
      "hit_rating": 0,
-     "source_category": "PvP",
-     "source_link": "https://www.wowhead.com/forever/quest=7181",
-     "dps_change": -73.8,
+     "source_category": "BoE",
+     "source_link": "https://www.wowhead.com/forever/zone=1477",
+     "fight": "180 ± 60 s",
+     "dps_change": -70.6,
      "within_error": false,
-     "source": "Quest: The Legend of Korrak; Quest: Korrak the Bloodrager; Quest: Hero of the Stormpike; Quest: Hero of the Frostwolf; PvP"
+     "bind_on_equip": true,
+     "source": "Dungeon: The Temple of Atal'Hakkar"
     },
     {
      "item": "Dreampiercer",
@@ -8075,9 +8095,24 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=249790",
-     "dps_change": -74.4,
+     "fight": "180 ± 60 s",
+     "dps_change": -72.2,
      "within_error": false,
      "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+    },
+    {
+     "item": "Ice Barbed Spear",
+     "id": 19106,
+     "wowhead": "https://www.wowhead.com/forever/item=19106",
+     "quality": "rare",
+     "item_level": 63,
+     "hit_rating": 0,
+     "source_category": "PvP",
+     "source_link": "https://www.wowhead.com/forever/quest=7181",
+     "fight": "180 ± 60 s",
+     "dps_change": -72.3,
+     "within_error": false,
+     "source": "Quest: The Legend of Korrak; Quest: Korrak the Bloodrager; Quest: Hero of the Stormpike; Quest: Hero of the Frostwolf; PvP"
     },
     {
      "item": "Arcanite Champion",
@@ -8088,20 +8123,8 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=16990",
-     "dps_change": -77,
-     "within_error": false,
-     "source": "Crafted: Blacksmithing"
-    },
-    {
-     "item": "Forest Defender's Axe",
-     "id": 279260,
-     "wowhead": "https://www.wowhead.com/forever/item=279260",
-     "quality": "epic",
-     "item_level": 65,
-     "hit_rating": 0,
-     "source_category": "Crafted",
-     "source_link": "https://www.wowhead.com/forever/spell=1306534",
-     "dps_change": -79.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -76.1,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
     },
@@ -8114,10 +8137,25 @@
      "hit_rating": 15,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=16554",
-     "dps_change": -79.7,
-     "full_impact_change": -47.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -78.2,
+     "full_impact_change": -47.1,
      "within_error": false,
      "source": "Dungeon: Blackmaw Hold"
+    },
+    {
+     "item": "Forest Defender's Axe",
+     "id": 279260,
+     "wowhead": "https://www.wowhead.com/forever/item=279260",
+     "quality": "epic",
+     "item_level": 65,
+     "hit_rating": 0,
+     "source_category": "Crafted",
+     "source_link": "https://www.wowhead.com/forever/spell=1306534",
+     "fight": "180 ± 60 s",
+     "dps_change": -78.6,
+     "within_error": false,
+     "source": "Crafted: Blacksmithing"
     },
     {
      "item": "Huntsman's Harpoon",
@@ -8128,7 +8166,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
-     "dps_change": -82.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -81.4,
      "within_error": false,
      "source": "Dungeon: Dire Maul"
     },
@@ -8141,7 +8180,8 @@
      "hit_rating": 0,
      "source_category": "BoE",
      "source_link": "https://www.wowhead.com/forever/zone=16871",
-     "dps_change": -84.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -83.6,
      "within_error": false,
      "bind_on_equip": true,
      "source": "Raid: The Barrow Deeps"
@@ -8155,7 +8195,8 @@
      "hit_rating": 0,
      "source_category": "Drop",
      "source_link": "https://www.wowhead.com/forever/zone=618",
-     "dps_change": -86,
+     "fight": "180 ± 60 s",
+     "dps_change": -84.5,
      "within_error": false,
      "source": "Drop: Winterspring"
     },
@@ -8168,9 +8209,23 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1583",
-     "dps_change": -86.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -85.5,
      "within_error": false,
      "source": "Dungeon: Blackrock Spire"
+    },
+    {
+     "item": "Reforged Atal'ai Spear",
+     "id": 286645,
+     "wowhead": "https://www.wowhead.com/forever/item=286645",
+     "quality": "rare",
+     "item_level": 50,
+     "hit_rating": 0,
+     "source_category": "Drop",
+     "fight": "180 ± 60 s",
+     "dps_change": -86.2,
+     "within_error": false,
+     "source": "World drop / no source data"
     },
     {
      "item": "Warblade of Caer Darrow",
@@ -8181,21 +8236,10 @@
      "hit_rating": 0,
      "source_category": "Quest",
      "source_link": "https://www.wowhead.com/forever/quest=5466",
-     "dps_change": -87.1,
+     "fight": "180 ± 60 s",
+     "dps_change": -86.6,
      "within_error": false,
      "source": "Quest: The Lich, Ras Frostwhisper"
-    },
-    {
-     "item": "Reforged Atal'ai Spear",
-     "id": 286645,
-     "wowhead": "https://www.wowhead.com/forever/item=286645",
-     "quality": "rare",
-     "item_level": 50,
-     "hit_rating": 0,
-     "source_category": "Drop",
-     "dps_change": -88.1,
-     "within_error": false,
-     "source": "World drop / no source data"
     },
     {
      "item": "Thorium Greatmace",
@@ -8206,22 +8250,10 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=1252362",
-     "dps_change": -90.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -89,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
-    },
-    {
-     "item": "Hand of the Zealous",
-     "id": 276397,
-     "wowhead": "https://www.wowhead.com/forever/item=276397",
-     "quality": "rare",
-     "item_level": 60,
-     "hit_rating": 0,
-     "source_category": "Dungeon",
-     "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -91.8,
-     "within_error": false,
-     "source": "Dungeon: Stratholme"
     },
     {
      "item": "Scarlet Bonebreaker",
@@ -8232,7 +8264,22 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -92.2,
+     "fight": "180 ± 60 s",
+     "dps_change": -90.6,
+     "within_error": false,
+     "source": "Dungeon: Stratholme"
+    },
+    {
+     "item": "Hand of the Zealous",
+     "id": 276397,
+     "wowhead": "https://www.wowhead.com/forever/item=276397",
+     "quality": "rare",
+     "item_level": 60,
+     "hit_rating": 0,
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=2017",
+     "fight": "180 ± 60 s",
+     "dps_change": -90.9,
      "within_error": false,
      "source": "Dungeon: Stratholme"
     },
@@ -8245,22 +8292,10 @@
      "hit_rating": 0,
      "source_category": "Drop",
      "source_link": "https://www.wowhead.com/forever/zone=46",
-     "dps_change": -96,
+     "fight": "180 ± 60 s",
+     "dps_change": -94.8,
      "within_error": false,
      "source": "Drop: Burning Steppes"
-    },
-    {
-     "item": "Blight",
-     "id": 7959,
-     "wowhead": "https://www.wowhead.com/forever/item=7959",
-     "quality": "rare",
-     "item_level": 50,
-     "hit_rating": 0,
-     "source_category": "Crafted",
-     "source_link": "https://www.wowhead.com/forever/spell=10011",
-     "dps_change": -96.9,
-     "within_error": false,
-     "source": "Crafted: Blacksmithing"
     },
     {
      "item": "Dark Iron Pulverizer",
@@ -8271,7 +8306,22 @@
      "hit_rating": 0,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=15292",
-     "dps_change": -97.5,
+     "fight": "180 ± 60 s",
+     "dps_change": -96.6,
+     "within_error": false,
+     "source": "Crafted: Blacksmithing"
+    },
+    {
+     "item": "Blight",
+     "id": 7959,
+     "wowhead": "https://www.wowhead.com/forever/item=7959",
+     "quality": "rare",
+     "item_level": 50,
+     "hit_rating": 0,
+     "source_category": "Crafted",
+     "source_link": "https://www.wowhead.com/forever/spell=10011",
+     "fight": "180 ± 60 s",
+     "dps_change": -96.6,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
     },
@@ -8284,9 +8334,23 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
-     "dps_change": -100.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -99.3,
      "within_error": false,
      "source": "Dungeon: Stratholme"
+    },
+    {
+     "item": "Thunderstrike",
+     "id": 17223,
+     "wowhead": "https://www.wowhead.com/forever/item=17223",
+     "quality": "epic",
+     "item_level": 63,
+     "hit_rating": 0,
+     "source_category": "Drop",
+     "fight": "180 ± 60 s",
+     "dps_change": -100.2,
+     "within_error": false,
+     "source": "World drop / no source data"
     },
     {
      "item": "Hammer of Thundering Hooves",
@@ -8297,7 +8361,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=16667",
-     "dps_change": -101.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -100.5,
      "within_error": false,
      "source": "Dungeon: The Shaper's Terrace"
     },
@@ -8310,21 +8375,10 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2057",
-     "dps_change": -102.8,
+     "fight": "180 ± 60 s",
+     "dps_change": -101.4,
      "within_error": false,
      "source": "Dungeon: Scholomance"
-    },
-    {
-     "item": "Thunderstrike",
-     "id": 17223,
-     "wowhead": "https://www.wowhead.com/forever/item=17223",
-     "quality": "epic",
-     "item_level": 63,
-     "hit_rating": 0,
-     "source_category": "Drop",
-     "dps_change": -103.1,
-     "within_error": false,
-     "source": "World drop / no source data"
     },
     {
      "item": "Princess Theradras' Scepter",
@@ -8335,22 +8389,10 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2100",
-     "dps_change": -104,
+     "fight": "180 ± 60 s",
+     "dps_change": -102.8,
      "within_error": false,
      "source": "Dungeon: Maraudon"
-    },
-    {
-     "item": "Lavastone Hammer",
-     "id": 22208,
-     "wowhead": "https://www.wowhead.com/forever/item=22208",
-     "quality": "rare",
-     "item_level": 58,
-     "hit_rating": 0,
-     "source_category": "Dungeon",
-     "source_link": "https://www.wowhead.com/forever/zone=1584",
-     "dps_change": -105.5,
-     "within_error": false,
-     "source": "Dungeon: Blackrock Depths"
     },
     {
      "item": "Shimmering Platinum Warhammer",
@@ -8361,7 +8403,8 @@
      "hit_rating": 0,
      "source_category": "Quest",
      "source_link": "https://www.wowhead.com/forever/quest=5944",
-     "dps_change": -106.1,
+     "fight": "180 ± 60 s",
+     "dps_change": -103.2,
      "within_error": false,
      "source": "Quest: In Dreams"
     },
@@ -8374,9 +8417,24 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
-     "dps_change": -106.5,
+     "fight": "180 ± 60 s",
+     "dps_change": -103.4,
      "within_error": false,
      "source": "Dungeon: Dire Maul"
+    },
+    {
+     "item": "Lavastone Hammer",
+     "id": 22208,
+     "wowhead": "https://www.wowhead.com/forever/item=22208",
+     "quality": "rare",
+     "item_level": 58,
+     "hit_rating": 0,
+     "source_category": "Dungeon",
+     "source_link": "https://www.wowhead.com/forever/zone=1584",
+     "fight": "180 ± 60 s",
+     "dps_change": -104.3,
+     "within_error": false,
+     "source": "Dungeon: Blackrock Depths"
     },
     {
      "item": "Barbarous Blade",
@@ -8387,7 +8445,8 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
-     "dps_change": -106.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -104.8,
      "within_error": false,
      "source": "Dungeon: Dire Maul"
     },
@@ -8400,8 +8459,9 @@
      "hit_rating": 10,
      "source_category": "Crafted",
      "source_link": "https://www.wowhead.com/forever/spell=1252368",
-     "dps_change": -107.2,
-     "full_impact_change": -79.9,
+     "fight": "180 ± 60 s",
+     "dps_change": -105.1,
+     "full_impact_change": -79.2,
      "within_error": false,
      "source": "Crafted: Blacksmithing"
     },
@@ -8414,23 +8474,11 @@
      "item_level": 63,
      "hit_rating": 0,
      "source_category": "BoE",
-     "dps_change": -107.5,
+     "fight": "180 ± 60 s",
+     "dps_change": -106.2,
      "within_error": false,
      "bind_on_equip": true,
      "source": "World Drop"
-    },
-    {
-     "item": "Thorium Poleaxe",
-     "id": 250615,
-     "wowhead": "https://www.wowhead.com/forever/item=250615",
-     "quality": "rare",
-     "item_level": 57,
-     "hit_rating": 0,
-     "source_category": "Crafted",
-     "source_link": "https://www.wowhead.com/forever/spell=1252364",
-     "dps_change": -108.6,
-     "within_error": false,
-     "source": "Crafted: Blacksmithing"
     },
     {
      "item": "Rusty Propeller Blade",
@@ -8441,9 +8489,24 @@
      "hit_rating": 0,
      "source_category": "Quest",
      "source_link": "https://www.wowhead.com/forever/quest=93383",
-     "dps_change": -108.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -107.1,
      "within_error": false,
      "source": "Quest: Contents Under Pressure"
+    },
+    {
+     "item": "Thorium Poleaxe",
+     "id": 250615,
+     "wowhead": "https://www.wowhead.com/forever/item=250615",
+     "quality": "rare",
+     "item_level": 57,
+     "hit_rating": 0,
+     "source_category": "Crafted",
+     "source_link": "https://www.wowhead.com/forever/spell=1252364",
+     "fight": "180 ± 60 s",
+     "dps_change": -107.3,
+     "within_error": false,
+     "source": "Crafted: Blacksmithing"
     }
    ],
    "neck": [
@@ -10171,6 +10234,20 @@
    ],
    "shoulder": [
     {
+     "item": "Mantle of Desire",
+     "id": 278968,
+     "wowhead": "https://www.wowhead.com/forever/item=278968",
+     "quality": "epic",
+     "item_level": 70,
+     "hit_rating": 0,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=259906",
+     "fight": "180 ± 60 s",
+     "dps_change": 15.2,
+     "within_error": false,
+     "source": "Raid: The Barrow Deeps, Darlissa"
+    },
+    {
      "item": "Thundercrest Pauldrons",
      "id": 278297,
      "wowhead": "https://www.wowhead.com/forever/item=278297",
@@ -10195,19 +10272,6 @@
      "dps_change": 13.9,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Umbrinoth"
-    },
-    {
-     "item": "Mantle of Desire",
-     "id": 278968,
-     "wowhead": "https://www.wowhead.com/forever/item=278968",
-     "quality": "epic",
-     "item_level": 70,
-     "hit_rating": 0,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/npc=259906",
-     "dps_change": 13.7,
-     "within_error": false,
-     "source": "Raid: The Barrow Deeps, Darlissa"
     },
     {
      "item": "Pauldrons of Zin-Azshari",
@@ -11272,6 +11336,21 @@
      "source": "Dungeon: Blackmaw Hold"
     },
     {
+     "item": "Inverted Stopwatch",
+     "id": 278975,
+     "wowhead": "https://www.wowhead.com/forever/item=278975",
+     "quality": "epic",
+     "item_level": 70,
+     "hit_rating": 0,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/zone=16871",
+     "fight": "180 ± 60 s",
+     "dps_change": -6.5,
+     "within_error": false,
+     "replaces": "Darkmoon Card: Maelstrom",
+     "source": "Raid: The Barrow Deeps"
+    },
+    {
      "item": "Weakness Analyzer",
      "id": 272438,
      "wowhead": "https://www.wowhead.com/forever/item=272438",
@@ -11438,20 +11517,6 @@
      "within_error": false,
      "replaces": "Darkmoon Card: Maelstrom",
      "source": "Dungeon: Blackmaw Hold"
-    },
-    {
-     "item": "Inverted Stopwatch",
-     "id": 278975,
-     "wowhead": "https://www.wowhead.com/forever/item=278975",
-     "quality": "epic",
-     "item_level": 70,
-     "hit_rating": 0,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/zone=16871",
-     "dps_change": -9.4,
-     "within_error": false,
-     "replaces": "Darkmoon Card: Maelstrom",
-     "source": "Raid: The Barrow Deeps"
     },
     {
      "item": "Cannonball Runner",
@@ -11875,6 +11940,20 @@
      "source": "Rep: The League of Arathor Honored; Vendor: Samuel Hawke (Arathi Basin vendor); PvP"
     },
     {
+     "item": "Girdle of Living Granite",
+     "id": 278268,
+     "wowhead": "https://www.wowhead.com/forever/item=278268",
+     "quality": "epic",
+     "item_level": 68,
+     "hit_rating": 0,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=250081",
+     "fight": "180 ± 60 s",
+     "dps_change": -6.2,
+     "within_error": false,
+     "source": "Raid: Hyjal Summit, Vaelorian"
+    },
+    {
      "item": "Vindicator's Belt",
      "id": 272404,
      "wowhead": "https://www.wowhead.com/forever/item=272404",
@@ -11899,19 +11978,6 @@
      "dps_change": -6.7,
      "within_error": false,
      "source": "Raid: Hyjal Summit"
-    },
-    {
-     "item": "Girdle of Living Granite",
-     "id": 278268,
-     "wowhead": "https://www.wowhead.com/forever/item=278268",
-     "quality": "epic",
-     "item_level": 68,
-     "hit_rating": 0,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/npc=250081",
-     "dps_change": -7.2,
-     "within_error": false,
-     "source": "Raid: Hyjal Summit, Vaelorian"
     },
     {
      "item": "Girdle of Soothing Winds",
@@ -12853,7 +12919,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/zone=16871",
-     "dps_change": -3.6,
+     "fight": "180 ± 60 s",
+     "dps_change": -4.2,
      "within_error": false,
      "source": "Raid: The Barrow Deeps"
     },
@@ -12879,7 +12946,8 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259867",
-     "dps_change": -4.7,
+     "fight": "180 ± 60 s",
+     "dps_change": -4.6,
      "within_error": false,
      "source": "Raid: The Barrow Deeps, Chillhowl"
     },
@@ -14574,6 +14642,25 @@
      }
     },
     {
+     "item": "Girdle of Living Granite",
+     "id": 278268,
+     "wowhead": "https://www.wowhead.com/forever/item=278268",
+     "quality": "epic",
+     "item_level": 68,
+     "hit_rating": 0,
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=250081",
+     "fight": "180 ± 60 s",
+     "slot": "waist",
+     "areas": "Mountainous",
+     "effect": "Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Mountainous areas.",
+     "source": "Raid: Hyjal Summit, Vaelorian",
+     "dps_change": -4.1,
+     "no_zone": {
+      "dps_change": -6.2
+     }
+    },
+    {
      "item": "Cleansed Vilebranch Medallion",
      "id": 270275,
      "wowhead": "https://www.wowhead.com/forever/item=270275",
@@ -14593,24 +14680,6 @@
       "dps_change": -11,
       "full_impact_change": -0.3,
       "replaces": "Darkmoon Card: Maelstrom"
-     }
-    },
-    {
-     "item": "Girdle of Living Granite",
-     "id": 278268,
-     "wowhead": "https://www.wowhead.com/forever/item=278268",
-     "quality": "epic",
-     "item_level": 68,
-     "hit_rating": 0,
-     "source_category": "Raid",
-     "source_link": "https://www.wowhead.com/forever/npc=250081",
-     "slot": "waist",
-     "areas": "Mountainous",
-     "effect": "Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Mountainous areas.",
-     "source": "Raid: Hyjal Summit, Vaelorian",
-     "dps_change": -5.1,
-     "no_zone": {
-      "dps_change": -7.2
      }
     },
     {
@@ -14904,16 +14973,17 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250075",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Deal 151 to 185 Holy damage to the target. Deals 3 times as much damage to Undead and Demons.",
      "effect_not_in_sim": false,
      "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-     "vs_bis_on_target": 8.3,
+     "vs_bis_on_target": 8.5,
      "with_target": {
-      "dps_change": 111.1
+      "dps_change": 111.3
      },
      "no_target_type": {
-      "dps_change": -11.4
+      "dps_change": -9.9
      }
     },
     {
@@ -15302,16 +15372,17 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2017",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Dungeon: Stratholme",
-     "vs_bis_on_target": -117.6,
+     "vs_bis_on_target": -118,
      "with_target": {
-      "dps_change": -14.7
+      "dps_change": -15.1
      },
      "no_target_type": {
-      "dps_change": -92.2
+      "dps_change": -90.6
      }
     },
     {
@@ -15323,13 +15394,14 @@
      "hit_rating": 0,
      "source_category": "Quest",
      "source_link": "https://www.wowhead.com/forever/quest=7877",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Quest: The Treasure of the Shen'dralar",
-     "vs_bis_on_target": -140.3,
+     "vs_bis_on_target": -140.8,
      "with_target": {
-      "dps_change": -37.4
+      "dps_change": -37.9
      },
      "no_target_type": null
     },
@@ -15342,13 +15414,14 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Dungeon: Dire Maul",
-     "vs_bis_on_target": -157,
+     "vs_bis_on_target": -157.3,
      "with_target": {
-      "dps_change": -54.2
+      "dps_change": -54.4
      },
      "no_target_type": null
     }
@@ -15369,16 +15442,17 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250075",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Deal 151 to 185 Holy damage to the target. Deals 3 times as much damage to Undead and Demons.",
      "effect_not_in_sim": false,
      "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-     "vs_bis_on_target": 34.9,
+     "vs_bis_on_target": 35.1,
      "with_target": {
-      "dps_change": 94.8
+      "dps_change": 95
      },
      "no_target_type": {
-      "dps_change": -11.4
+      "dps_change": -9.9
      }
     },
     {
@@ -15390,16 +15464,17 @@
      "hit_rating": 16,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259913",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Raid: The Barrow Deeps, Umbrinoth",
-     "vs_bis_on_target": 8.2,
+     "vs_bis_on_target": 8.7,
      "with_target": {
-      "dps_change": 68.1
+      "dps_change": 68.6
      },
      "no_target_type": {
-      "dps_change": -14.7
+      "dps_change": -12.4
      }
     },
     {
@@ -15685,13 +15760,14 @@
      "item_level": 57,
      "hit_rating": 0,
      "source_category": "BoE",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "World Drop",
-     "vs_bis_on_target": -121.5,
+     "vs_bis_on_target": -120.6,
      "with_target": {
-      "dps_change": -61.6
+      "dps_change": -60.7
      },
      "no_target_type": null
     }
@@ -15833,16 +15909,17 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Deal 138 to 212 Fire damage. Deals 3 times as much damage to Plants.",
      "effect_not_in_sim": true,
      "source": "Dungeon: Dire Maul",
-     "vs_bis_on_target": -105.9,
+     "vs_bis_on_target": -102.7,
      "with_target": {
-      "dps_change": -64.3
+      "dps_change": -61.1
      },
      "no_target_type": {
-      "dps_change": -106.5
+      "dps_change": -103.4
      }
     }
    ]
@@ -15906,13 +15983,14 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1584",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Deal 109 Physical damage. Trolls and Orcs take 2 times as much damage and are horrified for 4 sec.",
      "effect_not_in_sim": false,
      "source": "Dungeon: Blackrock Depths",
-     "vs_bis_on_target": -139.5,
+     "vs_bis_on_target": -136.9,
      "with_target": {
-      "dps_change": -107.9
+      "dps_change": -105.3
      },
      "no_target_type": null
     }
@@ -15954,13 +16032,14 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Slice the target, dealing 70 Nature damage. Deals 3 times as much damage to Aquatic enemies.",
      "effect_not_in_sim": false,
      "source": "Dungeon: Dire Maul",
-     "vs_bis_on_target": -107.8,
+     "vs_bis_on_target": -104.4,
      "with_target": {
-      "dps_change": -93.3
+      "dps_change": -90
      },
      "no_target_type": null
     }
@@ -16262,13 +16341,14 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=1337",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "Rend earth and stone, dealing 196 Physical damage. Deals 3 times as much damage to Earth Elementals, Golems, and Titan-forged.",
      "effect_not_in_sim": false,
      "source": "Dungeon: Uldaman",
-     "vs_bis_on_target": -2,
+     "vs_bis_on_target": -1.4,
      "with_target": {
-      "dps_change": 4.9
+      "dps_change": 5.5
      },
      "no_target_type": null
     }
@@ -16658,16 +16738,17 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Dungeon: Dire Maul",
-     "vs_bis_on_target": -74.6,
+     "vs_bis_on_target": -73.2,
      "with_target": {
-      "dps_change": -74.6
+      "dps_change": -73.2
      },
      "no_target_type": {
-      "dps_change": -82.9
+      "dps_change": -81.4
      }
     },
     {
@@ -16679,13 +16760,14 @@
      "hit_rating": 16,
      "source_category": "Quest",
      "source_link": "https://www.wowhead.com/forever/quest=95925",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Quest: Mapping the Way Forward",
-     "vs_bis_on_target": -107.1,
+     "vs_bis_on_target": -106,
      "with_target": {
-      "dps_change": -107.1
+      "dps_change": -106
      },
      "no_target_type": null
     }
@@ -16974,16 +17056,17 @@
      "hit_rating": 0,
      "source_category": "Drop",
      "source_link": "https://www.wowhead.com/forever/zone=46",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Drop: Burning Steppes",
-     "vs_bis_on_target": -86.6,
+     "vs_bis_on_target": -85.6,
      "with_target": {
-      "dps_change": -86.6
+      "dps_change": -85.6
      },
      "no_target_type": {
-      "dps_change": -96
+      "dps_change": -94.8
      }
     }
    ]
@@ -17213,16 +17296,17 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=250079",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-     "vs_bis_on_target": -25.4,
+     "vs_bis_on_target": -24.6,
      "with_target": {
-      "dps_change": -25.4
+      "dps_change": -24.6
      },
      "no_target_type": {
-      "dps_change": -38.8
+      "dps_change": -37.9
      }
     },
     {
@@ -17403,16 +17487,17 @@
      "hit_rating": 0,
      "source_category": "Dungeon",
      "source_link": "https://www.wowhead.com/forever/zone=2557",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Dungeon: Dire Maul",
-     "vs_bis_on_target": -99.8,
+     "vs_bis_on_target": -97.7,
      "with_target": {
-      "dps_change": -99.8
+      "dps_change": -97.7
      },
      "no_target_type": {
-      "dps_change": -106.9
+      "dps_change": -104.8
      }
     }
    ]
@@ -17485,16 +17570,17 @@
      "hit_rating": 0,
      "source_category": "Raid",
      "source_link": "https://www.wowhead.com/forever/npc=259907",
+     "fight": "180 ± 60 s",
      "slot": "main_hand",
      "effect": "",
      "effect_not_in_sim": false,
      "source": "Raid: The Barrow Deeps, Amethrax",
-     "vs_bis_on_target": -12.8,
+     "vs_bis_on_target": -11.5,
      "with_target": {
-      "dps_change": -12.8
+      "dps_change": -11.5
      },
      "no_target_type": {
-      "dps_change": -22.5
+      "dps_change": -21.2
      }
     }
    ]
@@ -18627,9 +18713,10 @@
       "consumable": "Fishliver Oil",
       "id": 1322,
       "wowhead": "https://www.wowhead.com/forever/item=1322",
-      "gain_dps": 12.9,
-      "mana_per_s": -0.71,
-      "within_error": false
+      "gain_dps": 13,
+      "mana_per_s": -0.97,
+      "within_error": false,
+      "fight": "180 ± 60 s"
      }
     ]
    },
@@ -19036,12 +19123,13 @@
       "consumable": "Flask of Natural Swiftness",
       "id": 274276,
       "wowhead": "https://www.wowhead.com/forever/item=274276",
-      "gain_dps": 10.4,
+      "gain_dps": 10.6,
       "within_error": false,
       "tags": [
        "Hyjal Summit / Barrow Deeps"
       ],
-      "simmed_as": "Simmed in Hyjal Summit, against none on the same basis."
+      "simmed_as": "Simmed in Hyjal Summit, against none on the same basis.",
+      "fight": "180 ± 60 s"
      },
      {
       "consumable": "Flask of Distilled Wisdom",
@@ -20122,8 +20210,9 @@
       "consumable": "Juju Flurry",
       "id": 12450,
       "wowhead": "https://www.wowhead.com/forever/item=12450",
-      "gain_dps": -3.7,
-      "within_error": false
+      "gain_dps": -1.8,
+      "within_error": false,
+      "fight": "180 ± 60 s"
      }
     ]
    },
@@ -20135,8 +20224,9 @@
       "consumable": "Swiftfeather Token",
       "id": 1400,
       "wowhead": "https://www.wowhead.com/forever/item=1400",
-      "gain_dps": 1,
-      "within_error": true
+      "gain_dps": 1.2,
+      "within_error": false,
+      "fight": "180 ± 60 s"
      }
     ]
    },
@@ -20206,8 +20296,9 @@
       "consumable": "Manual Crowd Pummeler swap",
       "id": 9449,
       "wowhead": "https://www.wowhead.com/forever/item=9449",
-      "gain_dps": -20.2,
+      "gain_dps": -17.9,
       "within_error": false,
+      "fight": "180 ± 60 s",
       "note": "Set up as the sim's Holy Shock preset has it: the Pummeler with Spellblasting and Frost Oil. It goes on 30 s before the pull and is used once; through its 30 s of Haste the rotation twists Seal of Righteousness with Seal of Fury, then swaps the main hand back. The extra swings hit for less than the main hand's, so it adds about nothing."
      }
     ]
@@ -20359,7 +20450,7 @@
   ]
  },
  "enchants": {
-  "how_to_read": "Simmed in the first set's gear with the default consumables and raid buffs. Each slot is simmed with the gear's enchants and that slot's enchant taken off (none_dps); each enchant the slot's item takes is put on alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its enchants land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. tags names the profession an enchant needs. left_out lists the enchants left out (a later phase, a profession the build lacks, defensive, or no effect in the sim) and why.",
+  "how_to_read": "Simmed in the first set's gear with the default consumables and raid buffs. Each slot is simmed with the gear's enchants and that slot's enchant taken off (none_dps); each enchant the slot's item takes is put on alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its enchants land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. tags names the profession an enchant needs. fight marks the haste enchants, simmed in 180 ± 60 s fights; their haste_spread_dps is the most their gain moves when the gear's haste moves by up to 1%, simmed to ±0.05%. Haste enchants with the same stats (same_number_as) share one gain, the mean of theirs, and the larger haste_spread_dps. left_out lists the enchants left out (a later phase, a profession the build lacks, defensive, or no effect in the sim) and why.",
   "gear_enchants_dps": 1085.68,
   "no_enchants_dps": 1012.43,
   "enchants_add_dps": 73.3,
@@ -20378,9 +20469,12 @@
       "enchant": "Arcanum of Rapidity",
       "effect_id": 2543,
       "wowhead": "https://www.wowhead.com/forever/item=18329",
-      "gain_dps": 7.7,
+      "gain_dps": 4.9,
       "within_error": false,
-      "on_the_gear": true
+      "on_the_gear": true,
+      "fight": "180 ± 60 s",
+      "haste_spread_dps": 3.7,
+      "same_number_as": "Enchant Gloves - Minor Haste"
      },
      {
       "enchant": "Arcanum of Focus",
@@ -20815,6 +20909,16 @@
       "within_error": false
      },
      {
+      "enchant": "Enchant Gloves - Minor Haste",
+      "effect_id": 931,
+      "wowhead": "https://www.wowhead.com/forever/spell=13948",
+      "gain_dps": 4.9,
+      "within_error": false,
+      "fight": "180 ± 60 s",
+      "haste_spread_dps": 3.7,
+      "same_number_as": "Arcanum of Rapidity"
+     },
+     {
       "enchant": "Enchant Gloves - Greater Agility",
       "effect_id": 8206,
       "wowhead": "https://www.wowhead.com/forever/spell=20012",
@@ -20826,13 +20930,6 @@
       "effect_id": 927,
       "wowhead": "https://www.wowhead.com/forever/spell=13887",
       "gain_dps": 4.1,
-      "within_error": false
-     },
-     {
-      "enchant": "Enchant Gloves - Minor Haste",
-      "effect_id": 931,
-      "wowhead": "https://www.wowhead.com/forever/spell=13948",
-      "gain_dps": 3.5,
       "within_error": false
      },
      {
@@ -20923,9 +21020,12 @@
       "enchant": "Arcanum of Rapidity",
       "effect_id": 2543,
       "wowhead": "https://www.wowhead.com/forever/item=18329",
-      "gain_dps": 7.7,
+      "gain_dps": 4.9,
       "within_error": false,
-      "on_the_gear": true
+      "on_the_gear": true,
+      "fight": "180 ± 60 s",
+      "haste_spread_dps": 3.7,
+      "same_number_as": "Enchant Gloves - Minor Haste"
      },
      {
       "enchant": "Arcanum of Focus",
@@ -21165,17 +21265,19 @@
       "within_error": false
      },
      {
+      "enchant": "Weapon Counterweight",
+      "effect_id": 34,
+      "wowhead": "https://www.wowhead.com/forever/item=6043",
+      "gain_dps": 14.6,
+      "within_error": false,
+      "fight": "180 ± 60 s",
+      "haste_spread_dps": 1.12
+     },
+     {
       "enchant": "Enchant 2H Weapon - Strength",
       "effect_id": 8215,
       "wowhead": "https://www.wowhead.com/forever/spell=1248668",
       "gain_dps": 14.2,
-      "within_error": false
-     },
-     {
-      "enchant": "Weapon Counterweight",
-      "effect_id": 34,
-      "wowhead": "https://www.wowhead.com/forever/item=6043",
-      "gain_dps": 13.9,
       "within_error": false
      },
      {

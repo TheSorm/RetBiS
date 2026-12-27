@@ -580,6 +580,13 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			log.Fatalf("-consumable-slots %s names no slot", *consSlotFlag)
 		}
 	}
+	if *consIDsFlag != "" {
+		want := parseIDs(*consIDsFlag)
+		for _, s := range slots {
+			s.vars = slices.DeleteFunc(s.vars, func(v consVar) bool { return !want[v.id] })
+		}
+		slots = slices.DeleteFunc(slots, func(s *consSlot) bool { return len(s.vars) == 0 })
+	}
 
 	// One sim per distinct settings and stop: a stand-alone consumable's none is the build itself.
 	var jobs []job

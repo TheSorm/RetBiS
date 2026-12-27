@@ -36,6 +36,11 @@
 #               precision, tie break and list rules (user, 2026-12-22); enchants of a later -phase left out
 #   kit         the first set with raid buffs, consumables and enchants each on or off, all 8 ways: the shared box atop
 #               the Raid Buffs, Consumables and Enchants pages (user, 2026-12-22)
+#   haste       weapons and every haste item, enchant and consumable (scripts/haste_ids.js) again in 180 ± 60 s fights,
+#               each into <step>_d60 beside the run it redoes; the page shows those rows' numbers instead (user,
+#               2026-12-27); each haste enchant also with the gear's haste moved by -1 to +1%, its ± on the page. Run
+#               it on the Forever commit the runs it redoes ran on
+#   haste_raid  the raid flasks with haste the same way, runs/<list>/consumes_raid_d60, on the commit of consumes_raid
 #   sources     every item's drop location from the current database, runs/sources.json, for every list; no sims, so a
 #               newer database's sources reach the page without a rerun (scripts/run.sh build sources page)
 #   sheets      each set's character stats and WoWSims link, <pool>.sheet.json beside refine's and alt_refine's gear: the
@@ -46,7 +51,7 @@
 # over.
 set -e
 . "$(dirname "$0")/lib.sh"
-ALL="build ids search alt refine alt_refine swap lowlevel side buffs consumes enchants kit sources sheets page"
+ALL="build ids search alt refine alt_refine swap lowlevel side buffs consumes enchants kit haste haste_raid sources sheets page"
 LIST=""
 if [ -n "$1" ] && [ -f "$ROOT/scripts/lists/$1.sh" ]; then
 	LIST=$1; shift
@@ -84,6 +89,12 @@ SET="$R/$LIST/refine"
 RANK_X="$EXCLUDE${RANK_EXCLUDE:+,$RANK_EXCLUDE}"
 # The lowlevel and side runs measure no set bonus values: the page reads them from swap alone.
 SIDE="-set-values=false"
+# The haste steps' fights: 180 ± 60 s, so the swing timer's place against the 8 s cooldowns at the fight's end averages
+# out (user, 2026-12-27).
+D60="-duration-variation 60"
+# haste <kind> <args...>: scripts/haste_ids.js. It reads the database from FOREVER_DATA when FOREVER is a checkout
+# without the generated db.json (an older commit's worktree).
+haste() { FOREVER="${FOREVER_DATA:-$FOREVER}" node "$ROOT/scripts/haste_ids.js" "$@"; }
 
 for step in $STEPS; do
 	case $step in
@@ -126,6 +137,27 @@ for step in $STEPS; do
 		run enchants -swap-from "$SET" -enchant-values ;;
 	kit)
 		run kit -swap-from "$SET" -kit-values ;;
+	haste)
+		run swap_d60 -swap-from "$SET" -exclude "$RANK_X" $SIDE $SWAP_INCLUDE $D60 -swap-items "$(haste rows "$LIST" swap lowlevel zone_none mob_none)"
+		for z in hyjal:16597 barrow:16871; do
+			ids=$(haste rows "$LIST" "zone_${z%%:*}")
+			[ -z "$ids" ] || run "zone_${z%%:*}_d60" -swap-from "$SET" -exclude "$RANK_X" $SIDE $D60 -swap-items "$ids" -zone "${z#*:}"
+		done
+		for d in "$R/$LIST"/mob_* "$R/$LIST"/family_*; do
+			s=${d##*/}
+			case $s in mob_none|*_d60) continue ;; esac
+			ids=$(haste rows "$LIST" "$s")
+			[ -z "$ids" ] && continue
+			case $s in mob_*) t="-mob-type ${s#mob_}" ;; *) t="-creature-family ${s#family_}" ;; esac
+			run "${s}_d60" -swap-from "$SET" -exclude "$RANK_X" $SIDE $D60 -swap-items "$ids" $t
+		done
+		# Each haste enchant also with the gear's haste moved by -1 to +1%, for its ± on the page (user, 2026-12-27).
+		run enchants_d60 -swap-from "$SET" -enchant-values $D60 -enchant-ids "$(haste enchants)" -haste-band "-10,-5,0,5,10"
+		run consumes_d60 -swap-from "$SET" -consumable-values $D60 -consumable-ids "$(haste consumables)" \
+			${SWAP_SET:+-swap-set "$SWAP_SET" -swap-imbue "$SWAP_IMBUE"} ;;
+	haste_raid)
+		[ -z "$RAID_CONSUMABLES" ] || run consumes_raid_d60 -swap-from "$SET" -consumable-values -raid-consumables -consumable-slots Flask \
+			$D60 -consumable-ids "$(haste consumables)" ;;
 	sources)
 		(cd "$FOREVER" && "$P" -rank14 -sources-out "$R/sources.json" > /dev/null 2>&1) || echo "sources failed" ;;
 	sheets)

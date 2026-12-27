@@ -34,7 +34,9 @@ const allConsumableNames = () => new Set(fs.readdirSync(runs.DIR, { recursive: t
   .flatMap(f => JSON.parse(fs.readFileSync(path.join(runs.DIR, f), "utf8")).slots.flatMap(s => s.consumables.map(c => c.name))));
 
 function consumableValues(run, pool) {
-  const j = runs.json(run, `${pool}.consumes.json`);
+  // The haste consumables from their reruns in 180 ± 60 s fights (scripts/run.sh haste and haste_raid).
+  const j = runs.valuesD60(runs.json(run, `${pool}.consumes.json`), [run + "_d60", run.replace(/consumes$/, "consumes_raid_d60")], pool,
+    "consumes.json", "consumables", "id");
   if (!j) return null;
   const notes = readNotes("consumable_notes.json", allConsumableNames(), "consumable");
   const times = readSlotTimes("consumes", j.slots.map(s => s.slot));
@@ -46,7 +48,7 @@ function consumableValues(run, pool) {
       ...(slotNote(s) ? { sn: slotNote(s) } : {}),
       b: s.consumables.map(c => ({ n: c.name, id: c.id, wh: c.wowhead, g: r2(c.gain), d: r2(c.dps), tb: !!c.tie_break, ne: !!c.no_effect, k: !!c.in_build,
         ...(c.mana_per_s != null ? { m: r2(c.mana_per_s) } : {}), ...(c.tags ? { tags: c.tags } : {}), ...(c.covered ? { cv: c.covered } : {}), ...(c.raid_buff ? { rb: true } : {}),
-        ...(c.basis ? { bs: c.basis } : {}),
+        ...(c.basis ? { bs: c.basis } : {}), ...(c.d60 ? { dn: 1 } : {}),
         ...(notes[c.name] ? { note: notes[c.name] } : {}) })),
     })),
     left: j.left_out || [],

@@ -10,8 +10,71 @@ const has = (run, name) => fs.existsSync(file(run, name));
 const read = (run, name) => fs.readFileSync(file(run, name), "utf8");
 // One of a run's JSON files: null when the run is missing.
 const json = (run, name) => has(run, name) ? JSON.parse(read(run, name)) : null;
-// A ranking (prebis -swap-from): null when the run is missing.
-const swap = (run, pool) => json(run, pool + ".swap.json");
+// A ranking (prebis -swap-from), with its weapon and haste rows from the haste step's rerun in 180 ± 60 s fights
+// (withD60): null when the run is missing.
+const swap = (run, pool) => withD60(json(run, pool + ".swap.json"), run, pool);
+
+// The haste step (scripts/run.sh haste) sims a run's weapons and haste items again in 180 ± 60 s fights, into
+// <step>_d60 beside it (user, 2026-12-27). The swap, lowlevel, zone_none and mob_none rankings run in the same fight,
+// so they share swap_d60.
+const SHARED = new Set(["swap", "lowlevel", "zone_none", "mob_none"]);
+const d60Run = run => { const [key, step] = run.split("/"); return SHARED.has(step) ? `${key}/swap_d60` : `${run}_d60`; };
+// Each row the rerun holds takes the place of the same item's row (d60 marks it). A slot whose BiS piece is measured
+// without its own set bonus moves its rows by that piece's loss (lists.js), so a rerun row keeps its distance from
+// the rerun's piece. dps is set so that ref - dps, the change the target windows show, is the rerun's.
+function withD60(j, run, pool) {
+  const x = j && json(d60Run(run), pool + ".swap.json");
+  if (!x) return j;
+  let n = 0;
+  for (const [k, l60] of Object.entries(x.slots)) {
+    const l = j.slots[k];
+    if (!l) continue;
+    const w = l.find(r => r.worn), w60 = l60.find(r => r.worn);
+    const shift = w && w60 ? w.loss - w60.loss : 0;
+    const fullShift = w && w60 ? (w.full_loss ?? w.loss) - (w60.full_loss ?? w60.loss) : 0;
+    for (const r60 of l60) {
+      if (r60.worn) continue;
+      const i = l.findIndex(r => r.id === r60.id && r.item === r60.item);
+      if (i < 0) continue;
+      const r = l[i];
+      const o = { ...r60, d60: true, loss: r60.loss + shift, dps: (r.ref ?? j.ref_at_cap) - ((r60.ref ?? x.ref_at_cap) - r60.dps) };
+      if (r.ref != null) o.ref = r.ref; else delete o.ref;
+      if (o.full_loss != null) o.full_loss += fullShift;
+      if (o.set_loss != null) o.set_loss += shift;
+      l[i] = o;
+      n++;
+    }
+  }
+  console.log(`${run}: ${n} rows from ${d60Run(run)}`);
+  return j;
+}
+
+// A value run's (prebis -enchant-values, -consumable-values) haste rows from its reruns in 180 ± 60 s fights, the
+// haste step's <step>_d60 runs (names): each takes the place of the same row in its slot (d60 marks it). key names a
+// slot's rows, id the field that names a row.
+function valuesD60(j, names, pool, file, key, id) {
+  if (!j) return j;
+  for (const name of names) {
+    const x = json(name, `${pool}.${file}`);
+    if (!x) continue;
+    let n = 0;
+    for (const s60 of x.slots) {
+      const s = j.slots.find(s => s.slot === s60.slot);
+      if (!s) continue;
+      for (const e60 of s60[key]) {
+        const e = s[key].find(e => e[id] === e60[id]);
+        if (!e) continue;
+        Object.assign(e, { dps: e.dps - e.gain + e60.gain, gain: e60.gain, error_pct: e60.error_pct, iterations: e60.iterations,
+          tie_break: e60.tie_break, no_effect: e60.no_effect, d60: true });
+        if (e60.mana_per_s != null) e.mana_per_s = e60.mana_per_s;
+        if (e60.band) e.band = e60.band;
+        n++;
+      }
+    }
+    console.log(`${name}: ${n} rows`);
+  }
+  return j;
+}
 
 // A search's best gear: the DPS, hit and cap from the pool's heading in report.md, each slot's item and source from the
 // table under it, and the enchants from <pool>.gear.json. null when the run is missing.
@@ -79,4 +142,4 @@ function searchTies(run, pool) {
   return [...ties.values()];
 }
 
-module.exports = { DIR, file, json, swap, searchGear, searchTies };
+module.exports = { DIR, file, json, swap, valuesD60, searchGear, searchTies };

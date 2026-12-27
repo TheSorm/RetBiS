@@ -6,11 +6,13 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"maps"
 	"math"
 	"os"
 	"path/filepath"
 	"slices"
 	"sort"
+	"strconv"
 	"strings"
 	"time"
 
@@ -55,6 +57,13 @@ type enchRow struct {
 	tie      *buffSim
 	delta    []float64
 	noEffect bool
+	band     []enchBand
+}
+
+// One step of the haste band: haste rating added to the gear, and the slot's none and the enchant simmed there.
+type enchBand struct {
+	haste      float64
+	none, with *buffSim
 }
 
 func (r *enchRow) best() *buffSim {
@@ -111,7 +120,28 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 
 	var jobs []job
 	uniq := map[string]*buffSim{}
-	want := func(ench map[proto.ItemSlot]int32, target float64) *buffSim {
+	var want func(ench map[proto.ItemSlot]int32, target float64) *buffSim
+	// One sim per enchants, stop and haste rating added to the gear (haste 0 is want's).
+	wantHaste := func(ench map[proto.ItemSlot]int32, target, haste float64) *buffSim {
+		if haste == 0 {
+			return want(ench, target)
+		}
+		keys := slices.Sorted(maps.Keys(ench))
+		var b strings.Builder
+		for _, k := range keys {
+			fmt.Fprintf(&b, "%d:%d,", k, ench[k])
+		}
+		k := fmt.Sprintf("%s|%g|haste=%g", b.String(), target, haste)
+		if out, ok := uniq[k]; ok {
+			return out
+		}
+		out := &buffSim{}
+		uniq[k] = out
+		jobs = append(jobs, job{g: g, iters: *finalIters, out: &out.dps, done: &out.iters, reached: &out.reached, target: target,
+			enchants: ench, mana: &out.mana, manaItems: true, bonusHaste: haste})
+		return out
+	}
+	want = func(ench map[proto.ItemSlot]int32, target float64) *buffSim {
 		keys := slices.Sorted(func(yield func(proto.ItemSlot) bool) {
 			for k := range ench {
 				if !yield(k) {
@@ -183,6 +213,9 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			}
 			if why != "" && !v.inGear {
 				left = append(left, fmt.Sprintf("%s (%d, %s): %s", e.Name, e.EffectId, enchSlotName[slot], why))
+				continue
+			}
+			if *enchIDsFlag != "" && !parseIDs(*enchIDsFlag)[e.EffectId] {
 				continue
 			}
 			vars = append(vars, v)
@@ -298,6 +331,29 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		simAll(base, gearEnch, jobs)
 		log.Printf("[%s] enchant tie break: %d sims to ±%.3g%% in %s", pool, len(jobs), *buffTieError, time.Since(t).Round(time.Second))
 	}
+
+	// The haste band (-haste-band): each enchant's gain with the gear's haste moved by each offset, the enchant and the
+	// slot's none simmed there to -haste-band-error (0.05%, user 2026-12-27; 0.02% took an hour a list), so the page can
+	// say how much a haste enchant's value hangs on the gear's haste.
+	if *hasteBand != "" {
+		jobs = nil
+		var offsets []float64
+		for _, s := range strings.Split(*hasteBand, ",") {
+			v, err := strconv.ParseFloat(strings.TrimSpace(s), 64)
+			must(err)
+			offsets = append(offsets, v)
+		}
+		for _, sr := range runs {
+			for _, r := range sr.rows {
+				for _, o := range offsets {
+					r.band = append(r.band, enchBand{haste: o, none: wantHaste(sr.none, *hasteBandErr, o), with: wantHaste(r.ench, *hasteBandErr, o)})
+				}
+			}
+		}
+		t := time.Now()
+		simAll(base, gearEnch, jobs)
+		log.Printf("[%s] enchant haste band %v: %d sims to ±%.3g%% in %s", pool, offsets, len(jobs), *hasteBandErr, time.Since(t).Round(time.Second))
+	}
 	writeEnchants(pool, g, ref, empty, eb, runs, left)
 	log.Printf("[%s] enchant values done after %s", pool, time.Since(start).Round(time.Second))
 }
@@ -315,6 +371,13 @@ type enchJSON struct {
 	NoEffect bool     `json:"no_effect,omitempty"`
 	InGear   bool     `json:"in_gear,omitempty"`
 	Tags     []string `json:"tags,omitempty"` // the profession it needs
+	// Its gain with the gear's haste moved, by haste rating added (-haste-band).
+	Band []enchBandJSON `json:"band,omitempty"`
+}
+
+type enchBandJSON struct {
+	HasteRating float64 `json:"haste_rating"`
+	Gain        float64 `json:"gain"`
 }
 
 type enchSlotJSON struct {
@@ -335,6 +398,7 @@ type enchantsJSON struct {
 	NoneMana      float64        `json:"no_enchants_mana_gain_per_s"`
 	TargetError   float64        `json:"target_error_pct"`
 	TieError      float64        `json:"tie_error_pct"`
+	BandError     float64        `json:"haste_band_error_pct,omitempty"` // the ± of the haste band's sims, when it ran
 	ErrorBoundDPS float64        `json:"error_bound_dps"`
 	Slots         []enchSlotJSON `json:"slots"`
 	LeftOut       []string       `json:"left_out"`
@@ -348,6 +412,9 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 			"every source, consumables included. left_out lists the enchants left out and why.",
 		Gear: describe(g), GearDPS: ref.dps, NoneDPS: empty.dps, ManaUse: ref.use, ManaGain: ref.mana, NoneMana: empty.mana,
 		TargetError: *targetError, TieError: *buffTieError, ErrorBoundDPS: eb, LeftOut: left,
+	}
+	if *hasteBand != "" {
+		out.BandError = *hasteBandErr
 	}
 	tieEB := *buffTieError / 100 * ref.dps
 	var md strings.Builder
@@ -389,9 +456,18 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 			if r.v.inGear {
 				notes = append(notes, "on the gear")
 			}
+			var band []enchBandJSON
+			var steps []string
+			for _, s := range r.band {
+				band = append(band, enchBandJSON{HasteRating: s.haste, Gain: s.with.dps - s.none.dps})
+				steps = append(steps, fmt.Sprintf("%+g haste rating %+.1f", s.haste, s.with.dps-s.none.dps))
+			}
+			if len(steps) > 0 {
+				notes = append(notes, "haste band: "+strings.Join(steps, "; "))
+			}
 			fmt.Fprintf(&md, "| %s | %.2f | %s | %.3f%% | %s |\n", r.v.name, b.dps, fmtGain(gain(r), bound), b.reached, strings.Join(notes, ", "))
 			sj.Enchants = append(sj.Enchants, enchJSON{Name: r.v.name, EffectID: r.v.effect, Wowhead: r.v.wh, Icon: r.v.icon, DPS: b.dps, Gain: gain(r),
-				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InGear: r.v.inGear, Tags: r.v.tags})
+				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InGear: r.v.inGear, Tags: r.v.tags, Band: band})
 		}
 		md.WriteString("\n")
 		out.Slots = append(out.Slots, sj)

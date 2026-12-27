@@ -10,7 +10,8 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 FOREVER=$(cd "$FOREVER" && pwd)
 command -v cygpath > /dev/null && FOREVER=$(cygpath -m "$FOREVER")
 export FOREVER
-P="$ROOT/bin/prebis.exe"
+# The prebis binary; P names another, one built against an older Forever checkout for a run on that commit.
+P="${P:-$ROOT/bin/prebis.exe}"
 R="$ROOT/runs"
 # An id list from inputs/<file>, comma separated.
 list() { tr -s ', \n' ',' < "$ROOT/inputs/$1" | sed 's/^,//; s/,$//'; }

@@ -18,7 +18,9 @@ const source = r => r.u ? "New in 1.60.1, no source yet" : (r.s || "").replace(/
 // A random-suffix item links with its suffix (bonus=), so Wowhead shows the stats the sim used.
 const wowhead = r => `https://www.wowhead.com/forever/item=${r.id}${r.sx ? "?bonus=" + r.sx : ""}`;
 const item = r => ({ item: r.n, id: r.id, ...(r.sx ? { random_suffix_bonus_id: r.sx } : {}), wowhead: wowhead(r), quality: QUALITY[r.q] ?? r.q,
-  item_level: r.i, hit_rating: r.h || 0, source_category: d.srcc[r.id]?.[0], source_link: d.srcc[r.id]?.[1] });
+  item_level: r.i, hit_rating: r.h || 0, source_category: d.srcc[r.id]?.[0], source_link: d.srcc[r.id]?.[1], ...fight(r) });
+// Weapons and haste rows are simmed in 180 ± 60 s fights, the rest in the spec's 180 ± 5 s (user, 2026-12-27).
+const fight = r => r.dn ? { fight: "180 ± 60 s" } : {};
 // A change against BiS: hit held at the cap, and with the item's hit counted.
 const cell = c => c ? { dps_change: change(c.l), ...(c.f != null ? { full_impact_change: change(c.f) } : {}), ...(c.r ? { replaces: c.r } : {}) } : null;
 const setBonuses = (sets, eb) => sets.map(v => ({ set: v.n, id: v.id, wowhead: v.id ? `https://www.wowhead.com/forever/item-set=${v.id}` : null,
@@ -99,7 +101,7 @@ function consumables(B) {
         wowhead: `https://www.wowhead.com/forever/${b.wh}`, gain_dps: r1(b.g), ...(b.m != null ? { mana_per_s: Math.round(b.m * 100) / 100 } : {}),
         within_error: Math.abs(b.g) <= bound(b), ...(b.k ? { in_default_consumables: true } : {}), ...(b.tb ? { tie_break: true } : {}),
         ...(b.ne ? { no_effect: true } : {}), ...(b.tags ? { tags: b.tags } : {}), ...(b.cv ? { covered: b.cv } : {}),
-        ...(b.bs ? { simmed_as: b.bs } : {}), ...(b.note ? { note: b.note } : {}) })) })),
+        ...(b.bs ? { simmed_as: b.bs } : {}), ...fight(b), ...(b.note ? { note: b.note } : {}) })) })),
     left_out: B.left,
   };
 }
@@ -112,8 +114,10 @@ function enchants(B) {
       "slot's enchant taken off (none_dps); each enchant the slot's item takes is put on alone: gain_dps is its DPS over none. A slot is simmed " +
       `again to tie_break_error_pct (${B.tie}%) when two or more of its enchants land within one sim's error of its best and give different ` +
       "stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. " +
-      "tags names the profession an enchant needs. left_out lists the enchants left out (a later phase, a profession the build lacks, defensive, " +
-      "or no effect in the sim) and why.",
+      "tags names the profession an enchant needs. fight marks the haste enchants, simmed in 180 ± 60 s fights; their haste_spread_dps is the " +
+      `most their gain moves when the gear's haste moves by up to 1%, simmed to ±${B.be}%. Haste enchants with the same stats (same_number_as) ` +
+      "share one gain, the mean of theirs, and the larger haste_spread_dps. left_out lists the enchants left out (a later phase, " +
+      "a profession the build lacks, defensive, or no effect in the sim) and why.",
     gear_enchants_dps: B.ref, no_enchants_dps: B.none, enchants_add_dps: r1(B.ref - B.none),
     mana_used_per_s: r1(B.use), mana_gained_per_s: r1(B.gain), mana_gained_no_enchants_per_s: r1(B.noneGain),
     target_error_pct: B.te, tie_break_error_pct: B.tie,
@@ -121,7 +125,9 @@ function enchants(B) {
       enchants: [...s.b].sort((a, c) => c.g - a.g).map(b => ({ enchant: b.n, effect_id: b.id,
         wowhead: `https://www.wowhead.com/forever/${b.wh}`, gain_dps: r1(b.g), within_error: Math.abs(b.g) <= bound(b),
         ...(b.k ? { on_the_gear: true } : {}), ...(b.tb ? { tie_break: true } : {}), ...(b.ne ? { no_effect: true } : {}),
-        ...(b.tags ? { tags: b.tags } : {}), ...(b.note ? { note: b.note } : {}) })) })),
+        ...(b.tags ? { tags: b.tags } : {}), ...fight(b), ...(b.hx != null ? { haste_spread_dps: b.hx } : {}),
+        ...(b.sh ? { same_number_as: b.sh } : {}),
+        ...(b.note ? { note: b.note } : {}) })) })),
     left_out: B.left,
   };
 }
@@ -140,6 +146,7 @@ function exportPage(cfg, p) {
       bis: `BiS is the first set, ${first.label}. Every list measures against it.`,
       sets: `The page's gear sets, ${p.sets.map(s => s.label).join(" and ")}, each the best gear of its own search. dps_against_bis is a set's DPS against BiS; also_in_bis marks its items BiS wears too. character_stats are the sim's final stats in that gear with the build's raid buffs and consumables, as the sim's Character Stats panel shows them; wowsims_link opens the sim with that gear, buffs, consumables, encounter and rotation.`,
       slot_worth_dps: "BiS DPS (hit at the cap) less the DPS with the slot left empty.",
+      fight: "Weapons and items, enchants and consumables with haste are simmed in 180 ± 60 s fights, which average out where the swing timer falls against the 8 s cooldowns as the fight ends; everything else in the spec's 180 ± 5 s. Their rows say so.",
       ...(L ? {
         lists: "Every item swapped alone into BiS, by slot, best first.",
         dps_change: "DPS against BiS with the gear's hit held at the hit cap, so an item's own hit plays no part; positive is a gain. Every list is sorted by it.",

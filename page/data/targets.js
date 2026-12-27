@@ -7,6 +7,8 @@ const runs = require("./runs");
 const rowBase = (r, k, e) => {
   const o = { ...itemBase(r.id, r.item), sl: k, h: r.hit || 0, s: r.source || "", e };
   if (r.unconfirmed) o.u = 1;
+  // Simmed again in 180 ± 60 s fights (runs.js withD60).
+  if (r.d60) o.dn = 1;
   return o;
 };
 // A change against a ranking's BiS: with hit held at the cap (l), with the item's hit counted (f), and what it replaces.

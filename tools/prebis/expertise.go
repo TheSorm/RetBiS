@@ -43,8 +43,13 @@ func expCapFor(g gear) float64 {
 }
 
 // Adds exp expertise rating to the raid's player's bonus stats.
-func addBonusExp(raid *proto.Raid, exp float64) {
-	if exp == 0 {
+func addBonusExp(raid *proto.Raid, exp float64) { addBonusRating(raid, stats.ExpertiseRating, exp) }
+
+// Adds haste haste rating to the raid's player's bonus stats (-haste-band).
+func addBonusHaste(raid *proto.Raid, haste float64) { addBonusRating(raid, stats.HasteRating, haste) }
+
+func addBonusRating(raid *proto.Raid, stat stats.Stat, v float64) {
+	if v == 0 {
 		return
 	}
 	player := raid.Parties[0].Players[0]
@@ -54,5 +59,5 @@ func addBonusExp(raid *proto.Raid, exp float64) {
 	for len(player.BonusStats.Stats) < stats.ProtoStatsLen {
 		player.BonusStats.Stats = append(player.BonusStats.Stats, 0)
 	}
-	player.BonusStats.Stats[stats.ExpertiseRating] += exp
+	player.BonusStats.Stats[stat] += v
 }

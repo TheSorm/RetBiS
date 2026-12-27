@@ -1,0 +1,20 @@
+16:24:06 zone: none
+16:24:06 [raid] 347 raid items in the pool; 15 items ranked as source unconfirmed
+16:24:06 [raid] -swap-items: 77 of 75 ids are in the pool
+16:24:06 [raid] expertise: the best gear has 62 rating against a cap of 65
+16:24:07 [raid] swap ranking, hit ignored: 80 sims
+16:27:52 [raid] swap ranking, set pieces without their own bonus: 2 sims
+16:28:05 [raid] swap ranking, full impact: 9 sims
+16:28:45 [raid] swap ranking, past the expertise cap: 3 sims
+16:28:59 [raid] wrote the swap ranking
+18:18 resuming from runs/t1-bis/swap_d60/sims.cache
+18:18:45 zone: none
+18:18:46 cache: 94 sims from an earlier run in runs/t1-bis/swap_d60/sims.cache
+18:18:46 [raid] 347 raid items in the pool; 15 items ranked as source unconfirmed
+18:18:46 [raid] -swap-items: 77 of 75 ids are in the pool
+18:18:46 [raid] expertise: the best gear has 62 rating against a cap of 65
+18:18:46 [raid] swap ranking, hit ignored: 80 sims
+18:18:46 [raid] swap ranking, set pieces without their own bonus: 2 sims
+18:18:46 [raid] swap ranking, full impact: 9 sims
+18:18:46 [raid] swap ranking, past the expertise cap: 3 sims
+18:18:46 [raid] wrote the swap ranking

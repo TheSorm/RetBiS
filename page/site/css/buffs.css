@@ -56,6 +56,8 @@
 .gicon.bicon { color: var(--line); }
 .btag { font-weight: 600; letter-spacing: .02em; }
 .btag.none { color: var(--loss); }
+/* A haste enchant's "(± x)" beside its gain: smaller and gray */
+.schg.bpm { margin-left: 3px; font-size: 10px; color: var(--muted); }
 /* Mana per second, and the "Mana/s" in a window's header: blue */
 .bmana { color: #6fb0ff; }
 .schg.bmana { font-weight: 500; }

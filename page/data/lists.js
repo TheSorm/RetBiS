@@ -54,6 +54,8 @@ function rowOf(setIndex) {
     if (r.exp_base_loss != null) o.lx = r.exp_base_loss;
     if (r.exp_base_full_loss != null) o.fx = r.exp_base_full_loss;
     if (r.unconfirmed) o.u = 1;
+    // Simmed again in 180 ± 60 s fights (runs.js withD60).
+    if (r.d60) o.dn = 1;
     if (r.rank14) o.k = 1;
     if (r.rank_only) o.c = 1;
     const it = byId.get(r.id);
@@ -106,11 +108,12 @@ function slotLists(j, extra, ties) {
   // A tie-break number replaces the row's own change (l) with the tie break's, to 0.01, its ± in percent (te) and the
   // BiS piece it was set against (tv). A ring or trinket takes it in the place of that piece, and as its own change when
   // that is the piece it replaces. Both items must carry the same hit, since the search sims the gear's real hit, and
-  // the row must not be past the expertise cap, since its number counts expertise the search's gear could not.
+  // the row must not be past the expertise cap, since its number counts expertise the search's gear could not. A row
+  // simmed again in 180 ± 60 s fights keeps that number (user, 2026-12-27).
   for (const t of ties || []) {
     const list = slots[t.key] || [];
     const r = list.find(x => x.n === t.n), vs = list.find(x => x.n === t.vs && x.w);
-    if (!r || !vs || (r.h || 0) !== (vs.h || 0) || r.x || (t.place && r.p?.[t.place]?.x)) { console.log("search tie break not used:", t.n, "against", t.vs); continue; }
+    if (!r || !vs || r.dn || (r.h || 0) !== (vs.h || 0) || r.x || (t.place && r.p?.[t.place]?.x)) { console.log("search tie break not used:", t.n, "against", t.vs); continue; }
     const c = { l: r2(t.l), te: t.te, tv: t.vs };
     if (t.place && r.p?.[t.place]) Object.assign(r.p[t.place], c);
     if (!t.place || !r.p || r.r === t.vs) Object.assign(r, c);

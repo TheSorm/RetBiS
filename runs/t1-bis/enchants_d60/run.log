@@ -1,0 +1,15 @@
+16:33:29 zone: none
+16:33:29 [raid] enchant values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+16:33:29 [raid] enchant values: 4 enchants in 4 slots, 135 left out, 8 sims at ±0.1%
+16:33:52 [raid] gear's enchants 1084.2 DPS, none 1012.7 DPS; error bound 1.08 DPS
+16:33:52 wrote runs/t1-bis/enchants_d60/raid.enchants.md
+16:33:52 [raid] enchant values done after 23s
+18:19 resuming from runs/t1-bis/enchants_d60/sims.cache
+18:19:04 zone: none
+18:19:04 cache: 8 sims from an earlier run in runs/t1-bis/enchants_d60/sims.cache
+18:19:04 [raid] enchant values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+18:19:04 [raid] enchant values: 4 enchants in 4 slots, 135 left out, 8 sims at ±0.1%
+18:19:04 [raid] gear's enchants 1084.2 DPS, none 1012.7 DPS; error bound 1.08 DPS
+18:26:17 [raid] enchant haste band [-10 -5 0 5 10]: 35 sims to ±0.05% in 7m13s
+18:26:17 wrote runs/t1-bis/enchants_d60/raid.enchants.md
+18:26:17 [raid] enchant values done after 7m13s

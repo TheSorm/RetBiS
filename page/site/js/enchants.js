@@ -4,9 +4,9 @@
 const ENCHANT_TEXT = {
   group: "enchants", cls: "cwin", oneLine: true,
   alone: "Stand-alone enchants", inKit: "On the gear",
-  // The window names the slot, so "Enchant Gloves - Holy Power" shows as "Holy Power"; a two-hand enchant is not
-  // marked (user, 2026-12-23).
-  name: b => b.n.replace(/^Enchant [^-]+ - /, ""),
+  // The window names the slot, so "Enchant Gloves - Holy Power" shows as "Holy Power" and "Weapon Counterweight" as
+  // "Counterweight"; a two-hand enchant is not marked (user, 2026-12-23).
+  name: b => b.n.replace(/^Enchant [^-]+ - /, "").replace(/^Weapon /, ""),
   meta: b => (b.tags || []).map(esc).join(" · "),
   // Slots in the gear page's slot window order (ORDER, slots.js; user, 2026-12-24): weapon first, then head to feet.
   order: (a, b) => enchantAt(a) - enchantAt(b),
