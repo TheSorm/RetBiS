@@ -1,0 +1,552 @@
+{
+  "raid": {
+    "cutoff": 105.19736488763104,
+    "empty": {
+      "back": 1033.1113615305817,
+      "chest": 1008.1142273928082,
+      "feet": 1017.0944390511719,
+      "hands": 1007.3490660972926,
+      "legs": 1008.2354581328782,
+      "ranged": 1041.4175378875973,
+      "rings": 1027.6032922869665,
+      "trinkets": 1036.9792167060298,
+      "waist": 1025.572961952345,
+      "wrist": 1024.1548268115544
+    },
+    "notes": {},
+    "hit_items": [
+      {
+        "rank": 1,
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "dps": 1051.9736488763103,
+        "delta": -0,
+        "hit": 16,
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 2,
+        "item": "Destructive Bindings",
+        "id": 278948,
+        "dps": 1051.9736488763103,
+        "delta": -0,
+        "hit": 11,
+        "slot": "wrist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 3,
+        "item": "Band of Fallen Ambition",
+        "id": 280212,
+        "dps": 1051.9736488763103,
+        "delta": -0,
+        "hit": 16,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 4,
+        "item": "Moonsplitter Cord",
+        "id": 278308,
+        "dps": 1051.9736488763103,
+        "delta": -0,
+        "hit": 10,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 5,
+        "item": "Eskhandar's Pelt",
+        "id": 18204,
+        "dps": 1051.2894336909872,
+        "delta": -0.6842151853231826,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 6,
+        "item": "Cloak of the Unerring",
+        "id": 278412,
+        "dps": 1051.2213908377976,
+        "delta": -0.752258038512764,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Tracker Stillwind"
+      },
+      {
+        "rank": 7,
+        "item": "Warbelt of the Wildlord",
+        "id": 279497,
+        "dps": 1050.8437009053337,
+        "delta": -1.1299479709766729,
+        "hit": 8,
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 8,
+        "item": "Vest of the Lightless Sky",
+        "id": 278509,
+        "dps": 1049.4991174641834,
+        "delta": -2.4745314121269075,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 9,
+        "item": "Astral Veil",
+        "id": 278539,
+        "dps": 1048.3884322216063,
+        "delta": -3.585216654704027,
+        "hit": 11,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 10,
+        "item": "Girdle of the Drowned",
+        "id": 278424,
+        "dps": 1047.3508100806293,
+        "delta": -4.622838795680991,
+        "hit": 10,
+        "slot": "waist",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 11,
+        "item": "Ring of Last Light",
+        "id": 278311,
+        "dps": 1046.9019356363463,
+        "delta": -5.071713239964083,
+        "hit": 8,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 12,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 1046.8290381987774,
+        "delta": -5.14461067753291,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 13,
+        "item": "Howler's Furs",
+        "id": 272414,
+        "dps": 1045.8820296835684,
+        "delta": -6.091619192741973,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 14,
+        "item": "Lover's Guile",
+        "id": 278965,
+        "dps": 1044.769216637181,
+        "delta": -7.204432239129346,
+        "hit": 12,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 15,
+        "item": "Sentinel's Lamellar Legguards",
+        "id": 22753,
+        "dps": 1044.635897205023,
+        "delta": -7.3377516712873785,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 16,
+        "item": "Kindred Bands",
+        "id": 278499,
+        "dps": 1044.4016183162475,
+        "delta": -7.572030560062785,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 17,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 1043.9676799194158,
+        "delta": -8.005968956894549,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 18,
+        "item": "Bracers of Royal Authority",
+        "id": 278549,
+        "dps": 1043.1463938803195,
+        "delta": -8.82725499599087,
+        "hit": 5,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 19,
+        "item": "Dynastic Breastplate",
+        "id": 279486,
+        "dps": 1042.9982671265648,
+        "delta": -8.975381749745566,
+        "hit": 13,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 20,
+        "item": "Prism of Duality",
+        "id": 278304,
+        "dps": 1041.8129386965331,
+        "delta": -10.160710179777197,
+        "hit": 12,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 21,
+        "item": "Battleborn Armbraces",
+        "id": 12936,
+        "dps": 1041.7431874390065,
+        "delta": -10.230461437303802,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "wrist",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 22,
+        "item": "Soulforge Belt",
+        "id": 226971,
+        "dps": 1041.676359738723,
+        "delta": -10.297289137587313,
+        "hit": 10,
+        "set": "1 Soulforge Armor pieces worn, no bonus active",
+        "slot": "waist",
+        "source": "Vendor: Mokvar; Vendor: Deliana"
+      },
+      {
+        "rank": 23,
+        "item": "Left Tusk of Umbrinoth",
+        "id": 278990,
+        "dps": 1041.5474879334788,
+        "delta": -10.42616094283153,
+        "hit": 11,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 24,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 1041.3058097326186,
+        "delta": -10.667839143691708,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 25,
+        "item": "Warden's Signet of Ferocity",
+        "id": 275981,
+        "dps": 1040.8620589762054,
+        "delta": -11.111589900104946,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Rep: The Watchers Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 26,
+        "item": "Ritualforged Breastplate",
+        "id": 280210,
+        "dps": 1040.424726240431,
+        "delta": -11.548922635879308,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 27,
+        "item": "Dawn Armor",
+        "id": 252483,
+        "dps": 1040.3439698804802,
+        "delta": -11.62967899583009,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "chest",
+        "source": "Crafted: Leatherworking"
+      },
+      {
+        "rank": 28,
+        "item": "Sentinel's Plate Legguards",
+        "id": 22672,
+        "dps": 1040.2914839161908,
+        "delta": -11.682164960119508,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 29,
+        "item": "Dreamsap Wristguards",
+        "id": 278542,
+        "dps": 1040.2009764595743,
+        "delta": -11.772672416735986,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 30,
+        "item": "Great-Horn Gauntlets",
+        "id": 278537,
+        "dps": 1039.3427605332115,
+        "delta": -12.630888343098832,
+        "hit": 11,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 31,
+        "item": "Legplates of Predatory Instinct",
+        "id": 278411,
+        "dps": 1039.2580397585434,
+        "delta": -12.715609117766917,
+        "hit": 15,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "legs",
+        "source": "Raid: Hyjal Summit"
+      },
+      {
+        "rank": 32,
+        "item": "Gloves of Bitter Service",
+        "id": 278464,
+        "dps": 1039.1574422484935,
+        "delta": -12.816206627816882,
+        "hit": 11,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 33,
+        "item": "Sentinel's Chain Leggings",
+        "id": 22748,
+        "dps": 1039.1351938702014,
+        "delta": -12.838455006108916,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "legs",
+        "source": "Vendor: Illiyana Moonblaze (Warsong Gulch vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 34,
+        "item": "Breastplate of Bloodthirst",
+        "id": 12757,
+        "dps": 1038.7538345795756,
+        "delta": -13.21981429673474,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "chest",
+        "source": "Quest: Breastplate of Bloodthirst"
+      },
+      {
+        "rank": 35,
+        "item": "Grovewalker Treads",
+        "id": 278211,
+        "dps": 1038.1002490021053,
+        "delta": -13.873399874205006,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 36,
+        "item": "Boots of Emerald Lightning",
+        "id": 278444,
+        "dps": 1037.327244760553,
+        "delta": -14.646404115757377,
+        "hit": 12,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 37,
+        "item": "Songwood Grasps",
+        "id": 278941,
+        "dps": 1035.474365400589,
+        "delta": -16.499283475721313,
+        "hit": 19,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Band of Fallen Ambition -\u003e Loop of Lingering Echoes"
+        ],
+        "slot": "hands",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 38,
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "dps": 1034.9753025782063,
+        "delta": -16.998346298104025,
+        "hit": 10,
+        "swaps": [
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "set": "1 Bloodmail Regalia pieces worn, no bonus active",
+        "slot": "feet",
+        "source": "Dungeon: Scholomance"
+      },
+      {
+        "rank": 39,
+        "item": "Blackmaw Chopper",
+        "id": 278669,
+        "dps": 994.0627076683508,
+        "delta": -57.91094120795958,
+        "hit": 15,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 40,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 979.688523928747,
+        "delta": -72.2851249475633,
+        "hit": 15,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt",
+          "Moonsplitter Cord -\u003e Worldbreaker Belt"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 41,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 951.0341502983266,
+        "delta": -100.93949857798373,
+        "hit": 10,
+        "swaps": [
+          "Drape of the Black March -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ]
+  }
+}

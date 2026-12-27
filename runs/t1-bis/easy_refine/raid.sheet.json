@@ -1,0 +1,118 @@
+{
+  "stats": [
+    {
+      "group": "Stats",
+      "name": "Health",
+      "value": 7006
+    },
+    {
+      "group": "Stats",
+      "name": "Mana",
+      "value": 5342
+    },
+    {
+      "group": "Attributes",
+      "name": "Strength",
+      "value": 596
+    },
+    {
+      "group": "Attributes",
+      "name": "Agility",
+      "value": 264
+    },
+    {
+      "group": "Attributes",
+      "name": "Stamina",
+      "value": 367
+    },
+    {
+      "group": "Attributes",
+      "name": "Intellect",
+      "value": 274
+    },
+    {
+      "group": "Attributes",
+      "name": "Spirit",
+      "value": 157
+    },
+    {
+      "group": "Physical",
+      "name": "Attack Power",
+      "value": 1619
+    },
+    {
+      "group": "Physical",
+      "name": "Melee Hit",
+      "value": 8,
+      "percent": true
+    },
+    {
+      "group": "Physical",
+      "name": "Melee Crit",
+      "value": 31.0584,
+      "percent": true
+    },
+    {
+      "group": "Physical",
+      "name": "Melee Haste",
+      "value": 2.0100000000000007,
+      "percent": true
+    },
+    {
+      "group": "Physical",
+      "name": "Expertise",
+      "value": 6.6000000000000005,
+      "percent": true
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Damage",
+      "value": 470.4
+    },
+    {
+      "group": "Spell",
+      "name": "Holy Spell Damage",
+      "value": 596.4,
+      "school": 126
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Hit",
+      "value": 8,
+      "percent": true
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Hit Holy",
+      "value": 8,
+      "percent": true
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Crit",
+      "value": 23.0758,
+      "percent": true
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Haste",
+      "value": 2.0100000000000007,
+      "percent": true
+    },
+    {
+      "group": "Spell",
+      "name": "Spell Piercing",
+      "value": 0
+    },
+    {
+      "group": "Spell",
+      "name": "MP5",
+      "value": 81
+    }
+  ],
+  "gear_hit": 50,
+  "hit_cap": 50,
+  "gear_exp": 66,
+  "exp_cap": 65,
+  "link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH9sG3cV97uzz988N4n9jZNevk2b261pk6Np7XODslDRtC7dshEwyfbPBFqvySXxcHLR3aU/kICE8GOMrfuDKagB0kEmVEWDapFAbdkQGoQN0CQEbGyVBpNhEkggRidA8h8LurOdnB3HXqESX0X23fde3r3P5/ve5z0ZowTCIIIEp2ACpmEW4CkAyonA5u4g/jDHPo1B8tR6WPx7EwbJL9fD4msC+sm762EMktX5iPjOBzBI/rQeFv/YgEHy1ccj4j+cnS+8Gxbno+gnL89HMEienI/kPfxwPSz+oQH95MvzEfSTJx93Pl9fAPSTZ78HGCQLcxHxrw3oQz9Z/j7IfeGX0p1/y8T+dbr3p89GUq9egEWov3FsYfjaQ29cgGe0ZW0F6lcuw2Pp15cbL6TfWm58Ez6ffhuuXW48LuSxXefaYz0x5y+mdvfEEt2xHjWRiMXjaiyeiMUTPfGXOP+vOC7L/XMP9uIB7KB3Yl2WODifmE0h+bU/gHz4LwO4Q0Yki5C/exQ4wskEBfR3J2IW7sddWRCx5diInT6j2bqkWVZ6fEoflbQZUysYqjELJYyuQAQbc8IOxNRMJiOZ2tS47rHYi61ZaMFoytSnpWFdy0jGmJQ0Jie1qVE5iAHkuxMWHsD2LLQhK7EaSo9P2LoxY03pliXXYRAD3fGDPRZ2YVsWWnFnUrPszdAenhkd1yf1KdtjSvcyGRvkHYg3SRADnYS8kcpCI9YPGmd0yTakST2j67SR1WcBkQwmU5J1VpumzawJ624IDm0vXgLmfF9ZAtfbHqWNCJTr87FoTohg4wk9o52XBrWHDVNKnrD6fPQ468fDTMVWZScBGlrkCAqdPLnyvOsIuZiFzUoT4WngZpAjPHPJih1ULbZhSBXWibtzAkPxXgeWZOpaJm1NStOmYesjdtqYYkU8tIPdiTtzQhTp8IQxkxl1ITjgho2TrssgefES0IPsAEo5YTfu2mI2JI2ZxuSGPSFrS7DVramPmbo1IQ0bSdcsQK4uVzUb8nhrYpEsNOCOpDFl6SOm5kDY4P1D5wxzJG1NirzSsV3W0RCrczEHyPMp5cS2p0+72H7clRNEbLlHsyoYuEEJ5LdLoJytnJf0IfYJ/Bj9KLbLu6u6QjEnNGPTA5Ze7gKpHMaGnBDCOiep7LNpy94kTfkRVMt1egnYNwCfAPoY1I4hzcbL34QP0GHckxN2Yas3tpKXYJwdwjaZVcHQKNdjKEucsIF87RJsHqdy0FMsMpOwNSe0YLSQAc5uPqMGkylHW0BZ95fX3Oc4tg64BPTrUB2fNwK8jw1UCViWpZqwPWpY4YzyYpHlghiYNM7ocfrx4kXzClAM54R6DA06opFXOlpvhrDuJikqBNnQiqAcQP6630fRUywNZokU0beAZQHngH62Ogcp9pEtkdbLIa+0lx9WjbMtxakWcar/K868dpTjnAX2GUzQeO1sLo0rQe8uXtxqXGUhKMqmzNA9rA0jSqOj46d9jqggH491OBedAvlFSjlUplPtbHclewdvgDy3DKq8HR7qirttzuhqe8WD8Bh0VElbj9mdyAa1c+V+pGFbG/mkRQPIIyTULpS8RiW+SkzjauuWHkYLbUqNept6flftUaOlJ+C66VG7ca9TRe/trQl1L+4qNz85Y54vi63Pk/C0m76v8iwTZRQDjwY5wqHb+se0jKWrAxjy6BHto72V/xtvCEHkyQ/SIrh92V/Wl+OW+uHK0kYPU7WQkp7HxVB2Ks0kQMlKYcbKp83hmKX+BpBuacEn6XNAr8GWKg/dEEh+ChEBjyh9RKChF8DZeu1LKRFYV07Y996YrzFPFGaDe4uZKxkzdkazbEuyJ3Q30ELhJrUpaVo7L40ZpnTasCfcZ5a6DFUHCzoPdHZbeGtLIAI6g9Pm1IUJJb6J9hUXbT7GKolTA6Sa3C5+2qXsd+r7QR9rX+XanMHtJr8xPLHCjatu6s+4CsNOkl7h6DNcpcZ/e7uWM1oWWLq6DPkJfxWKty1KlPhp3fXiBgu8wHGER5uZ5R1jgN5d5P/qssN/r/L+8vTqyAlybSnBlpzQhJH7HbDShGZJlm1MT+ujtU7jm3wFIofoF3k6z1ck8oPsSE2qtjRCD+QjrO8WZ55tmF9bKmF+bamM+bWlDeYvAluAcu63vMamZmkxqEps8zB+52Z/e05oqyb+eIh1e1OjdkXXOJ/j2z+j+5S9TqKtQKHhsuZVjhKO1n07WNxxxh91oGoEVFE6ieB107rKtRCgefJYaDG4WXffggo5Rr8C9BEoTeQtRPK3SKRTCfx/Uwl/5hZgjve5667+t/nfc9fBjxz65O/wdc6mb3asP+J8+3zR/tbFi876+dE7xtz16lH135x0VPkx5/u/LLu/eHV71n2V/e37bsn+0y/3HCte3651l/PhG3q6v+i5/xRMr7wDnwoNaelR6X7NHNftRwAuQt7zm0cf5IA79cocKH5y+SdwvMH5IakTYtAL/XAPnAv8ZwDKCWdC"
+}

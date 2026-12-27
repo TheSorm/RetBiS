@@ -78,6 +78,7 @@ var (
 	refineFrom   = flag.String("refine-from", "", "a folder with each pool's <pool>.gear.json: skip the slot passes and refine from that gear, tie break included, then write the search's report")
 	setValsOnly  = flag.Bool("set-values-only", false, "with -swap-from, measure only the set bonus values (<pool>.setvalues.json) and skip the swaps")
 	minSetFlag   = flag.String("min-set", "", "name:count, e.g. \"Soulforge Armor:4\": every gear the search holds wears at least count pieces of that item set")
+	minItemsFlag = flag.String("min-items", "", "ids:count, e.g. \"278315,278297,278613:2\": every gear the search holds wears at least count of these items; in place of -min-set, whose rule it shares")
 	buffValsFlag = flag.Bool("buff-values", false, "with -swap-from, measure every raid buff and debuff slot in that gear (<pool>.buffs.json and .md) and stop")
 	buffTieError = flag.Float64("buff-tie-error", 0.02, "with -buff-values, the ± (percent of the mean) a slot's close buffs of different stats are simmed again to")
 	consValsFlag = flag.Bool("consumable-values", false, "with -swap-from, measure every consumable slot in that gear (<pool>.consumes.json and .md) and stop; -buff-tie-error is its tie break's ±")
@@ -90,17 +91,30 @@ var (
 	kitValsFlag  = flag.Bool("kit-values", false, "with -swap-from, sim that gear with raid buffs, consumables and enchants each on or off, all 8 ways (<pool>.kit.json), and stop")
 )
 
-// The -min-set rule, parsed in main: the item set's name and how many of its pieces every searched gear wears.
+// The -min-set rule, parsed in main: the item set's name and how many of its pieces every searched gear wears. Under
+// -min-items the "set" is that list of items instead (minSetItems), and minSetName names it for the logs.
 var (
 	minSetName  string
 	minSetCount int
+	minSetItems map[int32]bool
 )
+
+// Whether c counts toward -min-set or -min-items.
+func inMinSet(c *candidate) bool {
+	if c == nil {
+		return false
+	}
+	if minSetItems != nil {
+		return minSetItems[c.id]
+	}
+	return minSetName != "" && c.set == minSetName
+}
 
 // How many pieces of the -min-set item set g wears.
 func minSetPieces(g gear) int {
 	n := 0
 	for _, c := range g {
-		if c != nil && c.set == minSetName {
+		if inMinSet(c) {
 			n++
 		}
 	}
@@ -243,6 +257,22 @@ func main() {
 			log.Fatalf("-min-set %q: want name:count", *minSetFlag)
 		}
 		minSetName, minSetCount = (*minSetFlag)[:i], n
+	}
+	if *minItemsFlag != "" {
+		i := strings.LastIndex(*minItemsFlag, ":")
+		n, err := strconv.Atoi((*minItemsFlag)[i+1:])
+		if *minSetFlag != "" || i <= 0 || err != nil || n < 1 {
+			log.Fatalf("-min-items %q: want ids:count, and no -min-set", *minItemsFlag)
+		}
+		minSetItems = map[int32]bool{}
+		for _, s := range strings.Split((*minItemsFlag)[:i], ",") {
+			id, err := strconv.Atoi(strings.TrimSpace(s))
+			if err != nil {
+				log.Fatalf("-min-items: %q is not an item id", s)
+			}
+			minSetItems[int32(id)] = true
+		}
+		minSetName, minSetCount = "the -min-items list", n
 	}
 	sim.RegisterAll()
 
@@ -1110,7 +1140,7 @@ func optimize(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 	if !meetsMinSet(g) {
 		for slot, list := range run.bySlot {
 			for _, c := range list {
-				if c.set == minSetName && (g[slot] == nil || g[slot].set != minSetName || c.ep > g[slot].ep) {
+				if inMinSet(c) && (!inMinSet(g[slot]) || c.ep > g[slot].ep) {
 					g[slot] = c
 				}
 			}
@@ -1233,7 +1263,7 @@ func rankSlot(run *poolRun, settings *proto.IndividualSimSettings, enchants map[
 					hitKept++
 				}
 				kept = append(kept, r)
-			} else if minSetCount > 0 && r.c.set == minSetName {
+			} else if minSetCount > 0 && inMinSet(r.c) {
 				kept = append(kept, r)
 			}
 		}

@@ -1,0 +1,1013 @@
+{
+  "raid": {
+    "back": [
+      {
+        "rank": 1,
+        "item": "Omenfur Pelt",
+        "id": 278962,
+        "dps": 1065.0814971135799,
+        "delta": -0,
+        "hit": 13,
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 2,
+        "item": "Eskhandar's Pelt",
+        "id": 18204,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "set": "1 Spirit of Eskhandar pieces worn, no bonus active",
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Chillhowl"
+      },
+      {
+        "rank": 3,
+        "item": "Cloak of the Unerring",
+        "id": 278412,
+        "dps": 1065.3554103412876,
+        "delta": -0,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Tracker Stillwind"
+      },
+      {
+        "rank": 4,
+        "item": "Astral Veil",
+        "id": 278539,
+        "dps": 1063.4900161898347,
+        "delta": -1.5914809237451664,
+        "hit": 11,
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 5,
+        "item": "Arcanoweave Cloak",
+        "id": 272411,
+        "dps": 1061.5598545985115,
+        "delta": -3.521642515068379,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "back",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 6,
+        "item": "Drape of the Black March",
+        "id": 278917,
+        "dps": 1057.883067680729,
+        "delta": -7.198429432850844,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 7,
+        "item": "Drape of the Black Thorn",
+        "id": 278215,
+        "dps": 1055.3602714929855,
+        "delta": -9.721225620594396,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Bandalar, Summit Guardian"
+      },
+      {
+        "rank": 8,
+        "item": "Shroud of Bygone Thrones",
+        "id": 278514,
+        "dps": 1053.986052295675,
+        "delta": -11.095444817904763,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Old Gloomlurker"
+      },
+      {
+        "rank": 9,
+        "item": "Sapphiron Drape",
+        "id": 17078,
+        "dps": 1053.6094650502512,
+        "delta": -11.472032063328697,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 10,
+        "item": "Phantom Commander Cloak",
+        "id": 278259,
+        "dps": 1052.9743586764434,
+        "delta": -12.107138437136427,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 11,
+        "item": "Heliotrope Cloak",
+        "id": 18496,
+        "dps": 1051.7586507478884,
+        "delta": -13.322846365691476,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Dungeon: Dire Maul"
+      },
+      {
+        "rank": 12,
+        "item": "Cloak of Wild Majesty",
+        "id": 280205,
+        "dps": 1051.5082278447403,
+        "delta": -13.573269268839567,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 13,
+        "item": "Cape of the Black Baron",
+        "id": 13340,
+        "dps": 1051.4912499568413,
+        "delta": -13.590247156738542,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 14,
+        "item": "Cloak of the Honor Guard",
+        "id": 20073,
+        "dps": 1050.2558305134055,
+        "delta": -14.825666600174372,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Rep: The League of Arathor Exalted; Vendor: Samuel Hawke (Arathi Basin vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 15,
+        "item": "Cloak of the Verdant Conclave",
+        "id": 278446,
+        "dps": 1046.0640286913672,
+        "delta": -19.017468422212687,
+        "hit": 0,
+        "swaps": [
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "back",
+        "source": "Raid: Hyjal Summit"
+      }
+    ],
+    "chest": [
+      {
+        "rank": 1,
+        "item": "Convergence Plate",
+        "id": 278500,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "chest",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      }
+    ],
+    "feet": [
+      {
+        "rank": 1,
+        "item": "Direclaw Greaves",
+        "id": 278459,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "feet",
+        "source": "Raid: Hyjal Summit"
+      }
+    ],
+    "hands": [
+      {
+        "rank": 1,
+        "item": "Huntmaster's Gauntlets",
+        "id": 278277,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "hands",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      }
+    ],
+    "head": [
+      {
+        "rank": 1,
+        "item": "Helm of the Empty Vessel",
+        "id": 278432,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "head",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      }
+    ],
+    "legs": [
+      {
+        "rank": 1,
+        "item": "Undertow Legplates",
+        "id": 278932,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "legs",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      }
+    ],
+    "main_hand": [
+      {
+        "rank": 1,
+        "item": "Drazhuul, Harvester of Empires",
+        "id": 278678,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 16,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 2,
+        "item": "Wyr'raendor, the Rotcleaver",
+        "id": 278217,
+        "dps": 1052.162148120854,
+        "delta": -12.919348992725872,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 3,
+        "item": "Abysswalker Greathammer",
+        "id": 280206,
+        "dps": 1043.5515382603453,
+        "delta": -21.529958853234575,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 4,
+        "item": "Strataspike",
+        "id": 278614,
+        "dps": 1033.319921203695,
+        "delta": -31.76157590988487,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 5,
+        "item": "Hexcalibur",
+        "id": 278661,
+        "dps": 1026.7392826647804,
+        "delta": -38.342214448799496,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 6,
+        "item": "Worldspine Maul",
+        "id": 278427,
+        "dps": 1025.8095422296499,
+        "delta": -39.27195488392999,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 7,
+        "item": "Destiny",
+        "id": 647,
+        "dps": 1023.9562232218534,
+        "delta": -41.125273891726465,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme; Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 8,
+        "item": "The Blackrock Slicer",
+        "id": 13285,
+        "dps": 1019.7127478412953,
+        "delta": -45.36874927228462,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 9,
+        "item": "Temerabor, Greatsword of Reckoning",
+        "id": 278478,
+        "dps": 1019.2975731141377,
+        "delta": -45.78392399944221,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 10,
+        "item": "Blackmaw Chopper",
+        "id": 278669,
+        "dps": 1010.172252529358,
+        "delta": -54.909244584221824,
+        "hit": 15,
+        "slot": "main_hand",
+        "source": "Raid: The Barrow Deeps, Elder Tangleclaw"
+      },
+      {
+        "rank": 11,
+        "item": "Malown's Slam",
+        "id": 13393,
+        "dps": 1008.4760150270196,
+        "delta": -56.6054820865603,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 12,
+        "item": "Demonshear",
+        "id": 13348,
+        "dps": 1006.4196571884589,
+        "delta": -58.661839925120944,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 13,
+        "item": "Blackblade of Shahram",
+        "id": 12592,
+        "dps": 1002.604366157231,
+        "delta": -62.4771309563489,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 14,
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "dps": 997.0035635278446,
+        "delta": -68.07793358573531,
+        "hit": 15,
+        "slot": "main_hand",
+        "source": "Dungeon: Blackmaw Hold"
+      },
+      {
+        "rank": 15,
+        "item": "Legionite Glaive",
+        "id": 250619,
+        "dps": 966.7103511111549,
+        "delta": -98.37114600242501,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Darkmoon Card: Maelstrom -\u003e Prism of Duality"
+        ],
+        "slot": "main_hand",
+        "source": "Crafted: Blacksmithing"
+      }
+    ],
+    "neck": [
+      {
+        "rank": 1,
+        "item": "Gorget of Remorse",
+        "id": 278475,
+        "dps": 1065.0814971135799,
+        "delta": -0,
+        "hit": 5,
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Nythus the Dreambound"
+      },
+      {
+        "rank": 2,
+        "item": "Locket of Forbidden Love",
+        "id": 279498,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      },
+      {
+        "rank": 3,
+        "item": "Onyxia Tooth Pendant",
+        "id": 18404,
+        "dps": 1060.3080828136112,
+        "delta": -4.7734142999686355,
+        "hit": 10,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "neck",
+        "source": "Raid quest: For All To See; Raid quest: Celebrating Good Times"
+      },
+      {
+        "rank": 4,
+        "item": "King's Covenant",
+        "id": 278495,
+        "dps": 1059.5751615692086,
+        "delta": -5.506335544371268,
+        "hit": 11,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 5,
+        "item": "Skywarden Pendant",
+        "id": 278298,
+        "dps": 1058.921226564847,
+        "delta": -6.160270548732797,
+        "hit": 10,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 6,
+        "item": "Hunter's Trophy",
+        "id": 278980,
+        "dps": 1055.926791947563,
+        "delta": -9.15470516601681,
+        "hit": 16,
+        "swaps": [
+          "Omenfur Pelt -\u003e Drape of the Black March"
+        ],
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 7,
+        "item": "Great Bear's Mark",
+        "id": 278323,
+        "dps": 1055.5352404549697,
+        "delta": -9.546256658610218,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Elder Minderel"
+      },
+      {
+        "rank": 8,
+        "item": "Seed of Unreason",
+        "id": 278271,
+        "dps": 1055.2237358263078,
+        "delta": -9.85776128727207,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Ancient of Decay"
+      },
+      {
+        "rank": 9,
+        "item": "Riptide Pendant",
+        "id": 278933,
+        "dps": 1053.8052106215216,
+        "delta": -11.276286492058262,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: The Barrow Deeps, Well of Sorrow"
+      },
+      {
+        "rank": 10,
+        "item": "Star of Mystaria",
+        "id": 12103,
+        "dps": 1050.9711947164099,
+        "delta": -14.110302397170017,
+        "hit": 13,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "neck",
+        "source": "Dungeon: Stratholme"
+      },
+      {
+        "rank": 11,
+        "item": "Mark of Fordring",
+        "id": 15411,
+        "dps": 1050.7392387585082,
+        "delta": -14.342258355071635,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Quest: In Dreams"
+      },
+      {
+        "rank": 12,
+        "item": "Amulet of the Darkmoon",
+        "id": 19491,
+        "dps": 1050.146798552842,
+        "delta": -14.934698560737843,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Quest: 1200 Tickets - Amulet of the Darkmoon"
+      },
+      {
+        "rank": 13,
+        "item": "Shockseed Amulet",
+        "id": 278546,
+        "dps": 1050.0309208993551,
+        "delta": -15.050576214224748,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 14,
+        "item": "Eskhandar's Collar",
+        "id": 18205,
+        "dps": 1049.8632467976468,
+        "delta": -15.218250315933119,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "set": "2 Spirit of Eskhandar pieces worn; 2-piece bonus active; this piece completes the 2-piece",
+        "slot": "neck",
+        "source": "Raid: Onyxia's Lair, Onyxia"
+      },
+      {
+        "rank": 15,
+        "item": "Whisperchain Amulet",
+        "id": 278453,
+        "dps": 1047.724132768142,
+        "delta": -17.357364345437873,
+        "hit": 0,
+        "swaps": [
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "neck",
+        "source": "Raid: Hyjal Summit, Kathris"
+      }
+    ],
+    "ranged": [
+      {
+        "rank": 1,
+        "item": "Libram of Fervor",
+        "id": 23203,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "ranged",
+        "source": "World Drop",
+        "locked": "world drop"
+      },
+      {
+        "rank": 2,
+        "item": "Libram of Law",
+        "id": 272435,
+        "dps": 1059.1138101282866,
+        "delta": -5.967686985293312,
+        "hit": 0,
+        "slot": "ranged",
+        "source": "Vendor: Pix Xizzix (Blood Moon vendor); PvP",
+        "locked": "PvP"
+      }
+    ],
+    "rings": [
+      {
+        "rank": 1,
+        "item": "Ring of Violet Diamonds",
+        "id": 278921,
+        "dps": 1065.0814971135799,
+        "delta": -0,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: The Barrow Deeps, Amethrax"
+      },
+      {
+        "rank": 2,
+        "item": "Band of Fallen Ambition",
+        "id": 280212,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 16,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      },
+      {
+        "rank": 3,
+        "item": "Ring of Last Light",
+        "id": 278311,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 8,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 4,
+        "item": "Don Julio's Band",
+        "id": 19325,
+        "dps": 1062.832849138222,
+        "delta": -2.248647975357926,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Vendor: Gaelden Hammersmith (Alterac Valley vendor); Vendor: Thanthaldis Snowgleam (Alterac Valley vendor); Vendor: Grunnda Wolfheart (Alterac Valley vendor); Vendor: Jekyll Flandring (Alterac Valley vendor); PvP",
+        "locked": "PvP"
+      },
+      {
+        "rank": 5,
+        "item": "Loop of Lingering Echoes",
+        "id": 278433,
+        "dps": 1059.5500375927759,
+        "delta": -5.531459520803992,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Gharalis the Abyssal"
+      },
+      {
+        "rank": 6,
+        "item": "Warden's Signet of Ferocity",
+        "id": 275981,
+        "dps": 1059.308699398516,
+        "delta": -5.772797715063916,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "rings",
+        "source": "Rep: The Watchers Exalted",
+        "locked": "reputation"
+      },
+      {
+        "rank": 7,
+        "item": "The Uncertain Circle",
+        "id": 278945,
+        "dps": 1059.12040484358,
+        "delta": -5.961092269999881,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: The Barrow Deeps"
+      },
+      {
+        "rank": 8,
+        "item": "Nighthunt Signet",
+        "id": 278547,
+        "dps": 1055.5968826986593,
+        "delta": -9.484614414920543,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit, Sylvestris Dusksong"
+      },
+      {
+        "rank": 9,
+        "item": "Ring of Root and Star",
+        "id": 278506,
+        "dps": 1054.0912629746138,
+        "delta": -10.990234138966116,
+        "hit": 0,
+        "slot": "rings",
+        "source": "Raid: Hyjal Summit"
+      }
+    ],
+    "shoulder": [
+      {
+        "rank": 1,
+        "item": "Pauldrons of Zin-Azshari",
+        "id": 278526,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "shoulder",
+        "source": "Raid: Hyjal Summit, Vaelorian"
+      },
+      {
+        "rank": 2,
+        "item": "Mantle of Desire",
+        "id": 278968,
+        "dps": 1064.0802773877263,
+        "delta": -1.0012197258536162,
+        "hit": 0,
+        "slot": "shoulder",
+        "source": "Raid: The Barrow Deeps, Darlissa"
+      }
+    ],
+    "trinkets": [
+      {
+        "rank": 1,
+        "item": "Darkmoon Card: Maelstrom",
+        "id": 19289,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "trinkets",
+        "source": "Quest: Darkmoon Elementals Deck",
+        "locked": "world drop"
+      },
+      {
+        "rank": 2,
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      },
+      {
+        "rank": 3,
+        "item": "Highborne Research Tablet",
+        "id": 260205,
+        "dps": 1064.9917093488266,
+        "delta": -0.08978776475328232,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: Your Final Reward"
+      },
+      {
+        "rank": 4,
+        "item": "Hand of Justice",
+        "id": 11815,
+        "dps": 1064.3803007232723,
+        "delta": -0.7011963903075866,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Depths"
+      },
+      {
+        "rank": 5,
+        "item": "Blackhand's Breadth",
+        "id": 13965,
+        "dps": 1062.7974915841223,
+        "delta": -2.284005529457545,
+        "hit": 0,
+        "slot": "trinkets",
+        "source": "Quest: For The Horde!; Quest: General Drakkisath's Demise"
+      },
+      {
+        "rank": 6,
+        "item": "Left Tusk of Umbrinoth",
+        "id": 278990,
+        "dps": 1062.3387584360664,
+        "delta": -2.7427386775134437,
+        "hit": 11,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      },
+      {
+        "rank": 7,
+        "item": "Prism of Duality",
+        "id": 278304,
+        "dps": 1062.250136475782,
+        "delta": -2.831360637797843,
+        "hit": 12,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "trinkets",
+        "source": "Raid: Hyjal Summit, Anara Chillwind"
+      },
+      {
+        "rank": 8,
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "dps": 1062.0993338636226,
+        "delta": -2.982163249957239,
+        "hit": 10,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt"
+        ],
+        "slot": "trinkets",
+        "source": "Dungeon: Blackrock Spire"
+      }
+    ],
+    "waist": [
+      {
+        "rank": 1,
+        "item": "Worldbreaker Belt",
+        "id": 278989,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "waist",
+        "source": "Raid: The Barrow Deeps, Umbrinoth"
+      }
+    ],
+    "wrist": [
+      {
+        "rank": 1,
+        "item": "Bracers of Borrowed Power",
+        "id": 280211,
+        "dps": 1065.9721589634287,
+        "delta": -0,
+        "hit": 0,
+        "swaps": [
+          "Gorget of Remorse -\u003e Locket of Forbidden Love",
+          "Omenfur Pelt -\u003e Eskhandar's Pelt",
+          "Ring of Violet Diamonds -\u003e Ring of Last Light"
+        ],
+        "slot": "wrist",
+        "source": "Raid: Hyjal Summit, Valdrus Blackthorne"
+      }
+    ]
+  }
+}

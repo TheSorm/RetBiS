@@ -318,7 +318,7 @@ func solve(p *plan, allow func(gi int, o *option) bool) (picks, float64) {
 	pieces := func(o *option) int {
 		n := 0
 		for _, c := range o.slots {
-			if minSetCount > 0 && c != nil && c.set == minSetName {
+			if minSetCount > 0 && inMinSet(c) {
 				n++
 			}
 		}
