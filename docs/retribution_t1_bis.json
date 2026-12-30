@@ -22495,8 +22495,18 @@
      },
      {
       "boss": "Sylvestris Dusksong",
-      "creature_type": "Humanoid",
-      "creature_family": "Elf",
+      "targets": [
+       {
+        "name": "Sylvestris Dusksong",
+        "creature_type": "Humanoid",
+        "creature_family": "Elf"
+       },
+       {
+        "name": "Stormwraith",
+        "creature_type": "Beast",
+        "creature_family": "Winged"
+       }
+      ],
       "areas": [
        "Forest",
        "Mountain",
@@ -22505,96 +22515,88 @@
       "fight_seconds": 186,
       "fight_variation_seconds": 23,
       "fight_preset": false,
-      "note": "The guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow",
+      "note": "Sylvestris alone for the first 24% of the fight, then her hippogryph Stormwraith alone, and from 46% on both together, with the raid on Stormwraith and areas hitting both\nThe guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow",
       "sets": {
        "Tier 1": {
-        "plain_dps": 1085.7,
-        "set_dps": 1085.7,
-        "dps": 1085.7,
-        "gain_against_boss": 0,
-        "items": [],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1101.5,
-        "set_dps": 1104.9,
-        "dps": 1109.9,
-        "gain_against_boss": 8.4,
+        "plain_dps": 1119.7,
+        "set_dps": 1119.7,
+        "dps": 1153.4,
+        "gain_against_boss": 33.7,
         "items": [
          {
-          "item": "Eskhandar's Pelt",
-          "id": 18204,
-          "wowhead": "https://www.wowhead.com/forever/item=18204",
+          "item": "Libram of the Wild Sky",
+          "id": 278278,
+          "wowhead": "https://www.wowhead.com/forever/item=278278",
           "quality": "epic",
-          "item_level": 65,
+          "item_level": 70,
           "hit_rating": 0,
           "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259867",
-          "slot": "back",
-          "source": "Raid: The Barrow Deeps, Chillhowl",
-          "gain_dps": 27.4,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Cloak of the Verdant Conclave",
-          "replaces_id": 278446
+          "source_link": "https://www.wowhead.com/forever/npc=257638",
+          "slot": "ranged",
+          "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+          "gain_dps": 3.7,
+          "replaces": "Libram of Fervor",
+          "replaces_id": 23203
          },
          {
-          "item": "Eskhandar's Collar",
-          "id": 18205,
-          "wowhead": "https://www.wowhead.com/forever/item=18205",
-          "quality": "epic",
-          "item_level": 68,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=10184",
-          "slot": "neck",
-          "source": "Raid: Onyxia's Lair, Onyxia",
-          "gain_dps": 9.5,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Locket of Forbidden Love",
-          "replaces_id": 279498
-         },
-         {
-          "item": "Armplates of Dominion",
-          "id": 278685,
-          "wowhead": "https://www.wowhead.com/forever/item=278685",
-          "quality": "epic",
-          "item_level": 75,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "wrist",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "gain_dps": 8.8,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Destructive Bindings",
-          "replaces_id": 278948,
-          "gives_back": "+1.1% expertise"
-         },
-         {
-          "item": "Mortal King Legguards",
-          "id": 278486,
-          "wowhead": "https://www.wowhead.com/forever/item=278486",
+          "item": "Wild God's Favor",
+          "id": 278487,
+          "wowhead": "https://www.wowhead.com/forever/item=278487",
           "quality": "epic",
           "item_level": 72,
           "hit_rating": 0,
           "source_category": "Raid",
           "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "legs",
+          "slot": "trinkets",
           "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 6.6,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Undertow Legplates",
-          "replaces_id": 278932,
-          "gives_back": "+1.3% expertise"
+          "gain_dps": 1.2,
+          "replaces": "Darkmoon Card: Maelstrom",
+          "replaces_id": 19289
          }
         ],
-        "consumables": [],
+        "consumables": [
+         {
+          "consumable": "Potion of Beast Slaying",
+          "id": 250955,
+          "wowhead": "https://www.wowhead.com/forever/item=250955",
+          "slot": "Potion before the pull",
+          "gain_dps": 29.7
+         }
+        ],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1127,
+        "set_dps": 1130.4,
+        "dps": 1162.8,
+        "gain_against_boss": 35.8,
+        "items": [
+         {
+          "item": "Wild God's Favor",
+          "id": 278487,
+          "wowhead": "https://www.wowhead.com/forever/item=278487",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "trinkets",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 1.2,
+          "replaces": "Hand of Justice",
+          "replaces_id": 11815
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Potion of Beast Slaying",
+          "id": 250955,
+          "wowhead": "https://www.wowhead.com/forever/item=250955",
+          "slot": "Potion before the pull",
+          "gain_dps": 30.4
+         }
+        ],
         "already_worn": [
          {
           "item": "Pauldrons of Shattered Summits",
@@ -22607,10 +22609,10 @@
           "source_link": "https://www.wowhead.com/forever/npc=259913",
           "slot": "shoulder",
           "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.4
+          "more_dps_here": 3.3
          }
         ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },

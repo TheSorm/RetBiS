@@ -394,62 +394,38 @@
   {
     "boss": 3340,
     "name": "Sylvestris Dusksong",
-    "none": 1101.4611751283396,
-    "base": 1104.8549200449427,
-    "dps": 1109.946124286144,
-    "bound": 1.1048549200449427,
+    "none": 1127.0293881011035,
+    "base": 1130.3853755759367,
+    "dps": 1162.8155583341581,
+    "bound": 1.1303853755759368,
     "items": [
       {
-        "slot": "neck",
-        "from": 279498,
-        "to": 18205,
-        "item": "Eskhandar's Collar",
-        "gain": 9.46939061150988,
-        "group": 1,
-        "group_gain": 5.09120424120124
-      },
-      {
-        "slot": "back",
-        "from": 278446,
-        "to": 18204,
-        "item": "Eskhandar's Pelt",
-        "gain": 27.448076566585996,
-        "group": 1,
-        "group_gain": 5.09120424120124
-      },
-      {
-        "slot": "wrist",
-        "from": 278948,
-        "to": 278685,
-        "item": "Armplates of Dominion",
-        "gain": 8.848169173326369,
-        "repair": true,
-        "group": 1,
-        "group_gain": 5.09120424120124
-      },
-      {
-        "slot": "legs",
-        "from": 278932,
-        "to": 278486,
-        "item": "Mortal King Legguards",
-        "gain": 6.558996939415238,
-        "repair": true,
-        "group": 1,
-        "group_gain": 5.09120424120124
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 278487,
+        "item": "Wild God's Favor",
+        "gain": 1.2265294566486773
       }
     ],
-    "consumables": [],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250955,
+        "item": "Potion of Beast Slaying",
+        "gain": 30.43836904313298
+      }
+    ],
     "worn": [
       {
         "slot": "shoulder",
         "to": 278915,
         "item": "Pauldrons of Shattered Summits",
-        "gain": 3.3572244584270265
+        "gain": 3.307900965936369
       }
     ],
-    "hit": 53,
+    "hit": 54,
     "hit_cap": 50,
-    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
   },
   {
     "boss": 3345,

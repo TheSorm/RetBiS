@@ -1186,3 +1186,48 @@ created by runtime.gcBgMarkStartWorkers in goroutine 1
 20:32:24 [raid] around head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
 20:44:42 Umbrinoth: 1432.8 with no type or zone, 1432.8 -> 1516.9 DPS with Moonsplitter Cord (group 1, +4.8 together), Loop of Lingering Echoes (group 2, +30.7 together), Band of the Bound Wyrm (group 1, +4.8 together), Right Tusk of Umbrinoth (group 2, +30.7 together), Abysswalker Greathammer +29.9, Potion of Demon Slaying +21.2
 20:44:42 [raid] done
+15:59 resuming from runs/t1-bis/raids/sims.cache
+15:59:14 cache: 9677 sims from an earlier run in runs/t1-bis/raids/sims.cache
+15:59:14 [raid] around head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+16:01:17 running 5000 iterations took 16.3247402s
+16:01:18 running 5000 iterations took 17.760217s
+16:01:19 running 5000 iterations took 18.6691537s
+16:01:20 running 5000 iterations took 19.6412871s
+16:01:21 running 5000 iterations took 20.9108708s
+16:01:22 running 5000 iterations took 21.3079821s
+16:01:22 running 5000 iterations took 21.6689006s
+16:01:24 running 5000 iterations took 23.577487s
+16:01:30 running 5000 iterations took 13.1928148s
+16:01:30 running 5000 iterations took 12.0230011s
+16:02:13 running 5000 iterations took 7.3299579s
+16:03:53 running 5000 iterations took 18.1061504s
+16:03:54 running 5000 iterations took 19.0806645s
+16:03:54 running 5000 iterations took 19.5082317s
+16:03:55 running 5000 iterations took 19.5745349s
+16:03:55 running 5000 iterations took 19.8001052s
+16:03:55 running 5000 iterations took 20.2949045s
+16:03:56 running 5000 iterations took 20.7576952s
+16:03:59 running 5000 iterations took 23.7570837s
+16:04:06 running 5000 iterations took 12.0301231s
+16:04:07 running 5000 iterations took 13.4352496s
+16:04:48 running 5000 iterations took 7.2777012s
+16:06:15 running 5000 iterations took 20.1383612s
+16:06:16 running 5000 iterations took 20.3173844s
+16:06:16 running 5000 iterations took 20.4122029s
+16:06:16 running 5000 iterations took 20.5453705s
+16:06:17 running 5000 iterations took 21.4060901s
+16:06:17 running 5000 iterations took 21.5950576s
+16:06:18 running 5000 iterations took 22.3815517s
+16:06:18 running 5000 iterations took 22.4333798s
+16:06:30 running 5000 iterations took 14.1736066s
+16:06:30 running 5000 iterations took 14.2348432s
+16:08:15 running 5000 iterations took 14.2925296s
+16:08:15 running 5000 iterations took 14.3412979s
+16:08:15 running 5000 iterations took 14.3766118s
+16:08:15 running 5000 iterations took 14.5924144s
+16:08:15 running 5000 iterations took 14.9121193s
+16:08:15 running 5000 iterations took 15.0483772s
+16:08:16 running 5000 iterations took 15.3079443s
+16:09:29 Sylvestris Dusksong: 1119.7 with no type or zone, 1119.7 -> 1153.4 DPS with Wild God's Favor +1.2, Libram of the Wild Sky +3.7, Potion of Beast Slaying +29.7
+16:09:29 [raid] trying each boss's changes on the others
+16:09:29 [raid] done

@@ -43,8 +43,11 @@ import (
 // unless the fights file has mana_potions: then it is drunk before the pull only, and every potion in the fight, the
 // unchanged set's too, is a mana potion (Umbrinoth, whose long fight drains the mana; user, 2026-12-29).
 //
+// A boss with targets in the fights file is fought in its phases, one creature after the other or several at once
+// (phases.go), and an item counts as the boss's if it has a bonus against any of them.
+//
 // -boss-keep takes the changes of an earlier result instead of searching, and sims them and their worth again. One within
-// the bound still goes, and the bosses left out by -boss-names keep that result.
+// the bound still goes. With or without it, the bosses left out by -boss-names keep their earlier result.
 //
 // Each boss also gets the set's DPS in the same fight with no creature type, family or zone, so what the set already
 // wears against the boss counts in its gain there (against an Undead or a Demon that fight keeps Exorcism, exorcismFight), and each item it keeps that has a bonus against the boss gets how much
@@ -73,15 +76,16 @@ const (
 )
 
 type bossFight struct {
-	ID          int     `json:"id"`
-	Name        string  `json:"name"`
-	MobType     string  `json:"mob_type"`
-	Family      string  `json:"family"`
-	Duration    float64 `json:"duration"`
-	Variation   float64 `json:"variation"`
-	Preset      string  `json:"preset"`
-	ManaPotions bool    `json:"mana_potions"` // one slaying potion before the pull, then mana potions only
-	Room        int32   `json:"room"`         // the place in the raid the boss stands in, with areas of its own; 0 is the raid itself
+	ID          int          `json:"id"`
+	Name        string       `json:"name"`
+	MobType     string       `json:"mob_type"`
+	Family      string       `json:"family"`
+	Duration    float64      `json:"duration"`
+	Variation   float64      `json:"variation"`
+	Preset      string       `json:"preset"`
+	ManaPotions bool         `json:"mana_potions"` // one slaying potion before the pull, then mana potions only
+	Room        int32        `json:"room"`         // the place in the raid the boss stands in, with areas of its own; 0 is the raid itself
+	Targets     []bossTarget `json:"targets"`      // the creatures of a boss with phases (phases.go), instead of mob_type and family
 }
 
 type bossFile struct {
@@ -159,8 +163,13 @@ func fightSettings(base *proto.IndividualSimSettings, db *proto.UIDatabase, zone
 		}
 		return s
 	}
+	if len(f.Targets) > 0 {
+		enc.Targets = phaseTargets(enc.Targets[0], f)
+		judgeAgain(s)
+		return s
+	}
 	for _, t := range enc.Targets {
-		t.MobType, t.CreatureFamily = bossType(f), bossFamily(f)
+		t.MobType, t.CreatureFamily = mobType(f.Name, f.MobType), creatureFamily(f.Name, f.Family)
 	}
 	return s
 }
@@ -173,10 +182,10 @@ func plainFight(fight *proto.IndividualSimSettings) *proto.IndividualSimSettings
 // The plain fight a boss's gain is measured from. The rotation casts Exorcism on Undead and Demons alone, so against one
 // of them the plain fight's targets are whichever of the two no item in g has a bonus against: Exorcism is in it, and only
 // the gear and consumables make the gain (user, 2026-12-29).
-func exorcismFight(fight *proto.IndividualSimSettings, db *proto.UIDatabase, boss proto.MobType, g gear) *proto.IndividualSimSettings {
+func exorcismFight(fight *proto.IndividualSimSettings, db *proto.UIDatabase, boss []proto.MobType, g gear) *proto.IndividualSimSettings {
 	s := plainFight(fight)
 	types := []proto.MobType{proto.MobType_MobTypeUndead, proto.MobType_MobTypeDemon}
-	if !slices.Contains(types, boss) {
+	if !slices.ContainsFunc(types, func(t proto.MobType) bool { return slices.Contains(boss, t) }) {
 		return s
 	}
 	for _, t := range types {
@@ -227,57 +236,61 @@ func fightWithout(fight *proto.IndividualSimSettings, mobType, family, zone bool
 	return s
 }
 
-func bossType(f bossFight) proto.MobType {
-	v, ok := proto.MobType_value["MobType"+f.MobType]
+func mobType(boss, name string) proto.MobType {
+	v, ok := proto.MobType_value["MobType"+name]
 	if !ok {
-		log.Fatalf("%s: unknown mob type %q", f.Name, f.MobType)
+		log.Fatalf("%s: unknown mob type %q", boss, name)
 	}
 	return proto.MobType(v)
 }
 
-func bossFamily(f bossFight) proto.CreatureFamily {
-	if f.Family == "" {
+func creatureFamily(boss, name string) proto.CreatureFamily {
+	if name == "" {
 		return proto.CreatureFamily_CreatureFamilyUnknown
 	}
-	v, ok := proto.CreatureFamily_value["CreatureFamily"+f.Family]
+	v, ok := proto.CreatureFamily_value["CreatureFamily"+name]
 	if !ok {
-		log.Fatalf("%s: unknown creature family %q", f.Name, f.Family)
+		log.Fatalf("%s: unknown creature family %q", boss, name)
 	}
 	return proto.CreatureFamily(v)
 }
 
-// Whether the item has a bonus against the boss or in its raid.
+// The creature types and families of all the boss's targets.
+func bossTypes(f bossFight) (types []proto.MobType, families []proto.CreatureFamily) {
+	targets := f.Targets
+	if len(targets) == 0 {
+		targets = []bossTarget{{MobType: f.MobType, Family: f.Family}}
+	}
+	for _, t := range targets {
+		types = append(types, mobType(f.Name, t.MobType))
+		if t.Family != "" {
+			families = append(families, creatureFamily(f.Name, t.Family))
+		}
+	}
+	return types, families
+}
+
+// Whether the item has a bonus against one of the boss's targets or in its raid.
 func bossItem(it *proto.UIItem, zone *proto.UIZone, f bossFight) bool {
-	if slices.Contains(it.MobTypes, bossType(f)) || f.Family != "" && slices.Contains(it.CreatureFamilies, bossFamily(f)) {
-		return true
-	}
-	for _, a := range it.AreaTypes {
-		if slices.Contains(zone.AreaTypes, a) {
-			return true
-		}
-	}
-	for _, o := range it.ScalingOptions {
-		for _, m := range o.MobTypeStats {
-			if slices.Contains(m.MobTypes, bossType(f)) {
-				return true
-			}
-		}
-	}
-	return false
+	types, families := bossTypes(f)
+	return slices.ContainsFunc(types, func(t proto.MobType) bool { return hasTypeBonus(it, t) }) ||
+		slices.ContainsFunc(families, func(c proto.CreatureFamily) bool { return slices.Contains(it.CreatureFamilies, c) }) ||
+		slices.ContainsFunc(it.AreaTypes, func(a proto.AreaType) bool { return slices.Contains(zone.AreaTypes, a) })
 }
 
 // The consumables with a bonus against the boss or in its raid, by field. The holy waters hurt Undead alone.
 func bossConsumables(db *proto.UIDatabase, zone *proto.UIZone, f bossFight) map[consField][]*proto.Consumable {
 	out := map[consField][]*proto.Consumable{}
+	types, _ := bossTypes(f)
 	for _, c := range db.Consumables {
 		match := false
 		for _, m := range c.MobTypeStats {
-			match = match || slices.Contains(m.MobTypes, bossType(f))
+			match = match || slices.ContainsFunc(types, func(t proto.MobType) bool { return slices.Contains(m.MobTypes, t) })
 		}
 		for _, z := range c.ZoneStats {
 			match = match || slices.Contains(z.ZoneIds, zone.Id)
 		}
-		if f.MobType == "Undead" && (c.Id == 13180 || c.Id == 22151) {
+		if slices.Contains(types, proto.MobType_MobTypeUndead) && (c.Id == 13180 || c.Id == 22151) {
 			match = true
 		}
 		if !match {
@@ -764,9 +777,14 @@ func (r *bossRun) worn(base, cur bossState, curDps float64, other *candidate, db
 	return out
 }
 
-// A link that opens the settings with gear g in the live sim, as -sheet writes it.
+// A link that opens the settings with gear g in the live sim, as -sheet writes it. The live sim does not know a boss's
+// phases (phases.go) and would keep every target up all fight, so the link holds only the last, which the raid ends on.
 func simLink(s *proto.IndividualSimSettings, g gear, enchants map[proto.ItemSlot]int32) string {
 	s = goproto.Clone(s).(*proto.IndividualSimSettings)
+	if ts := s.Encounter.Targets; len(ts) > 1 && slices.ContainsFunc(ts, func(t *proto.Target) bool { return phased[t.Id] }) {
+		s.Encounter.Targets = ts[len(ts)-1:]
+		s.Encounter.Targets[0].TargetInputs = nil
+	}
 	s.Player.Equipment = equipment(g, enchants)
 	s.ApiVersion = core.GetCurrentProtoVersion()
 	bin, err := goproto.Marshal(s)
@@ -784,6 +802,7 @@ func bossValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 	must(err)
 	var file bossFile
 	must(json.Unmarshal(data, &file))
+	registerPhases(file)
 	only := parseIDs(*bossNames)
 	pool := strings.Split(*poolsFlag, ",")[0]
 
@@ -856,6 +875,11 @@ func bossValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		data, err := os.ReadFile(*bossKeepFrom)
 		must(err)
 		must(json.Unmarshal(data, &kept))
+	} else if len(only) > 0 {
+		// A search of some bosses leaves the others' earlier results in the file.
+		if data, err := os.ReadFile(filepath.Join(*outDir, pool+".bosses.json")); err == nil {
+			must(json.Unmarshal(data, &kept))
+		}
 	}
 	// The start with the changes kept has for the boss.
 	keptState := func(id int) bossState {
@@ -953,8 +977,9 @@ func bossValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 				}
 			}
 			base := r.sim([]bossState{start}, bossScreenIters, *bossError, nil)[0]
+			types, _ := bossTypes(f)
 			var none float64
-			simAll(r.fight, enchants, []job{{g: g, iters: bossScreenIters, target: *bossError, out: &none, settings: exorcismFight(r.fight, db, bossType(f), g)}})
+			simAll(r.fight, enchants, []job{{g: g, iters: bossScreenIters, target: *bossError, out: &none, settings: exorcismFight(r.fight, db, types, g)}})
 			b := &found{f: f, r: r, none: none, base: base, bound: base * *targetError / 100}
 			if r.keep {
 				b.cur = keptState(f.ID)

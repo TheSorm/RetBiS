@@ -144,7 +144,7 @@ function raids(R, labels) {
       "gain_dps is what the changed set loses without that change alone, so the gains need not add up to dps - set_dps; swaps that need each other share a group, and group_gain_dps is what the set loses without all of it. Changes within 0.1% of DPS are left out. already_worn lists " +
       "the set's own items with a bonus against the boss: more_dps_here is what that bonus is worth there.",
     forever_commit: R.forever, target_error_pct: R.te,
-    raids: R.raids.map(r => ({ raid: r.n, bosses: r.bosses.map(b => ({ boss: b.n, creature_type: b.t, ...(b.f ? { creature_family: b.f } : {}),
+    raids: R.raids.map(r => ({ raid: r.n, bosses: r.bosses.map(b => ({ boss: b.n, ...(b.ts ? { targets: b.ts.map(t => ({ name: t.n, creature_type: t.t, ...(t.f ? { creature_family: t.f } : {}) })) } : { creature_type: b.t, ...(b.f ? { creature_family: b.f } : {}) }),
       areas: b.a,
       fight_seconds: b.d, fight_variation_seconds: b.v, fight_preset: !!b.p, ...(b.note ? { note: b.note } : {}),
       sets: Object.fromEntries(b.sets.map((s, i) => [labels[i], s && { plain_dps: s.n, set_dps: s.b, dps: s.d, gain_against_boss: r1(s.d - s.n), items: s.items.map(x => row(x, true)),

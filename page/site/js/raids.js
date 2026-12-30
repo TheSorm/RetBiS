@@ -39,7 +39,8 @@ const bossName = b => (b.np.length > 1 ? b.n.split(" and ") : [b.n])
 
 function bossCard(b, i) {
   const s = b.sets[i];
-  const fight = [b.f ? `${b.t} (${b.f})` : b.t, `${minutes(b.d)} ± ${b.v} s`, b.p ? "Fight preset" : ""].filter(Boolean).join(" · ");
+  const type = t => t.f ? `${t.t} (${t.f})` : t.t;
+  const fight = [(b.ts || [b]).map(type).join(" + "), `${minutes(b.d)} ± ${b.v} s`, b.p ? "Fight preset" : ""].filter(Boolean).join(" · ");
   // The + is against the same fight with no creature type or zone but with Exorcism where the boss allows it, so what the set already wears against the boss
   // counts too, with or without swaps (user, 2026-12-29).
   const gain = s ? s.d - s.n : 0;
@@ -53,8 +54,9 @@ function bossCard(b, i) {
 }
 
 // The box on top of a raid's page: where the fight lengths come from and what the fights hold (user, 2026-12-29).
-// A boss with its own fight in the sim is named on its raid's page only.
+// A boss with its own fight in the sim or with phases is named on its raid's page only.
 const PRESET_NOTE = {
+  "Sylvestris Dusksong": "Sylvestris alone at first, then Stormwraith alone from 25% of the fight, then both together from 46% on, with you on Stormwraith. The WoWSims link has Stormwraith only.",
   Umbrinoth: "WoWSims fight preset with his waves of adds.",
   Onyxia: "WoWSims fight preset of her first ground phase, no adds and no air phase.",
 };

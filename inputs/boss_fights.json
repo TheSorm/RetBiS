@@ -5,6 +5,7 @@
 		"duration is the 75th percentile kill in seconds, a clean kill (user, 2026-12-29: many of the long ones have deaths and the like); variation is half the time between the 95th and the 50th percentile kills",
 		"mob_type is the boss's creature type on Wowhead; family is the group some items check, from the Forever repo's evidence (EV-0297 Elf, EV-0323 Winged, commit bc237c488c Dinosaur and Earth Elemental) or Warcraft Logs hits: Plant from Rotcleaver procs at three times the damage (Ancient of Decay 3, Old Gloomlurker 6), Aquatic from 61 Lightning Strikes at twice the damage on Well of Sorrow",
 		"preset is the sim's own fight, used instead of one plain target",
+		"targets are the creatures of a boss that come and go, the one at the pull first, and the raid stays on its target until that one leaves: up holds the shares of the fight each can be hit in, and debuffs the seconds until the raid's debuffs are on it (without it they stay off). Sylvestris: one kill of 168.4 s (2026-12-30, 20 players): she leaves at 40.3 s with 79% health, Stormwraith lands at 41.6 s, and she mounts it at 78.0 s with 59%; they share one health pool and die together, and both Retribution Paladins stayed on Stormwraith and put their judgement on it as it landed. warcrafttavern.com/forever/guides/sylvestris-dusksong gives the same switches by health, 75-80% and 60%, so they move with the kill time. The raid's judgements were not put back on her",
 		"room is the zone id of the place inside the raid the boss stands in, which counts as its own areas and the raid's (EV-0315); without one the boss stands in the raid itself. From the location and biome tables of warcrafttavern.com/forever/guides/hyjal-summit and barrow-deeps (2026-12-29), matched to the game files' areas. In The Barrow Deeps the guide names no room, so it is one with those areas: Lucent Grotto counts the same as Shimmering Cavern, Fungi Forest and Lair of the Seer as Blackmaw Den, Vault of Chains as Vor'danar Prison"
 	],
 	"raids": [
@@ -148,8 +149,23 @@
 					"id": 3340,
 					"npc": [257638],
 					"name": "Sylvestris Dusksong",
-					"mob_type": "Humanoid",
-					"family": "Elf",
+					"targets": [
+						{
+							"npc": 257638,
+							"name": "Sylvestris Dusksong",
+							"mob_type": "Humanoid",
+							"family": "Elf",
+							"up": [{ "from": 0, "to": 0.239, "debuffs": 0 }, { "from": 0.463, "to": 1 }]
+						},
+						{
+							"npc": 250071,
+							"name": "Stormwraith",
+							"mob_type": "Beast",
+							"family": "Winged",
+							"up": [{ "from": 0.247, "to": 1, "debuffs": 2 }]
+						}
+					],
+					"note": "Sylvestris alone for the first 24% of the fight, then her hippogryph Stormwraith alone, and from 46% on both together, with the raid on Stormwraith and areas hitting both",
 					"room": 16590,
 					"duration": 186,
 					"variation": 23,

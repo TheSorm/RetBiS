@@ -3,7 +3,7 @@
 //   te, forever  each sim's ± in percent of DPS, and the Forever version they ran on
 //   raids        each raid's name, its zone on Warcraft Logs (lz) and its bosses, in the fights file's order, each { n name, np its Wowhead npc ids, ic its portrait, t creature type,
 //                a the areas its place in the raid counts as,
-//                f family, d and v the fight's length and its ± in seconds, p whether the sim's own fight for it ran,
+//                f family, or ts instead of both, the { n name, t, f } of each creature of a boss with phases, d and v the fight's length and its ± in seconds, p whether the sim's own fight for it ran,
 //                note, sets }; sets holds one entry per gear set, null while its run has none: { n the set's DPS in
 //                the same fight with no creature type, family or zone (Exorcism still cast where the boss allows it), b its DPS against the boss as it is, d its DPS with the changes, eb the error bound, l the WoWSims link, items, cons }
 //   worn         the set's own items whose bonus counts against the boss, g what that bonus is worth there
@@ -60,7 +60,7 @@ function raidBosses(cfg, pool) {
   };
   return {
     te: 0.07, forever: version(cfg.runs[found.findIndex(Boolean)]), dates: fights.dates,
-    raids: fights.raids.map(r => ({ n: r.name, lz: r.logs_zone, bosses: r.bosses.map(b => ({ n: b.name, np: b.npc, ic: PORTRAIT(b.icon ?? b.id), t: b.mob_type, f: words(b.family),
+    raids: fights.raids.map(r => ({ n: r.name, lz: r.logs_zone, bosses: r.bosses.map(b => ({ n: b.name, np: b.npc, ic: PORTRAIT(b.icon ?? b.id), ...(b.targets ? { ts: b.targets.map(t => ({ n: t.name, t: t.mob_type, f: words(t.family) })) } : { t: b.mob_type, f: words(b.family) }),
       a: areasOf(b.room || r.zone),
       d: b.duration, v: b.variation, ...(b.preset ? { p: 1 } : {}), ...(b.note || b.room_note ? { note: [b.note, b.room_note].filter(Boolean).join("\n") } : {}), sets: found.map(l => setOf(l, b.id)) })) })),
   };
