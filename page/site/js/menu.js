@@ -31,12 +31,18 @@ const DEFAULT = (PAGES["t1-bis"] ? "t1-bis" : Object.keys(PAGES)[0] || "t1-bis")
 document.querySelector(".brand").setAttribute("href", "#/" + DEFAULT);
 function route() {
   let name = location.hash.replace(/^#\/?/, "").replace(/^gear\/([^/]+)$/, "$1/gear");
+  // A page split into several (Raids) opens on its first.
+  const first = document.querySelector(`.view[data-view^="${CSS.escape(name)}/"]`);
+  if (name.includes("/") && first) name = first.dataset.view;
   if (!document.querySelector(`.view[data-view="${name}"]`)) name = DEFAULT;
   let title = "";
   for (const v of document.querySelectorAll(".view")) { v.hidden = v.dataset.view !== name; if (!v.hidden) title = v.dataset.title; }
   for (const a of document.querySelectorAll(".side a.sub")) a.toggleAttribute("aria-current", a.getAttribute("href") === "#/" + name);
   const current = document.querySelector(".side a.sub[aria-current]");
-  if (current) { current.setAttribute("aria-current", "page"); setFold(current.closest(".group"), true); }
+  if (current) {
+    current.setAttribute("aria-current", "page");
+    for (let g = current.closest(".group"); g; g = g.parentElement.closest(".group")) setFold(g, true);
+  }
   document.getElementById("crumb").textContent = title;
   document.title = `${title} · Retribution BiS`;
   if (narrow.matches) setSide(false);

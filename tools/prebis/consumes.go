@@ -60,10 +60,11 @@ const (
 	cfExplosive
 	cfImbue
 	cfWeaponImbue
+	cfPrePot // drunk before the pull, beside the in-fight potions (-boss-sets)
 )
 
 var consFieldName = map[consField]string{cfFlask: "Flask", cfFood: "Food", cfOffPot: "Offensive potion", cfResPot: "Mana potion",
-	cfConjured: "Conjured", cfExplosive: "Explosive", cfImbue: "Weapon oil or stone", cfWeaponImbue: "Weapon imbue"}
+	cfConjured: "Conjured", cfExplosive: "Explosive", cfImbue: "Weapon oil or stone", cfWeaponImbue: "Weapon imbue", cfPrePot: "Potion before the pull"}
 
 // The subtext of a zone row, in the user's words (2026-12-25): the raids of the phase its bonus counts in.
 const zoneTag = "Hyjal Summit / Barrow Deeps"

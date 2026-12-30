@@ -41,6 +41,9 @@
 #               2026-12-27); each haste enchant also with the gear's haste moved by -1 to +1%, its ± on the page. Run
 #               it on the Forever commit the runs it redoes ran on
 #   haste_raid  the raid flasks with haste the same way, runs/<list>/consumes_raid_d60, on the commit of consumes_raid
+#   raids       each raid boss's changes to the first set and to the alternative (prebis -boss-sets), in the fights of
+#               inputs/boss_fights.json, both sets at once into runs/<list>/raids and raids_alt (user, 2026-12-29); BOSS_NAMES, encounter ids, runs only those; a list
+#               with BOSS_FIGHTS only (about 2 h)
 #   sources     every item's drop location from the current database, runs/sources.json, for every list; no sims, so a
 #               newer database's sources reach the page without a rerun (scripts/run.sh build sources page)
 #   sheets      each set's character stats and WoWSims link, <pool>.sheet.json beside refine's and alt_refine's gear: the
@@ -51,7 +54,7 @@
 # over.
 set -e
 . "$(dirname "$0")/lib.sh"
-ALL="build ids search alt refine alt_refine swap lowlevel side buffs consumes enchants kit haste haste_raid sources sheets page"
+ALL="build ids search alt refine alt_refine swap lowlevel side buffs consumes enchants kit haste haste_raid raids sources sheets page"
 LIST=""
 if [ -n "$1" ] && [ -f "$ROOT/scripts/lists/$1.sh" ]; then
 	LIST=$1; shift
@@ -83,6 +86,8 @@ with_list() {
 run() { with_list prebis "$@"; }
 # sheets <folder>: the character sheet of the gear in runs/<list>/<folder>.
 sheets() { with_list sheet "$1"; }
+# The repository's path as Go reads it under Git Bash too.
+ROOT_M=$(command -v cygpath > /dev/null && cygpath -m "$ROOT" || echo "$ROOT")
 need_list() { [ -n "$LIST" ] || { echo "step $1 needs a list: scripts/run.sh <list> $1"; exit 1; }; }
 # The gear every step after the refinement works in, and what the rankings leave out.
 SET="$R/$LIST/refine"
@@ -158,6 +163,16 @@ for step in $STEPS; do
 	haste_raid)
 		[ -z "$RAID_CONSUMABLES" ] || run consumes_raid_d60 -swap-from "$SET" -consumable-values -raid-consumables -consumable-slots Flask \
 			$D60 -consumable-ids "$(haste consumables)" ;;
+	raids)
+		[ -n "$BOSS_FIGHTS" ] || continue
+		BOSS="-boss-sets $ROOT_M/inputs/$BOSS_FIGHTS -boss-fixes $ROOT_M/runs/$LIST/swap/$POOL.swap.json ${BOSS_NAMES:+-boss-names $BOSS_NAMES}"
+		# BOSS_KEEP=1 sims the changes each set already has again, without a search.
+		keep() { [ -z "$BOSS_KEEP" ] || echo "-boss-keep $ROOT_M/runs/$LIST/$1/$POOL.bosses.json"; }
+		# Faster with a lax collector, within a limit two of them leave room beside a game under (the machine has 16 GB).
+		export GOGC=200 GOMEMLIMIT=900MiB
+		run raids -swap-from "$SET" -exclude "$RANK_X" $BOSS $(keep raids) &
+		run raids_alt -swap-from "$R/$LIST/alt_refine" -exclude "$RANK_X,$ALT_EXCLUDE" $BOSS $(keep raids_alt) &
+		wait ;;
 	sources)
 		(cd "$FOREVER" && "$P" -rank14 -sources-out "$R/sources.json" > /dev/null 2>&1) || echo "sources failed" ;;
 	sheets)

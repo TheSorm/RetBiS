@@ -1,0 +1,468 @@
+{
+	"source": "https://forever.warcraftlogs.com/zone/statistics/<zone>/?metric=speed&sample=7&boss=<id>",
+	"dates": "2026-12-22 to 2026-12-29",
+	"how_to_read": [
+		"duration is the 75th percentile kill in seconds, a clean kill (user, 2026-12-29: many of the long ones have deaths and the like); variation is half the time between the 95th and the 50th percentile kills",
+		"mob_type is the boss's creature type on Wowhead; family is the group some items check, from the Forever repo's evidence (EV-0297 Elf, EV-0323 Winged, commit bc237c488c Dinosaur and Earth Elemental) or Warcraft Logs hits: Plant from Rotcleaver procs at three times the damage (Ancient of Decay 3, Old Gloomlurker 6), Aquatic from 61 Lightning Strikes at twice the damage on Well of Sorrow",
+		"preset is the sim's own fight, used instead of one plain target",
+		"room is the zone id of the place inside the raid the boss stands in, which counts as its own areas and the raid's (EV-0315); without one the boss stands in the raid itself. From the location and biome tables of warcrafttavern.com/forever/guides/hyjal-summit and barrow-deeps (2026-12-29), matched to the game files' areas. In The Barrow Deeps the guide names no room, so it is one with those areas: Lucent Grotto counts the same as Shimmering Cavern, Fungi Forest and Lair of the Seer as Blackmaw Den, Vault of Chains as Vor'danar Prison"
+	],
+	"raids": [
+		{
+			"name": "Hyjal Summit",
+			"zone": 16597,
+			"logs_zone": 3002,
+			"players": 20,
+			"bosses": [
+				{
+					"id": 3337,
+					"npc": [249790],
+					"name": "Bandalar, Summit Guardian",
+					"mob_type": "Humanoid",
+					"duration": 147,
+					"variation": 19,
+					"kills": 26879,
+					"kill_seconds": {
+						"p99": 117,
+						"p95": 128,
+						"p75": 147,
+						"p50": 166,
+						"p25": 192,
+						"p10": 216
+					}
+				},
+				{
+					"id": 3339,
+					"npc": [250081],
+					"name": "Time-Lost Battalion",
+					"mob_type": "Humanoid",
+					"room": 16590,
+					"duration": 188,
+					"variation": 25,
+					"kills": 27925,
+					"kill_seconds": {
+						"p99": 145,
+						"p95": 160,
+						"p75": 188,
+						"p50": 210,
+						"p25": 241,
+						"p10": 274
+					},
+					"note": "Vaelorian, Basaltus (Giant), Astraea (Dragonkin) and Stormwraith (Beast) fight together; simmed as one Humanoid"
+				},
+				{
+					"id": 3338,
+					"npc": [250070],
+					"name": "Old Gloomlurker",
+					"mob_type": "Elemental",
+					"family": "Plant",
+					"room": 16805,
+					"duration": 165,
+					"variation": 35,
+					"kills": 27731,
+					"kill_seconds": {
+						"p99": 110,
+						"p95": 126,
+						"p75": 165,
+						"p50": 196,
+						"p25": 228,
+						"p10": 265
+					}
+				},
+				{
+					"id": 3346,
+					"npc": [250077],
+					"name": "Kathris the Haunted",
+					"mob_type": "Undead",
+					"room": 16805,
+					"duration": 176,
+					"variation": 32,
+					"kills": 27443,
+					"kill_seconds": {
+						"p99": 116,
+						"p95": 136,
+						"p75": 176,
+						"p50": 200,
+						"p25": 223,
+						"p10": 245
+					}
+				},
+				{
+					"id": 3342,
+					"npc": [253861],
+					"name": "Elder Minderel",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"room": 16587,
+					"duration": 249,
+					"variation": 54,
+					"kills": 24914,
+					"kill_seconds": {
+						"p99": 170,
+						"p95": 193,
+						"p75": 249,
+						"p50": 301,
+						"p25": 365,
+						"p10": 435
+					}
+				},
+				{
+					"id": 3347,
+					"npc": [250082],
+					"name": "Council of Thorns",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"duration": 233,
+					"variation": 43,
+					"kills": 15878,
+					"kill_seconds": {
+						"p99": 153,
+						"p95": 183,
+						"p75": 233,
+						"p50": 268,
+						"p25": 304,
+						"p10": 342
+					},
+					"note": "Four targets in game, simmed as one"
+				},
+				{
+					"id": 3344,
+					"npc": [250076],
+					"name": "Ancient of Decay",
+					"mob_type": "Elemental",
+					"family": "Plant",
+					"room": 16590,
+					"duration": 101,
+					"variation": 19,
+					"kills": 27877,
+					"kill_seconds": {
+						"p99": 74,
+						"p95": 81,
+						"p75": 101,
+						"p50": 120,
+						"p25": 141,
+						"p10": 163
+					}
+				},
+				{
+					"id": 3340,
+					"npc": [257638],
+					"name": "Sylvestris Dusksong",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"room": 16590,
+					"duration": 186,
+					"variation": 23,
+					"kills": 27787,
+					"kill_seconds": {
+						"p99": 148,
+						"p95": 161,
+						"p75": 186,
+						"p50": 208,
+						"p25": 233,
+						"p10": 262
+					},
+					"room_note": "The guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow"
+				},
+				{
+					"id": 3345,
+					"npc": [250075],
+					"name": "Gharalis the Abyssal",
+					"mob_type": "Undead",
+					"family": "Dinosaur",
+					"room": 16805,
+					"duration": 169,
+					"variation": 22,
+					"kills": 27526,
+					"kill_seconds": {
+						"p99": 88,
+						"p95": 142,
+						"p75": 169,
+						"p50": 187,
+						"p25": 208,
+						"p10": 230
+					}
+				},
+				{
+					"id": 3341,
+					"npc": [249787],
+					"name": "Anara Chillwind",
+					"mob_type": "Humanoid",
+					"room": 16587,
+					"duration": 123,
+					"variation": 19,
+					"kills": 26706,
+					"kill_seconds": {
+						"p99": 91,
+						"p95": 102,
+						"p75": 123,
+						"p50": 140,
+						"p25": 169,
+						"p10": 198
+					}
+				},
+				{
+					"id": 3343,
+					"npc": [250074],
+					"name": "Tracker Stillwind",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"room": 16587,
+					"duration": 165,
+					"variation": 25,
+					"kills": 24165,
+					"kill_seconds": {
+						"p99": 127,
+						"p95": 140,
+						"p75": 165,
+						"p50": 189,
+						"p25": 218,
+						"p10": 241
+					}
+				},
+				{
+					"id": 3348,
+					"npc": [250078],
+					"name": "Nythus the Dreambound",
+					"mob_type": "Dragonkin",
+					"duration": 215,
+					"variation": 27,
+					"kills": 15134,
+					"kill_seconds": {
+						"p99": 168,
+						"p95": 185,
+						"p75": 215,
+						"p50": 239,
+						"p25": 274,
+						"p10": 307
+					}
+				},
+				{
+					"id": 3349,
+					"npc": [250079],
+					"name": "The Wild King",
+					"mob_type": "Humanoid",
+					"duration": 263,
+					"variation": 37,
+					"kills": 12792,
+					"kill_seconds": {
+						"p99": 195,
+						"p95": 220,
+						"p75": 263,
+						"p50": 293,
+						"p25": 332,
+						"p10": 371
+					},
+					"note": "Winged in one of his forms, which is not simmed"
+				}
+			]
+		},
+		{
+			"name": "The Barrow Deeps",
+			"zone": 16871,
+			"logs_zone": 3003,
+			"players": 10,
+			"bosses": [
+				{
+					"id": 3491,
+					"npc": [259867],
+					"name": "Chillhowl",
+					"mob_type": "Beast",
+					"room": 17179,
+					"duration": 117,
+					"variation": 19,
+					"kills": 34473,
+					"kill_seconds": {
+						"p99": 85,
+						"p95": 94,
+						"p75": 117,
+						"p50": 132,
+						"p25": 151,
+						"p10": 173
+					}
+				},
+				{
+					"id": 3489,
+					"npc": [259902],
+					"name": "Khalith the Dreadspinner",
+					"mob_type": "Beast",
+					"room": 17187,
+					"duration": 168,
+					"variation": 26,
+					"kills": 35103,
+					"kill_seconds": {
+						"p99": 126,
+						"p95": 140,
+						"p75": 168,
+						"p50": 193,
+						"p25": 223,
+						"p10": 254
+					}
+				},
+				{
+					"id": 3484,
+					"npc": [259907],
+					"name": "Amethrax",
+					"mob_type": "Giant",
+					"family": "EarthElemental",
+					"room": 17186,
+					"duration": 149,
+					"variation": 21,
+					"kills": 35315,
+					"kill_seconds": {
+						"p99": 114,
+						"p95": 127,
+						"p75": 149,
+						"p50": 168,
+						"p25": 193,
+						"p10": 223
+					}
+				},
+				{
+					"id": 3486,
+					"npc": [259904],
+					"name": "Elder Tangleclaw",
+					"mob_type": "Humanoid",
+					"family": "Furbolg",
+					"room": 17183,
+					"duration": 159,
+					"variation": 25,
+					"kills": 35215,
+					"kill_seconds": {
+						"p99": 109,
+						"p95": 132,
+						"p75": 159,
+						"p50": 183,
+						"p25": 219,
+						"p10": 253
+					},
+					"note": "Furbolg by his tribe, not checked in logs"
+				},
+				{
+					"id": 3483,
+					"npc": [259866],
+					"name": "Well of Sorrow",
+					"mob_type": "Elemental",
+					"family": "Aquatic",
+					"room": 17185,
+					"duration": 150,
+					"variation": 24,
+					"kills": 34794,
+					"kill_seconds": {
+						"p99": 113,
+						"p95": 125,
+						"p75": 150,
+						"p50": 174,
+						"p25": 201,
+						"p10": 231
+					}
+				},
+				{
+					"id": 3485,
+					"npc": [259905, 259906],
+					"name": "Ravus and Darlissa",
+					"mob_type": "Demon",
+					"family": "Winged",
+					"room": 17181,
+					"duration": 166,
+					"variation": 27,
+					"kills": 31359,
+					"kill_seconds": {
+						"p99": 105,
+						"p95": 133,
+						"p75": 166,
+						"p50": 186,
+						"p25": 218,
+						"p10": 248
+					},
+					"note": "Two targets in game, simmed as one"
+				},
+				{
+					"id": 3487,
+					"npc": [259911],
+					"name": "Del'lynar Songwood",
+					"mob_type": "Humanoid",
+					"room": 17181,
+					"duration": 179,
+					"variation": 26,
+					"kills": 31289,
+					"kill_seconds": {
+						"p99": 141,
+						"p95": 155,
+						"p75": 179,
+						"p50": 207,
+						"p25": 229,
+						"p10": 266
+					}
+				},
+				{
+					"id": 3490,
+					"npc": [259912],
+					"name": "Sonya Darkhallow",
+					"mob_type": "Humanoid",
+					"room": 17182,
+					"duration": 289,
+					"variation": 24,
+					"kills": 14268,
+					"kill_seconds": {
+						"p99": 245,
+						"p95": 263,
+						"p75": 289,
+						"p50": 311,
+						"p25": 336,
+						"p10": 360
+					}
+				},
+				{
+					"id": 3488,
+					"npc": [259913],
+					"name": "Umbrinoth",
+					"mob_type": "Demon",
+					"family": "Winged",
+					"duration": 475,
+					"variation": 24,
+					"kills": null,
+					"kill_seconds": {
+						"p99": 419,
+						"p95": 443,
+						"p75": 475,
+						"p50": 491,
+						"p25": 505,
+						"p10": 513
+					},
+					"preset": "Barrow Deeps/Umbrinoth",
+					"mana_potions": true,
+					"room_note": "The guide says Wasteland too, which no item here needs beyond Haunted"
+				}
+			]
+		},
+		{
+			"name": "Onyxia's Lair",
+			"zone": 2159,
+			"logs_zone": 3001,
+			"players": 40,
+			"bosses": [
+				{
+					"id": 251084,
+					"npc": [10184],
+					"name": "Onyxia",
+					"mob_type": "Dragonkin",
+					"duration": 448,
+					"variation": 79,
+					"kills": 21549,
+					"kill_seconds": {
+						"p99": 303,
+						"p95": 362,
+						"p75": 448,
+						"p50": 520,
+						"p25": 613,
+						"p10": 711
+					},
+					"icon": 1084,
+					"preset": "Onyxia's Lair/Onyxia",
+					"note": "The sim's fight is her first ground phase, with no air phase"
+				}
+			]
+		}
+	]
+}

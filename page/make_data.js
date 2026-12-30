@@ -7,6 +7,7 @@
 //   consumes  its consumable values (data/consumes.js), when the consumable run ran
 //   enchants  its enchant values (data/enchants.js), when the enchant run ran
 //   kit     its DPS and mana split into the gear, raid buffs, consumables and enchants (data/kit.js), when that run ran
+//   raids   its raid bosses' changes to each set (data/raids.js), when those runs ran
 //   sim     the target error (percent) and seed of its sims; forever the Forever commit they ran on; file its
 //           results file in docs/ (export.js)
 // and srcc each item's source category and link (data/sources.js).
@@ -21,6 +22,7 @@ const { buffValues } = require("./data/buffs");
 const { consumableValues } = require("./data/consumes");
 const { enchantValues } = require("./data/enchants");
 const { kitValues } = require("./data/kit");
+const { raidBosses } = require("./data/raids");
 const { allRows, filterRows } = require("./data/rows");
 const { newerSources, markBoe, sourceCategories } = require("./data/sources");
 const INPUTS = path.join(__dirname, "..", "inputs");
@@ -45,6 +47,7 @@ function buildPage(cfg) {
   if (cfg.consumes) p.consumes = consumableValues(cfg.consumes, cfg.pool) || undefined;
   if (cfg.enchants) p.enchants = enchantValues(cfg.enchants, cfg.pool) || undefined;
   if (cfg.kit) p.kit = kitValues(cfg.kit, cfg.pool) || undefined;
+  if (cfg.raids) p.raids = raidBosses(cfg.raids, cfg.pool) || undefined;
   if (!j) return p;
   p.sim = { target: j.target_error_pct, seed: j.seed };
   p.lists = slotLists(j, cfg.extra, runs.searchTies(cfg.sets[0].search, cfg.pool));

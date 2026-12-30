@@ -56,10 +56,14 @@ button { font: inherit; color: inherit; }
   background: none; color: var(--muted); cursor: pointer; }
 .side .fold:hover { color: var(--fg); }
 .side .fold svg { transition: transform .15s ease; }
-.side .group:not(.open) .fold svg { transform: rotate(-90deg); }
-.side .group:not(.open) .subs { display: none; }
+.side .group:not(.open) > .headrow .fold svg { transform: rotate(-90deg); }
+.side .group:not(.open) > .subs { display: none; }
 /* A page inside a group: indented and gray. */
 .side a.sub { padding-left: 22px; margin-top: 1px; color: var(--muted); }
+.side a.sub.head { margin-top: 0; font-weight: 400; }
+.side .nested { margin-top: 1px; }
+/* A page under another page: one step deeper and smaller. */
+.side a.sub.deep { padding: 6px 10px 6px 36px; font-size: 14px; }
 .side a:hover { background: var(--raised); }
 .side a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
 .scrim { position: fixed; inset: 0; z-index: 30; background: rgb(0 0 0 / .5); display: none; }

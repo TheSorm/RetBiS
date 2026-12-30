@@ -63,12 +63,13 @@ const setLink = v => v.id ? `<a href="${WOWHEAD}item-set=${v.id}/${v.n.toLowerCa
 // An item's source as its category (Raid, Quest, Reputation, Vendor, BoE, …; D.srcc, per item), linked to the boss,
 // token, quest, faction, vendor or craft it names. The hover text is the full source. Wowhead's own tooltip stays off
 // the link, since an NPC's says less than the source does. An item with no known source shows none. The title stays
-// even when empty, so the row's own hover text does not show over the category.
-function srcCat(r) {
+// even when empty, so the row's own hover text does not show over the category; hover false leaves it out (the raid pages).
+function srcCat(r, hover = true) {
   const [c, u] = D.srcc[r.id] || ["Other"];
   if (c === "Unknown") return "";
   const tip = esc([r.s || "", c === "BoE" ? "Binds when equipped: tradeable, so it can be bought" : ""].filter(Boolean).join("\n"));
-  return u ? `<a class="scat" href="${u}" ${LINK} data-disable-wowhead-tooltip="true" title="${tip}">${c}</a>` : `<span class="scat" title="${tip}">${c}</span>`;
+  const title = hover ? ` title="${tip}"` : "";
+  return u ? `<a class="scat" href="${u}" ${LINK} data-disable-wowhead-tooltip="true"${title}>${c}</a>` : `<span class="scat"${title}>${c}</span>`;
 }
 
 // Hover texts (tooltip.js draws them). A line with tabs between its cells shows as a table row, the cells split by gray

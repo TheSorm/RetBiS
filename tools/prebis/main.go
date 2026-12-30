@@ -305,6 +305,15 @@ func main() {
 		fmt.Printf("preset gear: %.1f DPS at %d iterations, seed %d\n", dps, *finalIters, *seed)
 		return
 	}
+	if *bossSets != "" {
+		if *swapFrom == "" {
+			log.Fatal("-boss-sets needs -swap-from")
+		}
+		must(os.MkdirAll(*outDir, 0o755))
+		openCache()
+		bossValues(settings, db)
+		return
+	}
 	setZone(settings, db)
 	if *buffValsFlag {
 		if *swapFrom == "" {

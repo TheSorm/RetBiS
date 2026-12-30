@@ -1,0 +1,1176 @@
+[
+  {
+    "boss": 3337,
+    "name": "Bandalar, Summit Guardian",
+    "none": 1100.4599998742174,
+    "base": 1103.8496009960575,
+    "dps": 1107.430715179862,
+    "bound": 1.1038496009960574,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.409797890651816,
+        "group": 1,
+        "group_gain": 3.5811141838046296
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.543706445702583,
+        "group": 1,
+        "group_gain": 3.5811141838046296
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 7.6389537380418915,
+        "repair": true,
+        "group": 1,
+        "group_gain": 3.5811141838046296
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.5186234471452735,
+        "repair": true,
+        "group": 1,
+        "group_gain": 3.5811141838046296
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3458482906009976
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3339,
+    "name": "Time-Lost Battalion",
+    "none": 1101.9063251646328,
+    "base": 1105.3020346141452,
+    "dps": 1110.4145475889438,
+    "bound": 1.1053020346141453,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.706008760524583,
+        "group": 1,
+        "group_gain": 5.112512974798619
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.88042104457486,
+        "group": 1,
+        "group_gain": 5.112512974798619
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.410829720672382,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.112512974798619
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.489186868478555,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.112512974798619
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.360948156002223
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3338,
+    "name": "Old Gloomlurker",
+    "none": 1100.6635942917246,
+    "base": 1104.052122459414,
+    "dps": 1174.6903934811328,
+    "bound": 1.1040521224594142,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 13.167048084047792,
+        "repair": true,
+        "group": 1,
+        "group_gain": 38.90321750341468
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 278217,
+        "item": "Wyr'raendor, the Rotcleaver",
+        "gain": 42.11201809948534,
+        "group": 1,
+        "group_gain": 38.90321750341468
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250954,
+        "item": "Potion of Elemental Purging",
+        "gain": 31.725157675196897
+      }
+    ],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.377784374564726
+      }
+    ],
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3346,
+    "name": "Kathris the Haunted",
+    "none": 1165.405155025568,
+    "base": 1168.7858295223925,
+    "dps": 1212.2422715757086,
+    "bound": 1.1687858295223925,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 14.356592449934396,
+        "repair": true,
+        "group": 1,
+        "group_gain": 39.14345779149858
+      },
+      {
+        "slot": "trinket2",
+        "from": 22321,
+        "to": 13209,
+        "item": "Seal of the Dawn",
+        "gain": 3.730444374694116
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 280206,
+        "item": "Abysswalker Greathammer",
+        "gain": 42.2906208070026,
+        "group": 1,
+        "group_gain": 39.14345779149858
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Explosive",
+        "from": 284868,
+        "to": 13180,
+        "item": "Stratholme Holy Water",
+        "gain": 2.14136885551693
+      }
+    ],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3393015502820163
+      }
+    ],
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3342,
+    "name": "Elder Minderel",
+    "none": 1103.2490392555155,
+    "base": 1106.6552962281214,
+    "dps": 1111.9089587818603,
+    "bound": 1.1066552962281215,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.876604535975048,
+        "group": 1,
+        "group_gain": 5.253662553738877
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 28.326091042034022,
+        "group": 1,
+        "group_gain": 5.253662553738877
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.343706054745553,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.253662553738877
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.533334206668087,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.253662553738877
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.368638631094882
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3347,
+    "name": "Council of Thorns",
+    "none": 1102.8334896407741,
+    "base": 1106.2384633472775,
+    "dps": 1111.7884540954367,
+    "bound": 1.1062384633472775,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.600714108863258,
+        "group": 1,
+        "group_gain": 5.549990748159189
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.9041673708698,
+        "group": 1,
+        "group_gain": 5.549990748159189
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.418155216849527,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.549990748159189
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.238114654089259,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.549990748159189
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3768307175866994
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3344,
+    "name": "Ancient of Decay",
+    "none": 1087.665577896649,
+    "base": 1091.024294312879,
+    "dps": 1165.080365061271,
+    "bound": 1.091024294312879,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 13.679448234460779,
+        "repair": true,
+        "group": 1,
+        "group_gain": 39.43106340910708
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 278217,
+        "item": "Wyr'raendor, the Rotcleaver",
+        "gain": 42.357527847402935,
+        "group": 1,
+        "group_gain": 39.43106340910708
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250954,
+        "item": "Potion of Elemental Purging",
+        "gain": 34.629253867332864
+      }
+    ],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3263343150056244
+      }
+    ],
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3340,
+    "name": "Sylvestris Dusksong",
+    "none": 1101.4611751283396,
+    "base": 1104.8549200449427,
+    "dps": 1109.946124286144,
+    "bound": 1.1048549200449427,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.46939061150988,
+        "group": 1,
+        "group_gain": 5.09120424120124
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.448076566585996,
+        "group": 1,
+        "group_gain": 5.09120424120124
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 8.848169173326369,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.09120424120124
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.558996939415238,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.09120424120124
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3572244584270265
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3345,
+    "name": "Gharalis the Abyssal",
+    "none": 1165.5830651515987,
+    "base": 1168.9483792839414,
+    "dps": 1211.8606104905932,
+    "bound": 1.1689483792839415,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 14.15011426484989,
+        "repair": true,
+        "group": 1,
+        "group_gain": 39.402306881338745
+      },
+      {
+        "slot": "trinket2",
+        "from": 22321,
+        "to": 13209,
+        "item": "Seal of the Dawn",
+        "gain": 4.102588042657089
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 280206,
+        "item": "Abysswalker Greathammer",
+        "gain": 41.9412477746821,
+        "group": 1,
+        "group_gain": 39.402306881338745
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Explosive",
+        "from": 284868,
+        "to": 13180,
+        "item": "Stratholme Holy Water",
+        "gain": 2.3204518334971453
+      }
+    ],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.33755709313823
+      }
+    ],
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWG9sG2cZ93Nnn988bhL7jZNe3qTNcU3a5Gha+9xMaahoWpdu2QiYZPsyDa3X5JJ4OLno7tI/IEFHEB1j675MRQ2QDlJEFY1VqgC1ZUNoKGxMQiD+jFJpMBlNAgnE6AQfrGlBd7aTs+PYLVTiVRS/fu/Jc8/v9z7P73kUjBIIgwgSHIMpmIUzAC8AUE4E9oFE/GGOfQ6D5OZqWPxHEwbJG2cj4k0B/WR+PoJB8tJqWHzvIxgk318Ni39uwCC5NB8R/+mc/PJsRJyPop9c+iCMQfL8fCTv4UerYfFPDegnX5mPoJ88/2wEefLdx5AnFyYxSM49GxH/1oA+9JOlH4C8P/x6uvvvmdi/j/e/P5F68xwsQP2tQ+dHrz/+1jl4UVvSlqF++TI8k/7DUuO59DtLjW/Dl9LvwvXLjYeFPLAbXEesL+b8xNTevliiN9anJhKxeFyNxROxeKIv/jrn/xXHZbl/bcd+3I1ddAfWZYkD8rkzKSS/9geQD/91CLfIiGQB8t+eBo5wMkEB/b2JmIW7sC0LIrYcGrPTJzRblzTLSk/O6OOSNmdqBUM1ZqGE0WWIYGNO2IKYmstkJFObmdQ9Fp3YmoUWjKZMfVYa1bWMZExISWN6WpsZl4MYQL43YeFu7MhCO7ISq5H05JStG3PWjG5Zch0GMdAb39NnYQ+2Z6EVtyY1y14P7Ym58Ul9Wp+xPaa0k8nYIG9BvE2CGOgm5K1UFhqxftg4oUu2IU3rGV2njaw+C4hkOJmSrJPaLG1mTVh3S3Boe+0iMOfzyiK43rYr7USg3ICPRXNCBBuP6BnttDSsPWGYUvKINeCjh9kg7mMqtipbCdDQAkdQ6ObJlVdcR8jFLGxWmghPA7eDHOGZS1Zsj2qxNUOqsG7clhMYig86sCRT1zJpa1qaNQ1bH7PTxgwr4qFdbAduzQlRpKNTxlxm3IXggBs1jroug+S1i0D3sN0o5YRt2LbBbESaMI3pNXtCVhZho1tTnzB1a0oaNZKuWYBcW6pqNuLx1sQiWWjALUljxtLHTM2BsMb7x04Z5ljamhZ5pWuzrKMhVudiDpBXUsqRTW+f9rBd2JYTRGx5QLMqGLhBCeS3i6CcrJyX9HH2afwU/SR2yNuqukIxJzRj0yOWXu4CqRzGhpwQwjonqeyTacteJ035MVTLdXoR2DcAnwP6DNSOIc0my9+Ej9BR3J4T2rDVG1vJSzDO9mK7zKpgaJTrMZQlTthAvnYR1q9T2eMpFplJ2JoTWjBayADnNJ9Rw8mUoy2grPrLa+6LHFsFXAT6daiOzxsBPsSGqgQsy1JN2B41rHBHebHIckEMTBsn9Dh9rLhpXgaK4ZxQj6FhRzTySkfrzRDW3SZFhSBrWhGUA8jf8PsoeoqlwSyRIvoOsCzgk0C/UJ2DFPvEhkjr5ZBX2ssvq8bdluJUizjV/xVnXjvKcZ4B9nlM0HjtbC6NK0HvL27uNq6yEBRlXWbodtaOEaXR0fHjPkdUkI/HupxNt0DeSCl7y3Sqg22rZO/gDZCXl0CVN8NDXXG3zTld7ah4ER6Dripp6zHbgWxYO1XuRxq1tbHPWDSAPEJC7UHJa1Tiq8Q0rrZu6GG00KbUqLep50/VPjVaegOumz61FzudKrqztybUTmwrNz86Z54ui23Ak/C0l3648iwTZRQDTwc5wqHb+ie0jKWrQxjy6BEdoP2V/xpvCUHkyQ/TIrh92V/Wl+OW+vHK0kb3UbWQkp7HxVC2Ks0kQMlyYcbKp82+mKX+BpBuaMFH6ctAr8OGKg/dEkh+ChEBDygDRKChV8E5unk2JQLryQk774z5GvNEYTZ4sJi5kjFnZzTLtiR7SncDLRRuUpuRZrXT0oRhSscNe8p9ZqlLUHWwoPNAz2wKb2URREBncFqfujChxNfR/s5Fm4+xSuLUAKkmN4uf9ii7nPp+1Mc6rnLtzuB2m18bnljhi6tu6s+4CsNOkl7h6ItcpcZ/b7uWM1oWWLq2BPkJ/yoUv7YoUeKndTeKByzwKscRHm1mlneMIXp/kf9rSw7//cp95enVlRPk2lKCLTmhCSMPO2ClKc2SLNuYndXHa93GN/kKRI7QL/N0nq9I5EfZgZpUbWiEHsgH2MBdzjybML+yWML8ymIZ8yuLa8xfAHYeyrnf8BqbmqXFoCqx9cv4vZv9HTmhvZr4417W602N2hVd434Ob/6M7lQ6nURbhkLDZc1XOUo4WvftYPHEGX/UoaoRUEXpJoLXTetVroUAzZPHQgvB9br7FlTIMfpVoE9BaSJvIJK/SyKdSuD/m0r4C3cenuR97to/+C7/R+4G+JFDn/wSX+cc+iR9MOJ8+nz3DbYuXHDWzw9+aMJdbx5U3+dEIh1UfsL5/i/LHizu7s16qLK/nd8rOb/0i75Dxf29WvudX76RS4NFz4PHYHb5PfhsaERLj0sPa+akbj8FcAHynt8++AJEHg0AFwiSY9+ZB8VPLv8UDjc4/03qhhj0wyA8AKcC/xkAU0hmkg=="
+  },
+  {
+    "boss": 3341,
+    "name": "Anara Chillwind",
+    "none": 1093.0409263990546,
+    "base": 1096.4123825130787,
+    "dps": 1101.0232244671718,
+    "bound": 1.0964123825130787,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.518899901819623,
+        "group": 1,
+        "group_gain": 4.610841954093075
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.75446097800591,
+        "group": 1,
+        "group_gain": 4.610841954093075
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.241376687259617,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.610841954093075
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.835455787152341,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.610841954093075
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3647261806054303
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWG1sHFfV3jOzO3t9Nv7Y67Uzvnbi6cRO7HnjZHc2fuWaiDjZkNYthsVu/1SFZmKP7S1rjzUzzgdCYGNESynuHxQU0zqAKxGsQtQIUBJaVBVMC6gC8RFCpEK1qBJIIEoqkNg/RjO7a8+u17sNROLK8t69c3zmPM895zlHxgiBBhBBgpMwCTMwB/BVAMqJwObuIf4Gjn0Sg+TmeoP4t0YMkucWQbwpoJ8sLIQxSJ5dBPHd92GQfGe9QfxjnWMwHxb/7pz8/ImwuBBBP3nDtbxR8PD99QbxD3XoJ59fCKOffOmLYeTJNx5FP3nx24BBcn4+LP6lDn3oJyvfBbm/4fVU11/T0X+e6vvRi+HkjUVYgtpbR8+PXHvszUV4QVvRVqF29RI8nfrdSv1i6u2V+rfgs6l34Nql+mNCDtp1rj3aG3V+ompPbzTeE+1V4/FoLKZGY/FoLN4be53z/4LjMtw/dmMf7sdOugdrMsSB+cxcEskv/QHkG/48iDtkRLIEuW9PAUc4maCA/p541MJ92JoBEZuPjtqp05qtS5plpSam9TFJmzW1vKEatVDCyCqEsT4r7EBMzqbTkqlNT+geiw5syUAzRpKmPiON6FpaMsalhDE1pU2PyUEMIN8Tt3A/tmegDVmR1XBqYtLWjVlrWrcsuQaDGOiJHei1sBvbMtCCOxOaZW+G9vjs2IQ+pU/bHlPawWSsk3cg3iZBDHQR8mYyA/VYO2Sc1iXbkKb0tK7TelabAUQylEhK1hlthjaxRqy5JTi0vXYRmPN5eRlcb7uVNiJQrt/HIlkhjPXH9bR2ThrSHjdMKXHc6vfRY2wADzEVW5SdBGhoiSModPHk8suuI+SiFjYpjYSngdtBjvDMJSt6QLXYhiFVWBfuygoMxQccWJKpa+mUNSXNmIatj9opY5oV8NBOtgd3ZoUI0pFJYzY95kJwwI0YJ1yXQfLaRaAH2H6UssIubN1iNiyNm8bUhj0ha8uw1a2pj5u6NSmNGAnXLECurlQ0G/Z4a2ThDNThjoQxbemjpuZA2OD9A2cNczRlTYm80rld1tEQq3ExB8jLSeX4trdPu9k+bM0KIjbfr1llDNygBPLrZVDOlM9L+hj7KH6Efhjb5V0VXaGYFZqw8WFLL3WBVG7AuqwQwhonqewzKcveJE35AVTKdXoR2LOAzwB9GqrHkGITpW/Ch+kI7s4Krdjija3oJRhjB7FNZhUw1Mu1GMoQJ2wgX74Im9epHPAUi8wkbMkKzRjJZ4BzmsuooUTS0RZQ1v2lNfcZjq0DLgP9ClTG540AH2SDFQKWZakqbI8alrmjnFhkuCAGpozTeow+Wtg0rQLFhqxQi6EhRzRySkdrzRDW3CYFhSAbWhGUA8hf9/soeoqlziySIvo2sAzgPNBPV+YgyT60JdJaOeSV9tLLqnK3xTjVAk71v8WZ045SnHPAPoVxGquezcVxxel9hc2dxlUSgqJsygzdzdowrNQ7On7K54gK8rFop7PpEshPk8rBEp1qZ7vK2Tt4A+SlFVDl7fBQV9xtc1ZX28tehMegs0Laesz2IBvSzpb6kUZsbfTjFg0gjxBXu1HyGhX5KjKNqS1behjNtyk14m3quVO1V40U34DrplftwQ6nit7bW+NqB7aWmp+YNc+VxNbvSXjaQ/+v/CwTYRQDTwU5wqHb+se1tKWrgxjy6BHtp33l/xpvCUHkyfdSIrh92V/Sl2OW+sHy0kYPUTWfkp7HhVB2Kk0kQMlqfsbKpc2hqKX+CpBuacEn6EtAr8GWKg/dEkhuChEBDyv9RKChV8E5uvlEUgTWnRX2vjfmq8wT+dnggULmSsasndYs25LsSd0NNF+4CW1amtHOSeOGKZ0y7En3maWuQMXBgi4AndsW3toyiIDO4LQ5dWFciW2i/Y2LNhdjhcSpAlJNbBc/7Vb2OfX9iI+1X+HanMHtNr8xPLH8F1fd1B9zZYadBL3M0Re4co3/7nYtZ7TMs3R1BXIT/hUofG1WIsRPa64XDljgVY4jPNrMLO0Yg/S+Av9XVxz++5T/L02vzqwgV5cSbM4KjRh+yAErTWqWZNnGzIw+Vu02nuPLEDlMP8fTBb4ske9nh6tStaUReiAfZv13OPNsw/zachHza8slzK8tbzB/Adh5KOV+y2tsahYXg6pENy/jt272t2eFtkrijwdZjzc1qld0lfs5tv0zulfpcBJtFfINlzVd4SjhaM3Xg4UTZ/xRBytGQBWliwheNy1XuGYCNEceCy0FN+vua1Amx+gXgD4JxYm8hUj+Dol0KoH/TyrhT9x5mOd97rp34B3+99x18COHPvmbfI1z6HvlYwNh59Pniw+0LF1w1k+O3DPurhtH1H9xoiAdUV7hfP+TZQ8UdndnPVje395vFZ0//0bv0cL+bq17nV++4ecHCp4HTsLM6rvwidCwlhqTHtLMCd1+EuAC5Dy/deQRHjj+5M/mQfGTSz+EY3XOv5K6IAp9MAD3w9nAvwcAjDxmHg=="
+  },
+  {
+    "boss": 3343,
+    "name": "Tracker Stillwind",
+    "none": 1100.0540552062846,
+    "base": 1103.4426038136905,
+    "dps": 1107.9723311778164,
+    "bound": 1.1034426038136906,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.601077614758651,
+        "group": 1,
+        "group_gain": 4.529727364125847
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.904241582341,
+        "group": 1,
+        "group_gain": 4.529727364125847
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 8.76309029810841,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.529727364125847
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.533450535706152,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.529727364125847
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.3531619379857602
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3348,
+    "name": "Nythus the Dreambound",
+    "none": 1102.3654127919249,
+    "base": 1105.7663659653858,
+    "dps": 1112.035019406073,
+    "bound": 1.105766365965386,
+    "items": [
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 17064,
+        "item": "Shard of the Scale",
+        "gain": 12.886816607851642,
+        "group": 1,
+        "group_gain": 6.268653440687103
+      },
+      {
+        "slot": "trinket2",
+        "from": 22321,
+        "to": 278476,
+        "item": "Bark of the Scale",
+        "gain": 11.507885722504852,
+        "group": 1,
+        "group_gain": 6.268653440687103
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.344603040427046
+      }
+    ],
+    "hit": 54,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3349,
+    "name": "The Wild King",
+    "none": 1103.9205419687353,
+    "base": 1107.3296886972519,
+    "dps": 1112.560430741629,
+    "bound": 1.107329688697252,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.71045729108846,
+        "group": 1,
+        "group_gain": 5.230742044377166
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 28.36055266229596,
+        "group": 1,
+        "group_gain": 5.230742044377166
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.900653817957618,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.230742044377166
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.540324723199319,
+        "repair": true,
+        "group": 1,
+        "group_gain": 5.230742044377166
+      }
+    ],
+    "consumables": [],
+    "worn": [
+      {
+        "slot": "shoulder",
+        "to": 278915,
+        "item": "Pauldrons of Shattered Summits",
+        "gain": 3.370581444747586
+      }
+    ],
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3491,
+    "name": "Chillhowl",
+    "none": 1092.9436150607185,
+    "base": 1092.9436150607185,
+    "dps": 1145.5038801158382,
+    "bound": 1.0929436150607186,
+    "items": [
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 278487,
+        "item": "Wild God's Favor",
+        "gain": 5.414008504796129
+      },
+      {
+        "slot": "ranged",
+        "from": 23203,
+        "to": 278278,
+        "item": "Libram of the Wild Sky",
+        "gain": 4.454887364221122
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250955,
+        "item": "Potion of Beast Slaying",
+        "gain": 43.817331643372654
+      }
+    ],
+    "worn": null,
+    "hit": 54,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3489,
+    "name": "Khalith the Dreadspinner",
+    "none": 1100.0162345105791,
+    "base": 1100.0162345105791,
+    "dps": 1150.9513106115983,
+    "bound": 1.1000162345105793,
+    "items": [
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 278487,
+        "item": "Wild God's Favor",
+        "gain": 6.149369032932327
+      },
+      {
+        "slot": "ranged",
+        "from": 23203,
+        "to": 278278,
+        "item": "Libram of the Wild Sky",
+        "gain": 5.751042568835601
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250955,
+        "item": "Potion of Beast Slaying",
+        "gain": 40.863892460643
+      }
+    ],
+    "worn": null,
+    "hit": 54,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3484,
+    "name": "Amethrax",
+    "none": 1100.7091807369134,
+    "base": 1100.7091807369134,
+    "dps": 1102.6169568451994,
+    "bound": 1.1007091807369134,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 12.9246108040129,
+        "repair": true,
+        "group": 1,
+        "group_gain": 1.9077761082860434
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 9418,
+        "item": "Stoneslayer",
+        "gain": 5.8737927260801825,
+        "group": 1,
+        "group_gain": 1.9077761082860434
+      }
+    ],
+    "consumables": [],
+    "worn": null,
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3486,
+    "name": "Elder Tangleclaw",
+    "none": 1099.8356721988216,
+    "base": 1099.8356721988216,
+    "dps": 1104.2692282967198,
+    "bound": 1.0998356721988216,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.453600624360433,
+        "group": 1,
+        "group_gain": 4.43355609789819
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.461222114850898,
+        "group": 1,
+        "group_gain": 4.43355609789819
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 8.522041751708684,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.43355609789819
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.414731260121243,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.43355609789819
+      }
+    ],
+    "consumables": [],
+    "worn": null,
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3483,
+    "name": "Well of Sorrow",
+    "none": 1100.3270321903256,
+    "base": 1100.3270321903256,
+    "dps": 1149.2571821398863,
+    "bound": 1.1003270321903256,
+    "items": [
+      {
+        "slot": "waist",
+        "from": 278989,
+        "to": 278308,
+        "item": "Moonsplitter Cord",
+        "gain": 12.47024074994124,
+        "repair": true,
+        "group": 1,
+        "group_gain": 3.9115795463212635
+      },
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 19289,
+        "item": "Darkmoon Card: Maelstrom",
+        "gain": 13.114021946632647
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 278217,
+        "item": "Wyr'raendor, the Rotcleaver",
+        "gain": 6.926405727197789,
+        "group": 1,
+        "group_gain": 3.9115795463212635
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 250954,
+        "item": "Potion of Elemental Purging",
+        "gain": 31.444462731603608
+      }
+    ],
+    "worn": null,
+    "hit": 48,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3485,
+    "name": "Ravus and Darlissa",
+    "none": 1165.4474872299106,
+    "base": 1183.5220177527685,
+    "dps": 1257.431967367448,
+    "bound": 1.1835220177527686,
+    "items": [
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 278962,
+        "item": "Omenfur Pelt",
+        "gain": 18.53340098784929,
+        "repair": true,
+        "group": 1,
+        "group_gain": 34.29767117348251
+      },
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 280573,
+        "item": "Right Tusk of Umbrinoth",
+        "gain": 34.44654487217463,
+        "group": 1,
+        "group_gain": 34.29767117348251
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 280206,
+        "item": "Abysswalker Greathammer",
+        "gain": 12.519893817652928,
+        "group": 1,
+        "group_gain": 34.29767117348251
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 9224,
+        "item": "Potion of Demon Slaying",
+        "gain": 37.94063566959949
+      }
+    ],
+    "worn": null,
+    "hit": 51,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3487,
+    "name": "Del'lynar Songwood",
+    "none": 1101.34080424688,
+    "base": 1101.34080424688,
+    "dps": 1105.905940215697,
+    "bound": 1.1013408042468802,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.484307420430923,
+        "group": 1,
+        "group_gain": 4.565135968817003
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 27.500345548465248,
+        "group": 1,
+        "group_gain": 4.565135968817003
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.04566536498919,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.565135968817003
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 6.2193402548971335,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.565135968817003
+      }
+    ],
+    "consumables": [],
+    "worn": null,
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3490,
+    "name": "Sonya Darkhallow",
+    "none": 1104.354398556769,
+    "base": 1104.354398556769,
+    "dps": 1108.6987727360772,
+    "bound": 1.104354398556769,
+    "items": [
+      {
+        "slot": "neck",
+        "from": 279498,
+        "to": 18205,
+        "item": "Eskhandar's Collar",
+        "gain": 9.724146204289582,
+        "group": 1,
+        "group_gain": 4.344374179308261
+      },
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 18204,
+        "item": "Eskhandar's Pelt",
+        "gain": 28.090064767403874,
+        "group": 1,
+        "group_gain": 4.344374179308261
+      },
+      {
+        "slot": "wrist",
+        "from": 278948,
+        "to": 278685,
+        "item": "Armplates of Dominion",
+        "gain": 9.368656135289712,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.344374179308261
+      },
+      {
+        "slot": "legs",
+        "from": 278932,
+        "to": 278486,
+        "item": "Mortal King Legguards",
+        "gain": 5.468364890291923,
+        "repair": true,
+        "group": 1,
+        "group_gain": 4.344374179308261
+      }
+    ],
+    "consumables": [],
+    "worn": null,
+    "hit": 53,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 3488,
+    "name": "Umbrinoth",
+    "none": 1433.3551856529803,
+    "base": 1452.0942435038903,
+    "dps": 1511.4691918383808,
+    "bound": 1.4520942435038904,
+    "items": [
+      {
+        "slot": "back",
+        "from": 278446,
+        "to": 278962,
+        "item": "Omenfur Pelt",
+        "gain": 19.970507902050258,
+        "repair": true,
+        "group": 1,
+        "group_gain": 37.240575782738915
+      },
+      {
+        "slot": "trinket2",
+        "from": 22321,
+        "to": 280573,
+        "item": "Right Tusk of Umbrinoth",
+        "gain": 37.50642410715477,
+        "group": 1,
+        "group_gain": 37.240575782738915
+      },
+      {
+        "slot": "main_hand",
+        "from": 278678,
+        "to": 280206,
+        "item": "Abysswalker Greathammer",
+        "gain": 16.659413451295677,
+        "group": 1,
+        "group_gain": 37.240575782738915
+      }
+    ],
+    "consumables": [
+      {
+        "slot": "Potion before the pull",
+        "to": 9224,
+        "item": "Potion of Demon Slaying",
+        "gain": 21.678137463549774
+      }
+    ],
+    "worn": null,
+    "hit": 51,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+  },
+  {
+    "boss": 251084,
+    "name": "Onyxia",
+    "none": 1103.3967079984288,
+    "base": 1103.3967079984288,
+    "dps": 1111.6488434980724,
+    "bound": 1.1033967079984288,
+    "items": [
+      {
+        "slot": "trinkets",
+        "from": 11815,
+        "to": 17064,
+        "item": "Shard of the Scale",
+        "gain": 13.813825952560592,
+        "group": 1,
+        "group_gain": 8.2521354996436
+      },
+      {
+        "slot": "trinket2",
+        "from": 22321,
+        "to": 278476,
+        "item": "Bark of the Scale",
+        "gain": 11.76740711692878,
+        "group": 1,
+        "group_gain": 8.2521354996436
+      }
+    ],
+    "consumables": [],
+    "worn": null,
+    "hit": 54,
+    "hit_cap": 50,
+    "link": "https://www.wowsims.com/forever/paladin/retribution/#eJy8WH9sG2f593Nnn18/zg/7jZNc3qTJ7Zq0yX2b1j43X2WhkLQu3TII9RompAm0XpNL4uHEwef0B+JHSxgdY3T/jKIGSAHzRxUG1SJAbVlRNQgrUyYQP7ZSaYCMJoE0tFIEf1hCQXe2k7Pj2CsMXkWx770nz/t8Pu/zfJ5HwQABH4ggwVGYglk4DfB1AMqJwM7cR5w+jn0S3eTWmk98qwHd5OWzfvGWgE4yP+9HN/numk/827vQTb635hP/WIdu8q15v/hXc+fnZ/3ifACd5BXL8tl5f87DD9d84u/r0Ek+P+9HJ3n2i+bvS08AOsnqmg/d5PwZv/hmHTrQSdLfB3nAdzPW/Zd48B/H+n/yvD/66jlYgNrb+8+PXn3s9XPwnJbWlqB26RI8Hfttuv5c7I10/R/gs7E7cPVS/QEhh+0a1xHsC5o/QbW3LxjuDfap4XAwFFKDoXAwFO4L3eScv+C4DPf3duzHXdhFt6MnQ0ycz5yOIvml04W878/DWCMjkgXIPT0FHOFkggI6e8NBA3diawZEbNo/lood11K6pBlGbHJGH5e0uaSWN1SDBkoYWAI/1meFGsToXDwuJbWZSd1m0YktGWjCQDSpz0qjuhaXEhNSJDE9rc2My250Id8bNnAXdmSgDVmR1ZHY5FRKT8wZM7phyB50o6s3tLvPwB5sy0ALNkc0I7UR2uNz45P6tD6TspnSTiZjnVyDeJe40dVNyOvRDNRj7UjiuC6lEtK0Htd1Ws9qM4BIRiJRyTihzdJG1oCe24JJ20sXgZmflxfB8tautBGBcgMOFsgKfqw/qMe1U9KI9ngiKUUOGgMOeoAN4V6mYovSTIB6FziCQjdPLl+3HCEXNLBRaSA8dd11c4RnFlnB3arB1g2pwrpxW1ZgKD5kwpKSuhaPGdPSbDKR0sdSscQMK+ChXWw7NmeFANLRqcRcfNyCYIIbTRyyXLrJSxeB7ma7UMoK27B1k9kRaSKZmF63J2RlETa7TeoTSd2YkkYTEcvMRa6kK5odsXlrYP4M1GFNJDFj6GNJzYSwzvt7TyaSYzFjWuSVrq2yjnqZx8LsItejysEtb5/2sJ3YmhVEbHpQM8oYWEEJ5NeLoJwon5f0MfYRfJgexg55W0VXKGaFRmx4xNBLXSCVfViXFbzoMZMqdSJmpDZIU34ElXKdXgT2VcBngD4N1WOIscnSk/AROortWaEVW+yxFR2CIbYH22RWAUO9XIveDDHDBvLli7BxncpuW7HITMKWrNCEgXwGmLu5jBqJRE1tAWXNWVpzn+HYGuAi0K9AZXz2CPB9bLhCwLIsVYVtU8Myd5QTiwznRtd04rgeoh8ufGlcAoq+rFCL3hFTNHJKR2uTXvTcJQWFIOta4ZZdyF9zOijaiqUuWSRF9A1gGcAzQD9dmYMo+8CmSGtlr13aSy+ryt0W41QLONX/FGdOO0pxngb2KQzTUPVsLo4rTB8ofLnXuEpCUJQNmaHtrA39Sr2p48ccpqggHwp2mV+6BfJyVNlTolMdbFs5exOvi7yQBlXeCg+1xD2VnNPVjrIXYTPoqpC2NrPtyEa0k6V+pNGUNvZRg7qQRwirPSjZjYp8FZmG1JZNPYzm25QasDf13K7apwaKb8By06f2YqdZRW/v1LDaia2l5ofmkqdKYhuwJTztpf9XfpYJMIqup9wc4dBq/RNa3NDVYfTa9IgO0P7yf423BTfy5AcxEay+7CzpyyFDfX95aaN7qZpPSdvrQijNSiNxUbKUn7FyabM3aKi/AqSbWvAh+gLQq7Cpyr23BZKbQkTAfcoAEaj3RTC3bp2NisB6ssKOt8d8lXkiPxs8VMhcKTGXimtGypBSU7oVaL5wI9qMNKudkiYSSelYIjVlvTPUNFQcLOg80NNbwltZBBHQHJw2pi4MK6ENtL+x0OZirJA4VUCqka3ipz3KTrO+H3WwjmWuzRzc7vLrwxPLP1jqpv6UKzPsROhljj7HlWv872zXMkfLPEtX0pCb8Jeh8NikBIiTeq4VNpjrRY4jPKZYsrRjDNMHCvxfSZv89yv/X5peXVlBri4l2JQVGtD/QROsNKUZkpFKzM7q49Vu42t8GSKP0M/xdJ4vS+R72L6qVG1qhDbI+9jAPc48WzC/sljE/MpiCfMri+vMXwB2Hkq533RMiiaLi0FVghuX8ZqV/R1Zoa2S+OMe1mtPjeoVXeV+Dmz9ju5QOs1EW4J8w2WNyxwlHPV8013YMccfdbhiBFRRuolgd9OyzDURoDnymHfBvVF334AyOUa/APRJKE7kTUTy90ikWQn8v1MJf+LOwxneYa37h+7wv+OugRM5dMjf5j0Oa31iyG9+OG6MDrUsXDDXzwbvm7DWq4PqPzmRlwaVG5zjf7zefPhK+xPNc0OF5//q2vEd+zk3vlT3of2Fh3dq3f/K6upqjbw8lPfsHDoKszcPf1w4PHPqZEx7EuACfOzd+Fp69vrg82Aar67eGXyUI56jb/kUJ7n0YzhQZ/43qRuC0A9D8CCcdP1rANiycz4="
+  }
+]

@@ -142,4 +142,4 @@ function searchTies(run, pool) {
   return [...ties.values()];
 }
 
-module.exports = { DIR, file, json, swap, valuesD60, searchGear, searchTies };
+module.exports = { DIR, file, has, read, json, swap, valuesD60, searchGear, searchTies };

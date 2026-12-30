@@ -2,3 +2,5 @@
 bin/
 # page/make_data.js writes this from runs/; the site and the results files in docs/ are built from it
 page/bisdata.json
+# The Warcraft Logs API client of the log checks behind inputs/boss_fights.json
+.env.wcl

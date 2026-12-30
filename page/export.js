@@ -132,6 +132,27 @@ function enchants(B) {
   };
 }
 
+// The raid bosses: each set's changes against each boss.
+function raids(R, labels) {
+  const row = (r, isItem) => ({ ...(isItem ? { ...item(r), slot: r.sl, source: source(r) } : { consumable: r.n, id: r.id, wowhead: `https://www.wowhead.com/forever/${r.wh}`, slot: r.sl }),
+    gain_dps: r.g, ...(r.gr ? { group: r.gr, group_gain_dps: r.gg } : {}), ...(r.o ? { replaces: r.o.n, replaces_id: r.o.id } : {}), ...(r.rp ? { gives_back: r.rp } : {}) });
+  return {
+    how_to_read: "Small changes to each set for one raid boss, simmed in that boss's fight: its creature type and family, its raid, and the 75th percentile " +
+      `kill time on Warcraft Logs (${R.dates}), or the sim's own fight for it where fight_preset is true. Only items and consumables with a bonus against that boss ` +
+      "or in that raid were tried, and ordinary items to give back hit or expertise. plain_dps is the set in the same fight with no creature type, family or zone (against Undead and Demon bosses it still casts Exorcism), set_dps the set as it is against the boss, " +
+      "dps with the changes, and gain_against_boss dps - plain_dps, which counts what the set already wears against the boss; " +
+      "gain_dps is what the changed set loses without that change alone, so the gains need not add up to dps - set_dps; swaps that need each other share a group, and group_gain_dps is what the set loses without all of it. Changes within 0.1% of DPS are left out. already_worn lists " +
+      "the set's own items with a bonus against the boss: more_dps_here is what that bonus is worth there.",
+    forever_commit: R.forever, target_error_pct: R.te,
+    raids: R.raids.map(r => ({ raid: r.n, bosses: r.bosses.map(b => ({ boss: b.n, creature_type: b.t, ...(b.f ? { creature_family: b.f } : {}),
+      areas: b.a,
+      fight_seconds: b.d, fight_variation_seconds: b.v, fight_preset: !!b.p, ...(b.note ? { note: b.note } : {}),
+      sets: Object.fromEntries(b.sets.map((s, i) => [labels[i], s && { plain_dps: s.n, set_dps: s.b, dps: s.d, gain_against_boss: r1(s.d - s.n), items: s.items.map(x => row(x, true)),
+        consumables: s.cons.map(x => row(x, false)),
+        already_worn: s.worn.map(x => ({ ...item(x), slot: x.sl, source: source(x), more_dps_here: x.g })), wowsims_link: s.l }])) })) })),
+  };
+}
+
 function exportPage(cfg, p) {
   const first = p.sets[0], L = p.lists;
   const eb = r1(p.sim.target / 100 * (L ? L.bestCap : first.dps));
@@ -184,6 +205,7 @@ function exportPage(cfg, p) {
     raid_buffs: p.buffs ? raidBuffs(p.buffs) : null,
     consumables: p.consumes ? consumables(p.consumes) : null,
     enchants: p.enchants ? enchants(p.enchants) : null,
+    ...(p.raids ? { raid_bosses: raids(p.raids, p.sets.map(s => s.label)) } : {}),
     dps_split: p.kit ? {
       how_to_read: "The first set's DPS and mana gain split into the gear alone (no raid buffs, consumables or enchants) and each group's share: its " +
         "gain averaged over every order the three could be added in, rounded so the parts add up to the total. without_dps is what taking the " +

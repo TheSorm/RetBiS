@@ -7,7 +7,10 @@ const listRows = p => {
   return [...l, ...l.flatMap(r => r.same || [])];
 };
 const targetRows = p => [...(p.zone?.raids || []).flatMap(z => z.rows), ...(p.mob?.groups || []).flatMap(g => g.rows)];
-const allRows = p => [...gearRows(p), ...listRows(p), ...targetRows(p)];
+// The raid bosses' items and the ones they replace.
+const bossRows = p => (p.raids?.raids || []).flatMap(r => r.bosses).flatMap(b => b.sets).filter(Boolean)
+  .flatMap(s => [...s.items, ...s.worn]).flatMap(r => r.o ? [r, r.o] : [r]);
+const allRows = p => [...gearRows(p), ...listRows(p), ...targetRows(p), ...bossRows(p)];
 
 // Leaves out every list and target row keep() refuses. Gear is not filtered: a set wearing such an item stops the build.
 function filterRows(p, keep) {

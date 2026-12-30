@@ -16,6 +16,8 @@
 //   enchants the enchant values in the first set (prebis -enchant-values), the page's Enchants view
 //   kit      the first set with raid buffs, consumables and enchants each on or off (prebis -kit-values): the box atop
 //            the Enchants, Raid Buffs and Consumables views
+//   raids    each raid boss's changes to each set (prebis -boss-sets), one run per set in sets' order, in the fights of
+//            inputs/<fights>: the page's Raids view
 //   export   the results file in docs/, its title, its settings (inputs/) and, optionally, its notes (page/)
 
 // The raids of the side runs' zones (run.sh side, zone_<step>), with the area types an item's bonus needs there.
@@ -41,6 +43,7 @@ function gearPage({ key, pool, first, open = 0, export: exp }) {
     consumes: run("consumes"),
     enchants: run("enchants"),
     kit: run("kit"),
+    raids: { fights: "boss_fights.json", runs: [run("raids"), run("raids_alt")] },
     export: exp,
   };
 }

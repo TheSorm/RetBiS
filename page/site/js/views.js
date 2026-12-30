@@ -45,6 +45,8 @@ for (const view of document.querySelectorAll(".view")) {
   if (consumePage?.consumes) { drawConsumeView(view, consumePage); continue; }
   const enchantPage = PAGES[view.dataset.enchants];
   if (enchantPage?.enchants) { drawEnchantView(view, enchantPage); continue; }
+  const raidPage = PAGES[view.dataset.raids];
+  if (raidPage?.raids) { drawRaidView(view, raidPage); continue; }
   const page = PAGES[view.dataset.page];
   if (!page) { view.innerHTML = `<header class="page"><h1>${esc(view.dataset.title)}</h1></header><p class="soon">Coming soon.</p>`; continue; }
   page.view = view;

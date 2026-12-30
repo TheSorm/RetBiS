@@ -6,9 +6,9 @@ const path = require("path");
 const readTiers = require("./read_tiers");
 const SITE = path.join(__dirname, "site");
 const OUT = path.join(__dirname, "..", "docs");
-const CSS = ["base", "sheet", "windows", "tiers", "buffs", "tooltip"];
+const CSS = ["base", "sheet", "windows", "tiers", "buffs", "raids", "tooltip"];
 // In this order: each file uses what the ones before it define.
-const JS = ["data", "format", "tiers", "sheet", "windows", "slots", "sections", "buffs", "consumes", "enchants", "views", "tooltip", "menu"];
+const JS = ["data", "format", "tiers", "sheet", "windows", "slots", "sections", "buffs", "consumes", "enchants", "raids", "views", "tooltip", "menu"];
 
 const read = f => fs.readFileSync(path.join(SITE, f), "utf8").trim();
 const json = v => JSON.stringify(v).replace(/</g, "\\u003c");

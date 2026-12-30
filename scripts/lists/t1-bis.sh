@@ -31,3 +31,5 @@ SWAP_SET="$FOREVER/ui/specs/paladin/retribution/gear_sets/holy_shock_item_swap.g
 SWAP_IMBUE=3829
 # The Natural flasks, which count only in Hyjal Summit and The Barrow Deeps (user, 2026-12-25).
 RAID_CONSUMABLES=1
+# The raid bosses' fights the Raids page's sets are found in (user, 2026-12-29).
+BOSS_FIGHTS=boss_fights.json

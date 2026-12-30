@@ -34,6 +34,7 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
   hand-written notes in `consumable_notes.json`.
 - `enchants.js`: a page's enchant values (`prebis -enchant-values`) in the same shape, with the hand-written notes in
   `enchant_notes.json`.
+- `raids.js`: each raid boss's changes to each gear set (`prebis -boss-sets`), in the fights of `inputs/boss_fights.json`.
 - `kit.js`: a page's DPS and mana split into the gear and the raid buffs', consumables' and enchants' shares
   (`prebis -kit-values`), the box atop those three pages.
 
@@ -41,7 +42,7 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
 
 - `head.html`, `body.html`: the page shell. Each view is a page in the side menu.
 - `css/`: `base` (layout, menu, toggles), `sheet` (gear sheet), `windows` (slot lists and the windows under them),
-  `tiers` (tier boxes), `buffs` (raid buff and consumable pages), `tooltip` (hover texts).
+  `tiers` (tier boxes), `buffs` (raid buff and consumable pages), `raids` (raid page), `tooltip` (hover texts).
 - `js/`, in build order:
   - `data.js`: the data, each page's state, `use()`.
   - `format.js`: numbers, links and hover text lines.
@@ -54,6 +55,7 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
     `drawValueView` draws it, and the consumable page the same way.
   - `consumes.js`: a consumable page's texts; each row's second line names the profession or world event.
   - `enchants.js`: an enchant page's texts: one window per gear slot.
+  - `raids.js`: the raid pages, one per raid: a card per boss with its fight and only what changes in the set there.
   - `views.js`: draws each page.
   - `tooltip.js`: hover texts in Wowhead's frame.
   - `menu.js`: the side menu and routing.

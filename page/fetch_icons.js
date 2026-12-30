@@ -24,7 +24,8 @@ const ids = [...new Set([...pages.flatMap(allRows).map(r => r.id), ...pages.flat
   }
   // The raid buffs', consumables' and enchants' icons, keyed by their Wowhead path (spell=… or item=…): an enchant's own
   // icon (ic) or an item's from the database when there is one.
-  const entries = pages.flatMap(p => [p.buffs, p.consumes, p.enchants].filter(Boolean).flatMap(B => B.slots.flatMap(s => s.b)));
+  const entries = pages.flatMap(p => [p.buffs, p.consumes, p.enchants].filter(Boolean).flatMap(B => B.slots.flatMap(s => s.b)))
+    .concat(pages.flatMap(p => p.raids?.raids || []).flatMap(r => r.bosses).flatMap(b => b.sets).filter(Boolean).flatMap(s => s.cons));
   const buffs = [...new Set(entries.map(b => b.wh))];
   for (const b of entries) if (!m[b.wh] && b.ic) m[b.wh] = b.ic;
   for (const wh of buffs) {
