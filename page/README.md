@@ -35,7 +35,8 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
   Holy Water) come from the `consumes_target` step, each simmed against its type.
 - `enchants.js`: a page's enchant values (`prebis -enchant-values`) in the same shape, with the hand-written notes in
   `enchant_notes.json`.
-- `raids.js`: each raid boss's changes to each gear set (`prebis -boss-sets`), in the fights of `inputs/boss_fights.json`.
+- `raids.js`: each raid boss's changes to each gear set (`prebis -boss-sets`), in the fights of `inputs/boss_fights.json`,
+  and which boss drops each item.
 - `kit.js`: a page's DPS and mana split into the gear and the raid buffs', consumables' and enchants' shares
   (`prebis -kit-values`), the box atop those three pages.
 
@@ -50,7 +51,7 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
   - `tiers.js`: the Simple view's tier boxes.
   - `sheet.js`: the gear sheet.
   - `windows.js`: window and row markup.
-  - `slots.js`: the slot windows.
+  - `slots.js`: the slot windows, and the Simple view's items by source (a window per raid boss and other source).
   - `sections.js`: hit items, set bonuses, zones and targets.
   - `buffs.js`: a raid buff page: the total from raid buffs, then one window per buff slot, four to a row.
     `drawValueView` draws it, and the consumable page the same way.

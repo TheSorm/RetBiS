@@ -18,6 +18,19 @@
 .shead small { display: block; font-size: 10.5px; opacity: .8; }
 .slist { list-style: none; margin: 0; padding: 0; height: calc(10 * 50px); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 
+/* The Simple view by source: a section per raid and one for the rest, its windows five rows tall and scrolled for the rest (user, 2026-12-30) */
+.listbar { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.seg.by[hidden] { display: none; }
+.slotlists { display: flex; flex-direction: column; gap: 28px; }
+.srcsec h2 { margin: 0; }
+.swin.srcwin .slist { height: calc(5 * 50px); }
+.swin.srcwin .swin-head { flex-wrap: nowrap; align-items: center; }
+.swin.srcwin h3 { flex: 1; min-width: 0; display: flex; align-items: center; gap: 9px; }
+.swin.srcwin h3 span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.swin.srcwin h3 img { flex: none; border-radius: 4px; background: var(--raised); }
+.swin.srcwin h3 a { color: inherit; text-decoration: none; }
+.swin.srcwin h3 a:hover { color: var(--accent); }
+
 /* A two-line row: the icon, the name and a number, then small text with a second number */
 .srow { display: flex; align-items: center; gap: 9px; height: 50px; padding: 0 10px; border-bottom: 1px solid var(--line); }
 .srow.worn { background: var(--accent-soft); }

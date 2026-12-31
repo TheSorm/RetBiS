@@ -28,11 +28,15 @@ function renderSlot(k) {
   if (!simple && pair) return renderPair(k, rows);
   if (simple) rows = [...rows].sort(tierOrder);
   const names = pair && wornNames(k, rows);
-  const changeTip = r => pair ? pairTip(k, r, names) : dpsTip(r);
-  return win(SLOT_LABEL[k], rows.map(r => listRow(r, {
-    ...(simple ? tierNums(r, changeTip(r)) : { top: changeNums(r) }), meta: tagsOf(r), marks: !simple || !tierOf(r),
-    tip: simple ? [changeTip(r), itemTip(pair ? { ...r, r: "" } : r)].filter(Boolean).join("\n") : itemTip(r),
-  })).join(""), simple && rows.length > 10 ? "scrolls" : "", simple ? `<span class="shead ttierhead">Tier</span>` : SLOT_HEAD);
+  return win(SLOT_LABEL[k], rows.map(r => simple ? simpleRow(k, r, names)
+    : listRow(r, { top: changeNums(r), meta: tagsOf(r), tip: itemTip(r) })).join(""), simple && rows.length > 10 ? "scrolls" : "", simple ? `<span class="shead ttierhead">Tier</span>` : SLOT_HEAD);
+}
+
+// A Simple view row of slot k; names are the worn pieces of a slot with two places, else false. opts go to listRow.
+function simpleRow(k, r, names, opts = {}) {
+  const change = names ? pairTip(k, r, names) : dpsTip(r);
+  return listRow(r, { ...tierNums(r, change), meta: tagsOf(r), marks: !tierOf(r),
+    tip: [change, itemTip(names ? { ...r, r: "" } : r)].filter(Boolean).join("\n"), ...opts });
 }
 
 // Rings and trinkets in the Detailed view: one list, each item with two changes, the top one in place of the upper worn
@@ -69,12 +73,48 @@ function renderPair(k, rows) {
   })).join(""), "pairwin", SLOT_HEAD);
 }
 
-// The page's slot windows in its view, its view toggle lit, and the windows under them shown only in Detailed.
+// The Simple view by source (user, 2026-12-30): a section per raid with a window per boss, then one for every other
+// source with a window per category. Only items with a tier show, best tier first, and a window is five rows tall.
+// A raid's trash comes after its bosses; an item two bosses drop shows under both.
+const OTHER_SOURCES = [["Dungeon", "Dungeons"], ["Crafted", "Crafted"], ["Quest", "Quests"], ["Reputation", "Reputation"], ["PvP", "PvP"],
+  ["Vendor", "Vendors"], ["BoE", "BoE"], ["Drop", "World drops"], ["Raid", "Other raid items"], ["Other", "Other"], ["Unknown", "Source not confirmed"]];
+function renderSources() {
+  const { raids, drops } = P.raids;
+  const windows = {};
+  for (const k of ORDER) {
+    const rows = P.lists.slots[k] || [];
+    const names = PAIR[k] && rows.some(r => r.p) && wornNames(k, rows);
+    for (const r of rows) {
+      if (!tierOf(r)) continue;
+      const places = drops[r.id]?.map(p => p.join()) || [(D.srcc[r.id] || ["Other"])[0]];
+      for (const p of places) (windows[p] ??= []).push({ k, r, names, raid: !!drops[r.id] });
+    }
+  }
+  const list = (key, title, icon = "") => {
+    const items = windows[key];
+    if (!items) return "";
+    items.sort((a, b) => tierOrder(a.r, b.r));
+    // Under a boss the source says nothing new, so the small line holds the slot alone.
+    const rows = items.map(({ k, r, names, raid }) => simpleRow(k, r, names, { meta: [slotName(k), ...tagsOf(r)], source: !raid }));
+    return win(icon + title, rows.join(""), items.length > 5 ? "srcwin scrolls" : "srcwin", `<span class="shead ttierhead">Tier</span>`);
+  };
+  const section = (title, wins) => wins && `<section class="srcsec"><h2>${title}</h2><div class="slotgrid">${wins}</div></section>`;
+  const portrait = b => `<img src="${b.ic}" alt="" width="28" height="28" loading="lazy" referrerpolicy="no-referrer">`;
+  return raids.map((raid, i) => section(esc(raid.n), raid.bosses.map((b, j) => list(`${i},${j}`, `<span>${bossName(b)}</span>`, portrait(b))).join("") +
+    list(i + ",-1", "Trash"))).join("") + section("Other Sources", OTHER_SOURCES.map(([key, title]) => list(key, title)).join(""));
+}
+
+// The page's slot windows in its view, or its sources', its toggles lit, and the windows under them shown only in
+// Detailed. Slot or source is a choice of the Simple view alone.
 function renderSlots() {
   document.documentElement.style.setProperty("--sbw", scrollbarWidth() + "px");
-  const grid = P.view.querySelector(".slotgrid.slots");
-  grid.innerHTML = ORDER.map(renderSlot).join("");
-  P.view.querySelector(".extras").hidden = P.mode === "simple";
+  const simple = P.mode === "simple";
+  const grid = P.view.querySelector(".slotlists");
+  grid.innerHTML = simple && P.by === "source" ? renderSources() : `<div class="slotgrid slots">${ORDER.map(renderSlot).join("")}</div>`;
+  P.view.querySelector(".extras").hidden = simple;
+  const by = P.view.querySelector(".by");
+  if (by) by.hidden = !simple;
+  for (const b of P.view.querySelectorAll(".by button")) b.setAttribute("aria-pressed", String(b.dataset.by === P.by));
   for (const b of P.view.querySelectorAll(".modes button")) b.setAttribute("aria-pressed", String(b.dataset.mode === P.mode));
   window.WH?.Tooltips?.attachTouchTooltips?.(grid);
 }

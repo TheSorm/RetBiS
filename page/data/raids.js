@@ -66,4 +66,30 @@ function raidBosses(cfg, pool) {
   };
 }
 
-module.exports = { raidBosses };
+// Where the database names a boss's loot by something else than the boss: the chest it leaves (Forever's
+// tools/database/overrides/raid_boss_drops.go), and the quests that take Onyxia's head.
+const CHEST = { "Cache of the Warden": "Sonya Darkhallow", "Del'lynar's Effects": "Del'lynar Songwood" };
+const HEAD_QUEST = { 7491: "Onyxia", 7496: "Onyxia" };
+
+// Each raid item's places, by item id: [raid, boss] places in the fights file's order, boss -1 for the raid's trash. A
+// raid drop that matches no boss stops the build.
+function raidDrops(cfg, ids) {
+  const { raids } = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "..", "inputs", cfg.fights), "utf8"));
+  const itemById = new Map(db.items.map(i => [i.id, i]));
+  const out = {};
+  for (const id of new Set(ids)) {
+    for (const s of itemById.get(id)?.sources || []) {
+      const d = s.drop, quest = HEAD_QUEST[s.quest?.id];
+      const raid = quest ? raids.findIndex(r => r.bosses.some(b => b.name === quest)) : raids.findIndex(r => r.zone === d?.zoneId);
+      if (raid < 0) continue;
+      const name = quest || CHEST[d.otherName] || d.otherName;
+      const boss = raids[raid].bosses.findIndex(b => d?.npcId ? b.npc.includes(d.npcId) : b.name === name);
+      if (boss < 0 && name !== "Trash") throw new Error(`item ${id}: no boss in inputs/${cfg.fights} for its drop ${JSON.stringify(s)}`);
+      const places = out[id] ??= [];
+      if (!places.some(p => p[0] === raid && p[1] === boss)) places.push([raid, boss]);
+    }
+  }
+  return out;
+}
+
+module.exports = { raidBosses, raidDrops };

@@ -31,6 +31,8 @@ const DEFAULT = (PAGES["t1-bis"] ? "t1-bis" : Object.keys(PAGES)[0] || "t1-bis")
 document.querySelector(".brand").setAttribute("href", "#/" + DEFAULT);
 function route() {
   let name = location.hash.replace(/^#\/?/, "").replace(/^gear\/([^/]+)$/, "$1/gear");
+  const bySource = name.endsWith(BY_SOURCE);
+  if (bySource) name = name.slice(0, -BY_SOURCE.length);
   // A page split into several (Raids) opens on its first.
   const first = document.querySelector(`.view[data-view^="${CSS.escape(name)}/"]`);
   if (name.includes("/") && first) name = first.dataset.view;
@@ -47,6 +49,16 @@ function route() {
   document.title = `${title} · Retribution BiS`;
   if (narrow.matches) setSide(false);
   window.scrollTo(0, 0);
+  // A gear page's address says how its Simple view groups the items; the By source one opens on that list.
+  const view = document.querySelector(`.view[data-view="${name}"]`), page = PAGES[view.dataset.page];
+  if (!page?.raids || !page.lists) return;
+  const by = bySource ? "source" : "slot";
+  if (page.by !== by || (bySource && page.mode !== "simple")) {
+    use(page); page.by = by;
+    if (bySource) page.mode = "simple";
+    renderSlots();
+  }
+  if (bySource) view.querySelector(".listbar").scrollIntoView({ behavior: "instant" });
 }
 addEventListener("hashchange", route);
 route();

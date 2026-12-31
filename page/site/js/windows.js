@@ -5,13 +5,14 @@ const win = (title, rows, cls = "", head = "") =>
 // side sits at the row's right edge, past both lines: the Simple view's tier box. A first-set item's row is gold; a
 // second-set item's row is silver unless it is in the first set too. The second set's mark sits at the second line's
 // right, before any number there; an item in both sets reads the first set's mark on top of it (user, 2026-12-23).
+// source false leaves the source category out.
 // The Simple view's slot lists pass marks false for an item with a tier: its row shows its tier box and background
 // alone, as the first set's mark already did there (user, 2026-12-23).
-function listRow(r, { top = "", below = "", side = "", meta = [], tip = "", marks = true }) {
+function listRow(r, { top = "", below = "", side = "", meta = [], tip = "", marks = true, source = true }) {
   const alt = inAlt(r);
   if (alt && marks && r.w) { top ||= BIS_MARK(r); below = ALT_MARK(); }
   else if (alt && marks) below = ALT_MARK() + below;
-  const small = [...meta, srcCat(r)].filter(Boolean).join(" · ");
+  const small = [...meta, source ? srcCat(r) : ""].filter(Boolean).join(" · ");
   return `<li class="srow${r.w ? " worn" : alt ? " alt" : ""}"${tipAttr(tip)}>${iconLink(r)}` +
     `<div class="sbody"><div class="sline1">${nameLink(r)}${top}</div><div class="sline2"><span class="smeta">${small}</span>${below}</div></div>${side}</li>`;
 }

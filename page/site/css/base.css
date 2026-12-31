@@ -99,5 +99,5 @@ footer { font-size: 13px; color: var(--muted); }
 .seg button:hover { color: var(--fg); }
 .seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
 /* A gear page's two toggles, its sets and Simple / Detailed, are the same size with equal halves (user, 2026-12-22). */
-.seg.sets, .seg.modes { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 168px; }
-.seg.sets button, .seg.modes button { padding: 6px 4px; text-align: center; white-space: nowrap; }
+.seg.sets, .seg.modes, .seg.by { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; width: 168px; }
+.seg.sets button, .seg.modes button, .seg.by button { padding: 6px 4px; text-align: center; white-space: nowrap; }

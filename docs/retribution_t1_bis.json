@@ -20466,7 +20466,7 @@
   ]
  },
  "enchants": {
-  "how_to_read": "Simmed in the first set's gear with the default consumables and raid buffs. Each slot is simmed with the gear's enchants and that slot's enchant taken off (none_dps); each enchant the slot's item takes is put on alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its enchants land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. tags names the profession an enchant needs. fight marks the haste enchants, simmed in 180 ± 60 s fights; their haste_spread_dps is the most their gain moves when the gear's haste moves by up to 1%, simmed to ±0.05%. Haste enchants with the same stats (same_number_as) share one gain, the mean of theirs, and the larger haste_spread_dps. left_out lists the enchants left out (a later phase, a profession the build lacks, defensive, or no effect in the sim) and why.",
+  "how_to_read": "Simmed in the first set's gear with the default consumables and raid buffs. Each slot is simmed with the gear's enchants and that slot's enchant taken off (none_dps); each enchant the slot's item takes is put on alone: gain_dps is its DPS over none. A slot is simmed again to tie_break_error_pct (0.02%) when two or more of its enchants land within one sim's error of its best and give different stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. tags names the profession an enchant needs. fight marks the haste enchants, simmed in 180 ± 60 s fights; their haste_spread_dps is the most their gain moves when the gear's haste moves by up to 1%, simmed to ±0.05%. Haste enchants with the same stats (same_number_as) share one gain, the mean of theirs, and the larger haste_spread_dps. An enchant with only_against works against that creature type alone, and its gain is against it. left_out lists the enchants left out (a later phase, a profession the build lacks, defensive, or no effect in the sim) and why.",
   "gear_enchants_dps": 1085.68,
   "no_enchants_dps": 1012.43,
   "enchants_add_dps": 73.3,
@@ -21318,6 +21318,14 @@
       "within_error": false
      },
      {
+      "enchant": "Enchant Weapon - Demonslaying",
+      "effect_id": 912,
+      "wowhead": "https://www.wowhead.com/forever/spell=13915",
+      "gain_dps": 9.2,
+      "within_error": false,
+      "only_against": "Demon"
+     },
+     {
       "enchant": "Enchant Weapon - Lifestealing",
       "effect_id": 1898,
       "wowhead": "https://www.wowhead.com/forever/spell=20032",
@@ -21374,6 +21382,22 @@
       "within_error": false
      },
      {
+      "enchant": "Enchant Weapon - Lesser Beastslayer",
+      "effect_id": 853,
+      "wowhead": "https://www.wowhead.com/forever/spell=13653",
+      "gain_dps": 4.9,
+      "within_error": false,
+      "only_against": "Beast"
+     },
+     {
+      "enchant": "Enchant Weapon - Lesser Elemental Slayer",
+      "effect_id": 854,
+      "wowhead": "https://www.wowhead.com/forever/spell=13655",
+      "gain_dps": 4.9,
+      "within_error": false,
+      "only_against": "Elemental"
+     },
+     {
       "enchant": "Enchant 2H Weapon - Lesser Impact",
       "effect_id": 1897,
       "wowhead": "https://www.wowhead.com/forever/spell=13529",
@@ -21421,6 +21445,14 @@
       "wowhead": "https://www.wowhead.com/forever/spell=13503",
       "gain_dps": 1.8,
       "within_error": false
+     },
+     {
+      "enchant": "Enchant Weapon - Minor Beastslayer",
+      "effect_id": 249,
+      "wowhead": "https://www.wowhead.com/forever/spell=7786",
+      "gain_dps": 1.7,
+      "within_error": false,
+      "only_against": "Beast"
      },
      {
       "enchant": "Enchant 2H Weapon - Lesser Intellect",
@@ -21549,13 +21581,9 @@
    "Enchant Gloves - Superior Agility (2564, Hands): phase 2",
    "Enchant Gloves - Threat (2613, Hands): phase 2",
    "Enchant Necklace - Deflection (925, Neck): defensive stats only",
-   "Enchant Weapon - Demonslaying (912, Weapon): changes neither DPS nor mana",
    "Enchant Weapon - Dismantle (7210, Weapon): phase 2",
    "Enchant Weapon - Grand Crusader (7940, Weapon): phase 2",
    "Enchant Weapon - Grand Sorcerer (7942, Weapon): phase 2",
-   "Enchant Weapon - Lesser Beastslayer (853, Weapon): changes neither DPS nor mana",
-   "Enchant Weapon - Lesser Elemental Slayer (854, Weapon): changes neither DPS nor mana",
-   "Enchant Weapon - Minor Beastslayer (249, Weapon): changes neither DPS nor mana",
    "Enchant Weapon - Unholy Weapon (1899, Weapon): changes neither DPS nor mana",
    "Enchant Weapon - Winter's Might (2443, Weapon): phase 2",
    "Eternium Fishing Line (2603, Weapon): changes neither DPS nor mana",

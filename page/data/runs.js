@@ -142,4 +142,20 @@ function searchTies(run, pool) {
   return [...ties.values()];
 }
 
-module.exports = { DIR, file, has, read, json, swap, valuesD60, searchGear, searchTies };
+// The consumables or enchants that work against one creature type only, from the <run>_target run (scripts/run.sh), which
+// sims each against its type: they take the place of the same rows, and a slot the run lacks (the slaying potions') joins it.
+function withTargets(j, run, pool, file, key, id) {
+  const t = j && json(run + "_target", `${pool}.${file}`);
+  if (!t) return j;
+  for (const s of t.slots) {
+    const rows = s[key].filter(e => e.only_against);
+    for (const x of j.slots) x[key] = x[key].filter(e => !rows.some(r => r[id] === e[id]));
+    // A left out entry reads "name (id): why" or "name (id, slot): why".
+    j.left_out = (j.left_out || []).filter(l => !rows.some(r => l.startsWith(`${r.name} (${r[id]}`)));
+    const slot = j.slots.find(x => x.slot === s.slot);
+    if (slot) slot[key].push(...rows); else j.slots.push({ ...s, [key]: rows });
+  }
+  return j;
+}
+
+module.exports = { DIR, file, has, read, json, swap, valuesD60, withTargets, searchGear, searchTies };

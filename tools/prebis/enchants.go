@@ -19,6 +19,7 @@ import (
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
 	"github.com/wowsims/forever/sim/core/stats"
+	goproto "google.golang.org/protobuf/proto"
 )
 
 // -enchant-values: what each enchant adds to the -swap-from gear, measured the way -consumable-values measures the
@@ -31,6 +32,17 @@ import (
 // own whose sim gives the very DPS and mana of none. The gear's own enchant always shows. One effect can carry several
 // database rows (Gloves - Superior Agility and Weapon - Agility share 2564), so a slot lists each effect once, under the
 // row for its item's type. Enchants that need a profession are tagged with it. The tie break is the consumables'.
+//
+// An enchant that works against one creature type only (slayerEnchants) is simmed against that type, the weapon's none
+// there too, and stays out of the tie break (user, 2026-12-30).
+
+// The enchants that work against one creature type only, by effect. The database's rows do not say which type.
+var slayerEnchants = map[int32]proto.MobType{
+	249: proto.MobType_MobTypeBeast,     // Minor Beastslayer
+	853: proto.MobType_MobTypeBeast,     // Lesser Beastslayer
+	854: proto.MobType_MobTypeElemental, // Lesser Elemental Slayer
+	912: proto.MobType_MobTypeDemon,     // Demonslaying
+}
 
 // Enchants the user left out (2026-12-22), by name part, with why. Sharpen Blade (effect 1, spell 2605) is a shaman's
 // spell the database lists as an enchant.
@@ -48,12 +60,14 @@ type enchVar struct {
 	tags   []string
 	own    []float64
 	inGear bool
+	mob    proto.MobType // the only creature type it works against; unknown for any other
 }
 
 type enchRow struct {
 	v        enchVar
 	ench     map[proto.ItemSlot]int32
 	sim      *buffSim
+	none     *buffSim // the slot's none against the enchant's creature type; nil for any other enchant
 	tie      *buffSim
 	delta    []float64
 	noEffect bool
@@ -163,6 +177,15 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			enchants: ench, mana: &out.mana, manaItems: true})
 		return out
 	}
+	// The same against one creature type.
+	wantAgainst := func(ench map[proto.ItemSlot]int32, t proto.MobType) *buffSim {
+		s := goproto.Clone(base).(*proto.IndividualSimSettings)
+		putAgainst(s, t)
+		out := &buffSim{}
+		jobs = append(jobs, job{g: g, iters: *finalIters, out: &out.dps, done: &out.iters, reached: &out.reached, settings: s,
+			enchants: ench, mana: &out.mana, manaItems: true})
+		return out
+	}
 	ref := want(gearEnch, 0)
 	jobs[len(jobs)-1].manaUse = &ref.use
 	empty := want(map[proto.ItemSlot]int32{}, 0)
@@ -190,7 +213,8 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			seen[e.EffectId] = true
 			own := make([]float64, stats.ProtoStatsLen)
 			copy(own, e.GetUnitStats().GetStats())
-			v := enchVar{effect: e.EffectId, name: e.Name, wh: enchLink(e), icon: e.Icon, own: own, inGear: gearEnch[slot] == e.EffectId}
+			v := enchVar{effect: e.EffectId, name: e.Name, wh: enchLink(e), icon: e.Icon, own: own, inGear: gearEnch[slot] == e.EffectId,
+				mob: slayerEnchants[e.EffectId]}
 			why := ""
 			if i := slices.IndexFunc(enchExcluded, func(x struct{ part, why string }) bool { return strings.Contains(e.Name, x.part) }); i >= 0 {
 				why = enchExcluded[i].why
@@ -238,7 +262,11 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			if nonZero(d) {
 				r.delta = d
 			}
-			r.sim = want(r.ench, 0)
+			if v.mob != proto.MobType_MobTypeUnknown {
+				r.none, r.sim = wantAgainst(sr.none, v.mob), wantAgainst(r.ench, v.mob)
+			} else {
+				r.sim = want(r.ench, 0)
+			}
 			sr.rows = append(sr.rows, r)
 		}
 		runs = append(runs, sr)
@@ -261,7 +289,11 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 			if changes, _ := statKinds(r.v.own); changes || r.delta != nil {
 				return false
 			}
-			r.noEffect = r.sim.dps == sr.noneSim.dps && r.sim.mana == sr.noneSim.mana
+			none := sr.noneSim
+			if r.none != nil {
+				none = r.none
+			}
+			r.noEffect = r.sim.dps == none.dps && r.sim.mana == none.mana
 			if r.noEffect && !r.v.inGear {
 				left = append(left, fmt.Sprintf("%s (%d, %s): changes neither DPS nor mana", r.v.name, r.v.effect, sr.name))
 				return true
@@ -281,6 +313,9 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		}
 		best := math.Inf(-1)
 		for _, r := range sr.rows {
+			if r.none != nil {
+				continue
+			}
 			best = max(best, r.sim.dps)
 		}
 		if best-sr.noneSim.dps <= eb {
@@ -288,7 +323,7 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		}
 		var close []*enchRow
 		for _, r := range sr.rows {
-			if r.sim.dps >= best-eb && r.sim.dps != sr.noneSim.dps {
+			if r.none == nil && r.sim.dps >= best-eb && r.sim.dps != sr.noneSim.dps {
 				close = append(close, r)
 			}
 		}
@@ -345,6 +380,9 @@ func enchantValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		}
 		for _, sr := range runs {
 			for _, r := range sr.rows {
+				if r.none != nil {
+					continue
+				}
 				for _, o := range offsets {
 					r.band = append(r.band, enchBand{haste: o, none: wantHaste(sr.none, *hasteBandErr, o), with: wantHaste(r.ench, *hasteBandErr, o)})
 				}
@@ -371,6 +409,8 @@ type enchJSON struct {
 	NoEffect bool     `json:"no_effect,omitempty"`
 	InGear   bool     `json:"in_gear,omitempty"`
 	Tags     []string `json:"tags,omitempty"` // the profession it needs
+	// The only creature type it works against: dps and gain are against that type.
+	OnlyAgainst string `json:"only_against,omitempty"`
 	// Its gain with the gear's haste moved, by haste rating added (-haste-band).
 	Band []enchBandJSON `json:"band,omitempty"`
 }
@@ -409,7 +449,8 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 		HowToRead: "Each slot of the gear is simmed with the gear's enchants and that slot's enchant taken off (none_dps); each enchant its item takes " +
 			"is put on alone, and gain is its DPS over none. A slot is simmed again to tie_error_pct when two or more of its enchants land within the " +
 			"error bound of its best and give different stats; those rows and that slot's none_dps come from the closer sims. Mana is per second from " +
-			"every source, consumables included. left_out lists the enchants left out and why.",
+			"every source, consumables included. An enchant with only_against works against that creature type alone and is simmed against it, its " +
+			"none too. left_out lists the enchants left out and why.",
 		Gear: describe(g), GearDPS: ref.dps, NoneDPS: empty.dps, ManaUse: ref.use, ManaGain: ref.mana, NoneMana: empty.mana,
 		TargetError: *targetError, TieError: *buffTieError, ErrorBoundDPS: eb, LeftOut: left,
 	}
@@ -430,6 +471,9 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 		gain := func(r *enchRow) float64 {
 			if r.tie != nil {
 				return r.tie.dps - sr.noneTie.dps
+			}
+			if r.none != nil {
+				return r.sim.dps - r.none.dps
 			}
 			return r.sim.dps - sr.noneSim.dps
 		}
@@ -456,6 +500,11 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 			if r.v.inGear {
 				notes = append(notes, "on the gear")
 			}
+			only := ""
+			if r.none != nil {
+				only = mobName(r.v.mob)
+				notes = append(notes, "only against "+only)
+			}
 			var band []enchBandJSON
 			var steps []string
 			for _, s := range r.band {
@@ -467,7 +516,8 @@ func writeEnchants(pool string, g gear, ref, empty *buffSim, eb float64, runs []
 			}
 			fmt.Fprintf(&md, "| %s | %.2f | %s | %.3f%% | %s |\n", r.v.name, b.dps, fmtGain(gain(r), bound), b.reached, strings.Join(notes, ", "))
 			sj.Enchants = append(sj.Enchants, enchJSON{Name: r.v.name, EffectID: r.v.effect, Wowhead: r.v.wh, Icon: r.v.icon, DPS: b.dps, Gain: gain(r),
-				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InGear: r.v.inGear, Tags: r.v.tags, Band: band})
+				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InGear: r.v.inGear, Tags: r.v.tags,
+				OnlyAgainst: only, Band: band})
 		}
 		md.WriteString("\n")
 		out.Slots = append(out.Slots, sj)

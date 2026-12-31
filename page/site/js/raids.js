@@ -2,14 +2,12 @@
 // portrait, its fight and only what changes in the set against it: items, then consumables (user, 2026-12-29).
 const minutes = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
-const slotName = r => SLOT_LABEL[r.sl].replace(/^(Ring|Trinket)s$/, "$1");
-
 // The raid pages have no hover texts of their own, only Wowhead's on the items (user, 2026-12-29).
 const consLink = (r, cls) => `<a class="${cls}" href="${WOWHEAD}${r.wh}" ${LINK}>${esc(r.n)}</a>`;
 // A row: the name and value, then its source, its slot and what it replaces.
 const raidRow = (r, value, last, cls = "") => {
   const item = !r.wh;
-  const small = [item ? srcCat(r, false) : "", item ? slotName(r) : r.sl === "Potion before the pull" ? "Used 1 min before the pull" : esc(r.sl), last].filter(Boolean).join(" · ");
+  const small = [item ? srcCat(r, false) : "", item ? slotName(r.sl) : r.sl === "Potion before the pull" ? "Used 1 min before the pull" : esc(r.sl), last].filter(Boolean).join(" · ");
   return `<li class="srow${cls}">${item ? iconLink(r) : buffIcon(r)}<div class="sbody"><div class="sline1">${item ? nameLink(r) : consLink(r, "sname")}` +
     `${value}</div><div class="sline2"><span class="smeta">${small}</span></div></div></li>`;
 };

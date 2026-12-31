@@ -116,7 +116,8 @@ function enchants(B) {
       "stats; within_error marks a gain within its sim's 95% interval (it reads ~0.0). no_effect: the sim gave exactly the DPS and mana of none. " +
       "tags names the profession an enchant needs. fight marks the haste enchants, simmed in 180 ± 60 s fights; their haste_spread_dps is the " +
       `most their gain moves when the gear's haste moves by up to 1%, simmed to ±${B.be}%. Haste enchants with the same stats (same_number_as) ` +
-      "share one gain, the mean of theirs, and the larger haste_spread_dps. left_out lists the enchants left out (a later phase, " +
+      "share one gain, the mean of theirs, and the larger haste_spread_dps. An enchant with only_against works against that creature type " +
+      "alone, and its gain is against it. left_out lists the enchants left out (a later phase, " +
       "a profession the build lacks, defensive, or no effect in the sim) and why.",
     gear_enchants_dps: B.ref, no_enchants_dps: B.none, enchants_add_dps: r1(B.ref - B.none),
     mana_used_per_s: r1(B.use), mana_gained_per_s: r1(B.gain), mana_gained_no_enchants_per_s: r1(B.noneGain),
@@ -125,7 +126,7 @@ function enchants(B) {
       enchants: [...s.b].sort((a, c) => c.g - a.g).map(b => ({ enchant: b.n, effect_id: b.id,
         wowhead: `https://www.wowhead.com/forever/${b.wh}`, gain_dps: r1(b.g), within_error: Math.abs(b.g) <= bound(b),
         ...(b.k ? { on_the_gear: true } : {}), ...(b.tb ? { tie_break: true } : {}), ...(b.ne ? { no_effect: true } : {}),
-        ...(b.tags ? { tags: b.tags } : {}), ...fight(b), ...(b.hx != null ? { haste_spread_dps: b.hx } : {}),
+        ...(b.tags ? { tags: b.tags } : {}), ...(b.oa ? { only_against: b.oa } : {}), ...fight(b), ...(b.hx != null ? { haste_spread_dps: b.hx } : {}),
         ...(b.sh ? { same_number_as: b.sh } : {}),
         ...(b.note ? { note: b.note } : {}) })) })),
     left_out: B.left,

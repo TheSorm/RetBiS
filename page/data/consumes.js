@@ -34,24 +34,10 @@ const slotNote = s => {
 const allConsumableNames = () => new Set(fs.readdirSync(runs.DIR, { recursive: true }).filter(f => f.endsWith(".consumes.json"))
   .flatMap(f => JSON.parse(fs.readFileSync(path.join(runs.DIR, f), "utf8")).slots.flatMap(s => s.consumables.map(c => c.name))));
 
-// The consumables that work against one creature type only, from the consumes_target run (scripts/run.sh), which sims
-// each against its type: they take the place of the same rows, and a slot the run lacks (the slaying potions') joins it.
-function withTargets(j, run, pool) {
-  const t = j && runs.json(run + "_target", `${pool}.consumes.json`);
-  if (!t) return j;
-  for (const s of t.slots) {
-    const rows = s.consumables.filter(c => c.only_against);
-    for (const x of j.slots) x.consumables = x.consumables.filter(c => !rows.some(r => r.id === c.id));
-    const slot = j.slots.find(x => x.slot === s.slot);
-    if (slot) slot.consumables.push(...rows); else j.slots.push({ ...s, consumables: rows });
-  }
-  return j;
-}
-
 function consumableValues(run, pool) {
   // The haste consumables from their reruns in 180 ± 60 s fights (scripts/run.sh haste and haste_raid).
-  const j = withTargets(runs.valuesD60(runs.json(run, `${pool}.consumes.json`), [run + "_d60", run.replace(/consumes$/, "consumes_raid_d60")], pool,
-    "consumes.json", "consumables", "id"), run, pool);
+  const j = runs.withTargets(runs.valuesD60(runs.json(run, `${pool}.consumes.json`), [run + "_d60", run.replace(/consumes$/, "consumes_raid_d60")], pool,
+    "consumes.json", "consumables", "id"), run, pool, "consumes.json", "consumables", "id");
   if (!j) return null;
   const notes = readNotes("consumable_notes.json", allConsumableNames(), "consumable");
   const times = readSlotTimes("consumes", j.slots.map(s => s.slot));

@@ -24,7 +24,7 @@ const buffRank = b => {
   return r === "1" ? "once per fight" : /^\d+$/.test(r) ? `${r} per fight` : /^\d+\/\d+$/.test(r) ? `${r} talent points` : r;
 };
 
-// A consumable that works against one creature type only (b.oa) shows its DPS against that type, in pink (btarget;
+// A consumable or enchant that works against one creature type only (b.oa) shows its DPS against that type, in pink (btarget;
 // user, 2026-12-30).
 const onlyType = b => b.oa === "Undead" ? b.oa : b.oa + "s";
 const onlyTip = b => b.oa ? `Only against ${onlyType(b)}.` : "";

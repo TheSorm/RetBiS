@@ -37,6 +37,8 @@
 #               the same way since, so only a consumes run from before needs it (about 1 min)
 #   enchants    every enchant each slot of the first set takes, against no enchant in that slot. The consumables'
 #               precision, tie break and list rules (user, 2026-12-22); enchants of a later -phase left out
+#   enchants_target  the enchants that work against one creature type only (Demonslaying and the like), each against that
+#               type, runs/<list>/enchants_target (seconds). enchants measures them the same way; this redoes them alone
 #   kit         the first set with raid buffs, consumables and enchants each on or off, all 8 ways: the shared box atop
 #               the Raid Buffs, Consumables and Enchants pages (user, 2026-12-22)
 #   haste       weapons and every haste item, enchant and consumable (scripts/haste_ids.js) again in 180 ± 60 s fights,
@@ -145,6 +147,8 @@ for step in $STEPS; do
 		run consumes_target -swap-from "$SET" -consumable-values -consumable-ids 9224,250954,250955,13180,22151 ;;
 	enchants)
 		run enchants -swap-from "$SET" -enchant-values ;;
+	enchants_target)
+		run enchants_target -swap-from "$SET" -enchant-values -enchant-ids 249,853,854,912 ;;
 	kit)
 		run kit -swap-from "$SET" -kit-values ;;
 	haste)

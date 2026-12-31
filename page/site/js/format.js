@@ -2,6 +2,8 @@
 const SLOT_LABEL = { head: "Head", neck: "Neck", shoulder: "Shoulder", back: "Back", chest: "Chest", shirt: "Shirt", tabard: "Tabard",
   wrist: "Wrist", hands: "Hands", waist: "Waist", legs: "Legs", feet: "Feet", finger1: "Ring", finger2: "Ring", rings: "Rings",
   trinket1: "Trinket", trinket2: "Trinket", trinkets: "Trinkets", main_hand: "Weapon", ranged: "Libram" };
+// One item's slot: a list's "Rings" as "Ring".
+const slotName = k => SLOT_LABEL[k].replace(/^(Ring|Trinket)s$/, "$1");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const tipAttr = tip => tip ? ` title="${esc(tip)}"` : "";
 const f1 = x => (Math.round(x * 10) / 10).toFixed(1);

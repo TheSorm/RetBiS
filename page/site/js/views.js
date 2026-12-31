@@ -1,9 +1,10 @@
 // Draws each gear page into its view (body.html, by data-page): its heading, a toggle of its sets under it, the gear
-// sheet, then, when its ranking ran, the Simple / Detailed toggle, the slot windows and the windows under them (hit
+// sheet, then, when its ranking ran, the Simple / Detailed toggle, with By slot / By source beside it in Simple on a
+// page with raids, the slot windows and the windows under them (hit
 // items, sets, zones and mob types), which only Detailed shows. A view with no data, and every other page, says "Coming
 // soon".
 const toggle = (cls, label, buttons) => `<div class="seg ${cls}" role="group" aria-label="${label}">` +
-  buttons.map(([key, text], i) => `<button type="button" data-${cls === "sets" ? "set" : "mode"}="${key}" aria-pressed="${!i}">${text}</button>`).join("") + "</div>";
+  buttons.map(([key, text], i) => `<button type="button" data-${{ sets: "set", modes: "mode", by: "by" }[cls]}="${key}" aria-pressed="${!i}">${text}</button>`).join("") + "</div>";
 
 // What the sims behind the page are: the Forever version, each sim's 95% interval, and the tie break's when its rows
 // show. The tie break stops each row at its own step, so its rows' ± spans the steps they stopped at.
@@ -16,13 +17,19 @@ function footer() {
     `seed ${P.sim.seed} · <a href="${P.file}">data</a> · <a href="https://github.com/TheSorm/RetBis">source</a></footer>`;
 }
 
+// The By source view has its own address (user, 2026-12-30), the gear page's with this at its end: menu.js opens it, and
+// the toggles keep the address bar on what shows, so it can be copied.
+const BY_SOURCE = "/by-source";
+const showAddress = view => history.replaceState(null, "", "#/" + view.dataset.view + (P.mode === "simple" && P.by === "source" ? BY_SOURCE : ""));
+
 function drawGearView(view) {
   // The set toggle sits under the heading, left-aligned like the Simple / Detailed toggle (user, 2026-12-22).
   view.innerHTML = `<header class="page titlebar"><div class="titlehead"><h1>${esc(view.dataset.title)}</h1></div></header>` +
     `<div>${toggle("sets", "Gear set", P.sets.map((s, i) => [i, s.label]))}</div>` +
     `<section class="sheetwrap" aria-label="Gear set"><div class="sheet"></div></section>` +
-    (P.lists ? `<div>${toggle("modes", "Slot lists show", [["simple", "Simple"], ["detailed", "Detailed"]])}</div>` +
-      `<div class="lists"><div class="slotswrap"><div class="slotgrid slots"></div></div>` +
+    (P.lists ? `<div class="listbar">${toggle("modes", "Slot lists show", [["simple", "Simple"], ["detailed", "Detailed"]])}` +
+      `${P.raids ? toggle("by", "Items listed", [["slot", "By slot"], ["source", "By source"]]) : ""}</div>` +
+      `<div class="lists"><div class="slotswrap"><div class="slotlists"></div></div>` +
       `<div class="slotswrap extras"><div class="slotgrid two">${hitSection()}${setSection()}${P.zone ? zoneSection() : ""}${P.mob ? mobSection() : ""}</div></div></div>` : "") +
     footer();
   renderSheet();
@@ -34,7 +41,12 @@ function drawGearView(view) {
   view.querySelector(".modes")?.addEventListener("click", e => {
     const b = e.target.closest("button");
     if (!b || b.dataset.mode === PAGES[view.dataset.page].mode) return;
-    use(PAGES[view.dataset.page]); P.mode = b.dataset.mode; renderSlots();
+    use(PAGES[view.dataset.page]); P.mode = b.dataset.mode; renderSlots(); showAddress(view);
+  });
+  view.querySelector(".by")?.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b || b.dataset.by === PAGES[view.dataset.page].by) return;
+    use(PAGES[view.dataset.page]); P.by = b.dataset.by; renderSlots(); showAddress(view);
   });
 }
 
