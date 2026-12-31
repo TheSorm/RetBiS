@@ -21794,126 +21794,6 @@
       }
      },
      {
-      "boss": "Time-Lost Battalion",
-      "creature_type": "Humanoid",
-      "areas": [
-       "Forest",
-       "Mountain",
-       "Haunted"
-      ],
-      "fight_seconds": 188,
-      "fight_variation_seconds": 25,
-      "fight_preset": false,
-      "note": "Vaelorian, Basaltus (Giant), Astraea (Dragonkin) and Stormwraith (Beast) fight together; simmed as one Humanoid",
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1085.6,
-        "set_dps": 1085.6,
-        "dps": 1085.6,
-        "gain_against_boss": 0,
-        "items": [],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1101.9,
-        "set_dps": 1105.3,
-        "dps": 1110.4,
-        "gain_against_boss": 8.5,
-        "items": [
-         {
-          "item": "Eskhandar's Pelt",
-          "id": 18204,
-          "wowhead": "https://www.wowhead.com/forever/item=18204",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259867",
-          "slot": "back",
-          "source": "Raid: The Barrow Deeps, Chillhowl",
-          "gain_dps": 27.9,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Cloak of the Verdant Conclave",
-          "replaces_id": 278446
-         },
-         {
-          "item": "Eskhandar's Collar",
-          "id": 18205,
-          "wowhead": "https://www.wowhead.com/forever/item=18205",
-          "quality": "epic",
-          "item_level": 68,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=10184",
-          "slot": "neck",
-          "source": "Raid: Onyxia's Lair, Onyxia",
-          "gain_dps": 9.7,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Locket of Forbidden Love",
-          "replaces_id": 279498
-         },
-         {
-          "item": "Armplates of Dominion",
-          "id": 278685,
-          "wowhead": "https://www.wowhead.com/forever/item=278685",
-          "quality": "epic",
-          "item_level": 75,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "wrist",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "gain_dps": 9.4,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Destructive Bindings",
-          "replaces_id": 278948,
-          "gives_back": "+1.1% expertise"
-         },
-         {
-          "item": "Mortal King Legguards",
-          "id": 278486,
-          "wowhead": "https://www.wowhead.com/forever/item=278486",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "legs",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 6.5,
-          "group": 1,
-          "group_gain_dps": 5.1,
-          "replaces": "Undertow Legplates",
-          "replaces_id": 278932,
-          "gives_back": "+1.3% expertise"
-         }
-        ],
-        "consumables": [],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.4
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
       "boss": "Old Gloomlurker",
       "creature_type": "Elemental",
       "creature_family": "Plant",
@@ -22027,636 +21907,6 @@
          }
         ],
         "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
-      "boss": "Kathris the Haunted",
-      "creature_type": "Undead",
-      "areas": [
-       "Forest",
-       "Mountain",
-       "Swamp",
-       "Haunted",
-       "Cavern"
-      ],
-      "fight_seconds": 176,
-      "fight_variation_seconds": 32,
-      "fight_preset": false,
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1146.6,
-        "set_dps": 1189.4,
-        "dps": 1202.9,
-        "gain_against_boss": 56.3,
-        "items": [
-         {
-          "item": "Abysswalker Greathammer",
-          "id": 280206,
-          "wowhead": "https://www.wowhead.com/forever/item=280206",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250075",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-          "gain_dps": 8.6,
-          "replaces": "Wyr'raendor, the Rotcleaver",
-          "replaces_id": 278217
-         },
-         {
-          "item": "Seal of the Dawn",
-          "id": 13209,
-          "wowhead": "https://www.wowhead.com/forever/item=13209",
-          "quality": "rare",
-          "item_level": 61,
-          "hit_rating": 0,
-          "source_category": "Quest",
-          "source_link": "https://www.wowhead.com/forever/quest=5213",
-          "slot": "trinkets",
-          "source": "Quest: The Active Agent",
-          "gain_dps": 1.6,
-          "replaces": "Darkmoon Card: Maelstrom",
-          "replaces_id": 19289
-         }
-        ],
-        "consumables": [
-         {
-          "consumable": "Stratholme Holy Water",
-          "id": 13180,
-          "wowhead": "https://www.wowhead.com/forever/item=13180",
-          "slot": "Explosive",
-          "gain_dps": 2,
-          "replaces": "Holy Hand Grenade of Alterac",
-          "replaces_id": 284868
-         }
-        ],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1165.4,
-        "set_dps": 1168.8,
-        "dps": 1212.2,
-        "gain_against_boss": 46.8,
-        "items": [
-         {
-          "item": "Abysswalker Greathammer",
-          "id": 280206,
-          "wowhead": "https://www.wowhead.com/forever/item=280206",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250075",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
-          "gain_dps": 42.3,
-          "group": 1,
-          "group_gain_dps": 39.1,
-          "replaces": "Drazhuul, Harvester of Empires",
-          "replaces_id": 278678
-         },
-         {
-          "item": "Moonsplitter Cord",
-          "id": 278308,
-          "wowhead": "https://www.wowhead.com/forever/item=278308",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=249787",
-          "slot": "waist",
-          "source": "Raid: Hyjal Summit, Anara Chillwind",
-          "gain_dps": 14.4,
-          "group": 1,
-          "group_gain_dps": 39.1,
-          "replaces": "Worldbreaker Belt",
-          "replaces_id": 278989,
-          "gives_back": "+1.0% hit"
-         },
-         {
-          "item": "Seal of the Dawn",
-          "id": 13209,
-          "wowhead": "https://www.wowhead.com/forever/item=13209",
-          "quality": "rare",
-          "item_level": 61,
-          "hit_rating": 0,
-          "source_category": "Quest",
-          "source_link": "https://www.wowhead.com/forever/quest=5213",
-          "slot": "trinket2",
-          "source": "Quest: The Active Agent",
-          "gain_dps": 3.7,
-          "replaces": "Heart of Wyrmthalak",
-          "replaces_id": 22321
-         }
-        ],
-        "consumables": [
-         {
-          "consumable": "Stratholme Holy Water",
-          "id": 13180,
-          "wowhead": "https://www.wowhead.com/forever/item=13180",
-          "slot": "Explosive",
-          "gain_dps": 2.1,
-          "replaces": "Holy Hand Grenade of Alterac",
-          "replaces_id": 284868
-         }
-        ],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.3
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
-      "boss": "Elder Minderel",
-      "creature_type": "Humanoid",
-      "creature_family": "Elf",
-      "areas": [
-       "Forest",
-       "Mountain",
-       "Snowy"
-      ],
-      "fight_seconds": 249,
-      "fight_variation_seconds": 54,
-      "fight_preset": false,
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1088.4,
-        "set_dps": 1088.4,
-        "dps": 1088.4,
-        "gain_against_boss": 0,
-        "items": [],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1103.2,
-        "set_dps": 1106.7,
-        "dps": 1111.9,
-        "gain_against_boss": 8.7,
-        "items": [
-         {
-          "item": "Eskhandar's Pelt",
-          "id": 18204,
-          "wowhead": "https://www.wowhead.com/forever/item=18204",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259867",
-          "slot": "back",
-          "source": "Raid: The Barrow Deeps, Chillhowl",
-          "gain_dps": 28.3,
-          "group": 1,
-          "group_gain_dps": 5.3,
-          "replaces": "Cloak of the Verdant Conclave",
-          "replaces_id": 278446
-         },
-         {
-          "item": "Eskhandar's Collar",
-          "id": 18205,
-          "wowhead": "https://www.wowhead.com/forever/item=18205",
-          "quality": "epic",
-          "item_level": 68,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=10184",
-          "slot": "neck",
-          "source": "Raid: Onyxia's Lair, Onyxia",
-          "gain_dps": 9.9,
-          "group": 1,
-          "group_gain_dps": 5.3,
-          "replaces": "Locket of Forbidden Love",
-          "replaces_id": 279498
-         },
-         {
-          "item": "Armplates of Dominion",
-          "id": 278685,
-          "wowhead": "https://www.wowhead.com/forever/item=278685",
-          "quality": "epic",
-          "item_level": 75,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "wrist",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "gain_dps": 9.3,
-          "group": 1,
-          "group_gain_dps": 5.3,
-          "replaces": "Destructive Bindings",
-          "replaces_id": 278948,
-          "gives_back": "+1.1% expertise"
-         },
-         {
-          "item": "Mortal King Legguards",
-          "id": 278486,
-          "wowhead": "https://www.wowhead.com/forever/item=278486",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "legs",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 6.5,
-          "group": 1,
-          "group_gain_dps": 5.3,
-          "replaces": "Undertow Legplates",
-          "replaces_id": 278932,
-          "gives_back": "+1.3% expertise"
-         }
-        ],
-        "consumables": [],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.4
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
-      "boss": "Council of Thorns",
-      "creature_type": "Humanoid",
-      "creature_family": "Elf",
-      "areas": [
-       "Forest",
-       "Mountain"
-      ],
-      "fight_seconds": 233,
-      "fight_variation_seconds": 43,
-      "fight_preset": false,
-      "note": "Four targets in game, simmed as one",
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1087.4,
-        "set_dps": 1087.4,
-        "dps": 1087.4,
-        "gain_against_boss": 0,
-        "items": [],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH9sG3cV97uzz988Nz/8jZNevkmb2y1pk6Np7XODslDRtO66ZSNgku2fCbRek0vi4eSiu0t/IAEpQWyM0UkRKmqAdJD+UYWxapVAbbUhNAj7IU1CwEZXqVsxmgQSiNEJ/rBARXe2k7Pj2CtU4qvIvvvey7v3+Xzf+7wnY4RAA4ggwRGYhBmYA3gOgHIisFP3EH8Dx76EQXLtdoP4t0YMkjeeDIvXBPSTPyyEMUheuN0gfvgJDJKbC2Hxj3UYJOfnw+LfnZ0bC2FxPoJ+8ua8Y/neQjjn4d2FsPheHfrJN+bD6Cff/pbz+c4ZQD958QXAIHn93w3iX+rQh36y/BOQ+xteS3X9NR3959G+X74YTr59Ghah9vqBMyNXHr9xGp7XlrUVqF25AM+k3lmuP516f7n+Jnwt9QFcuVB/UMhhu8q1R3ujzl9U7emNxnuivWo8Ho3F1GgsHo3Fe2Ovcf5fc1yG+8d27MNd2EnvxZoMcXA+O5dE8ht/APmGPw/iFhmRLELu7mngCCcTFNDfE49auBNbMyBi84FRO3VMs3VJs6zUxLQ+JmmzppY3VKMWShhZgTDWZ4UtiMnZdFoytekJ3WPRgS0ZaMZI0tRnpBFdS0vGuJQwpqa06TE5iAHke+IW7sL2DLQhK7IaTk1M2roxa03rliXXYBADPbHdvRZ2Y1sGWnBrQrPs9dCemB2b0Kf0adtjSjuYjHXyFsRbJIiBLkJuJDNQj7VDxjFdsg1pSk/rOq1ntRlAJEOJpGQd12ZoE2vEmuuCQ9ur54A53xeXwPW2XWkjAuX6fSySFcJYf0hPayelIe0Jw5QSh6x+Hz3IBnAvU7FF2UqAhhY5gkIXTy6+7DpCLmphk9JIeBq4FeQIz1yyortVi60ZUoV14baswFB8yIElmbqWTllT0oxp2PqonTKmWQEP7WT34tasEEE6MmnMpsdcCA64EeOw6zJIXj0HdDfbhVJW2IatG8yGpXHTmFqzJ2R1CTa6NfVxU7cmpREj4ZoFyOXlimbDHm+NLJyBOtySMKYtfdTUHAhrvN9/wjBHU9aUyCudm2UdDbEaF3OAvJxUDm16+rSb7cTWrCBi84OaVcbADUogv1sC5Xj5vKSPs8/jZ+lnsF3eVtEVilmhCRsftfRSF0jlBqzLCiGscZLKPp6y7HXSlJ9BpVyn54B9D/BZoM9A9RhSbKL0TfgoHcHtWaEVW7yxFb0EY2wPtsmsAoZ6uRZDGeKEDeQ752D9OJXdnmKRmYQtWaEZI/kMcHZzGTWUSDraAsptf2nNfZVjtwGXgH4XKuPzRoAPs8EKAcuyVBW2Rw3LnFFOLDJcEANTxjE9Rj9XuGhaAYoNWaEWQ0OOaOSUjtaaIay5RQoKQda0IigHkL/q91H0FEudWSRF9H1gGcBTQL9SmYMk+/SGSGvlkFfaSw+rytkW41QLONX/FWdOO0pxzgH7MsZprHo2F8cVpw8ULu40rpIQFGVdZuh21oZhpd7R8aM+R1SQj0U7nYsugbyRVPaU6FQ721bO3sEbIC8tgypvhoe64m6bs7raXvYgPAadFdLWY3YvsiHtRKkfacTWRr9g0QDyCHG1GyWvUZGvItOY2rKhh9F8m1Ij3qae21V71UjxCbhuetUe7HCq6KO9Na52YGup+eFZ82RJbP2ehKc99GPlZ5kIoxh4OsgRDt3WP66lLV0dxJBHj2g/7Sv/33hdCCJPfpoSwe3L/pK+HLPUT5WXNrqXqvmU9DwuhLJVaSIBSlbyM1YubfZGLfW3gHRDCz5MXwJ6BTZUeei6QHJTiAi4T+knAg29As7WtSeTIrDurLDjozFfZZ7IzwYPFTJXMmbttGbZlmRP6m6g+cJNaNPSjHZSGjdM6ahhT7rPLHUZKg4WdB7o3KbwVpdABHQGp/WpC+NKbB3tWy7aXIwVEqcKSDWxWfy0W9np1PdjPtZ+iWtzBrdb/NrwxPI3rrqpv+LKDDsJepGjz3PlGv/d7VrOaJln6fIy5Cb8S1C4bVYixE9rrhY2WOAVjiM82sws7RiD9IEC/5eXHf77lI+XpldnVpCrSwk2Z4VGDD/igJUmNUuybGNmRh+rdhrf58sQOUy/ztN5viyRn2T7qlK1oRF6IO9j/Xc482zC/OpSEfOrSyXMry6tMX8W2Bko5X7Da2xqFheDqkTXD+P3bva3Z4W2SuKPe1iPNzWqV3SV8zm4+TO6Q+lwEm0F8g2XNV3iKOFozQ+DhR1n/FEHK0ZAFaWLCF43LZe4ZgI0Rx4LLQbX6+4HUCbH6DeBPgXFibyBSP4OiXQqgf9vKuFP3Bk4xfvcdd/AB/y73FXwI4c++Ud8jbPpk6YGws63b+7+gZbFs856ff894+56e7/6L04UpP3Kzznf/2XZA4Wru7MeLu9vx4+L9s+/2XugcH231n3Oh2/4/EDB88ARmFn5EL4YGtZSY9Ijmjmh208BnIWc55v7n4PGxzjgjrx1ChQ/ufALOFjn/JrUBVHogwF4EE4E/jMANABoZw=="
-       },
-       "Alternative": {
-        "plain_dps": 1102.8,
-        "set_dps": 1106.2,
-        "dps": 1111.8,
-        "gain_against_boss": 9,
-        "items": [
-         {
-          "item": "Eskhandar's Pelt",
-          "id": 18204,
-          "wowhead": "https://www.wowhead.com/forever/item=18204",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259867",
-          "slot": "back",
-          "source": "Raid: The Barrow Deeps, Chillhowl",
-          "gain_dps": 27.9,
-          "group": 1,
-          "group_gain_dps": 5.5,
-          "replaces": "Cloak of the Verdant Conclave",
-          "replaces_id": 278446
-         },
-         {
-          "item": "Eskhandar's Collar",
-          "id": 18205,
-          "wowhead": "https://www.wowhead.com/forever/item=18205",
-          "quality": "epic",
-          "item_level": 68,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=10184",
-          "slot": "neck",
-          "source": "Raid: Onyxia's Lair, Onyxia",
-          "gain_dps": 9.6,
-          "group": 1,
-          "group_gain_dps": 5.5,
-          "replaces": "Locket of Forbidden Love",
-          "replaces_id": 279498
-         },
-         {
-          "item": "Armplates of Dominion",
-          "id": 278685,
-          "wowhead": "https://www.wowhead.com/forever/item=278685",
-          "quality": "epic",
-          "item_level": 75,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "wrist",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "gain_dps": 9.4,
-          "group": 1,
-          "group_gain_dps": 5.5,
-          "replaces": "Destructive Bindings",
-          "replaces_id": 278948,
-          "gives_back": "+1.1% expertise"
-         },
-         {
-          "item": "Mortal King Legguards",
-          "id": 278486,
-          "wowhead": "https://www.wowhead.com/forever/item=278486",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "legs",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 6.2,
-          "group": 1,
-          "group_gain_dps": 5.5,
-          "replaces": "Undertow Legplates",
-          "replaces_id": 278932,
-          "gives_back": "+1.3% expertise"
-         }
-        ],
-        "consumables": [],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.4
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH9sG2f593Nnn988bn74jZNe3qTN7Zq0yX2b1j43X2WhomnddctGwCTbP9PQek0uiYeTi+4u/YEQJASxMUb2Dypq2NJBJlGFQbUKUFs2hAZhA2kCASul0mAymgQSiNEJ/rCQgu5sJ2fHsVeoxKsofv3ek+eez+d9ns/zKBgh0AAiSHASJmEG5gBeAKCcCGzuHuJv4NinMUhurjeIf2vEIHl+EcSbAvrJwkIYg+S5RRDf/xAGyXfXG8Q/1jkG82Hx787JL54MiwsR9JM3XcsbBQ8/WG8Q/1CHfvLFhTD6yVe+HEaefPMx9JOXvwMYJOfnw+Jf6tCHfrLyPZD7G95Idf01Hf3nqb6fvBxO3liEJai9dfT8yLXH316El7QVbRVqVy/BM6nfrdQvpt5dqX8HPp96D65dqj8m5KBd59qjvVHnJ6r29EbjPdFeNR6PxmJqNBaPxuK9sTc4/y85LsP9Yzf24X7spHuwJkMcmM/OJZH8yh9AvuHPg7hDRiRLkPv2NHCEkwkK6O+JRy3ch60ZELH56KidOq3ZuqRZVmpiWh+TtFlTyxuqUQsljKxCGOuzwg7E5Gw6LZna9ITusejAlgw0YyRp6jPSiK6lJWNcShhTU9r0mBzEAPI9cQv3Y3sG2pAVWQ2nJiZt3Zi1pnXLkmswiIGe2IFeC7uxLQMtuDOhWfZmaE/Mjk3oU/q07TGlHUzGOnkH4m0SxEAXIW8nM1CPtUPGaV2yDWlKT+s6rWe1GUAkQ4mkZJ3RZmgTa8SaW4JD2+sXgTmfl5fB9bZbaSMC5fp9LJIVwlh/XE9r56Qh7QnDlBLHrX4fPcYG8BBTsUXZSYCGljiCQhdPLr/qOkIuamGT0kh4Grgd5AjPXLKiB1SLbRhShXXhrqzAUHzQgSWZupZOWVPSjGnY+qidMqZZAQ/tZHtwZ1aIIB2ZNGbTYy4EB9yIccJ1GSSvXwR6gO1HKSvswtYtZsPSuGlMbdgTsrYMW92a+ripW5PSiJFwzQLk6kpFs2GPt0YWzkAd7kgY05Y+amoOhA3e7ztrmKMpa0rklc7tso6GWI2LOUBeTSrHt7192s32YWtWELH5Ac0qY+AGJZDfLINypnxe0sfZJ/Dj9GPYLu+q6ArFrNCEjY9YeqkLpHID1mWFENY4SWWfSVn2JmnKD6FSrtOLwJ4DfBboM1A9hhSbKH0TPkJHcHdWaMUWb2xFL8EYO4htMquAoV6uxVCGOGED+epF2LxO5YCnWGQmYUtWaMZIPgOc01xGDSWSjraAsu4vrbnPcWwdcBno16AyPm8E+BAbrBCwLEtVYXvUsMwd5cQiwwUxMGWc1mP0scKmaRUoNmSFWgwNOaKRUzpaa4aw5jYpKATZ0IqgHED+ut9H0VMsdWaRFNF3gWUA54F+tjIHSfbRLZHWyiGvtJdeVpW7LcapFnCq/y3OnHaU4pwD9hmM01j1bC6OK07vL2zuNK6SEBRlU2bobtaGYaXe0fFTPkdUkI9FO51Nl0B+nlQOluhUO9tVzt7BGyCvrIAqb4eHuuJum7O62l72IjwGnRXS1mO2B9mQdrbUjzRia6OftGgAeYS42o2S16jIV5FpTG3Z0sNovk2pEW9Tz52qvWqk+AZcN71qD3Y4VfTB3hpXO7C11PzErHmuJLZ+T8LTHvp/5WeZCKMYeDrIEQ7d1j+upS1dHcSQR49oP+0r/9d4SwgiT76fEsHty/6Svhyz1I+UlzZ6iKr5lPQ8LoSyU2kiAUpW8zNWLm0ORS3114B0Sws+QV8Beg22VHnolkByU4gIeFjpJwINvQbO0c0nkyKw7qyw94MxX2WeyM8GDxYyVzJm7bRm2ZZkT+puoPnCTWjT0ox2Tho3TOmUYU+6zyx1BSoOFnQB6Ny28NaWQQR0BqfNqQvjSmwT7Vsu2lyMFRKnCkg1sV38tFvZ59T3oz7WfoVrcwa32/zG8MTyX1x1U3/KlRl2EvQyR1/iyjX+u9u1nNEyz9LVFchN+Feg8LVZiRA/rbleOGCB1ziO8Ggzs7RjDNL7C/xfXXH471P+vzS9OrOCXF1KsDkrNGL4YQesNKlZkmUbMzP6WLXbeJ4vQ+Qw/QJPF/iyRH6YHa5K1ZZG6IF8mPXf4cyzDfNry0XMry2XML+2vMH8BWDnoZT7La+xqVlcDKoS3byM37rZ354V2iqJPx5kPd7UqF7RVe7n2PbP6F6lw0m0Vcg3XNZ0haOEozXfCBZOnPFHHawYAVWULiJ43bRc4ZoJ0Bx5LLQU3Ky7r0OZHKNfAvoUFCfyFiL5OyTSqQT+P6mEP3HnYZ73uevegff433PXwY8c+uRv8TXOoU+aGgg7n765+wZali4462dH7hl3140j6r84UZCOKD/ifP+TZQ8UdndnPVTe395vF52/+Gbv0cL+bq17nV++4RcHCp4HTsLM6vvwqdCwlhqTHtbMCd1+CuAC5Dy/c+QFaHyUA+7kW/Og+MmlH8OxOuefSV0QhT4YgAfgbODfAwBqZmbe"
-       }
-      }
-     },
-     {
-      "boss": "Ancient of Decay",
-      "creature_type": "Elemental",
-      "creature_family": "Plant",
-      "areas": [
-       "Forest",
-       "Mountain",
-       "Haunted"
-      ],
-      "fight_seconds": 101,
-      "fight_variation_seconds": 19,
-      "fight_preset": false,
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1070.7,
-        "set_dps": 1111.6,
-        "dps": 1145.4,
-        "gain_against_boss": 74.7,
-        "items": [],
-        "consumables": [
-         {
-          "consumable": "Potion of Elemental Purging",
-          "id": 250954,
-          "wowhead": "https://www.wowhead.com/forever/item=250954",
-          "slot": "Potion before the pull",
-          "gain_dps": 33.8
-         }
-        ],
-        "already_worn": [
-         {
-          "item": "Wyr'raendor, the Rotcleaver",
-          "id": 278217,
-          "wowhead": "https://www.wowhead.com/forever/item=278217",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250076",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Ancient of Decay",
-          "more_dps_here": 41
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH9sG3cV97uzz988N7H9jZNevk2bm5u0ydG09rmZslBRty7dsi1gku0PJtB6TS6JhxNHd5f+QAJagtgoo5MiVNQA6Vj6RxSVVasAtdWG0CBsq7QJ8WN0lboVo0kggRidxB8WqOjOdnJ2HHuFSvsqcu6+9/zufT7f9z7vyRgiEAARJDgE4zAFJwCeB6CcCOwn9xF3gGNfQS+5ficg/qMRveTa00HxuoBu8qfZIHrJi3cC4oefRC+5NRsU/9yAXnJ+Jij+09q5ORsUZ0LoJm/OWJbvzQbzHt6dDYrvNaCbfGsmiG7y3e9Yn++cAXSTl14E9JI3/hMQ/9aALnSThZ9COB54PdX593TkX4d7f/VSMPn2aTgF/LVF/xzU39h3ZujKkzdPwwV1QV2C+qVFeDb1zoL/dOr9Bf8t+EbqA7iy6N8v5BFe5doiPRHrL6J090Ri3ZEeJRaLRKNKJBqLRGM90dc59284Lsu90IYhJExAd+Daoj9MUEB39/0RA3txB3bQrViXJRYHz51IIvmt24N84K/9uCGMSOYgf3cKOMIVvhmLGLgdN2VBxOZ9w2bqiGpqkmoYqbFJbURSp3W1YKhEDJQwtARB9OeEDYjJ6XRa0tXJMc1h0Y4tWWjGUFLXpqQhTU1LmVEpkZmYUCdHwl70IN8dM3AHtmWhFVmJ1WBqbNzUMtPGpGYY4Tr0oqc7urPHwC5szUILbkyohrka2lPTI2PahDZpOkxpE2vEuhuChf+tK48WSaLtLIwN4Q2It4kXPZ2E3ExmwY/1A5kjmmRmpAktrWnUz+qzgEgGEknJOKpOOb29dg4sb+TiPNjetsitRKBcn4uFckIQ/Qe0tHpcGlCfyuhS4oDR56L7WRx3MwVb5I0EqG+OIyh08uTiK7Yj5CIGNsmNhKee216O8MzmMLJTMdiKIZVZJ27OCQzFhy20kq6p6ZQxIU3pGVMbNlOZSVbEQzvYVtyYE0JIh8Yz0+kRG4IFbihz0HbpJa+dA7qT7UApJ2zGTWvMBqVRPTOxYk/I8jysdatro7pmjEtDmYRt5iGXF6qaDTq8NbJgFhpwQyIzaWjDumpBWOH908cy+nDKmBB5uWO9ZKQ+Vmdj9pBXkvKBdZOCdrHtuCkniNj8kGpUMLCDEsjv50E+Wjld6ZPsi/g5+llsC2+u6grFnNCEjY8bWrkLpOEANuQEH9ZZSWUeTRnmKmnyz6FaCdBzwH4A+BzQZ6F2DCk2Vv4mfJwO4ZacsAlbnLGVvASjbBe2hlkVDP5wPfqyxAobyPfOwepxyjsdxRJmErbkhGYMFTLA2s1n1EAiaUkOyHfc5TX3dY7dAZwH+n2ojs8ZAT7C+qsEHA5LNWE7RLLCGeXFIst50TOROaJF6ReKF01LQDGQE+rRN2CJRl4Aab3uw7rbpKgQZEUrvGEP8lfdLoqOYmnQS6SIvg8sC3gS6Neqc5Bkn1kTaX3Y51T88sOqcbalOJUiTuX/xZnXjnKcJ4B9FWM0WjubS+OK0QeLF3cbV1kIsrwqM3QLa8Wg7Ld0/LDLEhXko5EO66JTINeS8q4ynWpjmyvZW3g95OUFUMLr4aG2uJv6tKa0VTwIh0FHlbR1mG1FNqAeK/cjDZnq8JcM6kEeIaZ0oeQ0KvFVYhpVWtb0MFpoU0rI2evzu0qPEio9AdtNj9KN7VYVfbS3xpR23FRufnBaP14WW58j4Wk3/UTlESfEKHpOeTnCoT0RjKppQ1P60efQI9pHeyt/G28IXuTJz1Ii2H3ZXdaXo4byaGVpo7upUkhJx+NiKBvlJuKhZKkweuXTZnfEUH4HSNe04IP0ZaBXYE2V+24IJD+FiIB75D4iUN+rYG1dfzopAuvKCds+GvM15onCbPBwMXOlzLSZVg3TkMxxzQ60ULgJdVKaUo9LoxldOpwxx+1nhrIAVQcLOgP0xLrwludBBLQGp9WpC2NydBXtH2y0+RirJE4NkEpivfhpl7zdqu8nXKztEtdqDW63+ZXhiRVubHVTfs1VGHYS9CJHL3CVGv+97VrWaFlg6fIC5Af/S1C8bZZDxE3rrhY3mOdVjiM8mkwv7xj99MEi/5cXLP575fvL06sjJ4RrSwk254RGDD5mgZXGVUMyzMzUlDZS6zR+yFcgcpB+k6czfEUiP8X21KRqTSN0QN7D+u5y5lmH+eX5EuaX58uYX55fYf4ssDNQzv2a15hULy0GRY6sHsYf7exvywmt1cQfd7FuZ2rUruga57N//Wd0m9xuJdoSFBoua7rEUcLRuhe8xR1r/FH6q0ZAZbmTCE43LZe4ZgI0Tx7zzXlX6+5HUCHH6LeBPgOlibyGSP4uibQqgf9fKuEv3Bk4ybvs9UD8A/5d7iq4kUNX+AJfZ2264p+PB63/Llcs3jJ31lpv7L1v1F5v71X+zYluaa/8C871sSwzXry6N+uRyv62/bhk//ybPfuK1/dqPWB9uAbPx4ue44dgaulD+LJvUE2NSI+p+phmPgNwFvKeb+19HsgTPHDeQ2+dBNlNFn8J+xusX6A6IQK9EIeH4JjnvwMAzDtx/g=="
-       },
-       "Alternative": {
-        "plain_dps": 1087.7,
-        "set_dps": 1091,
-        "dps": 1165.1,
-        "gain_against_boss": 77.4,
-        "items": [
-         {
-          "item": "Wyr'raendor, the Rotcleaver",
-          "id": 278217,
-          "wowhead": "https://www.wowhead.com/forever/item=278217",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250076",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Ancient of Decay",
-          "gain_dps": 42.4,
-          "group": 1,
-          "group_gain_dps": 39.4,
-          "replaces": "Drazhuul, Harvester of Empires",
-          "replaces_id": 278678
-         },
-         {
-          "item": "Moonsplitter Cord",
-          "id": 278308,
-          "wowhead": "https://www.wowhead.com/forever/item=278308",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=249787",
-          "slot": "waist",
-          "source": "Raid: Hyjal Summit, Anara Chillwind",
-          "gain_dps": 13.7,
-          "group": 1,
-          "group_gain_dps": 39.4,
-          "replaces": "Worldbreaker Belt",
-          "replaces_id": 278989,
-          "gives_back": "+1.0% hit"
-         }
-        ],
-        "consumables": [
-         {
-          "consumable": "Potion of Elemental Purging",
-          "id": 250954,
-          "wowhead": "https://www.wowhead.com/forever/item=250954",
-          "slot": "Potion before the pull",
-          "gain_dps": 34.6
-         }
-        ],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.3
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
-      "boss": "Sylvestris Dusksong",
-      "targets": [
-       {
-        "name": "Sylvestris Dusksong",
-        "creature_type": "Humanoid",
-        "creature_family": "Elf"
-       },
-       {
-        "name": "Stormwraith",
-        "creature_type": "Beast",
-        "creature_family": "Winged"
-       }
-      ],
-      "areas": [
-       "Forest",
-       "Mountain",
-       "Haunted"
-      ],
-      "fight_seconds": 186,
-      "fight_variation_seconds": 23,
-      "fight_preset": false,
-      "note": "Sylvestris alone for the first 24% of the fight, then her hippogryph Stormwraith alone, and from 46% on both together, with the raid on Stormwraith and areas hitting both\nThe guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow",
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1119.7,
-        "set_dps": 1119.7,
-        "dps": 1153.4,
-        "gain_against_boss": 33.7,
-        "items": [
-         {
-          "item": "Libram of the Wild Sky",
-          "id": 278278,
-          "wowhead": "https://www.wowhead.com/forever/item=278278",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=257638",
-          "slot": "ranged",
-          "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
-          "gain_dps": 3.7,
-          "replaces": "Libram of Fervor",
-          "replaces_id": 23203
-         },
-         {
-          "item": "Wild God's Favor",
-          "id": 278487,
-          "wowhead": "https://www.wowhead.com/forever/item=278487",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "trinkets",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 1.2,
-          "replaces": "Darkmoon Card: Maelstrom",
-          "replaces_id": 19289
-         }
-        ],
-        "consumables": [
-         {
-          "consumable": "Potion of Beast Slaying",
-          "id": 250955,
-          "wowhead": "https://www.wowhead.com/forever/item=250955",
-          "slot": "Potion before the pull",
-          "gain_dps": 29.7
-         }
-        ],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1127,
-        "set_dps": 1130.4,
-        "dps": 1162.8,
-        "gain_against_boss": 35.8,
-        "items": [
-         {
-          "item": "Wild God's Favor",
-          "id": 278487,
-          "wowhead": "https://www.wowhead.com/forever/item=278487",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "trinkets",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 1.2,
-          "replaces": "Hand of Justice",
-          "replaces_id": 11815
-         }
-        ],
-        "consumables": [
-         {
-          "consumable": "Potion of Beast Slaying",
-          "id": 250955,
-          "wowhead": "https://www.wowhead.com/forever/item=250955",
-          "slot": "Potion before the pull",
-          "gain_dps": 30.4
-         }
-        ],
-        "already_worn": [
-         {
-          "item": "Pauldrons of Shattered Summits",
-          "id": 278915,
-          "wowhead": "https://www.wowhead.com/forever/item=278915",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "shoulder",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "more_dps_here": 3.3
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },
@@ -22829,6 +22079,516 @@
       }
      },
      {
+      "boss": "Kathris the Haunted",
+      "creature_type": "Undead",
+      "areas": [
+       "Forest",
+       "Mountain",
+       "Swamp",
+       "Haunted",
+       "Cavern"
+      ],
+      "fight_seconds": 176,
+      "fight_variation_seconds": 32,
+      "fight_preset": false,
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1146.6,
+        "set_dps": 1189.4,
+        "dps": 1202.9,
+        "gain_against_boss": 56.3,
+        "items": [
+         {
+          "item": "Abysswalker Greathammer",
+          "id": 280206,
+          "wowhead": "https://www.wowhead.com/forever/item=280206",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250075",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+          "gain_dps": 8.6,
+          "replaces": "Wyr'raendor, the Rotcleaver",
+          "replaces_id": 278217
+         },
+         {
+          "item": "Seal of the Dawn",
+          "id": 13209,
+          "wowhead": "https://www.wowhead.com/forever/item=13209",
+          "quality": "rare",
+          "item_level": 61,
+          "hit_rating": 0,
+          "source_category": "Quest",
+          "source_link": "https://www.wowhead.com/forever/quest=5213",
+          "slot": "trinkets",
+          "source": "Quest: The Active Agent",
+          "gain_dps": 1.6,
+          "replaces": "Darkmoon Card: Maelstrom",
+          "replaces_id": 19289
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Stratholme Holy Water",
+          "id": 13180,
+          "wowhead": "https://www.wowhead.com/forever/item=13180",
+          "slot": "Explosive",
+          "gain_dps": 2,
+          "replaces": "Holy Hand Grenade of Alterac",
+          "replaces_id": 284868
+         }
+        ],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1165.4,
+        "set_dps": 1168.8,
+        "dps": 1212.2,
+        "gain_against_boss": 46.8,
+        "items": [
+         {
+          "item": "Abysswalker Greathammer",
+          "id": 280206,
+          "wowhead": "https://www.wowhead.com/forever/item=280206",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250075",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Gharalis the Abyssal",
+          "gain_dps": 42.3,
+          "group": 1,
+          "group_gain_dps": 39.1,
+          "replaces": "Drazhuul, Harvester of Empires",
+          "replaces_id": 278678
+         },
+         {
+          "item": "Moonsplitter Cord",
+          "id": 278308,
+          "wowhead": "https://www.wowhead.com/forever/item=278308",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=249787",
+          "slot": "waist",
+          "source": "Raid: Hyjal Summit, Anara Chillwind",
+          "gain_dps": 14.4,
+          "group": 1,
+          "group_gain_dps": 39.1,
+          "replaces": "Worldbreaker Belt",
+          "replaces_id": 278989,
+          "gives_back": "+1.0% hit"
+         },
+         {
+          "item": "Seal of the Dawn",
+          "id": 13209,
+          "wowhead": "https://www.wowhead.com/forever/item=13209",
+          "quality": "rare",
+          "item_level": 61,
+          "hit_rating": 0,
+          "source_category": "Quest",
+          "source_link": "https://www.wowhead.com/forever/quest=5213",
+          "slot": "trinket2",
+          "source": "Quest: The Active Agent",
+          "gain_dps": 3.7,
+          "replaces": "Heart of Wyrmthalak",
+          "replaces_id": 22321
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Stratholme Holy Water",
+          "id": 13180,
+          "wowhead": "https://www.wowhead.com/forever/item=13180",
+          "slot": "Explosive",
+          "gain_dps": 2.1,
+          "replaces": "Holy Hand Grenade of Alterac",
+          "replaces_id": 284868
+         }
+        ],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.3
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
+      "boss": "Ancient of Decay",
+      "creature_type": "Elemental",
+      "creature_family": "Plant",
+      "areas": [
+       "Forest",
+       "Mountain",
+       "Haunted"
+      ],
+      "fight_seconds": 101,
+      "fight_variation_seconds": 19,
+      "fight_preset": false,
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1070.7,
+        "set_dps": 1111.6,
+        "dps": 1145.4,
+        "gain_against_boss": 74.7,
+        "items": [],
+        "consumables": [
+         {
+          "consumable": "Potion of Elemental Purging",
+          "id": 250954,
+          "wowhead": "https://www.wowhead.com/forever/item=250954",
+          "slot": "Potion before the pull",
+          "gain_dps": 33.8
+         }
+        ],
+        "already_worn": [
+         {
+          "item": "Wyr'raendor, the Rotcleaver",
+          "id": 278217,
+          "wowhead": "https://www.wowhead.com/forever/item=278217",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250076",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Ancient of Decay",
+          "more_dps_here": 41
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1087.7,
+        "set_dps": 1091,
+        "dps": 1165.1,
+        "gain_against_boss": 77.4,
+        "items": [
+         {
+          "item": "Wyr'raendor, the Rotcleaver",
+          "id": 278217,
+          "wowhead": "https://www.wowhead.com/forever/item=278217",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250076",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Ancient of Decay",
+          "gain_dps": 42.4,
+          "group": 1,
+          "group_gain_dps": 39.4,
+          "replaces": "Drazhuul, Harvester of Empires",
+          "replaces_id": 278678
+         },
+         {
+          "item": "Moonsplitter Cord",
+          "id": 278308,
+          "wowhead": "https://www.wowhead.com/forever/item=278308",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=249787",
+          "slot": "waist",
+          "source": "Raid: Hyjal Summit, Anara Chillwind",
+          "gain_dps": 13.7,
+          "group": 1,
+          "group_gain_dps": 39.4,
+          "replaces": "Worldbreaker Belt",
+          "replaces_id": 278989,
+          "gives_back": "+1.0% hit"
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Potion of Elemental Purging",
+          "id": 250954,
+          "wowhead": "https://www.wowhead.com/forever/item=250954",
+          "slot": "Potion before the pull",
+          "gain_dps": 34.6
+         }
+        ],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.3
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
+      "boss": "Time-Lost Battalion",
+      "creature_type": "Humanoid",
+      "areas": [
+       "Forest",
+       "Mountain",
+       "Haunted"
+      ],
+      "fight_seconds": 188,
+      "fight_variation_seconds": 25,
+      "fight_preset": false,
+      "note": "Vaelorian, Basaltus (Giant), Astraea (Dragonkin) and Stormwraith (Beast) fight together; simmed as one Humanoid",
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1085.6,
+        "set_dps": 1085.6,
+        "dps": 1085.6,
+        "gain_against_boss": 0,
+        "items": [],
+        "consumables": [],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1101.9,
+        "set_dps": 1105.3,
+        "dps": 1110.4,
+        "gain_against_boss": 8.5,
+        "items": [
+         {
+          "item": "Eskhandar's Pelt",
+          "id": 18204,
+          "wowhead": "https://www.wowhead.com/forever/item=18204",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259867",
+          "slot": "back",
+          "source": "Raid: The Barrow Deeps, Chillhowl",
+          "gain_dps": 27.9,
+          "group": 1,
+          "group_gain_dps": 5.1,
+          "replaces": "Cloak of the Verdant Conclave",
+          "replaces_id": 278446
+         },
+         {
+          "item": "Eskhandar's Collar",
+          "id": 18205,
+          "wowhead": "https://www.wowhead.com/forever/item=18205",
+          "quality": "epic",
+          "item_level": 68,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=10184",
+          "slot": "neck",
+          "source": "Raid: Onyxia's Lair, Onyxia",
+          "gain_dps": 9.7,
+          "group": 1,
+          "group_gain_dps": 5.1,
+          "replaces": "Locket of Forbidden Love",
+          "replaces_id": 279498
+         },
+         {
+          "item": "Armplates of Dominion",
+          "id": 278685,
+          "wowhead": "https://www.wowhead.com/forever/item=278685",
+          "quality": "epic",
+          "item_level": 75,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "wrist",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "gain_dps": 9.4,
+          "group": 1,
+          "group_gain_dps": 5.1,
+          "replaces": "Destructive Bindings",
+          "replaces_id": 278948,
+          "gives_back": "+1.1% expertise"
+         },
+         {
+          "item": "Mortal King Legguards",
+          "id": 278486,
+          "wowhead": "https://www.wowhead.com/forever/item=278486",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "legs",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 6.5,
+          "group": 1,
+          "group_gain_dps": 5.1,
+          "replaces": "Undertow Legplates",
+          "replaces_id": 278932,
+          "gives_back": "+1.3% expertise"
+         }
+        ],
+        "consumables": [],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.4
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
+      "boss": "Sylvestris Dusksong",
+      "targets": [
+       {
+        "name": "Sylvestris Dusksong",
+        "creature_type": "Humanoid",
+        "creature_family": "Elf"
+       },
+       {
+        "name": "Stormwraith",
+        "creature_type": "Beast",
+        "creature_family": "Winged"
+       }
+      ],
+      "areas": [
+       "Forest",
+       "Mountain",
+       "Haunted"
+      ],
+      "fight_seconds": 186,
+      "fight_variation_seconds": 23,
+      "fight_preset": false,
+      "note": "Sylvestris alone for the first 24% of the fight, then her hippogryph Stormwraith alone, and from 46% on both together, with the raid on Stormwraith and areas hitting both\nThe guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow",
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1119.7,
+        "set_dps": 1119.7,
+        "dps": 1153.4,
+        "gain_against_boss": 33.7,
+        "items": [
+         {
+          "item": "Libram of the Wild Sky",
+          "id": 278278,
+          "wowhead": "https://www.wowhead.com/forever/item=278278",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=257638",
+          "slot": "ranged",
+          "source": "Raid: Hyjal Summit, Sylvestris Dusksong",
+          "gain_dps": 3.7,
+          "replaces": "Libram of Fervor",
+          "replaces_id": 23203
+         },
+         {
+          "item": "Wild God's Favor",
+          "id": 278487,
+          "wowhead": "https://www.wowhead.com/forever/item=278487",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "trinkets",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 1.2,
+          "replaces": "Darkmoon Card: Maelstrom",
+          "replaces_id": 19289
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Potion of Beast Slaying",
+          "id": 250955,
+          "wowhead": "https://www.wowhead.com/forever/item=250955",
+          "slot": "Potion before the pull",
+          "gain_dps": 29.7
+         }
+        ],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH1sG2cZ93Nnn988bmL7jZNe3qbLcW3a9Gha+9xsbahoWpdu3RYwDZNQBVqv7SXxcHLR3aUfSEBL0DZK6aQKFbWAu5H+UUVl1foHaqsNoUHZlwaIj7VU6laMJoEEYhSJPyyg6M52cv6IvUIlXkXO3XvPPe/z+72/53kfG2MEIiCCBHtgHKbgCMDzAJQTgeVk4o9w7EsYJDfuRsS/tmOQvPlMVLwhoJ/8/mQUg+TFuxHx7x/DILl9Mir+oQ2D5NxMVPybM3PrZFSciaGfvD3jWL53Mlr08O7JqPheG/rJ12ei6Cff+qbzef1uBP3kpRcBg+SNf0XEP7ehD/3k6X9H5KHI65m+v2Tj/9i78acvRdPvnIBjwL91PnwGWm9uPTVy5clbJ+CCNqvNQevceTie+d1s+ETm/dnwbfha5gO4cj68TSgivMr1xAfizl9c7R+IJ/vjA2oyGU8k1HgiGU8kBxKvc/5fclyeOy5hDAkT0B9563xYJiigv//BuIUbcS320hXYkicOB88dSSP5lT+AfORPO3GJjEjOQPHuGHCEK72ZjFu4GpflQcTOrfvszAHN1iXNsjJjk/p+SZs2tZKhGrdQwtgcRDFcEJYgpqezWcnUJsd0j8VK7MpDJ8bSpj4ljehaVjJGpZQxMaFN7peDGEC+P2nhWuzJQzeyCqtdmbFxWzemrUndsuQWDGKgP7FuwMI12J2HLlya0ix7IbSnpveP6RP6pO0xpR2sHVtuCg7+X1x5vEwSHWejuJt+FpcVBBE7H9GsOm5wE30IW28K6LybA8pFAhi6KRAU+gTymxxgl7KU+GnLHDjeL+aAuaidCNm8EV3JZGyTlyDeIUEM9BFyK52HMLYOGwd0yTakCT2r6zTMWvOASIZTack6qE15437tLLDSCq63B5RuIlBu0MdiBSGK4e16VjssDWtPGaaU2m4N+ug2NoQbmOoGCDR0hnPC4cnFV1xHyMUt7FDaCU8Dd4Ic4Z1o0R9fp1ps3pAqrA+XFwSG4qMOr5Kpa9mMNSFNmYat77MzxiQr46G9bAUuLQgxpCPjxnR2vwvBATdi7HBdBslrZ4GuY2tRKgjLcVmN2S5p1DQm5u0JuZaDWremPmrq1rg0YqRcswC5PNvQbJfHWzuL5qENl6SMSUvfZ2oOhHneP3HIMPdlrAmRV3oXkz0NsRYXc4C8kla2Lyo/uoatbiisBXUoB+snBn2SfR4/TT+FPfLyxhoVC0IHtj9h6dUukMoRbCsIIWxxRGUfzFj2AmnKj6BRstGzwL4L+BzQ49A8hgwbq14Jn6Aj+EBBWIZd3tgqFsEEW4/dMmuAISy3YihPnLCBfPssLGynss6TLDKTsKsgdGKspABntqio4VTaKW6g3PVX59xXOXYXMAf0O9AYnzcCfIztbBCwLEtNYXvKcZ09KhaLPBfEwIRxQE/Qz5UvOuaAYqQgtGJo2CkaxVJLW80Qttwh5QpB5mtFUA4gf9Xvo+hJljazohTR94HlAY8C/UpjDtLskzWRtsoh79lSvVlN9rYSp1rGqf6vOF151OA8AuzLmKSJ5mqujCtJHy5f3GtcVSEoykKZoQ+wbowqYaeO7/U5RQX5RLzXuegTyJtpZX1Vnephy+vZO3gD5OVZUOXF8FC3uNvmtK721N0Ij0FvA9l6zFYgG9YOVfuRRmxt3xcsGkAeIamuQclrVOGrwjShdtWcYbR0TKkxb1dRnFUH1FjlDrhuBtR+XOlk0YdbNamuxGXV5jumzcNVsQ16BE/76UfrN1MxRjFwLMgRDt3eY1TLWrq6E0OeekQH6cb6b+NNIYg8+WFGBPdc9ledywlLfbx+aaMbqFqSpOdxOZSlSgcJUDJXavKKstkQt9RfA9KaI3gHfRnoFajJcrflcbsQEXCzMkgEGnoVCPrJjWfSIrA1BWHVh2O+ST9R6g0eLStXMqbtrGbZlmSP626gpcRNaZPSlHZYGjVMaa9hj7vPLHUWGjYWdAbokUXhXcuBCOg0TgtdFyaVxALa37poizE2EE4TkGpqsfjpGmW1k9+7faznEtdNgIbu8PPNEyvduNVN/RlXp9lJ0YscvcDVO/jv76nltJYlli7PQvErxiUo33YqMacrvlqeYIFXOY7waDOz+sTYSR8u83951uF/o/Jgtbx6C4LcvJRgZ0Fox+hnHLDSuGZJlm1MTen7m+3G9/g6RO6iT/N0hq9L5MfZ5qZU1RyEHsib2eA99jyLMH8tV8H8tVwV89dy88yfBnYKqrmvWcamZmUyqEp8YTOuu+rvKQjdjYo/rmf9Xmk0z+gm+7Nt8Wd0lbKy8utXxyWOEo62fD9YnnHaH3VnwwioovQRweum6xLXSYAWyWOhM8GFvHsB6miMfgPos1Ap5Boi+Xsk0skE/r/JhD9yp+Ao73PHpqEP+He5q+BHDn3yBb7FmfQNjQ1Fnf8+30NDXWdOO+ONLR8Zdcc7W9R/ciJIW5Qfc77/y7CHylf3ZzxW39+qH1TMn3t7YGv5+n6NTc6Hb9e5obLnoT0wdf2F8BdDI7ZhThw0tYw9/izAaSh6vr3leYjt5oEL7vn5UVD85PxPYFub81tXH8RhIwzBI3Ao8J8BANttim4="
+       },
+       "Alternative": {
+        "plain_dps": 1127,
+        "set_dps": 1130.4,
+        "dps": 1162.8,
+        "gain_against_boss": 35.8,
+        "items": [
+         {
+          "item": "Wild God's Favor",
+          "id": 278487,
+          "wowhead": "https://www.wowhead.com/forever/item=278487",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "trinkets",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 1.2,
+          "replaces": "Hand of Justice",
+          "replaces_id": 11815
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Potion of Beast Slaying",
+          "id": 250955,
+          "wowhead": "https://www.wowhead.com/forever/item=250955",
+          "slot": "Potion before the pull",
+          "gain_dps": 30.4
+         }
+        ],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.3
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
       "boss": "Anara Chillwind",
       "creature_type": "Humanoid",
       "areas": [
@@ -22944,6 +22704,126 @@
          }
         ],
         "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
+      "boss": "Elder Minderel",
+      "creature_type": "Humanoid",
+      "creature_family": "Elf",
+      "areas": [
+       "Forest",
+       "Mountain",
+       "Snowy"
+      ],
+      "fight_seconds": 249,
+      "fight_variation_seconds": 54,
+      "fight_preset": false,
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1088.4,
+        "set_dps": 1088.4,
+        "dps": 1088.4,
+        "gain_against_boss": 0,
+        "items": [],
+        "consumables": [],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1103.2,
+        "set_dps": 1106.7,
+        "dps": 1111.9,
+        "gain_against_boss": 8.7,
+        "items": [
+         {
+          "item": "Eskhandar's Pelt",
+          "id": 18204,
+          "wowhead": "https://www.wowhead.com/forever/item=18204",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259867",
+          "slot": "back",
+          "source": "Raid: The Barrow Deeps, Chillhowl",
+          "gain_dps": 28.3,
+          "group": 1,
+          "group_gain_dps": 5.3,
+          "replaces": "Cloak of the Verdant Conclave",
+          "replaces_id": 278446
+         },
+         {
+          "item": "Eskhandar's Collar",
+          "id": 18205,
+          "wowhead": "https://www.wowhead.com/forever/item=18205",
+          "quality": "epic",
+          "item_level": 68,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=10184",
+          "slot": "neck",
+          "source": "Raid: Onyxia's Lair, Onyxia",
+          "gain_dps": 9.9,
+          "group": 1,
+          "group_gain_dps": 5.3,
+          "replaces": "Locket of Forbidden Love",
+          "replaces_id": 279498
+         },
+         {
+          "item": "Armplates of Dominion",
+          "id": 278685,
+          "wowhead": "https://www.wowhead.com/forever/item=278685",
+          "quality": "epic",
+          "item_level": 75,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "wrist",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "gain_dps": 9.3,
+          "group": 1,
+          "group_gain_dps": 5.3,
+          "replaces": "Destructive Bindings",
+          "replaces_id": 278948,
+          "gives_back": "+1.1% expertise"
+         },
+         {
+          "item": "Mortal King Legguards",
+          "id": 278486,
+          "wowhead": "https://www.wowhead.com/forever/item=278486",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "legs",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 6.5,
+          "group": 1,
+          "group_gain_dps": 5.3,
+          "replaces": "Undertow Legplates",
+          "replaces_id": 278932,
+          "gives_back": "+1.3% expertise"
+         }
+        ],
+        "consumables": [],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.4
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },
@@ -23064,6 +22944,126 @@
          }
         ],
         "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
+      "boss": "Council of Thorns",
+      "creature_type": "Humanoid",
+      "creature_family": "Elf",
+      "areas": [
+       "Forest",
+       "Mountain"
+      ],
+      "fight_seconds": 233,
+      "fight_variation_seconds": 43,
+      "fight_preset": false,
+      "note": "Four targets in game, simmed as one",
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1087.4,
+        "set_dps": 1087.4,
+        "dps": 1087.4,
+        "gain_against_boss": 0,
+        "items": [],
+        "consumables": [],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#eJzEWH9sG3cV97uzz988Nz/8jZNevkmb2y1pk6Np7XODslDRtO66ZSNgku2fCbRek0vi4eSiu0t/IAEpQWyM0UkRKmqAdJD+UYWxapVAbbUhNAj7IU1CwEZXqVsxmgQSiNEJ/rBARXe2k7Pj2CtU4qvIvvvey7v3+Xzf+7wnY4RAA4ggwRGYhBmYA3gOgHIisFP3EH8Dx76EQXLtdoP4t0YMkjeeDIvXBPSTPyyEMUheuN0gfvgJDJKbC2Hxj3UYJOfnw+LfnZ0bC2FxPoJ+8ua8Y/neQjjn4d2FsPheHfrJN+bD6Cff/pbz+c4ZQD958QXAIHn93w3iX+rQh36y/BOQ+xteS3X9NR3959G+X74YTr59Ghah9vqBMyNXHr9xGp7XlrUVqF25AM+k3lmuP516f7n+Jnwt9QFcuVB/UMhhu8q1R3ujzl9U7emNxnuivWo8Ho3F1GgsHo3Fe2Ovcf5fc1yG+8d27MNd2EnvxZoMcXA+O5dE8ht/APmGPw/iFhmRLELu7mngCCcTFNDfE49auBNbMyBi84FRO3VMs3VJs6zUxLQ+JmmzppY3VKMWShhZgTDWZ4UtiMnZdFoytekJ3WPRgS0ZaMZI0tRnpBFdS0vGuJQwpqa06TE5iAHke+IW7sL2DLQhK7IaTk1M2roxa03rliXXYBADPbHdvRZ2Y1sGWnBrQrPs9dCemB2b0Kf0adtjSjuYjHXyFsRbJIiBLkJuJDNQj7VDxjFdsg1pSk/rOq1ntRlAJEOJpGQd12ZoE2vEmuuCQ9ur54A53xeXwPW2XWkjAuX6fSySFcJYf0hPayelIe0Jw5QSh6x+Hz3IBnAvU7FF2UqAhhY5gkIXTy6+7DpCLmphk9JIeBq4FeQIz1yyortVi60ZUoV14baswFB8yIElmbqWTllT0oxp2PqonTKmWQEP7WT34tasEEE6MmnMpsdcCA64EeOw6zJIXj0HdDfbhVJW2IatG8yGpXHTmFqzJ2R1CTa6NfVxU7cmpREj4ZoFyOXlimbDHm+NLJyBOtySMKYtfdTUHAhrvN9/wjBHU9aUyCudm2UdDbEaF3OAvJxUDm16+rSb7cTWrCBi84OaVcbADUogv1sC5Xj5vKSPs8/jZ+lnsF3eVtEVilmhCRsftfRSF0jlBqzLCiGscZLKPp6y7HXSlJ9BpVyn54B9D/BZoM9A9RhSbKL0TfgoHcHtWaEVW7yxFb0EY2wPtsmsAoZ6uRZDGeKEDeQ752D9OJXdnmKRmYQtWaEZI/kMcHZzGTWUSDraAsptf2nNfZVjtwGXgH4XKuPzRoAPs8EKAcuyVBW2Rw3LnFFOLDJcEANTxjE9Rj9XuGhaAYoNWaEWQ0OOaOSUjtaaIay5RQoKQda0IigHkL/q91H0FEudWSRF9H1gGcBTQL9SmYMk+/SGSGvlkFfaSw+rytkW41QLONX/FWdOO0pxzgH7MsZprHo2F8cVpw8ULu40rpIQFGVdZuh21oZhpd7R8aM+R1SQj0U7nYsugbyRVPaU6FQ721bO3sEbIC8tgypvhoe64m6bs7raXvYgPAadFdLWY3YvsiHtRKkfacTWRr9g0QDyCHG1GyWvUZGvItOY2rKhh9F8m1Ij3qae21V71UjxCbhuetUe7HCq6KO9Na52YGup+eFZ82RJbP2ehKc99GPlZ5kIoxh4OsgRDt3WP66lLV0dxJBHj2g/7Sv/33hdCCJPfpoSwe3L/pK+HLPUT5WXNrqXqvmU9DwuhLJVaSIBSlbyM1YubfZGLfW3gHRDCz5MXwJ6BTZUeei6QHJTiAi4T+knAg29As7WtSeTIrDurLDjozFfZZ7IzwYPFTJXMmbttGbZlmRP6m6g+cJNaNPSjHZSGjdM6ahhT7rPLHUZKg4WdB7o3KbwVpdABHQGp/WpC+NKbB3tWy7aXIwVEqcKSDWxWfy0W9np1PdjPtZ+iWtzBrdb/NrwxPI3rrqpv+LKDDsJepGjz3PlGv/d7VrOaJln6fIy5Cb8S1C4bVYixE9rrhY2WOAVjiM82sws7RiD9IEC/5eXHf77lI+XpldnVpCrSwk2Z4VGDD/igJUmNUuybGNmRh+rdhrf58sQOUy/ztN5viyRn2T7qlK1oRF6IO9j/Xc482zC/OpSEfOrSyXMry6tMX8W2Bko5X7Da2xqFheDqkTXD+P3bva3Z4W2SuKPe1iPNzWqV3SV8zm4+TO6Q+lwEm0F8g2XNV3iKOFozQ+DhR1n/FEHK0ZAFaWLCF43LZe4ZgI0Rx4LLQbX6+4HUCbH6DeBPgXFibyBSP4OiXQqgf9vKuFP3Bk4xfvcdd/AB/y73FXwI4c++Ud8jbPpk6YGws63b+7+gZbFs856ff894+56e7/6L04UpP3Kzznf/2XZA4Wru7MeLu9vx4+L9s+/2XugcH231n3Oh2/4/EDB88ARmFn5EL4YGtZSY9Ijmjmh208BnIWc55v7n4PGxzjgjrx1ChQ/ufALOFjn/JrUBVHogwF4EE4E/jMANABoZw=="
+       },
+       "Alternative": {
+        "plain_dps": 1102.8,
+        "set_dps": 1106.2,
+        "dps": 1111.8,
+        "gain_against_boss": 9,
+        "items": [
+         {
+          "item": "Eskhandar's Pelt",
+          "id": 18204,
+          "wowhead": "https://www.wowhead.com/forever/item=18204",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259867",
+          "slot": "back",
+          "source": "Raid: The Barrow Deeps, Chillhowl",
+          "gain_dps": 27.9,
+          "group": 1,
+          "group_gain_dps": 5.5,
+          "replaces": "Cloak of the Verdant Conclave",
+          "replaces_id": 278446
+         },
+         {
+          "item": "Eskhandar's Collar",
+          "id": 18205,
+          "wowhead": "https://www.wowhead.com/forever/item=18205",
+          "quality": "epic",
+          "item_level": 68,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=10184",
+          "slot": "neck",
+          "source": "Raid: Onyxia's Lair, Onyxia",
+          "gain_dps": 9.6,
+          "group": 1,
+          "group_gain_dps": 5.5,
+          "replaces": "Locket of Forbidden Love",
+          "replaces_id": 279498
+         },
+         {
+          "item": "Armplates of Dominion",
+          "id": 278685,
+          "wowhead": "https://www.wowhead.com/forever/item=278685",
+          "quality": "epic",
+          "item_level": 75,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "wrist",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "gain_dps": 9.4,
+          "group": 1,
+          "group_gain_dps": 5.5,
+          "replaces": "Destructive Bindings",
+          "replaces_id": 278948,
+          "gives_back": "+1.1% expertise"
+         },
+         {
+          "item": "Mortal King Legguards",
+          "id": 278486,
+          "wowhead": "https://www.wowhead.com/forever/item=278486",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "legs",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 6.2,
+          "group": 1,
+          "group_gain_dps": 5.5,
+          "replaces": "Undertow Legplates",
+          "replaces_id": 278932,
+          "gives_back": "+1.3% expertise"
+         }
+        ],
+        "consumables": [],
+        "already_worn": [
+         {
+          "item": "Pauldrons of Shattered Summits",
+          "id": 278915,
+          "wowhead": "https://www.wowhead.com/forever/item=278915",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "shoulder",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "more_dps_here": 3.4
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },
@@ -23421,6 +23421,136 @@
       }
      },
      {
+      "boss": "Well of Sorrow",
+      "creature_type": "Elemental",
+      "creature_family": "Aquatic",
+      "areas": [
+       "Forest",
+       "Swamp",
+       "Haunted",
+       "Cavern"
+      ],
+      "fight_seconds": 150,
+      "fight_variation_seconds": 24,
+      "fight_preset": false,
+      "sets": {
+       "Tier 1": {
+        "plain_dps": 1083.7,
+        "set_dps": 1105,
+        "dps": 1136,
+        "gain_against_boss": 52.3,
+        "items": [],
+        "consumables": [
+         {
+          "consumable": "Potion of Elemental Purging",
+          "id": 250954,
+          "wowhead": "https://www.wowhead.com/forever/item=250954",
+          "slot": "Potion before the pull",
+          "gain_dps": 31.1
+         }
+        ],
+        "already_worn": [
+         {
+          "item": "Darkmoon Card: Maelstrom",
+          "id": 19289,
+          "wowhead": "https://www.wowhead.com/forever/item=19289",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Quest",
+          "source_link": "https://www.wowhead.com/forever/quest=7929",
+          "slot": "trinkets",
+          "source": "Quest: Darkmoon Elementals Deck",
+          "more_dps_here": 14.5
+         },
+         {
+          "item": "Wyr'raendor, the Rotcleaver",
+          "id": 278217,
+          "wowhead": "https://www.wowhead.com/forever/item=278217",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250076",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Ancient of Decay",
+          "more_dps_here": 8.3
+         }
+        ],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       },
+       "Alternative": {
+        "plain_dps": 1100.3,
+        "set_dps": 1100.3,
+        "dps": 1149.3,
+        "gain_against_boss": 49,
+        "items": [
+         {
+          "item": "Darkmoon Card: Maelstrom",
+          "id": 19289,
+          "wowhead": "https://www.wowhead.com/forever/item=19289",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Quest",
+          "source_link": "https://www.wowhead.com/forever/quest=7929",
+          "slot": "trinkets",
+          "source": "Quest: Darkmoon Elementals Deck",
+          "gain_dps": 13.1,
+          "replaces": "Hand of Justice",
+          "replaces_id": 11815
+         },
+         {
+          "item": "Moonsplitter Cord",
+          "id": 278308,
+          "wowhead": "https://www.wowhead.com/forever/item=278308",
+          "quality": "epic",
+          "item_level": 65,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=249787",
+          "slot": "waist",
+          "source": "Raid: Hyjal Summit, Anara Chillwind",
+          "gain_dps": 12.5,
+          "group": 1,
+          "group_gain_dps": 3.9,
+          "replaces": "Worldbreaker Belt",
+          "replaces_id": 278989,
+          "gives_back": "+1.0% hit"
+         },
+         {
+          "item": "Wyr'raendor, the Rotcleaver",
+          "id": 278217,
+          "wowhead": "https://www.wowhead.com/forever/item=278217",
+          "quality": "epic",
+          "item_level": 70,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250076",
+          "slot": "main_hand",
+          "source": "Raid: Hyjal Summit, Ancient of Decay",
+          "gain_dps": 6.9,
+          "group": 1,
+          "group_gain_dps": 3.9,
+          "replaces": "Drazhuul, Harvester of Empires",
+          "replaces_id": 278678
+         }
+        ],
+        "consumables": [
+         {
+          "consumable": "Potion of Elemental Purging",
+          "id": 250954,
+          "wowhead": "https://www.wowhead.com/forever/item=250954",
+          "slot": "Potion before the pull",
+          "gain_dps": 31.4
+         }
+        ],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+       }
+      }
+     },
+     {
       "boss": "Khalith the Dreadspinner",
       "creature_type": "Beast",
       "areas": [
@@ -23728,132 +23858,108 @@
       }
      },
      {
-      "boss": "Well of Sorrow",
-      "creature_type": "Elemental",
-      "creature_family": "Aquatic",
+      "boss": "Del'lynar Songwood",
+      "creature_type": "Humanoid",
       "areas": [
-       "Forest",
-       "Swamp",
+       "Wasteland",
        "Haunted",
-       "Cavern"
+       "Cavern",
+       "Stronghold"
       ],
-      "fight_seconds": 150,
-      "fight_variation_seconds": 24,
+      "fight_seconds": 179,
+      "fight_variation_seconds": 26,
       "fight_preset": false,
       "sets": {
        "Tier 1": {
-        "plain_dps": 1083.7,
-        "set_dps": 1105,
-        "dps": 1136,
-        "gain_against_boss": 52.3,
+        "plain_dps": 1085.6,
+        "set_dps": 1085.6,
+        "dps": 1085.6,
+        "gain_against_boss": 0,
         "items": [],
-        "consumables": [
-         {
-          "consumable": "Potion of Elemental Purging",
-          "id": 250954,
-          "wowhead": "https://www.wowhead.com/forever/item=250954",
-          "slot": "Potion before the pull",
-          "gain_dps": 31.1
-         }
-        ],
-        "already_worn": [
-         {
-          "item": "Darkmoon Card: Maelstrom",
-          "id": 19289,
-          "wowhead": "https://www.wowhead.com/forever/item=19289",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Quest",
-          "source_link": "https://www.wowhead.com/forever/quest=7929",
-          "slot": "trinkets",
-          "source": "Quest: Darkmoon Elementals Deck",
-          "more_dps_here": 14.5
-         },
-         {
-          "item": "Wyr'raendor, the Rotcleaver",
-          "id": 278217,
-          "wowhead": "https://www.wowhead.com/forever/item=278217",
-          "quality": "epic",
-          "item_level": 70,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250076",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Ancient of Decay",
-          "more_dps_here": 8.3
-         }
-        ],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+        "consumables": [],
+        "already_worn": [],
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        },
        "Alternative": {
-        "plain_dps": 1100.3,
-        "set_dps": 1100.3,
-        "dps": 1149.3,
-        "gain_against_boss": 49,
+        "plain_dps": 1101.3,
+        "set_dps": 1101.3,
+        "dps": 1105.9,
+        "gain_against_boss": 4.6,
         "items": [
          {
-          "item": "Darkmoon Card: Maelstrom",
-          "id": 19289,
-          "wowhead": "https://www.wowhead.com/forever/item=19289",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Quest",
-          "source_link": "https://www.wowhead.com/forever/quest=7929",
-          "slot": "trinkets",
-          "source": "Quest: Darkmoon Elementals Deck",
-          "gain_dps": 13.1,
-          "replaces": "Hand of Justice",
-          "replaces_id": 11815
-         },
-         {
-          "item": "Moonsplitter Cord",
-          "id": 278308,
-          "wowhead": "https://www.wowhead.com/forever/item=278308",
+          "item": "Eskhandar's Pelt",
+          "id": 18204,
+          "wowhead": "https://www.wowhead.com/forever/item=18204",
           "quality": "epic",
           "item_level": 65,
           "hit_rating": 0,
           "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=249787",
-          "slot": "waist",
-          "source": "Raid: Hyjal Summit, Anara Chillwind",
-          "gain_dps": 12.5,
+          "source_link": "https://www.wowhead.com/forever/npc=259867",
+          "slot": "back",
+          "source": "Raid: The Barrow Deeps, Chillhowl",
+          "gain_dps": 27.5,
           "group": 1,
-          "group_gain_dps": 3.9,
-          "replaces": "Worldbreaker Belt",
-          "replaces_id": 278989,
-          "gives_back": "+1.0% hit"
+          "group_gain_dps": 4.6,
+          "replaces": "Cloak of the Verdant Conclave",
+          "replaces_id": 278446
          },
          {
-          "item": "Wyr'raendor, the Rotcleaver",
-          "id": 278217,
-          "wowhead": "https://www.wowhead.com/forever/item=278217",
+          "item": "Eskhandar's Collar",
+          "id": 18205,
+          "wowhead": "https://www.wowhead.com/forever/item=18205",
           "quality": "epic",
-          "item_level": 70,
+          "item_level": 68,
           "hit_rating": 0,
           "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250076",
-          "slot": "main_hand",
-          "source": "Raid: Hyjal Summit, Ancient of Decay",
-          "gain_dps": 6.9,
+          "source_link": "https://www.wowhead.com/forever/npc=10184",
+          "slot": "neck",
+          "source": "Raid: Onyxia's Lair, Onyxia",
+          "gain_dps": 9.5,
           "group": 1,
-          "group_gain_dps": 3.9,
-          "replaces": "Drazhuul, Harvester of Empires",
-          "replaces_id": 278678
-         }
-        ],
-        "consumables": [
+          "group_gain_dps": 4.6,
+          "replaces": "Locket of Forbidden Love",
+          "replaces_id": 279498
+         },
          {
-          "consumable": "Potion of Elemental Purging",
-          "id": 250954,
-          "wowhead": "https://www.wowhead.com/forever/item=250954",
-          "slot": "Potion before the pull",
-          "gain_dps": 31.4
+          "item": "Armplates of Dominion",
+          "id": 278685,
+          "wowhead": "https://www.wowhead.com/forever/item=278685",
+          "quality": "epic",
+          "item_level": 75,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=259913",
+          "slot": "wrist",
+          "source": "Raid: The Barrow Deeps, Umbrinoth",
+          "gain_dps": 9,
+          "group": 1,
+          "group_gain_dps": 4.6,
+          "replaces": "Destructive Bindings",
+          "replaces_id": 278948,
+          "gives_back": "+1.1% expertise"
+         },
+         {
+          "item": "Mortal King Legguards",
+          "id": 278486,
+          "wowhead": "https://www.wowhead.com/forever/item=278486",
+          "quality": "epic",
+          "item_level": 72,
+          "hit_rating": 0,
+          "source_category": "Raid",
+          "source_link": "https://www.wowhead.com/forever/npc=250079",
+          "slot": "legs",
+          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
+          "gain_dps": 6.2,
+          "group": 1,
+          "group_gain_dps": 4.6,
+          "replaces": "Undertow Legplates",
+          "replaces_id": 278932,
+          "gives_back": "+1.3% expertise"
          }
         ],
+        "consumables": [],
         "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
+        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },
@@ -24010,112 +24116,6 @@
         ],
         "already_worn": [],
         "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       }
-      }
-     },
-     {
-      "boss": "Del'lynar Songwood",
-      "creature_type": "Humanoid",
-      "areas": [
-       "Wasteland",
-       "Haunted",
-       "Cavern",
-       "Stronghold"
-      ],
-      "fight_seconds": 179,
-      "fight_variation_seconds": 26,
-      "fight_preset": false,
-      "sets": {
-       "Tier 1": {
-        "plain_dps": 1085.6,
-        "set_dps": 1085.6,
-        "dps": 1085.6,
-        "gain_against_boss": 0,
-        "items": [],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
-       },
-       "Alternative": {
-        "plain_dps": 1101.3,
-        "set_dps": 1101.3,
-        "dps": 1105.9,
-        "gain_against_boss": 4.6,
-        "items": [
-         {
-          "item": "Eskhandar's Pelt",
-          "id": 18204,
-          "wowhead": "https://www.wowhead.com/forever/item=18204",
-          "quality": "epic",
-          "item_level": 65,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259867",
-          "slot": "back",
-          "source": "Raid: The Barrow Deeps, Chillhowl",
-          "gain_dps": 27.5,
-          "group": 1,
-          "group_gain_dps": 4.6,
-          "replaces": "Cloak of the Verdant Conclave",
-          "replaces_id": 278446
-         },
-         {
-          "item": "Eskhandar's Collar",
-          "id": 18205,
-          "wowhead": "https://www.wowhead.com/forever/item=18205",
-          "quality": "epic",
-          "item_level": 68,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=10184",
-          "slot": "neck",
-          "source": "Raid: Onyxia's Lair, Onyxia",
-          "gain_dps": 9.5,
-          "group": 1,
-          "group_gain_dps": 4.6,
-          "replaces": "Locket of Forbidden Love",
-          "replaces_id": 279498
-         },
-         {
-          "item": "Armplates of Dominion",
-          "id": 278685,
-          "wowhead": "https://www.wowhead.com/forever/item=278685",
-          "quality": "epic",
-          "item_level": 75,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=259913",
-          "slot": "wrist",
-          "source": "Raid: The Barrow Deeps, Umbrinoth",
-          "gain_dps": 9,
-          "group": 1,
-          "group_gain_dps": 4.6,
-          "replaces": "Destructive Bindings",
-          "replaces_id": 278948,
-          "gives_back": "+1.1% expertise"
-         },
-         {
-          "item": "Mortal King Legguards",
-          "id": 278486,
-          "wowhead": "https://www.wowhead.com/forever/item=278486",
-          "quality": "epic",
-          "item_level": 72,
-          "hit_rating": 0,
-          "source_category": "Raid",
-          "source_link": "https://www.wowhead.com/forever/npc=250079",
-          "slot": "legs",
-          "source": "Raid: Hyjal Summit, Valdrus Blackthorne",
-          "gain_dps": 6.2,
-          "group": 1,
-          "group_gain_dps": 4.6,
-          "replaces": "Undertow Legplates",
-          "replaces_id": 278932,
-          "gives_back": "+1.3% expertise"
-         }
-        ],
-        "consumables": [],
-        "already_worn": [],
-        "wowsims_link": "https://www.wowsims.com/forever/paladin/retribution/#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"
        }
       }
      },

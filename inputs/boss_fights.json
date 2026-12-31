@@ -2,6 +2,7 @@
 	"source": "https://forever.warcraftlogs.com/zone/statistics/<zone>/?metric=speed&sample=7&boss=<id>",
 	"dates": "2026-12-22 to 2026-12-29",
 	"how_to_read": [
+		"bosses stand in the usual route, which the site shows them in (user, 2026-12-30): the most common kill order of 33 Hyjal Summit and 31 Barrow Deeps full clears on Warcraft Logs (2026-12-30). Hyjal's three wings go in any order, and Undergrove first (14 clears) is about as common as Verdant Labyrinth first (13). Chillhowl stands first by the user's choice; most of those clears kill it later",
 		"duration is the 75th percentile kill in seconds, a clean kill (user, 2026-12-29: many of the long ones have deaths and the like); variation is half the time between the 95th and the 50th percentile kills",
 		"mob_type is the boss's creature type on Wowhead; family is the group some items check, from the Forever repo's evidence (EV-0297 Elf, EV-0323 Winged, commit bc237c488c Dinosaur and Earth Elemental) or Warcraft Logs hits: Plant from Rotcleaver procs at three times the damage (Ancient of Decay 3, Old Gloomlurker 6), Aquatic from 61 Lightning Strikes at twice the damage on Well of Sorrow",
 		"preset is the sim's own fight, used instead of one plain target",
@@ -33,25 +34,6 @@
 					}
 				},
 				{
-					"id": 3339,
-					"npc": [250081],
-					"name": "Time-Lost Battalion",
-					"mob_type": "Humanoid",
-					"room": 16590,
-					"duration": 188,
-					"variation": 25,
-					"kills": 27925,
-					"kill_seconds": {
-						"p99": 145,
-						"p95": 160,
-						"p75": 188,
-						"p50": 210,
-						"p25": 241,
-						"p10": 274
-					},
-					"note": "Vaelorian, Basaltus (Giant), Astraea (Dragonkin) and Stormwraith (Beast) fight together; simmed as one Humanoid"
-				},
-				{
 					"id": 3338,
 					"npc": [250070],
 					"name": "Old Gloomlurker",
@@ -68,6 +50,25 @@
 						"p50": 196,
 						"p25": 228,
 						"p10": 265
+					}
+				},
+				{
+					"id": 3345,
+					"npc": [250075],
+					"name": "Gharalis the Abyssal",
+					"mob_type": "Undead",
+					"family": "Dinosaur",
+					"room": 16805,
+					"duration": 169,
+					"variation": 22,
+					"kills": 27526,
+					"kill_seconds": {
+						"p99": 88,
+						"p95": 142,
+						"p75": 169,
+						"p50": 187,
+						"p25": 208,
+						"p10": 230
 					}
 				},
 				{
@@ -89,44 +90,6 @@
 					}
 				},
 				{
-					"id": 3342,
-					"npc": [253861],
-					"name": "Elder Minderel",
-					"mob_type": "Humanoid",
-					"family": "Elf",
-					"room": 16587,
-					"duration": 249,
-					"variation": 54,
-					"kills": 24914,
-					"kill_seconds": {
-						"p99": 170,
-						"p95": 193,
-						"p75": 249,
-						"p50": 301,
-						"p25": 365,
-						"p10": 435
-					}
-				},
-				{
-					"id": 3347,
-					"npc": [250082],
-					"name": "Council of Thorns",
-					"mob_type": "Humanoid",
-					"family": "Elf",
-					"duration": 233,
-					"variation": 43,
-					"kills": 15878,
-					"kill_seconds": {
-						"p99": 153,
-						"p95": 183,
-						"p75": 233,
-						"p50": 268,
-						"p25": 304,
-						"p10": 342
-					},
-					"note": "Four targets in game, simmed as one"
-				},
-				{
 					"id": 3344,
 					"npc": [250076],
 					"name": "Ancient of Decay",
@@ -144,6 +107,25 @@
 						"p25": 141,
 						"p10": 163
 					}
+				},
+				{
+					"id": 3339,
+					"npc": [250081],
+					"name": "Time-Lost Battalion",
+					"mob_type": "Humanoid",
+					"room": 16590,
+					"duration": 188,
+					"variation": 25,
+					"kills": 27925,
+					"kill_seconds": {
+						"p99": 145,
+						"p95": 160,
+						"p75": 188,
+						"p50": 210,
+						"p25": 241,
+						"p10": 274
+					},
+					"note": "Vaelorian, Basaltus (Giant), Astraea (Dragonkin) and Stormwraith (Beast) fight together; simmed as one Humanoid"
 				},
 				{
 					"id": 3340,
@@ -181,25 +163,6 @@
 					"room_note": "The guide calls her spot Snowy; the game files give the Verdant Labyrinth no snow"
 				},
 				{
-					"id": 3345,
-					"npc": [250075],
-					"name": "Gharalis the Abyssal",
-					"mob_type": "Undead",
-					"family": "Dinosaur",
-					"room": 16805,
-					"duration": 169,
-					"variation": 22,
-					"kills": 27526,
-					"kill_seconds": {
-						"p99": 88,
-						"p95": 142,
-						"p75": 169,
-						"p50": 187,
-						"p25": 208,
-						"p10": 230
-					}
-				},
-				{
 					"id": 3341,
 					"npc": [249787],
 					"name": "Anara Chillwind",
@@ -215,6 +178,25 @@
 						"p50": 140,
 						"p25": 169,
 						"p10": 198
+					}
+				},
+				{
+					"id": 3342,
+					"npc": [253861],
+					"name": "Elder Minderel",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"room": 16587,
+					"duration": 249,
+					"variation": 54,
+					"kills": 24914,
+					"kill_seconds": {
+						"p99": 170,
+						"p95": 193,
+						"p75": 249,
+						"p50": 301,
+						"p25": 365,
+						"p10": 435
 					}
 				},
 				{
@@ -235,6 +217,25 @@
 						"p25": 218,
 						"p10": 241
 					}
+				},
+				{
+					"id": 3347,
+					"npc": [250082],
+					"name": "Council of Thorns",
+					"mob_type": "Humanoid",
+					"family": "Elf",
+					"duration": 233,
+					"variation": 43,
+					"kills": 15878,
+					"kill_seconds": {
+						"p99": 153,
+						"p95": 183,
+						"p75": 233,
+						"p50": 268,
+						"p25": 304,
+						"p10": 342
+					},
+					"note": "Four targets in game, simmed as one"
 				},
 				{
 					"id": 3348,
@@ -298,6 +299,25 @@
 					}
 				},
 				{
+					"id": 3483,
+					"npc": [259866],
+					"name": "Well of Sorrow",
+					"mob_type": "Elemental",
+					"family": "Aquatic",
+					"room": 17185,
+					"duration": 150,
+					"variation": 24,
+					"kills": 34794,
+					"kill_seconds": {
+						"p99": 113,
+						"p95": 125,
+						"p75": 150,
+						"p50": 174,
+						"p25": 201,
+						"p10": 231
+					}
+				},
+				{
 					"id": 3489,
 					"npc": [259902],
 					"name": "Khalith the Dreadspinner",
@@ -355,22 +375,21 @@
 					"note": "Furbolg by his tribe, not checked in logs"
 				},
 				{
-					"id": 3483,
-					"npc": [259866],
-					"name": "Well of Sorrow",
-					"mob_type": "Elemental",
-					"family": "Aquatic",
-					"room": 17185,
-					"duration": 150,
-					"variation": 24,
-					"kills": 34794,
+					"id": 3487,
+					"npc": [259911],
+					"name": "Del'lynar Songwood",
+					"mob_type": "Humanoid",
+					"room": 17181,
+					"duration": 179,
+					"variation": 26,
+					"kills": 31289,
 					"kill_seconds": {
-						"p99": 113,
-						"p95": 125,
-						"p75": 150,
-						"p50": 174,
-						"p25": 201,
-						"p10": 231
+						"p99": 141,
+						"p95": 155,
+						"p75": 179,
+						"p50": 207,
+						"p25": 229,
+						"p10": 266
 					}
 				},
 				{
@@ -392,24 +411,6 @@
 						"p10": 248
 					},
 					"note": "Two targets in game, simmed as one"
-				},
-				{
-					"id": 3487,
-					"npc": [259911],
-					"name": "Del'lynar Songwood",
-					"mob_type": "Humanoid",
-					"room": 17181,
-					"duration": 179,
-					"variation": 26,
-					"kills": 31289,
-					"kill_seconds": {
-						"p99": 141,
-						"p95": 155,
-						"p75": 179,
-						"p50": 207,
-						"p25": 229,
-						"p10": 266
-					}
 				},
 				{
 					"id": 3490,
