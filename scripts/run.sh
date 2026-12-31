@@ -32,6 +32,9 @@
 #               set up as the sim's site sets it (user, 2026-12-22): the Holy Shock preset's swap set (Pummeler with
 #               Spellblasting) and swap imbue Frost Oil, run by the default rotation, which the site's simple rotation
 #               picks for Unsealed Wrath talents and which twists Seal of Fury while the Pummeler is on
+#   consumes_target  the consumables that work against one creature type only (slaying potions, Holy Water), each against
+#               that type (user, 2026-12-30); they take the place of consumes' rows on the page. consumes measures them
+#               the same way since, so only a consumes run from before needs it (about 1 min)
 #   enchants    every enchant each slot of the first set takes, against no enchant in that slot. The consumables'
 #               precision, tie break and list rules (user, 2026-12-22); enchants of a later -phase left out
 #   kit         the first set with raid buffs, consumables and enchants each on or off, all 8 ways: the shared box atop
@@ -138,6 +141,8 @@ for step in $STEPS; do
 		run buffs -swap-from "$SET" -buff-values ;;
 	consumes)
 		run consumes -swap-from "$SET" -consumable-values ${SWAP_SET:+-swap-set "$SWAP_SET" -swap-imbue "$SWAP_IMBUE"} ${RAID_CONSUMABLES:+-raid-consumables} ;;
+	consumes_target)
+		run consumes_target -swap-from "$SET" -consumable-values -consumable-ids 9224,250954,250955,13180,22151 ;;
 	enchants)
 		run enchants -swap-from "$SET" -enchant-values ;;
 	kit)

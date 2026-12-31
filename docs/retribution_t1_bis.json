@@ -8,7 +8,7 @@
   "sets": "Tier 1: the best gear with all five Justice Battlegear pieces. Alternative: the best gear with no Justice piece.",
   "forever_commit": "eaf5abb481 (after v1.0.131)",
   "runs": "2026-12-23",
-  "sources_commit": "eaf5abb481"
+  "sources_commit": "1f6f62f5c8"
  },
  "sim": {
   "target_error_pct": 0.1,
@@ -152,11 +152,12 @@
      "quality": "epic",
      "item_level": 72,
      "hit_rating": 0,
-     "source_category": "Unknown",
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=259913",
      "enchant": null,
      "set": null,
      "slot_worth_dps": 25.1,
-     "source": "New in 1.60.1, no source yet"
+     "source": "Raid: The Barrow Deeps, Umbrinoth"
     },
     {
      "slot": "legs",
@@ -452,11 +453,12 @@
      "quality": "epic",
      "item_level": 72,
      "hit_rating": 0,
-     "source_category": "Unknown",
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=259913",
      "enchant": null,
      "set": null,
      "also_in_bis": true,
-     "source": "New in 1.60.1, no source yet"
+     "source": "Raid: The Barrow Deeps, Umbrinoth"
     },
     {
      "slot": "legs",
@@ -11824,12 +11826,12 @@
      "quality": "epic",
      "item_level": 72,
      "hit_rating": 0,
-     "source_category": "Unknown",
+     "source_category": "Raid",
+     "source_link": "https://www.wowhead.com/forever/npc=259913",
      "dps_change": 0,
      "within_error": true,
      "bis": true,
-     "source_unconfirmed": true,
-     "source": "New in 1.60.1, no source yet"
+     "source": "Raid: The Barrow Deeps, Umbrinoth"
     },
     {
      "item": "Waistguard of Hidden Splendor",
@@ -18725,6 +18727,22 @@
     "none_dps": 1079.46,
     "consumables": [
      {
+      "consumable": "Stratholme Holy Water",
+      "id": 13180,
+      "wowhead": "https://www.wowhead.com/forever/item=13180",
+      "gain_dps": 7.3,
+      "within_error": false,
+      "only_against": "Undead"
+     },
+     {
+      "consumable": "Anthion's Holy Water",
+      "id": 22151,
+      "wowhead": "https://www.wowhead.com/forever/item=22151",
+      "gain_dps": 7.3,
+      "within_error": false,
+      "only_against": "Undead"
+     },
+     {
       "consumable": "Holy Hand Grenade of Alterac",
       "id": 284868,
       "wowhead": "https://www.wowhead.com/forever/item=284868",
@@ -19029,20 +19047,6 @@
       "consumable": "Brimstone",
       "id": 1402,
       "wowhead": "https://www.wowhead.com/forever/item=1402",
-      "gain_dps": 0,
-      "within_error": true
-     },
-     {
-      "consumable": "Stratholme Holy Water",
-      "id": 13180,
-      "wowhead": "https://www.wowhead.com/forever/item=13180",
-      "gain_dps": 0,
-      "within_error": true
-     },
-     {
-      "consumable": "Anthion's Holy Water",
-      "id": 22151,
-      "wowhead": "https://www.wowhead.com/forever/item=22151",
       "gain_dps": 0,
       "within_error": true
      },
@@ -20001,27 +20005,6 @@
       "wowhead": "https://www.wowhead.com/forever/item=250932",
       "gain_dps": 0.6,
       "within_error": true
-     },
-     {
-      "consumable": "Potion of Demon Slaying",
-      "id": 9224,
-      "wowhead": "https://www.wowhead.com/forever/item=9224",
-      "gain_dps": -0.2,
-      "within_error": true
-     },
-     {
-      "consumable": "Potion of Elemental Purging",
-      "id": 250954,
-      "wowhead": "https://www.wowhead.com/forever/item=250954",
-      "gain_dps": -0.2,
-      "within_error": true
-     },
-     {
-      "consumable": "Potion of Beast Slaying",
-      "id": 250955,
-      "wowhead": "https://www.wowhead.com/forever/item=250955",
-      "gain_dps": -0.2,
-      "within_error": true
      }
     ]
    },
@@ -20300,6 +20283,39 @@
       "within_error": false,
       "fight": "180 ± 60 s",
       "note": "Set up as the sim's Holy Shock preset has it: the Pummeler with Spellblasting and Frost Oil. It goes on 30 s before the pull and is used once; through its 30 s of Haste the rotation twists Seal of Righteousness with Seal of Fury, then swaps the main hand back. The extra swings hit for less than the main hand's, so it adds about nothing."
+     }
+    ]
+   },
+   {
+    "slot": "Slaying potion",
+    "none_dps": 1085.68,
+    "consumables": [
+     {
+      "consumable": "Potion of Demon Slaying",
+      "id": 9224,
+      "wowhead": "https://www.wowhead.com/forever/item=9224",
+      "gain_dps": 38.3,
+      "within_error": false,
+      "only_against": "Demon",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
+     },
+     {
+      "consumable": "Potion of Beast Slaying",
+      "id": 250955,
+      "wowhead": "https://www.wowhead.com/forever/item=250955",
+      "gain_dps": 38.3,
+      "within_error": false,
+      "only_against": "Beast",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
+     },
+     {
+      "consumable": "Potion of Elemental Purging",
+      "id": 250954,
+      "wowhead": "https://www.wowhead.com/forever/item=250954",
+      "gain_dps": 31.1,
+      "within_error": false,
+      "only_against": "Elemental",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
      }
     ]
    }

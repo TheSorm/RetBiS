@@ -5,9 +5,9 @@
 // page does (T.order).
 
 // A buff's gain as the page shows it: ~0.0 within its sim's bound, green past it.
-function buffNum(v, bound, tip = "") {
+function buffNum(v, bound, tip = "", cls = "") {
   const text = Math.abs(v) <= bound ? "~0.0" : (v > 0 ? "+" : "−") + f1(Math.abs(v));
-  return `<span class="schg num${v > bound ? " gain" : ""}"${tipAttr(tip)}>${text}</span>`;
+  return `<span class="schg num${v > bound ? " gain" : ""}${cls}"${tipAttr(tip)}>${text}</span>`;
 }
 // A haste enchant's gain carries how far it moves with the gear's haste (b.hx; user, 2026-12-27): "±0.6" in gray
 // beside the gain, on the same line, short so the name keeps its room.
@@ -23,6 +23,11 @@ const buffRank = b => {
   const r = (b.n.match(/ \((.+)\)$/) || [])[1] || "";
   return r === "1" ? "once per fight" : /^\d+$/.test(r) ? `${r} per fight` : /^\d+\/\d+$/.test(r) ? `${r} talent points` : r;
 };
+
+// A consumable that works against one creature type only (b.oa) shows its DPS against that type, in pink (btarget;
+// user, 2026-12-30).
+const onlyType = b => b.oa === "Undead" ? b.oa : b.oa + "s";
+const onlyTip = b => b.oa ? `Only against ${onlyType(b)}.` : "";
 
 // A mana buff's mana per second over none, in blue, ~0.0 under 0.05. The unit is in the window's header, where
 // "Mana/s" is blue too.
@@ -76,7 +81,8 @@ function drawValueView(view, page, B, T) {
   const dpsText = (b) => Math.abs(b.g) <= bound(b) ? "~0.0" : (b.g > 0 ? "+" : "−") + f1(Math.abs(b.g));
   // An entry's sort key: mana per second in a mana slot, else DPS. Slots with the same time sort by their best entry's.
   const key = b => b.m ?? b.g;
-  const best = s => Math.max(...s.b.map(key));
+  // A slot's best entry against any target: one that works against a single creature type (b.oa) does not move the slot.
+  const best = s => Math.max(...(s.b.some(b => !b.oa) ? s.b.filter(b => !b.oa) : s.b).map(key));
   const time = s => s.t === "permanent" ? Infinity : s.t;
   const byTime = (a, b) => !!a.mana - !!b.mana || (time(a) === time(b) ? best(b) - best(a) : time(b) - time(a));
   const sorted = [...B.slots].sort(T.order || byTime);
@@ -89,14 +95,14 @@ function drawValueView(view, page, B, T) {
   const row = (b, vs, s) => {
     // A default entry's row is marked by its background alone (srow.worn).
     const meta = [T.meta(b), b.ne ? '<span class="btag none">no effect</span>' : ""].filter(Boolean).join(" · ");
-    const tip = [b.m != null ? `Mana/s vs ${vs}: ${b.m >= 0 ? "+" : "−"}${Math.abs(b.m).toFixed(2)}` : "", `DPS vs ${vs}: ${dpsText(b)}`,
+    const tip = [b.m != null ? `Mana/s vs ${vs}: ${b.m >= 0 ? "+" : "−"}${Math.abs(b.m).toFixed(2)}` : "", onlyTip(b), `DPS ${b.oa ? "against " + onlyType(b) : "vs " + vs}: ${dpsText(b)}`,
       b.sa ? `Same effect as ${b.sa}, so the same number` : "", b.k ? T.inKit : "",
       ...(b.cv || []), b.note || b.bs || "", s?.sn || "", d60Tip(b), hasteTip(b)].filter(Boolean).join("\n");
     const both = b.m != null && T.manaDps;
     // With T.oneLine a row with nothing for its second line leaves it out and is shorter (srow.one).
     const one = T.oneLine && !meta && !both;
     return `<li class="srow${b.k ? " worn" : ""}${one ? " one" : ""}"${tipAttr(tip)}>${buffIcon(b)}<div class="sbody"><div class="sline1">` +
-      `<a class="sname" href="${WOWHEAD}${b.wh}" ${LINK}>${esc(T.name(b))}</a>${b.m != null ? manaNum(b.m) : buffNum(b.g, bound(b)) + hastePm(b)}</div>` +
+      `<a class="sname" href="${WOWHEAD}${b.wh}" ${LINK}>${esc(T.name(b))}</a>${b.m != null ? manaNum(b.m) : buffNum(b.g, bound(b), "", b.oa ? " btarget" : "") + hastePm(b)}</div>` +
       (one ? "" : `<div class="sline2"><span class="smeta">${meta}</span>${both ? buffNum(b.g, bound(b)) : ""}</div>`) + `</div></li>`;
   };
   const head = text => `<span class="shead">${text}</span>`;

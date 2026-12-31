@@ -45,6 +45,11 @@ import (
 // 5% under its cap (fullImpactGap, fullImpactExpGap), so the whole bonus counts (user, 2026-12-25): the best gear sits
 // within the bonus of both caps.
 //
+// A consumable that works against one creature type only (the slaying potions, Holy Water) is simmed against that type,
+// against a none of its own there (user, 2026-12-30), and is in no tie break. A slaying potion is drunk a minute before
+// the pull and comes on top of the build's offensive potion (drinkBefore; user, 2026-12-29), so the slaying potions have a
+// slot of their own (slayingSlot; user, 2026-12-30), whose none is the whole build.
+//
 // Every sim stops at -target-error. A slot is simmed again to -buff-tie-error when two or more of its consumables land
 // within the error bound of the slot's best and give different stats, unless its best is within the bound of none.
 
@@ -102,6 +107,33 @@ type consVar struct {
 	zone   *proto.UIZone // the raid its stats count in, for a zone row; nil for any other
 	hitGap bool          // a zone row whose bonus is hit: its sims hold the gear's hit under the cap
 	expGap bool          // a zone row whose bonus is expertise: its sims hold the gear's expertise under the cap
+	mob    proto.MobType // the only creature type it works against, for a target row; unknown for any other
+}
+
+// The slaying potions' slot: their bonus lasts 5 minutes, beside the offensive potion drunk in the fight.
+const slayingSlot = "Slaying potion"
+
+// Holy Water harms the undead only, which the database does not say.
+var holyWaters = []int32{13180, 22151}
+
+// The only creature type a consumable works against, unknown when it has none.
+func onlyAgainst(pc *proto.Consumable) proto.MobType {
+	if slices.Contains(holyWaters, pc.Id) {
+		return proto.MobType_MobTypeUndead
+	}
+	if len(pc.MobTypeStats) > 0 && len(pc.MobTypeStats[0].MobTypes) > 0 {
+		return pc.MobTypeStats[0].MobTypes[0]
+	}
+	return proto.MobType_MobTypeUnknown
+}
+
+func mobName(t proto.MobType) string { return strings.TrimPrefix(t.String(), "MobType") }
+
+// Makes every target of the fight a creature of type t.
+func putAgainst(s *proto.IndividualSimSettings, t proto.MobType) {
+	for _, target := range s.Encounter.Targets {
+		target.MobType = t
+	}
 }
 
 type consSlot struct {
@@ -262,6 +294,12 @@ func (s *consRun) noneOf(r *consRow) *buffSim {
 
 // How a row with its own none was simmed, as its hover text says it; empty for any other row.
 func (r *consRow) basis() string {
+	if r.v.mob != proto.MobType_MobTypeUnknown {
+		if r.v.field == cfPrePot {
+			return "Drunk 1 minute before the pull, on top of the offensive potion."
+		}
+		return ""
+	}
 	if r.v.zone == nil {
 		return ""
 	}
@@ -344,6 +382,8 @@ func setConsVar(s *proto.IndividualSimSettings, v consVar) {
 		cast := &proto.APLAction{Action: &proto.APLAction_CastSpell{CastSpell: &proto.APLActionCastSpell{
 			SpellId: &proto.ActionID{RawId: &proto.ActionID_OtherId{OtherId: proto.OtherAction_OtherActionResourcePotion}}}}}
 		s.Player.Rotation.PriorityList = append([]*proto.APLListItem{{Action: cast}}, s.Player.Rotation.PriorityList...)
+	case v.field == cfPrePot:
+		drinkBefore(s, v.id, core.GetConsumableByID(v.id).ItemEffects[0].BuffId, false)
 	case v.field != cfList:
 		*consPtr(c, v.field) = v.id
 	case v.elixir:
@@ -422,7 +462,8 @@ func consumableSlots(db *proto.UIDatabase, base *proto.IndividualSimSettings, g 
 		if c.TemporaryEnchant != nil {
 			own = slices.Clone(c.TemporaryEnchant.Stats[:stats.ProtoStatsLen])
 		}
-		v := consVar{id: pc.Id, name: pc.Name, own: own, damage: pc.Damages, elixir: pc.Type == proto.ConsumableType_ConsumableTypeElixir}
+		v := consVar{id: pc.Id, name: pc.Name, own: own, damage: pc.Damages, elixir: pc.Type == proto.ConsumableType_ConsumableTypeElixir,
+			mob: onlyAgainst(pc)}
 		if pc.RequiredProfession != proto.Profession_ProfessionUnknown {
 			v.tags = append(v.tags, pc.RequiredProfession.String())
 		}
@@ -458,6 +499,10 @@ func consumableSlots(db *proto.UIDatabase, base *proto.IndividualSimSettings, g 
 			add(alone(), pc, v)
 		case pc.Type == proto.ConsumableType_ConsumableTypePotion:
 			switch {
+			case v.mob != proto.MobType_MobTypeUnknown:
+				v.field = cfPrePot
+				add(slotOf(slayingSlot, slayingSlot, v.field), pc, v)
+				continue
 			case slices.Contains(pc.PotionClasses, proto.PotionClass_PotionClassOffensive):
 				v.field = cfOffPot
 			case slices.Contains(pc.PotionClasses, proto.PotionClass_PotionClassResource):
@@ -639,6 +684,13 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 				against, againstStats = r.noneSettings, sheetStats(r.noneSettings, g, enchants)
 				r.none = wantOn(r.noneSettings, 0, r.bonusHit, r.bonusExp)
 			}
+			if v.mob != proto.MobType_MobTypeUnknown {
+				r.noneSettings = goproto.Clone(sr.none).(*proto.IndividualSimSettings)
+				putAgainst(r.noneSettings, v.mob)
+				r.settings = goproto.Clone(r.noneSettings).(*proto.IndividualSimSettings)
+				against, againstStats = r.noneSettings, sheetStats(r.noneSettings, g, enchants)
+				r.none = wantOn(r.noneSettings, 0, 0, 0)
+			}
 			setConsVar(r.settings, v)
 			st := sheetStats(r.settings, g, enchants)
 			d := make([]float64, len(st))
@@ -712,7 +764,9 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		gain := func(r *consRow) float64 { return r.sim.dps - sr.noneOf(r).dps }
 		best := math.Inf(-1)
 		for _, r := range sr.rows {
-			best = max(best, gain(r))
+			if r.v.mob == proto.MobType_MobTypeUnknown {
+				best = max(best, gain(r))
+			}
 		}
 		// Nothing in the slot adds more than one sim's error: there is no order to settle.
 		if best <= eb {
@@ -720,7 +774,7 @@ func consumableValues(base *proto.IndividualSimSettings, db *proto.UIDatabase) {
 		}
 		var close []*consRow
 		for _, r := range sr.rows {
-			if gain(r) >= best-eb && gain(r) != 0 {
+			if gain(r) >= best-eb && gain(r) != 0 && r.v.mob == proto.MobType_MobTypeUnknown {
 				close = append(close, r)
 			}
 		}
@@ -829,6 +883,8 @@ type consJSON struct {
 	// A zone row's own none and how both were simmed (consRow.basis); gain is against that none.
 	OwnNoneDPS *float64 `json:"own_none_dps,omitempty"`
 	Basis      string   `json:"basis,omitempty"`
+	// The only creature type it works against; its sim and own none are against that type.
+	OnlyAgainst string `json:"only_against,omitempty"`
 }
 
 type consSlotJSON struct {
@@ -870,7 +926,8 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			"raid_buff_off is simmed with that raid buff off, since it overwrites the slot's stat, and the buff is a row of it (raid_buff). The mana " +
 			"potion slot (other_baseline) is simmed with no offensive potion and each mana potion drunk on cooldown. A consumable whose stats count " +
 			"only in a raid is simmed in that raid against a none of its own (own_none_dps), with the gear's hit or expertise 5% under its cap when " +
-			"its bonus is hit or expertise (basis). left_out lists the consumables left out and why.",
+			"its bonus is hit or expertise (basis). A consumable with only_against works against that creature type alone and is simmed " +
+			"against it, against a none of its own there. left_out lists the consumables left out and why.",
 		Gear: describe(g), BuildDPS: ref.dps, NoneDPS: empty.dps, ManaUse: ref.use, ManaGain: ref.mana, NoneMana: empty.mana,
 		TargetError: *targetError, TieError: *buffTieError, ErrorBoundDPS: eb, LeftOut: left,
 	}
@@ -940,6 +997,9 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			if in {
 				notes = append(notes, "in build")
 			}
+			if r.v.mob != proto.MobType_MobTypeUnknown {
+				notes = append(notes, "only against "+mobName(r.v.mob))
+			}
 			if b := r.basis(); b != "" {
 				notes = append(notes, b)
 			}
@@ -957,6 +1017,9 @@ func writeConsumables(pool string, base *proto.IndividualSimSettings, g gear, re
 			sj.Consumables = append(sj.Consumables, consJSON{Name: r.v.name, ID: r.v.id, Wowhead: wh, DPS: b.dps, Gain: gain(r),
 				ErrorPct: b.reached, Iters: b.iters, TieBreak: r.tie != nil, NoEffect: r.noEffect, InBuild: in, ManaPerS: m, Tags: r.v.tags,
 				RaidBuff: r.v.buff != nil, Covered: r.covered, Basis: r.basis()})
+			if r.v.mob != proto.MobType_MobTypeUnknown {
+				sj.Consumables[len(sj.Consumables)-1].OnlyAgainst = mobName(r.v.mob)
+			}
 			if r.none != nil {
 				x := sr.noneBest(r).dps
 				sj.Consumables[len(sj.Consumables)-1].OwnNoneDPS = &x

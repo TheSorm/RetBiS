@@ -12,7 +12,8 @@
 //               path (item=…), g gain over none, d DPS, tb tie broken, ne no effect, k in the build's consumables, m mana
 //               per second over none (mana slots), tags its profession and world event, cv which of its stats the
 //               build already gives and by what ("Strength covered by Juju Power"), bs how a raid consumable was
-//               simmed (its raid, the gear under the hit or expertise cap), note a hand-written note
+//               simmed (its raid, the gear under the hit or expertise cap), oa the only creature type it works against, whose
+//               g is against that type (the slaying potions, Holy Water; user, 2026-12-30), note a hand-written note
 //               (page/consumable_notes.json) }
 //   left        the consumables left out, each "name (id): why"
 const fs = require("fs");
@@ -33,10 +34,24 @@ const slotNote = s => {
 const allConsumableNames = () => new Set(fs.readdirSync(runs.DIR, { recursive: true }).filter(f => f.endsWith(".consumes.json"))
   .flatMap(f => JSON.parse(fs.readFileSync(path.join(runs.DIR, f), "utf8")).slots.flatMap(s => s.consumables.map(c => c.name))));
 
+// The consumables that work against one creature type only, from the consumes_target run (scripts/run.sh), which sims
+// each against its type: they take the place of the same rows, and a slot the run lacks (the slaying potions') joins it.
+function withTargets(j, run, pool) {
+  const t = j && runs.json(run + "_target", `${pool}.consumes.json`);
+  if (!t) return j;
+  for (const s of t.slots) {
+    const rows = s.consumables.filter(c => c.only_against);
+    for (const x of j.slots) x.consumables = x.consumables.filter(c => !rows.some(r => r.id === c.id));
+    const slot = j.slots.find(x => x.slot === s.slot);
+    if (slot) slot.consumables.push(...rows); else j.slots.push({ ...s, consumables: rows });
+  }
+  return j;
+}
+
 function consumableValues(run, pool) {
   // The haste consumables from their reruns in 180 ± 60 s fights (scripts/run.sh haste and haste_raid).
-  const j = runs.valuesD60(runs.json(run, `${pool}.consumes.json`), [run + "_d60", run.replace(/consumes$/, "consumes_raid_d60")], pool,
-    "consumes.json", "consumables", "id");
+  const j = withTargets(runs.valuesD60(runs.json(run, `${pool}.consumes.json`), [run + "_d60", run.replace(/consumes$/, "consumes_raid_d60")], pool,
+    "consumes.json", "consumables", "id"), run, pool);
   if (!j) return null;
   const notes = readNotes("consumable_notes.json", allConsumableNames(), "consumable");
   const times = readSlotTimes("consumes", j.slots.map(s => s.slot));
@@ -48,7 +63,7 @@ function consumableValues(run, pool) {
       ...(slotNote(s) ? { sn: slotNote(s) } : {}),
       b: s.consumables.map(c => ({ n: c.name, id: c.id, wh: c.wowhead, g: r2(c.gain), d: r2(c.dps), tb: !!c.tie_break, ne: !!c.no_effect, k: !!c.in_build,
         ...(c.mana_per_s != null ? { m: r2(c.mana_per_s) } : {}), ...(c.tags ? { tags: c.tags } : {}), ...(c.covered ? { cv: c.covered } : {}), ...(c.raid_buff ? { rb: true } : {}),
-        ...(c.basis ? { bs: c.basis } : {}), ...(c.d60 ? { dn: 1 } : {}),
+        ...(c.basis ? { bs: c.basis } : {}), ...(c.only_against ? { oa: c.only_against } : {}), ...(c.d60 ? { dn: 1 } : {}),
         ...(notes[c.name] ? { note: notes[c.name] } : {}) })),
     })),
     left: j.left_out || [],

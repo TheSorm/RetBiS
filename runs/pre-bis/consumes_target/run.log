@@ -1,0 +1,7 @@
+20:19:05 zone: none
+20:19:05 [all] consumable values in head=Lionheart Helm, neck=Mark of Fordring, shoulder=Soulforge Spaulders, back=Cape of the Black Baron, chest=Soulforge Breastplate, wrist=Soulforge Bracers, hands=Soulforge Gauntlets, waist=Soulforge Belt, legs=Sentinel's Lamellar Legguards, feet=Soulforge Warboots, finger1=Magni's Will, finger2=Don Julio's Band, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Destiny, ranged=Libram of Fervor
+20:19:06 [all] consumable values: 5 consumables in 2 slots, 118 left out, 12 sims at ±0.1%
+20:20:33 [all] build's consumables 941.2 DPS, none 774.8 DPS; error bound 0.94 DPS
+20:20:33 [all] zone rows: hit -50 rating or expertise +5 rating puts the gear 5% under that cap
+20:20:33 wrote runs/pre-bis/consumes_target/all.consumes.md
+20:20:33 [all] consumable values done after 1m27s

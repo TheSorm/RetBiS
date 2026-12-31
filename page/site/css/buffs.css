@@ -8,6 +8,8 @@
 /* Mana used stands apart from the mana sum, in purple */
 .bgap { width: 1px; align-self: stretch; background: var(--line); }
 .bused { color: #c084fc; }
+/* The DPS of a consumable that works against one creature type only, against that type: pink */
+.schg.num.gain.btarget { color: #f472b6; }
 /* On a phone the numbers shrink so both sums fit the width; Mana used goes below them */
 @media (max-width: 520px) {
   .bsum { grid-template-columns: repeat(9, auto); column-gap: 4px; padding: 14px 10px; }

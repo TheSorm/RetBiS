@@ -1,0 +1,7 @@
+20:19:05 zone: none
+20:19:05 [raid] consumable values in head=Thaloruun, Crown of the Wild King, neck=Locket of Forbidden Love, shoulder=Justice Spaulders, back=Cloak of the Verdant Conclave, chest=Justice Breastplate, wrist=Destructive Bindings, hands=Justice Gauntlets, waist=Worldbreaker Belt, legs=Justice Leggings, feet=Justice Greaves, finger1=Ring of Violet Diamonds, finger2=Band of Fallen Ambition, trinket1=Darkmoon Card: Maelstrom, trinket2=Heart of Wyrmthalak, main_hand=Wyr'raendor, the Rotcleaver, ranged=Libram of Fervor
+20:19:05 [raid] consumable values: 5 consumables in 2 slots, 118 left out, 12 sims at ±0.1%
+20:20:25 [raid] build's consumables 1085.7 DPS, none 901.9 DPS; error bound 1.09 DPS
+20:20:25 [raid] zone rows: hit -49 rating or expertise -47 rating puts the gear 5% under that cap
+20:20:25 wrote runs/t1-bis/consumes_target/raid.consumes.md
+20:20:25 [raid] consumable values done after 1m20s

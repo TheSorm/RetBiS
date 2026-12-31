@@ -101,7 +101,7 @@ function consumables(B) {
         wowhead: `https://www.wowhead.com/forever/${b.wh}`, gain_dps: r1(b.g), ...(b.m != null ? { mana_per_s: Math.round(b.m * 100) / 100 } : {}),
         within_error: Math.abs(b.g) <= bound(b), ...(b.k ? { in_default_consumables: true } : {}), ...(b.tb ? { tie_break: true } : {}),
         ...(b.ne ? { no_effect: true } : {}), ...(b.tags ? { tags: b.tags } : {}), ...(b.cv ? { covered: b.cv } : {}),
-        ...(b.bs ? { simmed_as: b.bs } : {}), ...fight(b), ...(b.note ? { note: b.note } : {}) })) })),
+        ...(b.oa ? { only_against: b.oa } : {}), ...(b.bs ? { simmed_as: b.bs } : {}), ...fight(b), ...(b.note ? { note: b.note } : {}) })) })),
     left_out: B.left,
   };
 }

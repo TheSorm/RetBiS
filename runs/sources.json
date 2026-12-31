@@ -20634,8 +20634,8 @@
   "raid": true
  },
  "278989": {
-  "label": "Source unconfirmed: new in patch 1.60.1, no source in the database or on Wowhead",
-  "unconfirmed": true
+  "label": "Raid: The Barrow Deeps, Umbrinoth",
+  "raid": true
  },
  "278990": {
   "label": "Raid: The Barrow Deeps, Umbrinoth",
@@ -22404,6 +22404,9 @@
   "label": "Drop: Western Plaguelands"
  },
  "284070": {
+  "label": "Drop: Western Plaguelands"
+ },
+ "284072": {
   "label": "Drop: Western Plaguelands"
  },
  "284079": {

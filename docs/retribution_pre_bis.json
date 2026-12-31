@@ -15781,6 +15781,22 @@
     "none_dps": 934.78,
     "consumables": [
      {
+      "consumable": "Stratholme Holy Water",
+      "id": 13180,
+      "wowhead": "https://www.wowhead.com/forever/item=13180",
+      "gain_dps": 7.9,
+      "within_error": false,
+      "only_against": "Undead"
+     },
+     {
+      "consumable": "Anthion's Holy Water",
+      "id": 22151,
+      "wowhead": "https://www.wowhead.com/forever/item=22151",
+      "gain_dps": 7.9,
+      "within_error": false,
+      "only_against": "Undead"
+     },
+     {
       "consumable": "Holy Hand Grenade of Alterac",
       "id": 284868,
       "wowhead": "https://www.wowhead.com/forever/item=284868",
@@ -16071,20 +16087,6 @@
       "consumable": "Brimstone",
       "id": 1402,
       "wowhead": "https://www.wowhead.com/forever/item=1402",
-      "gain_dps": 0,
-      "within_error": true
-     },
-     {
-      "consumable": "Stratholme Holy Water",
-      "id": 13180,
-      "wowhead": "https://www.wowhead.com/forever/item=13180",
-      "gain_dps": 0,
-      "within_error": true
-     },
-     {
-      "consumable": "Anthion's Holy Water",
-      "id": 22151,
-      "wowhead": "https://www.wowhead.com/forever/item=22151",
       "gain_dps": 0,
       "within_error": true
      },
@@ -17012,27 +17014,6 @@
       "wowhead": "https://www.wowhead.com/forever/item=250932",
       "gain_dps": 0.7,
       "within_error": true
-     },
-     {
-      "consumable": "Potion of Demon Slaying",
-      "id": 9224,
-      "wowhead": "https://www.wowhead.com/forever/item=9224",
-      "gain_dps": -0.1,
-      "within_error": true
-     },
-     {
-      "consumable": "Potion of Elemental Purging",
-      "id": 250954,
-      "wowhead": "https://www.wowhead.com/forever/item=250954",
-      "gain_dps": -0.1,
-      "within_error": true
-     },
-     {
-      "consumable": "Potion of Beast Slaying",
-      "id": 250955,
-      "wowhead": "https://www.wowhead.com/forever/item=250955",
-      "gain_dps": -0.1,
-      "within_error": true
      }
     ]
    },
@@ -17310,6 +17291,39 @@
       "within_error": true,
       "fight": "180 ± 60 s",
       "note": "Set up as the sim's Holy Shock preset has it: the Pummeler with Spellblasting and Frost Oil. It goes on 30 s before the pull and is used once; through its 30 s of Haste the rotation twists Seal of Righteousness with Seal of Fury, then swaps the main hand back. The extra swings hit for less than the main hand's, so it adds about nothing."
+     }
+    ]
+   },
+   {
+    "slot": "Slaying potion",
+    "none_dps": 941.21,
+    "consumables": [
+     {
+      "consumable": "Potion of Beast Slaying",
+      "id": 250955,
+      "wowhead": "https://www.wowhead.com/forever/item=250955",
+      "gain_dps": 34.5,
+      "within_error": false,
+      "only_against": "Beast",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
+     },
+     {
+      "consumable": "Potion of Demon Slaying",
+      "id": 9224,
+      "wowhead": "https://www.wowhead.com/forever/item=9224",
+      "gain_dps": 34.4,
+      "within_error": false,
+      "only_against": "Demon",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
+     },
+     {
+      "consumable": "Potion of Elemental Purging",
+      "id": 250954,
+      "wowhead": "https://www.wowhead.com/forever/item=250954",
+      "gain_dps": 29.1,
+      "within_error": false,
+      "only_against": "Elemental",
+      "simmed_as": "Drunk 1 minute before the pull, on top of the offensive potion."
      }
     ]
    }

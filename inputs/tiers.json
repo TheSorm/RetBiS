@@ -103,6 +103,7 @@
 	{ "item": "Sapphiron Drape", "tier": "A"},
 	{ "item": "Cloak of Wild Majesty", "tier": "B", "healer": true},
 	{ "item": "Phantom Commander Cloak", "tier": "B"},
+	{ "item": "Omenfur Pelt", "tier": "B", "hit": true, "comment": "Good hit option, but its 1.3% hit might be hard to fit in."},
 
 	{ "item": "Warplate of Burden", "tier": "S+", "comment": "Very odd item: it is BiS even without its bonus, especially if you are already close to the 6.5% expertise cap. Better stuff your bags to get that extra bonus (around 4-6 DPS)."},
 	{ "item": "Convergence Plate", "tier": "S", "ret": true, "exp": true},
@@ -192,7 +193,7 @@
 	{ "item": "Black Dragonscale Helm", "tier": "A", "comment": "Great option if no hit is required in the head slot."},
 	{ "item": "Soulforge Greathelm", "tier": "A", "comment": "Great option if no hit is required in the head slot. Requires completing the last step of the Tier 0.5 quest chain."},
 	{ "item": "Stalwart Helm", "tier": "A", "comment": "Worse than Lionheart Helm against a single target, but comparable in multi-target fights.", "hit": true, "expensive": true },
-	{ "item": "Eye of Rend", "tier": "B"},
+	{ "item": "Eye of Rend", "tier": "B", "hit": true},
 	{ "item": "Ragefury Eyepatch", "tier": "B"},
 	{ "item": "Moonshadow Hood", "tier": "B"},
 	{ "item": "Backwood Helm", "tier": "B"},
@@ -216,7 +217,7 @@
 	{ "item": "Mantle of the Timbermaw", "tier": "B", "comment": "Crafted alternative, but with reduced survivability." },
 	{ "item": "Shroud of the Nathrezim", "tier": "B", "comment": "Decent dungeon alternative." },
 	{ "item": "Theramore Epaulets", "tier": "B", "comment": "Not worth getting the reputation for this item.", "not_worth": true },
-	{ "item": "Lightforge Spaulders", "tier": "B", "comment": "Only good if you can use the hit and the set bonus." },
+	{ "item": "Lightforge Spaulders", "tier": "B", "hit": true, "comment": "Only good if you can use the hit and the set bonus." },
 	{ "item": "Truestrike Shoulders", "tier": "C", "comment": "Only good if you can use its hit." , "hit": true },
 
 	{ "item": "Cape of the Black Baron", "tier": "A"},

@@ -31,7 +31,8 @@ opens on Phase 1 BiS Gear, or on the first page with data while Phase 1 BiS has 
 - `rows.js`: every row a page holds, for the passes over all of them.
 - `buffs.js`: a page's raid buff values (`prebis -buff-values`), with the hand-written notes in `buff_notes.json`.
 - `consumes.js`: a page's consumable values (`prebis -consumable-values`) in the raid buffs' shape, with the
-  hand-written notes in `consumable_notes.json`.
+  hand-written notes in `consumable_notes.json`. The rows that work against one creature type only (slaying potions,
+  Holy Water) come from the `consumes_target` step, each simmed against its type.
 - `enchants.js`: a page's enchant values (`prebis -enchant-values`) in the same shape, with the hand-written notes in
   `enchant_notes.json`.
 - `raids.js`: each raid boss's changes to each gear set (`prebis -boss-sets`), in the fights of `inputs/boss_fights.json`.
